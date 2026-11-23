@@ -1,0 +1,258 @@
+{
+ "dev": [
+  {
+   "about": "case 0",
+   "poke": {
+    "8C2AFCEC": "00000000",
+    "8C2AFCF0": "04000000"
+   }
+  },
+  {
+   "about": "case 1",
+   "poke": {
+    "8C2AFCEC": "01000000",
+    "8C2AFCF0": "10000000"
+   }
+  },
+  {
+   "about": "case 2",
+   "poke": {
+    "8C2AFCEC": "02000000",
+    "8C2AFCF0": "02000000"
+   }
+  },
+  {
+   "about": "case 3",
+   "poke": {
+    "8C2AFCEC": "03000000",
+    "8C2AFCF0": "10000000"
+   }
+  },
+  {
+   "about": "case 4",
+   "poke": {
+    "8C2AFCEC": "04000000",
+    "8C2AFCF0": "00010000"
+   }
+  },
+  {
+   "about": "case 5",
+   "poke": {
+    "8C2AFCEC": "05000000",
+    "8C2AFCF0": "ffffff7f"
+   }
+  },
+  {
+   "about": "case 6",
+   "poke": {
+    "8C2AFCEC": "08000000",
+    "8C2AFCF0": "ffffffff"
+   }
+  },
+  {
+   "about": "case 7",
+   "poke": {
+    "8C2AFCEC": "10000000",
+    "8C2AFCF0": "04000000"
+   }
+  },
+  {
+   "about": "case 8",
+   "poke": {
+    "8C2AFCEC": "00010000",
+    "8C2AFCF0": "000040c0"
+   }
+  },
+  {
+   "about": "case 9",
+   "poke": {
+    "8C2AFCEC": "0000803f",
+    "8C2AFCF0": "02000000"
+   }
+  },
+  {
+   "about": "case 10",
+   "poke": {
+    "8C2AFCEC": "00000040",
+    "8C2AFCF0": "10000000"
+   }
+  },
+  {
+   "about": "case 11",
+   "poke": {
+    "8C2AFCEC": "00002040",
+    "8C2AFCF0": "00010000"
+   }
+  },
+  {
+   "about": "case 12",
+   "poke": {
+    "8C2AFCEC": "04000000",
+    "8C2AFCF0": "10000000"
+   }
+  },
+  {
+   "about": "case 13",
+   "poke": {
+    "8C2AFCEC": "05000000",
+    "8C2AFCF0": "ffffff7f"
+   }
+  },
+  {
+   "about": "case 14",
+   "poke": {
+    "8C2AFCEC": "10000000",
+    "8C2AFCF0": "0000c842"
+   }
+  },
+  {
+   "about": "case 15",
+   "poke": {
+    "8C2AFCEC": "0000c842",
+    "8C2AFCF0": "05000000"
+   }
+  },
+  {
+   "about": "case 16",
+   "poke": {
+    "8C2AFCEC": "00000080",
+    "8C2AFCF0": "00010000"
+   }
+  },
+  {
+   "about": "case 17",
+   "poke": {
+    "8C2AFCEC": "0000c842",
+    "8C2AFCF0": "ffffffff"
+   }
+  }
+ ],
+ "holdout": [
+  {
+   "about": "case 47",
+   "poke": {
+    "8C2AFCEC": "08000000",
+    "8C2AFCF0": "000040c0"
+   }
+  },
+  {
+   "about": "case 108",
+   "poke": {
+    "8C2AFCEC": "ffffffff",
+    "8C2AFCF0": "286b6e4e"
+   }
+  },
+  {
+   "about": "case 99",
+   "poke": {
+    "8C2AFCEC": "00000080",
+    "8C2AFCF0": "000040c0"
+   }
+  },
+  {
+   "about": "case 44",
+   "poke": {
+    "8C2AFCEC": "0000803f",
+    "8C2AFCF0": "00000080"
+   }
+  },
+  {
+   "about": "case 78",
+   "poke": {
+    "8C2AFCEC": "feffffff",
+    "8C2AFCF0": "ffffff7f"
+   }
+  },
+  {
+   "about": "case 95",
+   "poke": {
+    "8C2AFCEC": "00010000",
+    "8C2AFCF0": "0000803f"
+   }
+  },
+  {
+   "about": "case 68",
+   "poke": {
+    "8C2AFCEC": "ffffff7f",
+    "8C2AFCF0": "08000000"
+   }
+  },
+  {
+   "about": "case 66",
+   "poke": {
+    "8C2AFCEC": "02000000",
+    "8C2AFCF0": "ffffff7f"
+   }
+  },
+  {
+   "about": "case 38",
+   "poke": {
+    "8C2AFCEC": "00002040",
+    "8C2AFCF0": "04000000"
+   }
+  },
+  {
+   "about": "case 87",
+   "poke": {
+    "8C2AFCEC": "01000000",
+    "8C2AFCF0": "0000c842"
+   }
+  },
+  {
+   "about": "case 58",
+   "poke": {
+    "8C2AFCEC": "ffffffff",
+    "8C2AFCF0": "00000080"
+   }
+  },
+  {
+   "about": "case 109",
+   "poke": {
+    "8C2AFCEC": "03000000",
+    "8C2AFCF0": "05000000"
+   }
+  },
+  {
+   "about": "case 71",
+   "poke": {
+    "8C2AFCEC": "08000000",
+    "8C2AFCF0": "00002040"
+   }
+  },
+  {
+   "about": "case 75",
+   "poke": {
+    "8C2AFCEC": "01000000",
+    "8C2AFCF0": "02000000"
+   }
+  },
+  {
+   "about": "case 37",
+   "poke": {
+    "8C2AFCEC": "00000080",
+    "8C2AFCF0": "00010000"
+   }
+  },
+  {
+   "about": "case 54",
+   "poke": {
+    "8C2AFCEC": "08000000",
+    "8C2AFCF0": "03000000"
+   }
+  },
+  {
+   "about": "case 101",
+   "poke": {
+    "8C2AFCEC": "00002040",
+    "8C2AFCF0": "0000803f"
+   }
+  },
+  {
+   "about": "case 107",
+   "poke": {
+    "8C2AFCEC": "10000000",
+    "8C2AFCF0": "0000c842"
+   }
+  }
+ ]
+}

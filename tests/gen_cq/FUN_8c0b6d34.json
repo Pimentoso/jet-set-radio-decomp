@@ -1,0 +1,36 @@
+{
+ "dev": [
+  {
+   "about": "rescue: flips 8C0B6D4E",
+   "regs": {
+    "r4": "00000001"
+   }
+  },
+  {
+   "about": "rescue: flips 8C0B6D4E",
+   "regs": {
+    "r4": "00000003"
+   }
+  },
+  {
+   "about": "rescue: flips 8C0B6D4E",
+   "regs": {
+    "r4": "FFFFFFFF"
+   }
+  }
+ ],
+ "holdout": [
+  {
+   "about": "rescue: flips 8C0B6D4E",
+   "regs": {
+    "r4": "00000002"
+   }
+  },
+  {
+   "about": "rescue: flips 8C0B6D4E",
+   "regs": {
+    "r4": "000000FF"
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Named globals: <address> <name>. From the Android port's symbols (gmatch.py, docs/port-symbols.md).
+8c2afea0 GameDemo
+8c2c4b38 gBupWork
+8c2cba74 snd_s32
+8c2cba78 snd_err
+8c2eb698 bEventFlag
+8c2eb908 stRootAction
+8c2eb97c LanguageID
+8c2fe780 actpVMcontrol
+8c32fde0 _nj_control_3d_flag_
+8c33ab44 Input

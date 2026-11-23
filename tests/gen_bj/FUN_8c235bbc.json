@@ -1,0 +1,20 @@
+{
+ "dev": [
+  {
+   "about": "rescue: flips 8C235C6C",
+   "regs": {},
+   "poke": {
+    "00000000": "ff00"
+   }
+  }
+ ],
+ "holdout": [
+  {
+   "about": "rescue: flips 8C235C6C",
+   "regs": {},
+   "poke": {
+    "00000000": "ff00"
+   }
+  }
+ ]
+}

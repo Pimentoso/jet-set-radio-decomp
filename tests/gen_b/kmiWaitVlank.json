@@ -1,0 +1,114 @@
+{
+ "dev": [
+  {
+   "about": "endless (steady) 0",
+   "poke": {
+    "8C32F84C": "00000000",
+    "8C32F850": "05000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 2",
+   "poke": {
+    "8C32F84C": "02000000",
+    "8C32F850": "10000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 4",
+   "poke": {
+    "8C32F84C": "04000000",
+    "8C32F850": "08000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 6",
+   "poke": {
+    "8C32F84C": "08000000",
+    "8C32F850": "03000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 8",
+   "poke": {
+    "8C32F84C": "40000000",
+    "8C32F850": "40000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 10",
+   "poke": {
+    "8C32F84C": "0000803f",
+    "8C32F850": "01000000"
+   },
+   "endless": true,
+   "steps": 20000
+  }
+ ],
+ "holdout": [
+  {
+   "about": "endless (steady) 1",
+   "poke": {
+    "8C32F84C": "01000000",
+    "8C32F850": "10000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 3",
+   "poke": {
+    "8C32F84C": "03000000",
+    "8C32F850": "01000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 5",
+   "poke": {
+    "8C32F84C": "05000000",
+    "8C32F850": "05000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 7",
+   "poke": {
+    "8C32F84C": "10000000",
+    "8C32F850": "10000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 9",
+   "poke": {
+    "8C32F84C": "cdcccc3d",
+    "8C32F850": "08000000"
+   },
+   "endless": true,
+   "steps": 20000
+  },
+  {
+   "about": "endless (steady) 11",
+   "poke": {
+    "8C32F84C": "00002040",
+    "8C32F850": "05000000"
+   },
+   "endless": true,
+   "steps": 20000
+  }
+ ]
+}
