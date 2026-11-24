@@ -42,7 +42,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 56
 - the cases run 22 of 22 instructions
 
-### ADXAMP_ExecHndl (`8C29E454`, 376 bytes, `src/gen_dt.c`)
+### ADXAMP_ExecHndl (`8C29E454`, 14 bytes, `src/gen_dt.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_dt/ADXAMP_ExecHndl.json`
 - case 0
 - case 1
@@ -841,6 +841,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 85
 - case 117
 - the cases run 27 of 27 instructions
+
+### ADXB_ExecHndl (`8C298B38`, 64 bytes, `src/gen_gl.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gl/ADXB_ExecHndl.json`
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 0
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 97
+- case 92
+- case 107
+- case 42
+- case 86
+- case 73
+- case 113
+- case 52
+- case 118
+- case 104
+- case 112
+- case 61
+- case 47
+- case 93
+- case 115
+- case 105
+- case 96
+- case 45
+- the cases run 32 of 32 instructions
 
 ### ADXB_ExecOneAiff (`8C297C52`, 16 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/ADXB_ExecOneAiff.json`
@@ -49133,6 +49173,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 86
 - the cases run 13 of 13 instructions
 
+### FUN_8c0b6ee8 (`8C0B6EE8`, 234 bytes, `src/gen_gn.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gn/FUN_8c0b6ee8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 89
+- case 56
+- case 86
+- case 53
+- case 67
+- case 81
+- case 132
+- case 113
+- case 107
+- case 45
+- case 153
+- case 159
+- case 152
+- case 40
+- case 87
+- case 62
+- case 123
+- case 82
+- the cases run 115 of 116 instructions
+
 ### FUN_8c0b6fec (`8C0B6FEC`, 8 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c0b6fec.json`
 - case 0
@@ -49253,6 +49333,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 93
 - the cases run 58 of 60 instructions
 
+### FUN_8c0b7238 (`8C0B7238`, 84 bytes, `src/gen_gn.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gn/FUN_8c0b7238.json`
+- case 83
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 63
+- case 152
+- case 42
+- case 149
+- case 128
+- case 61
+- case 51
+- case 48
+- case 50
+- case 54
+- case 62
+- case 102
+- case 88
+- case 104
+- case 89
+- case 56
+- case 139
+- case 108
+- the cases run 40 of 41 instructions
+
 ### FUN_8c0b729c (`8C0B729C`, 38 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c0b729c.json`
 - case 19
@@ -49292,6 +49412,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 55
 - case 95
 - the cases run 19 of 19 instructions
+
+### FUN_8c0b72d0 (`8C0B72D0`, 84 bytes, `src/gen_gn.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gn/FUN_8c0b72d0.json`
+- case 20
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 118
+- case 45
+- case 120
+- case 102
+- case 142
+- case 149
+- case 145
+- case 124
+- case 58
+- case 130
+- case 79
+- case 61
+- case 112
+- case 86
+- case 128
+- case 155
+- case 109
+- case 129
+- the cases run 40 of 41 instructions
 
 ### FUN_8c0b7334 (`8C0B7334`, 52 bytes, `src/gen_r.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_r/FUN_8c0b7334.json`
@@ -49504,6 +49664,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 149
 - case 112
 - the cases run 33 of 43 instructions
+
+### FUN_8c0b77cc (`8C0B77CC`, 84 bytes, `src/gen_gn.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gn/FUN_8c0b77cc.json`
+- case 12
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 98
+- case 156
+- case 91
+- case 148
+- case 67
+- case 70
+- case 80
+- case 50
+- case 131
+- case 84
+- case 129
+- case 103
+- case 37
+- case 122
+- case 158
+- case 42
+- case 141
+- case 127
+- the cases run 40 of 41 instructions
+
+### FUN_8c0b7830 (`8C0B7830`, 84 bytes, `src/gen_gn.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gn/FUN_8c0b7830.json`
+- case 28
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 135
+- case 71
+- case 68
+- case 57
+- case 158
+- case 116
+- case 84
+- case 131
+- case 126
+- case 88
+- case 54
+- case 51
+- case 63
+- case 56
+- case 111
+- case 108
+- case 74
+- case 122
+- the cases run 40 of 41 instructions
 
 ### FUN_8c0b78d0 (`8C0B78D0`, 66 bytes, `src/gen_ab.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ab/FUN_8c0b78d0.json`
@@ -99228,6 +99468,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 114
 - the cases run 2 of 2 instructions
 
+### FUN_8c298712 (`8C298712`, 4 bytes, `src/FUN_8c298712.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c298712/FUN_8c298712.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 2 of 2 instructions
+
 ### FUN_8c298752 (`8C298752`, 4 bytes, `src/FUN_8c298752.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c298752/FUN_8c298752.json`
 - case 0
@@ -99430,6 +99710,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 
 ### FUN_8c298774 (`8C298774`, 4 bytes, `src/FUN_8c298774.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c298774/FUN_8c298774.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 2 of 2 instructions
+
+### FUN_8c298778 (`8C298778`, 4 bytes, `src/FUN_8c298778.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c298778/FUN_8c298778.json`
 - case 0
 - case 2
 - case 4
@@ -99742,6 +100062,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 67
 - case 65
 - the cases run 12 of 12 instructions
+
+### FUN_8c298ac0 (`8C298AC0`, 120 bytes, `src/gen_gj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gj/FUN_8c298ac0.json`
+- case 2
+- case 1
+- case 0
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 70
+- case 103
+- case 113
+- case 56
+- case 79
+- case 80
+- case 63
+- case 74
+- case 43
+- case 105
+- case 61
+- case 68
+- case 45
+- case 110
+- case 48
+- case 67
+- case 49
+- case 41
+- the cases run 29 of 60 instructions
+
+### FUN_8c298b7a (`8C298B7A`, 46 bytes, `src/gen_gl.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gl/FUN_8c298b7a.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 75
+- case 145
+- case 52
+- case 131
+- case 56
+- case 105
+- case 77
+- case 38
+- case 140
+- case 101
+- case 132
+- case 115
+- case 78
+- case 62
+- case 126
+- case 83
+- case 92
+- case 35
+- the cases run 23 of 23 instructions
 
 ### FUN_8c298d84 (`8C298D84`, 246 bytes, `src/gen_ct.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ct/FUN_8c298d84.json`
@@ -101990,7 +102390,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 35
 - the cases run 6 of 6 instructions
 
-### FUN_8c29b972 (`8C29B972`, 16 bytes, `src/gen_b.c`)
+### FUN_8c29b972 (`8C29B972`, 12 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c29b972.json`
 - case 0
 - case 1
@@ -102028,6 +102428,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 73
 - case 48
 - case 61
+- the cases run 6 of 6 instructions
+
+### FUN_8c29b97e (`8C29B97E`, 6 bytes, `src/FUN_8c29b97e.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c29b97e/FUN_8c29b97e.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 3 of 3 instructions
+
+### FUN_8c29b984 (`8C29B984`, 12 bytes, `src/FUN_8c29b984.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c29b984/FUN_8c29b984.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
 - the cases run 6 of 6 instructions
 
 ### FUN_8c29b990 (`8C29B990`, 6 bytes, `src/gen_b.c`)
@@ -103140,6 +103620,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 56
 - the cases run 2 of 2 instructions
 
+### FUN_8c29d74c (`8C29D74C`, 520 bytes, `src/gen_gj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gj/FUN_8c29d74c.json`
+- case 1
+- case 120
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 60
+- case 133
+- case 151
+- case 92
+- case 138
+- case 90
+- case 153
+- case 74
+- case 142
+- case 118
+- case 102
+- case 146
+- case 66
+- case 36
+- case 53
+- case 64
+- case 76
+- case 44
+- the cases run 66 of 218 instructions
+
+### FUN_8c29d954 (`8C29D954`, 76 bytes, `src/gen_gk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gk/FUN_8c29d954.json`
+- case 0
+- case 10
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 69
+- case 105
+- case 79
+- case 95
+- case 52
+- case 60
+- case 107
+- case 40
+- case 96
+- case 57
+- case 70
+- case 46
+- case 36
+- case 76
+- case 41
+- case 56
+- case 82
+- case 98
+- the cases run 24 of 35 instructions
+
 ### FUN_8c29d9a0 (`8C29D9A0`, 10 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c29d9a0.json`
 - case 0
@@ -104072,6 +104632,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 65
 - the cases run 8 of 15 instructions
 
+### FUN_8c29e468 (`8C29E468`, 40 bytes, `src/gen_gl.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gl/FUN_8c29e468.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 91
+- case 153
+- case 85
+- case 147
+- case 107
+- case 50
+- case 75
+- case 103
+- case 137
+- case 102
+- case 48
+- case 125
+- case 128
+- case 67
+- case 100
+- case 60
+- case 155
+- case 141
+- the cases run 20 of 20 instructions
+
+### FUN_8c29e490 (`8C29E490`, 4 bytes, `src/FUN_8c29e490.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c29e490/FUN_8c29e490.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 2 of 2 instructions
+
 ### FUN_8c29e494 (`8C29E494`, 4 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c29e494.json`
 - case 0
@@ -104517,6 +105157,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 102
 - case 115
 - the cases run 36 of 36 instructions
+
+### FUN_8c2a57bc (`8C2A57BC`, 106 bytes, `src/gen_gj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_gj/FUN_8c2a57bc.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 35 of 51 instructions
+
+### FUN_8c2a5826 (`8C2A5826`, 8 bytes, `src/FUN_8c2a5826.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c2a5826/FUN_8c2a5826.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 4 of 4 instructions
 
 ### FileSystemInit (`8C0165B8`, 122 bytes, `src/gen_ag.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ag/FileSystemInit.json`
@@ -142228,6 +142914,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 83
 - case 154
 - the cases run 32 of 32 instructions
+
+### wait_done (`8C0CB3C8`, 30 bytes, `src/gen_gm.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_gm/wait_done.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 84
+- case 92
+- case 136
+- case 107
+- case 101
+- case 77
+- case 153
+- case 74
+- case 96
+- case 102
+- case 157
+- case 105
+- case 55
+- case 86
+- case 123
+- case 150
+- case 140
+- case 147
+- the cases run 15 of 15 instructions
 
 ### write_fat (`8C2946D8`, 160 bytes, `src/gen_ap.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ap/write_fat.json`

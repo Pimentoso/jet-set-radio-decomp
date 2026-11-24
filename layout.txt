@@ -1,0 +1,8 @@
+# The executable's layout for the tools (tools/common/layout.py): <name> <start hex> [<end hex>]
+# Jet Set Radio (Europe), linked at 8C010000, image 8C010000-8C300AE0 (1ST_READ.BIN 3082976 bytes). Every value is read from this
+# disc's functions.txt, sdk.txt, _INITSCT's section tables and the literal pools of the code; none comes from another game.
+game    0C013F2C 0C105760    # the game's own code: from sbInitSystem (8c013f2c, right after the C runtime 8c010080-8c013f2c: _divls ... vsprintf and the division helpers after it) to the end of the last code before the data (8c105760: the FPU helpers after FUN_8c1056c0 end with frchg/rts there, file-name strings follow). The 128-byte entry stub before it stays too
+keep    0C0CB3C8 0C0CBAE4    # the network library inside the game code (wait_done 8c0cb3c8 ... ntInfGetNetworkInfo and the code after it, "ntInf Ver 2.00" up to jtDrePassInit 8c0cbae4): stays at its address, its functions and C are not rebuilt
+code    0C010000 0C105760    # entry stub, C runtime and game code: the cases may not write there (the 1.1 MB of data after it, 8c105760-8c21dec0, and the SDK libraries 8c21dec0-8c2a5858 are left out)
+bss     0C35D720             # where the BSS ends: _INITSCT (8c22142c) clears 8c300ae0-8c35d720 (its section table at 8c2a6010: words 6 and 9). From there up to `fixed` is room the image may grow into
+fixed   0C800000             # the first address a movable build may not move: the lowest address above the BSS the code loads from a literal pool (sbInitSystem, a buffer at 0C800000; 0C7D6083, loaded by FUN_8c0d296c, is odd: a number, not an address)

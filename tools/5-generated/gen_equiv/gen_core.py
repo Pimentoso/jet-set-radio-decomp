@@ -457,11 +457,26 @@ _COMPARE=('cmp','tst','fcmp')
 class _PassThrough(Exception): pass
 _SCAN_FILE=os.path.join('state','arity_scan.json')
 _SCAN_VER=6          # 6: xor/sub/subc rN,rN clear the register, they do not read it (a division routine counted no arguments); 2: a call to a runtime helper no longer hides the arguments read after it; 3: a register-saving routine counts only its buffer register. An older file is scanned again
+def _scan_key():
+    """A hash of the scanner's own source (callee_arity and the helpers it reads with): the cache is read again whenever it changes. A
+    version number changed by hand was forgotten, and entries an older scanner wrote stayed (four arguments for a function that reads none)."""
+    import hashlib
+    try:
+        txt=open(os.path.abspath(__file__),errors='replace').read()
+    except Exception:
+        return None
+    parts=[]
+    for fn in ('callee_arity','entry_reads','keeps_args','_combine_def','def_arity','def_used_arity','sdk_arity'):
+        m=re.search(r'^def %s\(.*?(?=^\S)'%fn,txt,re.M|re.S)
+        parts.append(m.group(0) if m else '')
+    return hashlib.sha1('\n'.join(parts).encode()).hexdigest()[:12]
+_SCAN_KEY=_scan_key()
 try:
     _raw=json.load(open(_SCAN_FILE))
-    _SCAN={k:v for k,v in _raw.items() if v is not None} if _raw.get('__scan')==_SCAN_VER else {}      # a null is rescanned: it did not say why it was unknown
+    _SCAN={k:v for k,v in _raw.items() if v is not None} if _raw.get('__scan')==_SCAN_VER and _raw.get('__code')==_SCAN_KEY else {}      # a null is rescanned: it did not say why it was unknown
 except Exception: _SCAN={}
 _SCAN['__scan']=_SCAN_VER
+_SCAN['__code']=_SCAN_KEY
 UNRESOLVED_PT='pass-through'     # arity_scan.json value of a pass-through trampoline whose target arity is not known (a table jump)
 _STACKW={}
 def callee_stack_words(fname):
@@ -699,17 +714,76 @@ def callee_arity(fname):
     except Exception: pass
     return _combine_def(fname,res,unresolved)
 
+_SDKAR={}
+def sdk_arity(fname):
+    """(integer, float) parameters the SDK's own source declares for a library function (sdk-source/<name>.c), or None. The library's
+    declaration is what the function takes: the scan of its code also counts registers it only passes on (a `(void)` server was counted
+    as taking three, and its callers passed three registers they never set)."""
+    if fname in _SDKAR: return _SDKAR[fname]
+    res=None
+    try:
+        txt=open(os.path.join('sdk-source',fname+'.c'),errors='replace').read()
+        m=re.search(r'^[A-Za-z_][\w \t\*]*?\b%s\s*\(([^;{)]*)\)\s*\{?\s*$'%re.escape(fname),txt,re.M)
+        if m:
+            ps=[x.strip() for x in m.group(1).split(',') if x.strip() and x.strip()!='void']
+            isf=lambda x:'*' not in x and re.match(r'(?:const\s+)?(?:float|Float|Float32|double)\b',x) is not None
+            res=(sum(1 for x in ps if not isf(x)),sum(1 for x in ps if isf(x)))
+            if res[0]>4 or res[1]>8: res=None                  # stack arguments: the scan's count is kept
+    except (IOError,OSError):
+        res=None
+    _SDKAR[fname]=res
+    return res
 def _combine_def(fname,res,unresolved=False):
+    s=sdk_arity(fname)
+    if s is not None:                       # the library's own declaration
+        _ARITY[fname]=s
+        return s
     if unresolved and not res:              # a pass-through of unknown arity stays unknown: its own definition in src/ is a (void) the
         _ARITY[fname]=None                  # generator wrote for the same reason, and taking it as the arity drops the caller's arguments
         return None                         # (gdFsEntryErrFuncAll, gdFsOpenRange: jmp through the file system's table)
-    d=def_arity(fname)                      # the function's own proven definition: what it reads on every path
+    d=def_used_arity(fname)                 # the function's own definition: the parameters its body uses (placeholders it never uses are not arguments)
     if d and res:
         res=(max(res[0],d[0]),max(res[1],d[1]))
     elif d:
         res=d
     _ARITY[fname]=res
     return res
+
+_USED=None
+def def_used_arity(fname):
+    """(integer, float) parameters of the function's definition in src/ up to the last one its body uses, by position (a4 unused and a5
+    used is still two), or None. A generated definition keeps placeholder parameters the body never uses (`void lock(int a4, int a5)`
+    that reads neither): taken as arguments, every caller passed registers it never set, and the scan passed them on to the callers'
+    callers."""
+    global _USED
+    if _USED is None:
+        _USED={}
+        for f in layout.c_files():
+            txt=open(f,errors='replace').read()
+            structs=set(re.findall(r'typedef\s+struct\s*\w*\s*\{[^{}]*\}\s*(\w+)\s*;',txt))|{'Stk%d'%k for k in range(1,65)}
+            for m in re.finditer(r'^[A-Za-z_][\w \*]*?\b(\w+)\s*\(([^;{)]*)\)\s*\n\{',txt,re.M):
+                if m.group(1) in _USED: continue
+                depth=0; j=m.end()-1
+                for j in range(m.end()-1,len(txt)):
+                    if txt[j]=='{': depth+=1
+                    elif txt[j]=='}':
+                        depth-=1
+                        if not depth: break
+                body=txt[m.end():j]
+                ps=[x.strip() for x in m.group(2).split(',') if x.strip() and x.strip()!='void' and not (x.split()[0] in structs and '*' not in x)]
+                ni=nf=0; ki=kf=0
+                for x in ps:
+                    isf=x.startswith('float') and '*' not in x
+                    nm=re.findall(r'(\w+)\s*(?:\[[^\]]*\])?$',x)
+                    used=bool(nm) and re.search(r'\b%s\b'%re.escape(nm[0]),body) is not None
+                    if isf:
+                        kf+=1
+                        if used: nf=kf
+                    else:
+                        ki+=1
+                        if used: ni=ki
+                _USED[m.group(1)]=(ni,nf)
+    return _USED[fname] if fname in _USED else def_arity(fname)      # no body read (a definition known only by its parameters): all of them
 
 _DEFS=None
 def def_arity(fname):

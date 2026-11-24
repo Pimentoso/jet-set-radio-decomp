@@ -153,75 +153,6 @@ int thunk_sdPstmStop(int a4, int a5, int a6, int a7);
 int thunk_sdPstmSetVol(int a4, int a5, int a6, int a7);
 int thunk_sdPstmClosePort(int a4, int a5, int a6, int a7);
 
-int gdFsStopRd(int a4, int a5, int a6, int a7)
-{
-    int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    int t4;
-    int t5;
-    register int t6;
-
-    t1 = 0xFFFFFFF6;
-    if ((a4 != 0) && (t0 = (((struct o4C_short *)(a4))->v), t0 != 0)) {
-        t0 = (((struct o50_short *)(a4))->v);
-        if ((t0 != 2) && (t0 != 4)) {
-            (((struct o50_ushort *)(a4))->v) = 0x0;
-            t0 = 0x0;
-        } else {
-            t2 = 0xFFFFFFF3;
-            if ((*(int *)(((*(int *)((a4 + 0x0))) + 0x1C))) != a4) {
-            } else {
-                t3 = syTmrGetCount();
-                for (;;) {
-                    if (((((struct o40_int *)(a4))->v)) == 1) {
-                        t4 = syTmrGetCount();
-                        for (;;) {
-                            t5 = syTmrGetCount();
-                            t6 = syTmrDiffCount(t4, t5);
-                            if ((unsigned int)t6 >= (unsigned int)0x61B) {
-                                break;
-                            }
-                        }
-                        t4 = _builtin_get_imask();
-                        _builtin_set_imask(0xF);
-                        t5 = (((struct o50_short *)(a4))->v);
-                        if ((t5 != 2) && (t5 != 4)) {
-                            (((struct o50_ushort *)(a4))->v) = 0x0;
-                            _builtin_set_imask(((unsigned int)(((t4 & 0xF) << 2) << 2) >> 4));
-                            return 0x0;
-                        }
-                        if ((*(int *)(((*(int *)((a4 + 0x0))) + 0x1C))) != a4) {
-                            _builtin_set_imask(((unsigned int)(((t4 & 0xF) << 2) << 2) >> 4));
-                            return 0xFFFFFFF3;
-                        }
-                        t5 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)(((*(int *)((a4 + 0x0))) + 0xC))) + 0x14)))))((*(int *)((a4 + 0x3C))), 0xFFFFFFF3, a6, a7);
-                        (((struct o48_ushort *)(a4))->v) = 0x3;
-                        _builtin_set_imask(((unsigned int)(((t4 & 0xF) << 2) << 2) >> 4));
-                        return (gdFsWaitCompleteReq(a4));
-                    }
-                    t4 = (((struct o50_short *)(a4))->v);
-                    if ((t4 != 2) && (t4 != 4)) {
-                        break;
-                    }
-                    t4 = syTmrGetCount();
-                    t5 = syTmrDiffCount(t3, t4);
-                    if ((unsigned int)t5 > (unsigned int)0xEE6B28) {
-                        return 0xFFFFFFEB;
-                    }
-                    t4 = ((int (*)(int, int, int, int))(((((struct o48_int *)((*(int *)(((*(int *)((a4 + 0x0))) + 0x3C)))))->v))))(t5, 0xEE6B28, a6, a7);
-                }
-                (((struct o50_ushort *)(a4))->v) = 0x0;
-                t2 = 0x0;
-            }
-            t0 = t2;
-        }
-        t1 = t0;
-    }
-    return t1;
-}
-
 int mwRnaSetTransSw(int a4, int a5, int a6, int a7)
 {
     int stk[3];
@@ -842,24 +773,6 @@ int FUN_8c0c1704(void)
         *(unsigned int *)0x8C2EB984 = 0x1;
     }
     return (syFree((*(int *)0x8C2F84C4)));
-}
-
-int gdFsClose(int a4, int a5, int a6, int a7)
-{
-    int t0;
-
-    if (a4 != 0) {
-        if (((((struct o4C_short *)(a4))->v)) != 0) {
-            t0 = (((struct o50_short *)(a4))->v);
-            if ((t0 != 2) && ((t0 != 3) && (t0 != 4))) {
-            } else {
-                gdFsStopRd(a4, a5, a6, a7);
-            }
-            (((struct o4C_ushort *)(a4))->v) = 0x0;
-        }
-        t0 = 0x4C;
-    }
-    return t0;
 }
 
 int FUN_8c031cb4(int a4)

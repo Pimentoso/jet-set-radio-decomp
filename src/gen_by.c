@@ -17,14 +17,6 @@ int thunk_mwRnaSetTransSw(int a4, int a5);
 int thunk_mwRnaSetPlaySw(int a4, int a5);
 int thunk_mwRnaExecServer(int a4);
 
-int syFree(void)
-{
-    register int t1;
-
-    t1 = *(int *)(((*(int *)0x8C33E2F8) + 0x4));
-    return ((int (*)(void))(t1))();
-}
-
 int thunk_syFree(void)
 {
     return syFree();
