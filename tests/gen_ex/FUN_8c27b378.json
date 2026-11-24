@@ -1,0 +1,62 @@
+{
+ "dev": [
+  {
+   "about": "rescue: flips 8C27B420",
+   "regs": {},
+   "calls": [
+    {},
+    {},
+    {},
+    {
+     "r0": "80000000"
+    }
+   ]
+  },
+  {
+   "about": "rescue: flips 8C27B420",
+   "regs": {},
+   "calls": [
+    {},
+    {},
+    {},
+    {
+     "r0": "FFFFFFFF"
+    }
+   ]
+  },
+  {
+   "about": "rescue: flips 8C27B494",
+   "regs": {},
+   "poke": {
+    "0DFFFC98": "50565254"
+   }
+  }
+ ],
+ "holdout": [
+  {
+   "about": "rescue: flips 8C27B420",
+   "regs": {},
+   "calls": [
+    {},
+    {},
+    {},
+    {
+     "r0": "FFFFFFFE"
+    }
+   ]
+  },
+  {
+   "about": "rescue: flips 8C27B42C",
+   "regs": {},
+   "poke": {
+    "0DFFFC98": "50565254"
+   }
+  },
+  {
+   "about": "rescue: flips 8C27B39E",
+   "regs": {
+    "r6": "40000000"
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Jet Set Radio decomp
 
-![decomp progress](badges/progress.svg?p=83.1&b=41.9&a=32&s=0)
+![decomp progress](badges/progress.svg?p=95.8&b=89.6&a=61&s=0)
 
 **Explore this decomp project with [Shuriken Explorer](https://consolesplayingconsoles.github.io/dc-shuriken-explorer/) and see the game's models, skeletons, animations, textures, images, sounds, text and side-by-side C and assembly code directly in your browser.**
 
@@ -25,22 +25,22 @@ everything game-derived on your machine, and `.gitignore` keeps it out of git.
 
 <!-- progress -->
 ```
-TOTAL TEST COVERAGE            31.3%  the instructions the cases ran, of all instructions, over the 4373 functions that can be C; the 3574 functions that reached the check are measured, the others count 0
-FUNCTIONS LEFT  (81.7% complete) 799  of the 4373 functions that can be C (8 with no C form are counted apart)
-BYTES LEFT   (39.7% complete) 473004  of 784468 bytes of code that can be C
+TOTAL TEST COVERAGE            60.8%  the instructions the cases ran, of all instructions, over the 4377 functions that can be C; the 4195 functions that reached the check are measured, the others count 0
+FUNCTIONS LEFT  (95.8% complete) 182  of the 4377 functions that can be C (8 with no C form are counted apart)
+BYTES LEFT    (89.6% complete) 81824  of 784848 bytes of code that can be C
 FUNCTIONS                             
-  unnamed                       3218  functions still called FUN_... (3218 of 4705)
-  Not written C                   79  27984 bytes
+  unnamed                       3222  functions still called FUN_... (3222 of 4709)
+  Not written C                   66  27464 bytes
   Written C with errors            0  0 bytes
-  Not drawn                      542  407252 bytes
-  Drawn with errors               64  9606 bytes
-  Checked with errors            114  28162 bytes
+  Not drawn                        6  16828 bytes
+  Drawn with errors               61  21116 bytes
+  Checked with errors             49  16416 bytes
   No C form                     0.2%  an instruction or a register convention with no C form
-  documented                   21.1%  994 named functions in docs/*.md
+  documented                   23.9%  1127 named functions in docs/*.md
 SDK                                   
-  with C                       84.0%  1658 of 1974
-  object code only              0.0%  0 of 1974
-  not done                     16.0%  316 of 1974
+  with C                       95.6%  1890 of 1978
+  object code only              0.0%  0 of 1978
+  not done                      4.4%  88 of 1978
   no C form                     1.1%  an instruction or a register convention with no C form
 ```
 <!-- /progress -->

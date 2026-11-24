@@ -135,9 +135,6 @@ int FUN_8c100238(int, int, int, int);
 int FUN_8c10037c(int, int, int, int);
 int FUN_8c27807c(int);
 int FUN_8c27f1d4(int);
-int FUN_8c28465c(int, int, int);
-int FUN_8c28468e(int, int, int);
-int FUN_8c2866d8(int, int);
 int FUN_8c28ac92(int);
 int FUN_8c28acea(int);
 int FUN_8c29def2(int);
@@ -722,9 +719,6 @@ void kmiFastTA(void);
 void kmiFastTADirect(void);
 int FUN_8c284540(void);
 int FUN_8c284544(void);
-int thunk_FUN_8c28465c(int a4, int a5, int a6);
-int thunk_FUN_8c28468e(int a4, int a5, int a6);
-int thunk_FUN_8c2866d8(int a4, int a5);
 int buRemount(int a4);
 void vmsio_exit(void);
 int vmsfs_stat(void);
@@ -3851,21 +3845,6 @@ int FUN_8c284540(void)
 int FUN_8c284544(void)
 {
     return 0x1;
-}
-
-int thunk_FUN_8c28465c(int a4, int a5, int a6)
-{
-    return FUN_8c28465c(a4, a5, a6);
-}
-
-int thunk_FUN_8c28468e(int a4, int a5, int a6)
-{
-    return FUN_8c28468e(a4, a5, a6);
-}
-
-int thunk_FUN_8c2866d8(int a4, int a5)
-{
-    return FUN_8c2866d8(a4, a5);
 }
 
 int buRemount(int a4)

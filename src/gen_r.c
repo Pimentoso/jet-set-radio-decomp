@@ -1254,25 +1254,6 @@ float FUN_8c092da4(int a4)
     return t1;
 }
 
-void FUN_8c09de4c(int a4)
-{
-    register int t0;
-
-    t0 = *(int *)((a4 + 0xC));
-    if ((t0 & 0x40) != 0) {
-        *(volatile int *)0x8C2C78E8;
-        return;
-    }
-    if ((t0 & 0x80) != 0) {
-        *(volatile int *)0x8C2C78E4;
-        return;
-    }
-    if ((t0 & 0x100) == 0) {
-        for (;;) {
-        }
-    }
-    *(volatile int *)0x8C2C78E0;
-}
 
 int FUN_8c0b0c30(void)
 {

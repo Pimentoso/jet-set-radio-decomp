@@ -419,7 +419,7 @@ def compared_arity(cfile, table):
         if sw:                                # the stack words the callee reads are compared whatever the caller's file declares
             stackn[key] = max(stackn.get(key, 0), min(sw, STACK_CAP))
             if ni == 0:      # a callee that takes one structure (the generator pads it to four words so it goes on the stack): the words
-                k = _orig_stack_words(n)                      # its original code never reads are the caller's frame leftovers, not arguments (FUN_8c27f20e -> kmSetColorClampValue)
+                k = _orig_stack_words(n)                      # its original code never reads are the caller's frame leftovers, not arguments
                 if 0 < k < stackn[key]:
                     stackn[key] = k
         a = arity.get(key)

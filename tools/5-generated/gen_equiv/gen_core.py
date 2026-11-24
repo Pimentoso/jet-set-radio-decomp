@@ -3042,7 +3042,7 @@ def _run(name,passthru=False,frame=False,flat=False):
     # jump tables: `mova table,r0; mov.w @(r0,rX),r0; braf r0` and a table of 16-bit offsets from the braf + 4; rX holds twice the index
     SWSC={}          # a jump table's node -> the index register's scale: 2 for a table of 16-bit offsets, 4 for one of absolute addresses
     def find_switches_abs():
-        """`mova table,r0; mov.l @(r0,rX),r0; jmp @r0` over a table of 32-bit addresses (rX holds four times the index): the same switch (FUN_8c0cc108)"""
+        """`mova table,r0; mov.l @(r0,rX),r0; jmp @r0` over a table of 32-bit addresses (rX holds four times the index): the same switch"""
         sw={}
         for i in range(len(ins)-2):
             if ins[i][0]!='mova' or ins[i+1][0]!='mov.l' or ins[i+2][0]!='jmp': continue

@@ -1092,34 +1092,6 @@ int FUN_8c0dfd90(int a4, int a5, int a6)
     return t1;
 }
 
-void FUN_8c0ec91c(int a4)
-{
-    int stk[14];
-    register int t0;
-    register int t1;
-    register int t3;
-
-    t0 = (((struct o4C_int *)(a4))->v);
-    t1 = (((struct o70_int *)(t0))->v);
-    if (t1 == 0) {
-    } else {
-        t3 = *(int *)((t1 + 0x0));
-        switch (t3) {
-        case 0:
-            *(unsigned int *)0x8C2CBA78 = (sdShotGetStat((*(int *)((((((struct o64_int *)(t0))->v)) + 0x0))), (((int)stk + 0) + 0x1C)));
-            *(volatile int *)(((int)stk + 52));
-            break;
-        case 1:
-            *(unsigned int *)0x8C2CBA78 = (sdMidiGetStat((*(int *)((((((struct o68_int *)(t0))->v)) + 0x0))), ((int)stk + 0)));
-            *(volatile int *)(((int)stk + 24));
-            break;
-        case 2:
-            FUN_8c29c522((*(int *)((((((struct o6C_int *)(t0))->v)) + 0x0))));
-                    
-            break;
-        }
-    }
-}
 
 int kmuiChkListType(int a4, int a5, int a6)
 {

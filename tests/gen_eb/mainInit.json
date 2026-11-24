@@ -1,0 +1,69 @@
+{
+ "dev": [
+  {
+   "about": "rescue: flips 8C0140A6",
+   "regs": {},
+   "calls": [
+    {},
+    {
+     "r0": "80000000"
+    }
+   ]
+  },
+  {
+   "about": "rescue: flips 8C0140A6",
+   "regs": {},
+   "calls": [
+    {},
+    {
+     "r0": "FFFFFFFF"
+    }
+   ]
+  },
+  {
+   "about": "rescue: flips 8C0140B0",
+   "regs": {},
+   "calls": [
+    {},
+    {},
+    {
+     "r0": "00000002"
+    }
+   ]
+  }
+ ],
+ "holdout": [
+  {
+   "about": "rescue: flips 8C0140A6",
+   "regs": {},
+   "calls": [
+    {},
+    {
+     "r0": "FFFFFFFE"
+    }
+   ]
+  },
+  {
+   "about": "rescue: flips 8C0140B0",
+   "regs": {},
+   "calls": [
+    {},
+    {},
+    {
+     "r0": "00000001"
+    }
+   ]
+  },
+  {
+   "about": "rescue: flips 8C0140B0",
+   "regs": {},
+   "calls": [
+    {},
+    {},
+    {
+     "r0": "00000003"
+    }
+   ]
+  }
+ ]
+}
