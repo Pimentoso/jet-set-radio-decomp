@@ -578,7 +578,17 @@ def fmt_words(ptr):
     return n
 
 
-def callview(to, r, f, arity, stack=None, chg=None, ind=None, fchg=None, indmap=None, stackw=None, stackchg=None):
+def pushed_words(call):
+    """How many words from SP the original pushed (after its prologue) for one call: the run of pushed words at the top of the stack."""
+    n = 0
+    for v in call.get('stackpush') or []:
+        if not v:
+            break
+        n += 1
+    return n
+
+
+def callview(to, r, f, arity, stack=None, chg=None, ind=None, fchg=None, indmap=None, stackw=None, stackchg=None, pushed=0):
     """What a call must agree on: its target and the registers its callee takes (arity: {address: (ints,
     floats)}; none known: all of them), a stack address as "STACK"."""
     to = '%08X' % (0x0C000000 | (int(to, 16) & 0x1FFFFFFF)) if 0x0C000000 <= (int(to, 16) & 0x1FFFFFFF) < 0x0D000000 else to   # the cached, uncached and plain addresses of the same RAM word
@@ -608,7 +618,7 @@ def callview(to, r, f, arity, stack=None, chg=None, ind=None, fchg=None, indmap=
     if rd is not None:                       # registers the callee's original code never reads are leftovers, not arguments
         r = [v if 4 + k in rd[0] else '*' for k, v in enumerate(r)]
         f = [v if 4 + k in rd[1] else '*' for k, v in enumerate(f)]
-    nstack = STACKN.get(int(to, 16), 0)
+    nstack = max(STACKN.get(int(to, 16), 0), pushed)      # the words the original pushed for this call are compared past the caller's prototype
     if stackw and READS_NAME.get(int(to, 16)) in PRINTF_NAMES:        # a printf: the format string and the words its conversions consume
         nf = fmt_words(stackw[0])
         if nf is not None:
@@ -701,10 +711,11 @@ def same(a, b, outs, back, arity=None, ind=None, indmap=None):
             x, y = [stackish(x[r]) for r in outs], [stackish(y[r]) for r in outs]      # a returned address in the stack is the frame layout's, as an argument's is
         if k == 'calls':
             xs = x
-            x = [callview(c['to'], c['r4-r7'], c['fr4-fr11'], arity, c.get('stack'), c.get('chg'), ind, c.get('fchg'), indmap, c.get('stackw'), c.get('stackchg')) for c in xs]
+            x = [callview(c['to'], c['r4-r7'], c['fr4-fr11'], arity, c.get('stack'), c.get('chg'), ind, c.get('fchg'), indmap, c.get('stackw'), c.get('stackchg'), pushed_words(c)) for c in xs]
             y = [callview(fix(c['to']), [fix(v) for v in c['r4-r7']], c['fr4-fr11'], arity, fix(c['stack']) if c.get('stack') else None,
                           xs[i].get('chg') if i < len(xs) else None, ind, xs[i].get('fchg') if i < len(xs) else None, indmap,
-                          [fix(v) for v in c.get('stackw', [])], xs[i].get('stackchg') if i < len(xs) else None) for i, c in enumerate(y)]
+                          [fix(v) for v in c.get('stackw', [])], xs[i].get('stackchg') if i < len(xs) else None,
+                          pushed_words(xs[i]) if i < len(xs) else 0) for i, c in enumerate(y)]
         if k == 'writes':                 # the final value at each address: the order of plain stores
             x = final(x)                 # is the compiler's business (devices keep their order)
             y = final([[fix(w[0])] + w[1:] for w in y])

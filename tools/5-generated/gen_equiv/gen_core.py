@@ -509,6 +509,35 @@ def callee_stack_words(fname):
     _STACKW[fname]=n
     return n
 
+_STACKADDR={}
+def callee_takes_stack_address(fname):
+    """True when a function makes a pointer into the stack words its caller pushed (`mov r15,r0` / `add #8,r0`, past its own frame): a
+    variadic print walks its arguments through it, so it reads more words than its code loads (Power Stone 2 FUN_0c187cac reads one,
+    its callers push two or three). Every word pushed for a call to it is an argument."""
+    if fname in _STACKADDR: return _STACKADDR[fname]
+    r=False
+    try:
+        out=subprocess.run(['python3','tools/sim/shdis.py','--func',fname],capture_output=True,text=True).stdout.splitlines()[2:]
+        delta=0; ptr={}
+        for l in out:
+            m=re.match(r'([0-9a-f]{8}) ([0-9a-f]{4})\s+(\S+)\s*(.*)',l)
+            if not m: continue
+            mn=m.group(3); ops=m.group(4).split(';')[0].strip()
+            if mn in ('rts','rte'): break
+            a=[x.strip() for x in re.split(r',(?![^(]*\))',ops)] if ops else []
+            if len(a)==2 and a[1]=='@-r15' and mn in ('mov.l','sts.l','fmov.s','stc.l'): delta+=4; continue
+            if mn=='add' and len(a)==2 and a[1]=='r15' and a[0].startswith('#'): delta-=int(a[0][1:],0); continue
+            if mn=='mov' and len(a)==2 and a[0]=='r15' and re.fullmatch(r'r\d+',a[1]): ptr[a[1]]=-delta; continue
+            if mn=='add' and len(a)==2 and a[0].startswith('#') and a[1] in ptr:
+                ptr[a[1]]+=int(a[0][1:],0)
+                if ptr[a[1]]>=0: r=True; break
+                continue
+            if len(a)==2 and a[1] in ptr: del ptr[a[1]]      # the register holds something else now
+    except Exception:
+        r=False
+    _STACKADDR[fname]=r
+    return r
+
 _POPS={}
 def callee_pops(fname):
     """Bytes a function takes off the stack beyond what it put there, when every path to a return agrees: the stack adjustment along the
@@ -1124,10 +1153,10 @@ def _run(name,passthru=False,frame=False,flat=False):
         return ['int %s = %s;'%(o_,qv),
                 '%s = (int)((unsigned int)%s >> 31);'%(qv,rv),
                 '%s = (int)(((unsigned int)%s << 1) | (unsigned int)%s);'%(rv,rv,tv),
-                'unsigned int %s = (unsigned int)%s;'%(t0_,rv),
+                'int %s = %s;'%(t0_,rv),
                 'int %s;'%t1_,
-                'if (%s == %s) { %s = (int)((unsigned int)%s - (unsigned int)(%s)); %s = ((unsigned int)%s > %s); }'%(o_,mv,rv,rv,dv,t1_,rv,t0_),
-                'else { %s = (int)((unsigned int)%s + (unsigned int)(%s)); %s = ((unsigned int)%s < %s); }'%(rv,rv,dv,t1_,rv,t0_),
+                'if (%s == %s) { %s = (int)((unsigned int)%s - (unsigned int)(%s)); %s = ((unsigned int)%s > (unsigned int)%s); }'%(o_,mv,rv,rv,dv,t1_,rv,t0_),
+                'else { %s = (int)((unsigned int)%s + (unsigned int)(%s)); %s = ((unsigned int)%s < (unsigned int)%s); }'%(rv,rv,dv,t1_,rv,t0_),
                 '%s = %s ^ %s ^ %s;'%(qv,t1_,qv,mv),
                 '%s = (%s == %s);'%(tv,qv,mv)]
 
@@ -1820,7 +1849,7 @@ def _run(name,passthru=False,frame=False,flat=False):
                                                  # a variadic print reads only its format directly (ADXERR_CallErrFunc's Stk3: three words pushed);
                                                  # integers it takes and never reads count too (kmiGetVertexBasePointer: seven integers, one read)
         own_stack=bool(nsw) and len(c.pend)>=nsw
-        if own_stack: c.pend=c.pend[-nsw:]      # the words below this callee's own are earlier calls': their stack adjustment was deferred to this one
+        if own_stack and not (not ind and callee_takes_stack_address(fname) and not def_stack_words(fname)): c.pend=c.pend[-nsw:]      # (a callee that takes the address of its stack words is variadic: every word pushed for it is an argument)      # the words below this callee's own are earlier calls': their stack adjustment was deferred to this one
         # a callee whose definition returns a structure by value, called with one word pushed: the word is SHC's hidden return pointer,
         # whatever holds it (a local's address, the caller's own pointer, a register variable in the flat form: cameraExec), and the call
         # is an assignment of the structure (vecMake's callers, Virtua Tennis)
@@ -1952,6 +1981,17 @@ def _run(name,passthru=False,frame=False,flat=False):
                     args.append('*(int *)((int)stk + @@F:%d@@%s)'%(-c.D,' + %d'%(4*j_) if j_ else '')); types.append('int')
                 elif isfp(v): args.append(fx(v[1])); types.append('float')
                 else: args.append(ex(v)); types.append('int')
+            if (not ind and not hidden and c.frame and callee_takes_stack_address(fname)
+                    and not any(isfp(v) for v in c.pend)):
+                # a variadic print given a pointer to the words after the ones pushed: those the function stored in its frame before the
+                # pushes (up to the pointer) are its arguments too (Power Stone 2 FUN_0c03e46a: a4 stored at @r15, two words pushed, r15+12
+                # passed; the print reads three stack words)
+                for a_ in args[:len(ia)]:
+                    mp_=re.fullmatch(r'\(\(\(int\)stk \+ @@F:%d@@\) \+ (0x[0-9A-Fa-f]+|\d+)\)'%(-c.D),a_)
+                    if mp_:
+                        for off_ in range(4*len(c.pend),int(mp_.group(1),0),4):
+                            args.append('*(int *)((int)stk + @@F:%d@@ + %d)'%(-c.D,off_)); types.append('int')
+                        break
             if variadic: types=['int','...']
             c.pend=[]
         sa=getattr(c,'sarg',None); c.sarg=None

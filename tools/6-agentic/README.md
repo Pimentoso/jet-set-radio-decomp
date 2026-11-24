@@ -22,4 +22,5 @@ fixed effort limit, so no chain of prompts can recurse or run without end.
 | prompt | what it hands over |
 |---|---|
 | `parts.py` | An outlier function in parts: `map` cuts it along its dominator tree, `read` has the generator read each part in a scratch copy (state/parts/). |
+| [PROMPT_parts.md](PROMPT_parts.md) | Write and prove an outlier function in parts: map, read, join by hand, prove. |
 | [PROMPT_prove.md](PROMPT_prove.md) | Prove one function: read the original, check the C, raise its coverage with the tools above, explain a DIFFERS. |
