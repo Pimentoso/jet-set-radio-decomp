@@ -1,0 +1,102 @@
+{
+ "dev": [
+  {
+   "about": "hand: 00000064, 00000007",
+   "regs": {
+    "r4": "00000064",
+    "r5": "00000007"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: fffffff0, 00000003",
+   "regs": {
+    "r4": "FFFFFFF0",
+    "r5": "00000003"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: 80000000, 00000002",
+   "regs": {
+    "r4": "80000000",
+    "r5": "00000002"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: ffffff9c, 00000007",
+   "regs": {
+    "r4": "FFFFFF9C",
+    "r5": "00000007"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: 00000063, 00000000",
+   "regs": {
+    "r4": "00000063",
+    "r5": "00000000"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: ffffffff, ffffffff",
+   "regs": {
+    "r4": "FFFFFFFF",
+    "r5": "FFFFFFFF"
+   },
+   "poke": {}
+  }
+ ],
+ "holdout": [
+  {
+   "about": "hand: 00000007, 00000064",
+   "regs": {
+    "r4": "00000007",
+    "r5": "00000064"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: 00bc614e, 000003e8",
+   "regs": {
+    "r4": "00BC614E",
+    "r5": "000003E8"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: 00000005, fffffffe",
+   "regs": {
+    "r4": "00000005",
+    "r5": "FFFFFFFE"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: 00000001, 00000001",
+   "regs": {
+    "r4": "00000001",
+    "r5": "00000001"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: 00000000, 00000005",
+   "regs": {
+    "r4": "00000000",
+    "r5": "00000005"
+   },
+   "poke": {}
+  },
+  {
+   "about": "hand: 7fffffff, ffffffff",
+   "regs": {
+    "r4": "7FFFFFFF",
+    "r5": "FFFFFFFF"
+   },
+   "poke": {}
+  }
+ ]
+}

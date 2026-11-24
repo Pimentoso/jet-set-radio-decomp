@@ -1,0 +1,54 @@
+{
+ "dev": [
+  {
+   "about": "rescue: flips 8C221468",
+   "regs": {},
+   "poke": {
+    "8C102930": "e00a308c",
+    "8C2A6028": "20d7358c"
+   }
+  },
+  {
+   "about": "rescue: flips 8C221468",
+   "regs": {},
+   "poke": {
+    "8C102930": "e00a308c",
+    "8C2A6028": "feffffff"
+   }
+  },
+  {
+   "about": "rescue: flips 8C221468",
+   "regs": {},
+   "poke": {
+    "8C102930": "e00a308c",
+    "8C2A6034": "00000000"
+   }
+  }
+ ],
+ "holdout": [
+  {
+   "about": "rescue: flips 8C221468",
+   "regs": {},
+   "poke": {
+    "8C102930": "e00a308c",
+    "8C2A6028": "21d7358c"
+   }
+  },
+  {
+   "about": "rescue: flips 8C221468",
+   "regs": {},
+   "poke": {
+    "8C102930": "e00a308c",
+    "8C2A6028": "ffffffff"
+   }
+  },
+  {
+   "about": "rescue: flips 8C221468",
+   "regs": {},
+   "poke": {
+    "8C102930": "e00a308c",
+    "8C2A6034": "01000000"
+   }
+  }
+ ]
+}

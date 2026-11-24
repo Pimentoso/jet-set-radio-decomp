@@ -1117,6 +1117,43 @@ def _run(name,passthru=False,frame=False,flat=False):
             c.protos['_builtin_get_gbr']=()
             return ('expr','((int)_builtin_get_gbr() + %d)'%mm[1])
         raise Skip('memaddr')
+    def div1_lines(rv,dv,tv,mv,qv):
+        """The C of one divide step on the architecture's state: rv the remainder register, dv the divisor, tv the T bit, mv and qv the M and Q
+        variables. Q is the carry of the add or subtract xor the new Q xor M (the manual's four cases are that one rule)"""
+        o_=fresh(False); t0_=fresh(False); t1_=fresh(False)
+        return ['int %s = %s;'%(o_,qv),
+                '%s = (int)((unsigned int)%s >> 31);'%(qv,rv),
+                '%s = (int)(((unsigned int)%s << 1) | (unsigned int)%s);'%(rv,rv,tv),
+                'unsigned int %s = (unsigned int)%s;'%(t0_,rv),
+                'int %s;'%t1_,
+                'if (%s == %s) { %s = (int)((unsigned int)%s - (unsigned int)(%s)); %s = ((unsigned int)%s > %s); }'%(o_,mv,rv,rv,dv,t1_,rv,t0_),
+                'else { %s = (int)((unsigned int)%s + (unsigned int)(%s)); %s = ((unsigned int)%s < %s); }'%(rv,rv,dv,t1_,rv,t0_),
+                '%s = %s ^ %s ^ %s;'%(qv,t1_,qv,mv),
+                '%s = (%s == %s);'%(tv,qv,mv)]
+
+    def divrun(i):
+        """How many instructions the run of `rotcl X` / `div1 D,R` pairs starting at i takes (four pairs or more, the same registers), 0 when
+        there is none: the 32 steps of a division as one loop (tests/test_gen_div1). The text of 32 unrolled steps is 32 times the C."""
+        if i+1>=len(ins) or ins[i][0]!='rotcl' or ins[i+1][0]!='div1': return 0
+        X=parse_ops(ins[i][1])[0]; dr=parse_ops(ins[i+1][1])
+        n=0; j=i
+        while j+1<len(ins) and ins[j][0]=='rotcl' and parse_ops(ins[j][1])==[X] and ins[j+1][0]=='div1' and parse_ops(ins[j+1][1])==dr:
+            n+=1; j+=2
+        if n<4 or len(dr)!=2 or len({X,dr[0],dr[1]})<3: return 0
+        if getattr(c,'Mv',None) is None: raise Skip('div1 without div0')
+        if c.T is None: raise Skip('no T')
+        D_,R_=dr
+        xv_=fresh(False); rv_=fresh(False); dv_=fresh(False); tv_=fresh(False); k_=fresh(False)
+        emit('int %s = %s;'%(xv_,ex(c.gi(X)))); emit('int %s = %s;'%(rv_,ex(c.gi(R_)))); emit('int %s = %s;'%(dv_,ex(c.gi(D_))))
+        emit('int %s = ((%s) ? 1 : 0);'%(tv_,c.T)); emit('int %s;'%k_)
+        o_=fresh(False)
+        body=['int %s = (int)((unsigned int)%s >> 31);'%(o_,xv_),
+              '%s = (int)(((unsigned int)%s << 1) | (unsigned int)%s);'%(xv_,xv_,tv_),
+              '%s = %s;'%(tv_,o_)]+div1_lines(rv_,dv_,tv_,c.Mv,c.Qv)
+        emit('for (%s = 0; %s < %d; %s++) {\n%s\n}'%(k_,k_,n,k_,'\n'.join('    '+l for l in body)))
+        c.R[X]=('e',xv_); c.R[R_]=('e',rv_); setT('(%s != 0)'%tv_,'(%s == 0)'%tv_)
+        return 2*n
+
     def exec1(mn,rawops):
         ops=rawops; com=''
         if ';' in rawops: ops,com=rawops.split(';',1); ops=ops.strip(); com=com.strip()
@@ -1342,6 +1379,15 @@ def _run(name,passthru=False,frame=False,flat=False):
             c.blocks[-1].append('_builtin_set_imask(%s);'%arg); c.sr_epoch=getattr(c,'sr_epoch',0)+1; return
         if mn=='mov' and a[0].startswith('#'): c.R[a[1]]=int(a[0][1:])&M; return
         if mn=='mov' and a[0].startswith('r'): c.R[a[1]]=c.gi(a[0]); return
+        if mn in ('xor','sub','subc') and len(a)==2 and a[0]==a[1] and re.fullmatch(r'r\d+',a[0]):
+            # a register combined with itself: 0, or -T for subc (SHC's `subc r0,r0; add #1,r0` is 1 - T), whatever it held. The register
+            # is not read: a function ending that way stopped on "read r0" (tests/test_gen_selfclear). subc leaves T as it was
+            if mn=='subc':
+                if c.T is None: raise Skip('no T')
+                t_=fresh(False); emit('int %s = (%s) ? -1 : 0;'%(t_,c.T)); c.R[a[1]]=('e',t_)
+            else:
+                c.R[a[1]]=0
+            return
         if mn=='add' and a[0].startswith('#'):
             v=c.gi(a[1])
             if isinstance(v,tuple) and v[0]=='addr': raise Skip('addr')
@@ -1425,6 +1471,20 @@ def _run(name,passthru=False,frame=False,flat=False):
                 c.R[a[1]]=load(sz,memaddr(mm)); return
         if mn=='sett': setT('1','0'); return
         if mn=='clrt': setT('0','1'); return
+        if mn=='div0u':
+            # division set-up (SHC's division sequence, tests/test_gen_div1): M, Q and T cleared. M and Q are variables of the C
+            mv_=fresh(False); qv_=fresh(False); emit('int %s = 0;'%mv_); emit('int %s = 0;'%qv_); c.Mv=mv_; c.Qv=qv_; setT('0','1'); return
+        if mn=='div0s':
+            mv_=fresh(False); qv_=fresh(False); tv_=fresh(False)
+            emit('int %s = (int)((unsigned int)%s >> 31);'%(mv_,ex(c.gi(a[0])))); emit('int %s = (int)((unsigned int)%s >> 31);'%(qv_,ex(c.gi(a[1]))))
+            emit('int %s = %s ^ %s;'%(tv_,mv_,qv_)); c.Mv=mv_; c.Qv=qv_; setT('(%s != 0)'%tv_,'(%s == 0)'%tv_); return
+        if mn=='div1':
+            if getattr(c,'Mv',None) is None: raise Skip('div1 without div0')
+            if c.T is None: raise Skip('no T')
+            rv_=fresh(False); tv_=fresh(False)
+            emit('int %s = %s;'%(rv_,ex(c.gi(a[1])))); emit('int %s = ((%s) ? 1 : 0);'%(tv_,c.T))
+            for l_ in div1_lines(rv_,ex(c.gi(a[0])),tv_,c.Mv,c.Qv): emit(l_)
+            c.R[a[1]]=('e',rv_); setT('(%s != 0)'%tv_,'(%s == 0)'%tv_); return
         if mn in ('addc','subc','rotcl','rotcr','rotr','rotl','cmp/str'):
             U=lambda e:'(unsigned int)%s'%e
             if mn in ('addc','subc','rotcl','rotcr'):
@@ -3108,6 +3168,8 @@ def _run(name,passthru=False,frame=False,flat=False):
                 if r[0]=='end': return r
                 share_check(r[1],stops)
                 i=r[1]; continue
+            k_=divrun(i)
+            if k_: commit(); i+=k_; continue
             step(i); i+=1
 
     c.D=0; c.maxD=0; c.spans=[]; c.pend=[]; c.frame_regs=set(); c.frame=bool(frame) or any(x[0]=='mov' and x[1].startswith('r15,') for x in ins)

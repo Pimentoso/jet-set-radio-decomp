@@ -458,31 +458,6 @@ int FUN_8c0b78d0(int a4, int a5, int a6)
     return (FUN_8c0b7920(a4, ((int)stk + 0), a6));
 }
 
-int FUN_8c0c376c(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-
-    t0 = 0x0;
-    if (a4 != 0) {
-        t0 = a4;
-    }
-    (((struct o0_uint *)0x8C2E4AC0)->v) = t0;
-    (((struct o4_uint *)0x8C2E4AC0)->v) = a5;
-    t0 = 0x8C0C3790;
-    t1 = a5;
-    for (;;) {
-        t2 = *(int *)((t1 + 0x0));
-        if (t2 == 0) {
-            break;
-        }
-        t0 = 0x8C0C37B4;
-        t0 = (FUN_8c0c37b4(t2));
-        t1 = (t1 + 0x4);
-    }
-    return t0;
-}
 
 int FUN_8c0c7e04(int a4, int a5)
 {
