@@ -1,6 +1,6 @@
 # Jet Set Radio decomp
 
-![decomp progress](badges/progress.svg?p=98.8&b=94.2&a=66&s=0)
+![decomp progress](badges/progress.svg?p=99.0&b=95.6&a=67&s=0)
 
 **Explore this decomp project with [Shuriken Explorer](https://consolesplayingconsoles.github.io/dc-shuriken-explorer/) and see the game's models, skeletons, animations, textures, images, sounds, text and side-by-side C and assembly code directly in your browser.**
 
@@ -25,23 +25,23 @@ everything game-derived on your machine, and `.gitignore` keeps it out of git.
 
 <!-- progress -->
 ```
-TOTAL TEST COVERAGE            62.9%  the instructions the cases ran, of all instructions, over the 5217 functions that can be C; the 5099 functions that reached the check are measured, the others count 0
-FUNCTIONS LEFT  (97.7% complete) 118  of the 5217 functions that can be C (8 with no C form are counted apart)
-BYTES LEFT    (91.1% complete) 83274  of 935760 bytes of code that can be C
-FUNCTIONS                             
-  unnamed                       4063  functions still called FUN_... (4063 of 5550)
-  Not written C                   80  57320 bytes
-  Written C with errors            0  0 bytes
-  Not drawn                        0  0 bytes
-  Drawn with errors               18  11430 bytes
-  Checked with errors             20  14524 bytes
-  No C form                     0.1%  an instruction or a register convention with no C form
-  documented                   20.6%  1141 named functions in docs/*.md
-SDK                                   
-  with C                       97.1%  1977 of 2035
-  object code only              0.0%  0 of 2035
-  not done                      2.9%  58 of 2035
-  no C form                     1.1%  an instruction or a register convention with no C form
+TOTAL TEST COVERAGE           67.1%  the instructions the cases ran, of all instructions, over the 5217 functions that can be C; the 5166 functions that reached the check are measured, the others count 0
+FUNCTIONS LEFT  (99.0% complete) 51  of the 5217 functions that can be C (8 with no C form are counted apart)
+BYTES LEFT   (95.6% complete) 41336  of 935760 bytes of code that can be C
+FUNCTIONS                            
+  unnamed                      4063  functions still called FUN_... (4063 of 5550)
+  Not written C                  32  26604 bytes
+  Written C with errors           0  0 bytes
+  Not drawn                       2  756 bytes
+  Drawn with errors               7  4380 bytes
+  Checked with errors            10  9596 bytes
+  No C form                    0.1%  an instruction or a register convention with no C form
+  documented                  20.8%  1153 named functions in docs/*.md
+SDK                                  
+  with C                      98.8%  2011 of 2035
+  object code only             0.0%  0 of 2035
+  not done                     1.2%  24 of 2035
+  no C form                    1.1%  an instruction or a register convention with no C form
 ```
 <!-- /progress -->
 
