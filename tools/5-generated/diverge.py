@@ -29,6 +29,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, 'gen_equiv'))
 import sh4sim
 import equiv
+import runtime
 import gen_core
 import gen_drv
 import directed
@@ -131,9 +132,10 @@ def report(name, variant, cap, text):
     if k >= len(x) or k >= len(y):
         print('  one side has no call %d (original %s / C %s)' % (k, x[k][0] if k < len(x) else 'none', y[k][0] if k < len(y) else 'none'))
         return
-    runtime = {a_ & 0x1FFFFFFF for n, a_ in equiv.names().items() if n.startswith('_')}
+    ordinary = runtime.ordinary(open('functions.txt'), gen_core.BIN, gen_core.BASE)
+    run = {a_ & 0x1FFFFFFF for n, a_ in equiv.names().items() if n.startswith('_') and n not in ordinary}
     rng_c = [(equiv.SCRATCH, equiv.SCRATCH + 0x100000)]
-    sa = call_sites(a['trace'], runtime, []) ; sb = call_sites(b['trace'], runtime, rng_c)
+    sa = call_sites(a['trace'], run, []) ; sb = call_sites(b['trace'], run, rng_c)
     ta, tb = a['trace'], b['trace']
     print('  target: original %s, C %s' % (x[k][0], y[k][0]))
     ia = sa[k] if k < len(sa) else None
