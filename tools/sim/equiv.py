@@ -19,7 +19,7 @@ its evidence to docs/equivalent.md (one entry per function).
 A function that byte-matches is Equivalent by definition and needs no cases.
 
 The compiler's own runtime helpers (names starting with `_`: _divls, _quick_odd_mvn...) are not calls out:
-(common/runtime.py says which underscore names are helpers) they run, in the original and in the C, so a division the original does through _divls and the C inlines
+they run, in the original and in the C, so a division the original does through _divls and the C inlines
 agree, and a struct copy is compared by what it writes.
 Calls out are compared by target and by the arguments the callee takes, read from the prototype the C
 file declares for it, raised to the callee's own definition in src/ when that takes more (an int or pointer
@@ -67,7 +67,6 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sh4sim
-import runtime
 
 SCRATCH = 0x0E100000        # where the compiled C is linked and run (no game code there)
 FLAGS = ('-cpu=sh4 -endian=little -fpu=single -division=cpu -round=nearest -pic=0 -macsave=0 '
@@ -915,19 +914,18 @@ def main(argv):
     FMT_EXE[:] = [exe_bytes, base]
     rets = returns(cfile)
     back = {a: table[n[1:]] for n, a in syms.items() if n[1:] in table}    # the file's own names
-    ordinary = runtime.ordinary(open('functions.txt'), exe_bytes, base)       # underscore names that are calls like any other
     # a call into the compiled C that is not one of its game-named functions is the C's own helper
     # (a static the original inlined, not in the map): part of the C version, so it runs
-    runtime_addrs = {a for n, a in table.items() if n.startswith('_') and n not in ordinary}
+    runtime_addrs = {a for n, a in table.items() if n.startswith('_')}
     helpers = lambda t: (SCRATCH <= t < SCRATCH + len(code) and t not in back) or t in runtime_addrs
     arity, stackn = compared_arity(cfile, table)
     READS_NAME.update({(0x0C000000 | (a & 0x1FFFFFFF)) if 0x0C000000 <= (a & 0x1FFFFFFF) < 0x0D000000 else a: n for n, a in table.items()})
     STACKN.clear()
     STACKN.update(stackn)
     canon_ = lambda t: 0x0C000000 | (t & 0x1FFFFFFF) if 0x0C000000 <= (t & 0x1FFFFFFF) < 0x0D000000 else t
-    helpers_run = runtime_addrs                                          # the compiler's own helpers (_divls,
-    arity.update({canon_(a): (0, 0) for a in helpers_run})                       # _quick_odd_mvn...): run, not compared
-    helpers_orig = lambda t: t in helpers_run
+    runtime = {a for n, a in table.items() if n.startswith('_')}        # the compiler's own helpers (_divls,
+    arity.update({canon_(a): (0, 0) for a in runtime})                           # _quick_odd_mvn...): run, not compared
+    helpers_orig = lambda t: t in runtime
     fills = fill_regs(table)
     stackfill = stack_fills(table)                                   # a fill through the word at SP only for a callee that can write there
     argc = lambda t: (fills[canon_(t)] if canon_(t) in fills else      # output writes of a mocked call go only through the arguments its

@@ -329,7 +329,7 @@ def reg_liveness(ins,addr2idx,jumps=None,call_reads=None):
             else: dfn|={'r%d'%k for k in range(8)}|{'fr%d'%k for k in range(12)}     # r6 set before a structure copy, passed after it)
         elif mn in ('rts','rte'):
             use|={'r0','fr0','fr1'}|{'r%d'%k for k in range(8,15)}
-        elif mn in ('nop','bra','bt','bf','bt/s','bf/s','clrt','sett','clrmac','fschg','frchg'):
+        elif mn in ('nop','bra','bt','bf','bt/s','bf/s','clrt','sett','clrmac','fschg','frchg','div0u'):      # no operand: reads no register
             pass
         elif base in _READ_ONLY or mn.startswith(_READ_ONLY):
             for x in a: use|=expand(x)
@@ -375,7 +375,7 @@ def reg_liveness(ins,addr2idx,jumps=None,call_reads=None):
     for i,(mn,ops,pc) in enumerate(ins):
         t=gen_cfg.target_of(ops) if ops else None; ti=addr2idx.get(t) if t is not None else None
         if mn in ('bra',): succ[i]=[i+1]; succ[i+1]=[ti] if ti is not None else []
-        elif mn in ('jmp','braf','rts','rte'): succ[i]=[i+1]; succ[i+1]=list((jumps or {}).get(i,[])) if mn=='jmp' else ([] if mn!='braf' else list(range(n)))
+        elif mn in ('jmp','braf','rts','rte'): succ[i]=[i+1]; succ[i+1]=list((jumps or {}).get(i,[])) if mn=='jmp' else ([] if mn!='braf' else list((jumps or {}).get(i) or range(n)))
         elif mn in ('bt/s','bf/s'): succ[i]=[i+1]; succ[i+1]=[i+2]+([ti] if ti is not None else [])
         elif mn in ('bt','bf'): succ.setdefault(i,[i+1]+([ti] if ti is not None else []))
         else: succ.setdefault(i,[i+1])
@@ -391,6 +391,30 @@ def reg_liveness(ins,addr2idx,jumps=None,call_reads=None):
             if new!=LIN[i]: LIN[i]=new; changed=True
     return {i:LIN[i] for i in range(n)}
 _ARGREGS=frozenset(['r4','r5','r6','r7']+['fr%d'%k for k in range(4,12)])
+def braf_targets(ins,i,addr2idx):
+    """The instruction indexes a jump table's braf at node i reaches (`mova table,r0; mov.w @(r0,rX),r0; braf r0`, 16-bit offsets from
+    the braf + 4, the count from the `cmp/hs` bound before it), or None when it is not that form."""
+    if i<2 or ins[i-2][0]!='mova' or ins[i-1][0]!='mov.w' or (ins[i][1] or '').strip()!='r0': return None
+    m=re.match(r'@\((0x[0-9a-f]+),pc\),r0$',(ins[i-2][1] or '').strip())
+    if not m: return None
+    tbl=int(m.group(1),16); base=ins[i][2]+4
+    limit=None
+    for j in range(i-3,max(i-16,-1),-1):
+        if ins[j][0]=='cmp/hs':
+            lr=(ins[j][1] or '').split(',')[0].strip()
+            for k in range(j-1,max(j-14,-1),-1):
+                mm=re.match(r'#(-?\d+),%s$'%lr,(ins[k][1] or '').strip()) if ins[k][0]=='mov' else None
+                if mm: limit=int(mm.group(1)); break
+                mw=re.search(r'=(-?\d+)',ins[k][1] or '') if ins[k][0]=='mov.w' and (ins[k][1] or '').strip().endswith(','+lr) else None
+                if mw: limit=int(mw.group(1)); break
+            break
+    if limit is None: return None
+    tg=[]
+    for k in range(limit):
+        t=base+int.from_bytes(BIN[tbl+2*k-BASE:tbl+2*k-BASE+2],'little',signed=True)
+        if t not in addr2idx: return None
+        tg.append(addr2idx[t])
+    return tg or None
 def entry_reads_of(ins,call_reads=None):
     """The argument registers (r4-r7, fr4-fr11) that the code ins (a function's own instructions, as _run reads them) reads before
     it writes them on some path: its register liveness at the entry. None when that cannot be told from the code alone: a jmp out
@@ -400,6 +424,9 @@ def entry_reads_of(ins,call_reads=None):
     goto={}
     for i_,x_ in enumerate(ins):
         if x_[0] in ('frchg','fschg'): return None
+        if x_[0]=='braf':
+            tg_=braf_targets(ins,i_,addr2idx)
+            if tg_: goto[i_]=tg_       # without them the braf is taken to reach any instruction, the table's own words among them
         if x_[0]=='jmp':
             reg_=(x_[1] or '').strip().lstrip('@')
             for j_ in range(i_-1,max(i_-5,-1),-1):

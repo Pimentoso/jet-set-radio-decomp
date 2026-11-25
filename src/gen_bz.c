@@ -221,7 +221,6 @@ int _unpack(int a4, int a5, int a6, float f4, float f5);
 int FUN_8c05715c(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c0c12ec(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c0e0ee8(int a4);
-int FUN_8c27409c(int a4, int a5, int a6, float f4, float f5, float f6, float f7);
 int syG2DmaReset(int a4);
 int vmsfs_save_file_verify(int a4, int a5, int a6, int a7, int a8, int a9);
 int vmsfs_save_exec_file_verify(int a4, int a5, int a6, int a7, int a8, int a9);
@@ -463,73 +462,6 @@ int FUN_8c0e0ee8(int a4)
     return t40;
 }
 
-int FUN_8c27409c(int a4, int a5, int a6, float f4, float f5, float f6, float f7)
-{
-    register float u0;
-    register float u1;
-    register float u2;
-    register float u3;
-    register float u4;
-    register float u5;
-    register float u6;
-    register float u7;
-    register float u8;
-    register float u9;
-    register float u10;
-
-    u0 = (((struct oC_float *)(a5))->v);
-    u1 = (((struct o10_float *)(a5))->v);
-    u2 = (((struct o14_float *)(a5))->v);
-    u3 = (u1 * (((((struct o4_float *)(a4))->v)) - ((((struct o4_float *)(a5))->v))));
-    u3 = u3 + u0 * (((*(float *)((a4 + 0x0))) - (*(float *)((a5 + 0x0)))));
-    u4 = u3;
-    u4 = u4 + u2 * ((((((struct o8_float *)(a4))->v)) - ((((struct o8_float *)(a5))->v))));
-    u3 = (u1 * u1);
-    u3 = u3 + u0 * u0;
-    u0 = u3;
-    u0 = u0 + u2 * u2;
-    if (a6 != 0) {
-        u1 = (*(float *)((a5 + 0x0)));
-        u1 = u1 + ((u4 / u0)) * ((((struct oC_float *)(a5))->v));
-        *(float *)((a6 + 0x0)) = u1;
-        u1 = ((((struct o4_float *)(a5))->v));
-        u1 = u1 + ((u4 / u0)) * ((((struct o10_float *)(a5))->v));
-        (((struct o4_float *)(a6))->v) = u1;
-        u1 = ((((struct o8_float *)(a5))->v));
-        u1 = u1 + ((u4 / u0)) * ((((struct o14_float *)(a5))->v));
-        (((struct o8_float *)(a6))->v) = u1;
-        u1 = (((struct o4_float *)(a6))->v);
-        u2 = (((struct o4_float *)(a4))->v);
-        u3 = *(float *)((a4 + 0x0));
-        u5 = *(float *)((a6 + 0x0));
-        u6 = ((u2 - u1) * (u2 - u1));
-        u6 = u6 + ((u3 - u5)) * ((u3 - u5));
-        u1 = (((struct o8_float *)(a4))->v);
-        u2 = (((struct o8_float *)(a6))->v);
-        u3 = u6;
-        u3 = u3 + ((u1 - u2)) * ((u1 - u2));
-        u1 = u3;
-    } else {
-        u2 = *(float *)((a4 + 0x0));
-        u3 = (((((struct oC_float *)(a5))->v)) * (u4 / u0));
-        u5 = *(float *)((a5 + 0x0));
-        u6 = (((struct o4_float *)(a4))->v);
-        u7 = (((struct o4_float *)(a5))->v);
-        u8 = (((((struct o10_float *)(a5))->v)) * (u4 / u0));
-        u9 = (((struct o8_float *)(a4))->v);
-        u10 = (((((struct o14_float *)(a5))->v)) * (u4 / u0));
-        u0 = (((struct o8_float *)(a5))->v);
-        u4 = (((u6 - u8) - u7) * ((u6 - u8) - u7));
-        u4 = u4 + (((u2 - u3) - u5)) * (((u2 - u3) - u5));
-        u2 = u4;
-        u2 = u2 + (((u9 - u10) - u0)) * (((u9 - u10) - u0));
-        u1 = u2;
-    }
-    if (0.0250000004f > u1) {
-        return 0x8C27418C;
-    }
-    return FUN_8c27d824(u1);
-}
 
 int syG2DmaReset(int a4)
 {

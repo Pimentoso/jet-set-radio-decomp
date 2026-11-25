@@ -4016,6 +4016,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 55
 - the cases run 12 of 12 instructions
 
+### FUN_8c013c7c (`8C013C7C`, 24 bytes, `src/FUN_8c013c7c.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c013c7c/FUN_8c013c7c.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 12 of 12 instructions
+
 ### FUN_8c013c98 (`8C013C98`, 14 bytes, `src/gen_a.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_a/FUN_8c013c98.json`
 - case 0
@@ -7483,6 +7523,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 192 of 228 instructions
 
+### FUN_8c01f37c (`8C01F37C`, 542 bytes, `src/FUN_8c01f37c.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c01f37c/FUN_8c01f37c.json`
+- case 98
+- case 3
+- case 6
+- case 9
+- case 14
+- case 17
+- case 23
+- case 26
+- case 30
+- case 35
+- case 37
+- case 41
+- case 45
+- case 48
+- case 60
+- case 63
+- case 65
+- case 72
+- case 2
+- case 5
+- case 8
+- case 10
+- case 15
+- case 20
+- case 25
+- case 28
+- case 31
+- case 36
+- case 38
+- case 44
+- case 46
+- case 56
+- case 61
+- case 64
+- case 67
+- case 74
+- the cases run 253 of 270 instructions
+
 ### FUN_8c01f620 (`8C01F620`, 544 bytes, `src/gen_eg.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_eg/FUN_8c01f620.json`
 - rescue: empty case
@@ -7598,6 +7678,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 135
 - case 75
 - the cases run 232 of 232 instructions
+
+### FUN_8c020518 (`8C020518`, 230 bytes, `src/FUN_8c020518.c`)
+- equivalent on 3 development and 1 holdout cases, in `tests/FUN_8c020518/FUN_8c020518.json`
+- hand: target present
+- hand: negative angle
+- hand: no target, hangs
+- hand: holdout
+- the cases run 115 of 115 instructions
 
 ### FUN_8c02065c (`8C02065C`, 282 bytes, `src/gen_dd.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_dd/FUN_8c02065c.json`
@@ -10781,6 +10869,96 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 90
 - the cases run 31 of 31 instructions
 
+### FUN_8c028484 (`8C028484`, 1526 bytes, `src/FUN_8c028484.c`)
+- equivalent on 68 development and 18 holdout cases, in `tests/FUN_8c028484/FUN_8c028484.json`
+- case 98
+- case 3
+- case 98
+- case 7
+- case 9
+- case 108
+- case 82
+- case 98
+- case 2
+- case 5
+- case 8
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- open
+- wait 0
+- out 0
+- wait 1
+- out 1
+- close 0 0
+- close 0 1
+- close 1 0
+- close 1 1
+- confirm 0
+- confirm 1
+- confirm 2
+- confirm 3
+- cancel 2
+- cancel 8
+- up button 0
+- down button 0
+- up stick 0
+- down stick 0
+- up button 2
+- down button 2
+- up stick 2
+- down stick 2
+- nothing
+- make 3
+- gone 3
+- wait 3
+- skip 3 1
+- skip 3 3
+- skip 3 9
+- skip 3 2
+- make 7
+- gone 7
+- wait 7
+- skip 7 1
+- skip 7 3
+- skip 7 9
+- skip 7 2
+- make 8
+- gone 8
+- wait 8
+- skip 8 1
+- skip 8 3
+- skip 8 9
+- skip 8 2
+- state -1
+- state 4
+- state 5
+- state 11
+- state 12
+- case 98
+- case 98
+- case 79
+- case 40
+- case 87
+- case 110
+- case 0
+- case 1
+- case 4
+- case 6
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- the cases run 47 of 48 instructions
+
 ### FUN_8c028a94 (`8C028A94`, 418 bytes, `src/gen_hd.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_hd/FUN_8c028a94.json`
 - rescue: empty case
@@ -11425,6 +11603,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 163 of 163 instructions
+
+### FUN_8c02caf4 (`8C02CAF4`, 198 bytes, `src/FUN_8c02caf4.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c02caf4/FUN_8c02caf4.json`
+- hand: random 1
+- hand: random 2
+- hand: random 3
+- hand: random 11
+- hand: random 12
+- hand: random 13
+- the cases run 99 of 99 instructions
 
 ### FUN_8c02cbe0 (`8C02CBE0`, 168 bytes, `src/gen_bq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bq/FUN_8c02cbe0.json`
@@ -14770,6 +14958,69 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 66 of 69 instructions
 
+### FUN_8c032e04 (`8C032E04`, 1014 bytes, `src/FUN_8c032e04.c`)
+- equivalent on 41 development and 18 holdout cases, in `tests/FUN_8c032e04/FUN_8c032e04.json`
+- case 36
+- case 113
+- case 79
+- case 83
+- case 1
+- case 3
+- case 5
+- case 8
+- case 12
+- case 14
+- case 16
+- case 18
+- case 21
+- case 23
+- case 26
+- case 28
+- case 30
+- case 32
+- intro voice 8 0 23
+- intro voice 8 0 24
+- intro voice 8 1 23
+- intro voice 8 1 24
+- intro voice 3 1 23
+- intro voice 3 1 24
+- intro end
+- confirm 0
+- confirm 1
+- confirm 2
+- button move 2 0
+- button move 1 0
+- button move 0 1
+- button move 1 1
+- stick first
+- stick second
+- stick, locked
+- fade out 0
+- fade out 1
+- fade none
+- alpha 117
+- alpha 118
+- alpha 200
+- case 59
+- case 67
+- case 19
+- case 9
+- case 24
+- case 4
+- case 7
+- case 11
+- case 13
+- case 15
+- case 17
+- case 20
+- case 22
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- the cases run 53 of 53 instructions
+
 ### FUN_8c03321c (`8C03321C`, 126 bytes, `src/gen_gu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gu/FUN_8c03321c.json`
 - case 0
@@ -16048,6 +16299,39 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 213 of 233 instructions
 
+### FUN_8c038194 (`8C038194`, 312 bytes, `src/FUN_8c038194.c`)
+- equivalent on 15 development and 14 holdout cases, in `tests/FUN_8c038194/FUN_8c038194.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- the cases run 147 of 155 instructions
+
 ### FUN_8c038348 (`8C038348`, 82 bytes, `src/gen_x.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_x/FUN_8c038348.json`
 - case 4
@@ -16205,6 +16489,55 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 159
 - case 67
 - the cases run 31 of 162 instructions
+
+### FUN_8c0387cc (`8C0387CC`, 204 bytes, `src/FUN_8c0387cc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c0387cc/FUN_8c0387cc.json`
+- case 3
+- case 23
+- case 72
+- case 2
+- case 80
+- case 1
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 24
+- case 26
+- case 28
+- case 42
+- case 56
+- case 82
+- case 77
+- case 0
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 25
+- case 27
+- case 29
+- the cases run 40 of 44 instructions
+
+### FUN_8c0388a0 (`8C0388A0`, 1720 bytes, `src/FUN_8c0388a0.c`)
+- equivalent on 3 development and 2 holdout cases, in `tests/FUN_8c0388a0/FUN_8c0388a0.json`
+- hand: every type in order, one list
+- hand: out of range types, empty lists, first and last slot
+- hand: all slots null
+- hand: holdout shuffled over several lists, other terminator
+- hand: holdout lowest terminator
+- the cases run 62 of 63 instructions
 
 ### FUN_8c038f64 (`8C038F64`, 50 bytes, `src/gen_r.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_r/FUN_8c038f64.json`
@@ -17156,6 +17489,130 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 63
 - case 76
 - the cases run 13 of 13 instructions
+
+### FUN_8c03a63c (`8C03A63C`, 556 bytes, `src/FUN_8c03a63c.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c03a63c/FUN_8c03a63c.json`
+- case 15
+- case 36
+- case 10
+- case 6
+- case 12
+- case 51
+- case 1
+- case 19
+- case 23
+- case 2
+- case 4
+- case 7
+- case 13
+- case 16
+- case 18
+- case 21
+- case 25
+- case 27
+- case 15
+- case 0
+- case 42
+- case 11
+- case 48
+- case 80
+- case 8
+- case 22
+- case 44
+- case 3
+- case 5
+- case 9
+- case 14
+- case 17
+- case 20
+- case 24
+- case 26
+- case 28
+- the cases run 162 of 163 instructions
+
+### FUN_8c03a884 (`8C03A884`, 326 bytes, `src/FUN_8c03a884.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c03a884/FUN_8c03a884.json`
+- case 48
+- case 0
+- case 20
+- case 29
+- case 73
+- case 87
+- case 1
+- case 12
+- case 75
+- case 4
+- case 6
+- case 8
+- case 13
+- case 15
+- case 17
+- case 19
+- case 22
+- case 25
+- case 10
+- case 24
+- case 9
+- case 65
+- case 83
+- case 60
+- case 2
+- case 35
+- case 3
+- case 5
+- case 7
+- case 11
+- case 14
+- case 16
+- case 18
+- case 21
+- case 23
+- case 26
+- the cases run 0 of 95 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
+
+### FUN_8c03a9dc (`8C03A9DC`, 1546 bytes, `src/FUN_8c03a9dc.c`)
+- equivalent on 22 development and 18 holdout cases, in `tests/FUN_8c03a9dc/FUN_8c03a9dc.json`
+- case 18
+- case 6
+- case 10
+- case 115
+- case 42
+- case 1
+- case 44
+- case 56
+- case 70
+- case 25
+- case 42
+- case 95
+- case 110
+- case 2
+- case 4
+- case 11
+- case 28
+- case 52
+- hand: stage 0
+- hand: stage 5
+- hand: stage 76
+- hand: stage -1
+- case 92
+- case 41
+- case 69
+- case 84
+- case 23
+- case 38
+- case 55
+- case 58
+- case 24
+- case 29
+- case 72
+- case 98
+- case 48
+- case 3
+- case 8
+- case 27
+- case 33
+- case 60
+- the cases run 383 of 384 instructions
 
 ### FUN_8c03b010 (`8C03B010`, 64 bytes, `src/gen_n.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_n/FUN_8c03b010.json`
@@ -24227,6 +24684,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 1
 - the cases run 137 of 161 instructions
 
+### FUN_8c045f04 (`8C045F04`, 254 bytes, `src/FUN_8c045f04.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c045f04/FUN_8c045f04.json`
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 36
+- the cases run 127 of 127 instructions
+
 ### FUN_8c0465f8 (`8C0465F8`, 152 bytes, `src/FUN_8c0465f8.c`)
 - equivalent on 18 development and 17 holdout cases, in `tests/FUN_8c0465f8/FUN_8c0465f8.json`
 - case 0
@@ -25461,6 +25958,73 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 6 of 21 instructions
+
+### FUN_8c048e50 (`8C048E50`, 876 bytes, `src/FUN_8c048e50.c`)
+- equivalent on 45 development and 18 holdout cases, in `tests/FUN_8c048e50/FUN_8c048e50.json`
+- case 23
+- case 23
+- case 0
+- case 23
+- case 2
+- case 4
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 18
+- case 20
+- case 22
+- case 25
+- case 27
+- case 29
+- case 31
+- kind 0
+- kind 6
+- kind 47
+- kind 66
+- kind 7
+- kind 11
+- kind 22
+- kind 48
+- kind 46
+- kind 23
+- kind 65
+- kind 57
+- kind 51
+- kind 60
+- kind 1
+- kind 45
+- kind 67
+- kind 200
+- kind -1
+- kind 7 nothing made
+- kind 7 no stage object
+- kind 11 nothing made
+- kind 51 nothing made
+- kind 51 no stage object
+- kind 1 nothing made
+- kind 1 no stage object
+- already made
+- case 23
+- case 23
+- case 6
+- case 1
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 19
+- case 21
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- the cases run 0 of 106 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
 
 ### FUN_8c0491e4 (`8C0491E4`, 134 bytes, `src/gen_ba.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ba/FUN_8c0491e4.json`
@@ -26912,6 +27476,117 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 112
 - the cases run 119 of 119 instructions
 
+### FUN_8c04afac (`8C04AFAC`, 1114 bytes, `src/FUN_8c04afac.c`)
+- equivalent on 89 development and 18 holdout cases, in `tests/FUN_8c04afac/FUN_8c04afac.json`
+- case 92
+- case 38
+- case 0
+- case 14
+- case 25
+- case 1
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 15
+- case 17
+- case 19
+- case 21
+- case 24
+- case 28
+- case 30
+- page -1 state 0
+- page -1 state 1
+- page -1 state 2
+- page -1 state 3
+- page -1 state 4
+- page -1 state 5
+- page 0 state 0
+- page 0 state 1
+- page 0 state 2
+- page 0 state 3
+- page 0 state 4
+- page 0 state 5
+- page 1 state 0
+- page 1 state 1
+- page 1 state 2
+- page 1 state 3
+- page 1 state 4
+- page 1 state 5
+- page 2 state 0
+- page 2 state 1
+- page 2 state 2
+- page 2 state 3
+- page 2 state 4
+- page 2 state 5
+- page 3 state 0
+- page 3 state 1
+- page 3 state 2
+- page 3 state 3
+- page 3 state 4
+- page 3 state 5
+- page 4 state 0
+- page 4 state 1
+- page 4 state 2
+- page 4 state 3
+- page 4 state 4
+- page 4 state 5
+- page 5 state 0
+- page 5 state 1
+- page 5 state 2
+- page 5 state 3
+- page 5 state 4
+- page 5 state 5
+- page 6 state 0
+- page 6 state 1
+- page 6 state 2
+- page 6 state 3
+- page 6 state 4
+- page 6 state 5
+- page 7 state 0
+- page 7 state 1
+- page 7 state 2
+- page 7 state 3
+- page 7 state 4
+- page 7 state 5
+- page 3 flags 0
+- page 4 flags 0
+- page 5 flags 0
+- page 6 flags 0
+- page 3 flags 1
+- page 4 flags 1
+- page 5 flags 1
+- page 6 flags 1
+- page 3 flags 2
+- page 4 flags 2
+- page 5 flags 2
+- page 6 flags 2
+- page 3 flags 3
+- page 4 flags 3
+- page 5 flags 3
+- page 6 flags 3
+- page 7 closing
+- case 117
+- case 27
+- case 3
+- case 23
+- case 48
+- case 2
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 16
+- case 18
+- case 20
+- case 22
+- case 26
+- case 29
+- case 31
+- the cases run 196 of 198 instructions
+
 ### FUN_8c04b418 (`8C04B418`, 258 bytes, `src/gen_cq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_cq/FUN_8c04b418.json`
 - case 7
@@ -27093,6 +27768,100 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 9
 - case 11
 - the cases run 170 of 203 instructions
+
+### FUN_8c04bbf0 (`8C04BBF0`, 1418 bytes, `src/FUN_8c04bbf0.c`)
+- equivalent on 72 development and 18 holdout cases, in `tests/FUN_8c04bbf0/FUN_8c04bbf0.json`
+- case 55
+- case 50
+- case 61
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- init 1
+- init 0
+- wait 0
+- closing 0
+- wait 1
+- closing 1
+- state 2 btn 4 o 0 p 1
+- state 2 btn 4 o 0 p 0
+- state 2 btn 4 o 1 p 1
+- state 2 btn 4 o 1 p 0
+- state 2 btn 2 o 0 p 1
+- state 2 btn 2 o 0 p 0
+- state 2 btn 2 o 1 p 1
+- state 2 btn 2 o 1 p 0
+- state 2 btn 40 o 0 p 1
+- state 2 btn 40 o 0 p 0
+- state 2 btn 40 o 1 p 1
+- state 2 btn 40 o 1 p 0
+- state 2 btn 80 o 0 p 1
+- state 2 btn 80 o 0 p 0
+- state 2 btn 80 o 1 p 1
+- state 2 btn 80 o 1 p 0
+- state 2 btn 0 o 0 p 1
+- state 2 btn 0 o 0 p 0
+- state 2 btn 0 o 1 p 1
+- state 2 btn 0 o 1 p 0
+- state 3 btn 4 o 0 p 1
+- state 3 btn 4 o 0 p 0
+- state 3 btn 4 o 1 p 1
+- state 3 btn 4 o 1 p 0
+- state 3 btn 2 o 0 p 1
+- state 3 btn 2 o 0 p 0
+- state 3 btn 2 o 1 p 1
+- state 3 btn 2 o 1 p 0
+- state 3 btn 40 o 0 p 1
+- state 3 btn 40 o 0 p 0
+- state 3 btn 40 o 1 p 1
+- state 3 btn 40 o 1 p 0
+- state 3 btn 80 o 0 p 1
+- state 3 btn 80 o 0 p 0
+- state 3 btn 80 o 1 p 1
+- state 3 btn 80 o 1 p 0
+- state 3 btn 0 o 0 p 1
+- state 3 btn 0 o 0 p 0
+- state 3 btn 0 o 1 p 1
+- state 3 btn 0 o 1 p 0
+- leave 1 0 3
+- leave 0 1 3
+- leave 0 0 3
+- leave 0 0 6
+- leave 0 0 9
+- state -1
+- state 4
+- state 7
+- case 32
+- case 32
+- case 51
+- case 11
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- the cases run 49 of 84 instructions
 
 ### FUN_8c04c188 (`8C04C188`, 1486 bytes, `src/gen_ho.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ho/FUN_8c04c188.json`
@@ -30820,6 +31589,105 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 89
 - the cases run 34 of 34 instructions
 
+### FUN_8c0515a4 (`8C0515A4`, 1330 bytes, `src/FUN_8c0515a4.c`)
+- equivalent on 77 development and 18 holdout cases, in `tests/FUN_8c0515a4/FUN_8c0515a4.json`
+- case 47
+- case 47
+- case 47
+- case 25
+- case 33
+- case 47
+- case 12
+- case 1
+- case 17
+- case 47
+- case 2
+- case 4
+- case 7
+- case 9
+- case 13
+- case 15
+- case 19
+- case 21
+- state -1
+- state 0
+- state 1
+- state 7
+- state 12
+- state 13
+- state 18
+- state 8 0
+- state 11 0
+- state 15 0
+- state 10 0
+- state 8 1
+- state 11 1
+- state 15 1
+- state 10 1
+- state 9 -1
+- state 9 2
+- page voice asks
+- page no voice
+- page not over
+- voice ready 0
+- voice ready 1
+- last page 3 0 3
+- last page 3 0 0
+- last page 3 1 3
+- last page 3 1 0
+- last page 30 0 3
+- last page 30 0 0
+- last page 30 1 3
+- last page 30 1 0
+- skip 0 0
+- skip 0 1
+- skip 1 0
+- skip 1 1
+- question 4 0 0 0
+- question 4 1 0 0
+- question 80 0 0 0
+- question 80 1 0 0
+- question 40 0 0 0
+- question 40 1 0 0
+- question 0 0 0 8
+- question 0 0 0 4
+- question 0 0 0 0
+- question 0 0 1 8
+- question 0 0 1 4
+- question 0 0 1 0
+- question 0 1 0 8
+- question 0 1 0 4
+- question 0 1 0 0
+- question 0 1 1 8
+- question 0 1 1 4
+- question 0 1 1 0
+- leave 1 -1
+- leave 1 0
+- leave 0 -1
+- skip button bit 0 busy 0
+- skip button bit 0 busy 1
+- skip button bit 1 busy 0
+- skip button bit 1 busy 1
+- case 18
+- case 10
+- case 51
+- case 47
+- case 40
+- case 0
+- case 49
+- case 6
+- case 22
+- case 47
+- case 3
+- case 5
+- case 8
+- case 11
+- case 14
+- case 16
+- case 20
+- case 23
+- the cases run 27 of 27 instructions
+
 ### FUN_8c051afc (`8C051AFC`, 172 bytes, `src/gen_gq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gq/FUN_8c051afc.json`
 - case 0
@@ -33934,6 +34802,49 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 119
 - case 71
 - the cases run 105 of 111 instructions
+
+### FUN_8c059d28 (`8C059D28`, 952 bytes, `src/FUN_8c059d28.c`)
+- equivalent on 21 development and 18 holdout cases, in `tests/FUN_8c059d28/FUN_8c059d28.json`
+- case 41
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- kinds 1-23
+- kinds 24-45 and outside
+- empty
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 33 of 35 instructions
 
 ### FUN_8c05a0e4 (`8C05A0E4`, 4 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c05a0e4.json`
@@ -46652,6 +47563,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 215 of 419 instructions
 
+### FUN_8c075528 (`8C075528`, 224 bytes, `src/FUN_8c075528.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c075528/FUN_8c075528.json`
+- case 7
+- case 1
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 47
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 112 of 112 instructions
+
 ### FUN_8c07563c (`8C07563C`, 198 bytes, `src/gen_bj.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bj/FUN_8c07563c.json`
 - case 26
@@ -47098,6 +48049,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 52
 - the cases run 58 of 58 instructions
 
+### FUN_8c078b70 (`8C078B70`, 244 bytes, `src/FUN_8c078b70.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c078b70/FUN_8c078b70.json`
+- case 0
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 0
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- the cases run 68 of 68 instructions
+
 ### FUN_8c078c84 (`8C078C84`, 298 bytes, `src/gen_da.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_da/FUN_8c078c84.json`
 - rescue: empty case
@@ -47189,6 +48180,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 102 of 125 instructions
+
+### FUN_8c079034 (`8C079034`, 276 bytes, `src/FUN_8c079034.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c079034/FUN_8c079034.json`
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 8
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 132 of 137 instructions
 
 ### FUN_8c079198 (`8C079198`, 152 bytes, `src/gen_ar.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ar/FUN_8c079198.json`
@@ -51804,6 +52835,70 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 87
 - case 108
 - the cases run 40 of 40 instructions
+
+### FUN_8c08f71c (`8C08F71C`, 900 bytes, `src/FUN_8c08f71c.c`)
+- equivalent on 42 development and 18 holdout cases, in `tests/FUN_8c08f71c/FUN_8c08f71c.json`
+- case 39
+- case 4
+- case 39
+- case 6
+- case 0
+- case 2
+- case 5
+- case 8
+- case 10
+- case 13
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- stick up 0 0
+- stick up 0 1
+- stick up 3 0
+- stick up 3 1
+- stick up 5 0
+- stick up 5 1
+- stick down 19 1
+- stick down 11 0
+- stick down 3 1
+- stick down 3 0
+- stick down 4 1
+- button down
+- button up
+- button back
+- nothing
+- turn 2
+- turn 2 done
+- turn 3
+- turn 3 done
+- state 0
+- state 4
+- state 5
+- state 6
+- state -1
+- case 39
+- case 14
+- case 39
+- case 12
+- case 1
+- case 3
+- case 7
+- case 9
+- case 11
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- the cases run 41 of 42 instructions
 
 ### FUN_8c08fab0 (`8C08FAB0`, 1260 bytes, `src/gen_hp.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_hp/FUN_8c08fab0.json`
@@ -60708,7 +61803,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 42
 - case 43
 - case 55
-- the cases run 93 of 136 instructions
+- the cases run 101 of 136 instructions
 
 ### FUN_8c0ab17c (`8C0AB17C`, 24 bytes, `src/gen_e.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_e/FUN_8c0ab17c.json`
@@ -64363,6 +65458,66 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 57 of 105 instructions
+
+### FUN_8c0b3904 (`8C0B3904`, 744 bytes, `src/FUN_8c0b3904.c`)
+- equivalent on 38 development and 18 holdout cases, in `tests/FUN_8c0b3904/FUN_8c0b3904.json`
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- hand: plain
+- hand: common point, redraw
+- hand: model point, redraw
+- hand: motion point, redraw
+- hand: motion none, redraw
+- hand: model zero, redraw
+- hand: motion zero, redraw
+- hand: no model, redraw
+- hand: hidden mode b694
+- hand: hidden event, redraw
+- hand: hidden flag, redraw
+- hand: no draw, redraw
+- hand: second pass motion point
+- hand: redraw event 0 camera 0 func 0
+- hand: redraw event 0 camera 1 func 0
+- hand: redraw event 0 camera 1 func 1
+- hand: redraw event 1 camera 0 func 0
+- hand: redraw event 1 camera 1 func 0
+- hand: redraw event 1 camera 1 func 1
+- hand: null list
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 299 of 299 instructions
 
 ### FUN_8c0b3bf4 (`8C0B3BF4`, 98 bytes, `src/gen_an.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_an/FUN_8c0b3bf4.json`
@@ -76206,6 +77361,26 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 141
 - the cases run 46 of 46 instructions
 
+### FUN_8c0c7bdc (`8C0C7BDC`, 160 bytes, `src/FUN_8c0c7bdc.c`)
+- equivalent on 9 development and 7 holdout cases, in `tests/FUN_8c0c7bdc/FUN_8c0c7bdc.json`
+- hand: type 0
+- hand: type 1
+- hand: type 2
+- hand: type 3
+- hand: type 4
+- hand: type 5
+- hand: type 6
+- hand: type 7
+- hand: no output, type 1
+- hand: type 0, high bits
+- hand: type 1, high bits
+- hand: type 2, high bits
+- hand: type 3, high bits
+- hand: type 4, high bits
+- hand: type 5, high bits
+- hand: no output, type 5
+- the cases run 41 of 41 instructions
+
 ### FUN_8c0c7c90 (`8C0C7C90`, 30 bytes, `src/gen_f.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_f/FUN_8c0c7c90.json`
 - rescue: empty case
@@ -81646,6 +82821,56 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 67
 - case 119
 - the cases run 7 of 7 instructions
+
+### FUN_8c0ccf20 (`8C0CCF20`, 640 bytes, `src/FUN_8c0ccf20.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c0ccf20/FUN_8c0ccf20.json`
+- case 26
+- case 13
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: state 4 frame 1 count 64
+- hand: state 4 frame 200 count 64
+- hand: state 5 frame 200 count 64
+- hand: state 2 frame 200 count 64
+- hand: state 3 frame 200 count 64
+- hand: state 0 frame 0 count 3
+- hand: state 1 frame 0 count 3
+- hand: state 6 frame 0 count 3
+- hand: state -1 frame 0 count 3
+- hand: state 4 frame 5 count 80000010
+- case 104
+- case 14
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 208 of 208 instructions
 
 ### FUN_8c0cd218 (`8C0CD218`, 256 bytes, `src/gen_hl.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_hl/FUN_8c0cd218.json`
@@ -90947,6 +92172,80 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 101
 - the cases run 17 of 17 instructions
 
+### FUN_8c0dd0a8 (`8C0DD0A8`, 380 bytes, `src/FUN_8c0dd0a8.c`)
+- equivalent on 35 development and 35 holdout cases, in `tests/FUN_8c0dd0a8/FUN_8c0dd0a8.json`
+- case 95
+- case 23
+- case 98
+- case 31
+- case 9
+- case 5
+- case 2
+- case 6
+- case 8
+- case 13
+- case 15
+- case 17
+- case 20
+- case 22
+- case 25
+- case 27
+- case 30
+- case 33
+- hand: op 0
+- hand: op 1
+- hand: op 2
+- hand: op 3
+- hand: op 4
+- hand: op 5
+- hand: op 6
+- hand: op 7
+- hand: op 8
+- hand: op 9
+- hand: op 10
+- hand: op 11
+- hand: op 12
+- hand: op 13
+- hand: op 14
+- hand: op 15
+- hand: op 16
+- case 18
+- case 68
+- case 10
+- case 39
+- case 1
+- case 0
+- case 4
+- case 7
+- case 12
+- case 14
+- case 16
+- case 19
+- case 21
+- case 24
+- case 26
+- case 28
+- case 32
+- case 34
+- hand: op 0
+- hand: op 1
+- hand: op 2
+- hand: op 3
+- hand: op 4
+- hand: op 5
+- hand: op 6
+- hand: op 7
+- hand: op 8
+- hand: op 9
+- hand: op 10
+- hand: op 11
+- hand: op 12
+- hand: op 13
+- hand: op 14
+- hand: op 15
+- hand: op 16
+- the cases run 25 of 25 instructions
+
 ### FUN_8c0dd24c (`8C0DD24C`, 52 bytes, `src/gen_r.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_r/FUN_8c0dd24c.json`
 - case 0
@@ -93696,6 +94995,63 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 43
 - case 54
 - the cases run 48 of 48 instructions
+
+### FUN_8c0e19b0 (`8C0E19B0`, 926 bytes, `src/FUN_8c0e19b0.c`)
+- equivalent on 35 development and 18 holdout cases, in `tests/FUN_8c0e19b0/FUN_8c0e19b0.json`
+- case 58
+- case 58
+- case 98
+- case 7
+- case 69
+- case 23
+- case 0
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 25
+- open 0
+- open 1
+- left
+- left button
+- right
+- right button
+- yes
+- no
+- no, made
+- other pick
+- cancel
+- box shut 0
+- box shut 5
+- box shut, made
+- closing 0
+- closing 1
+- state 3 wait
+- case 58
+- case 29
+- case 32
+- case 49
+- case 1
+- case 43
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 24
+- case 26
+- the cases run 28 of 29 instructions
 
 ### FUN_8c0e1d58 (`8C0E1D58`, 40 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0e1d58.json`
@@ -98307,6 +99663,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 63
 - the cases run 18 of 18 instructions
 
+### FUN_8c0e8890 (`8C0E8890`, 802 bytes, `src/FUN_8c0e8890.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c0e8890/FUN_8c0e8890.json`
+- case 9
+- case 3
+- case 8
+- case 16
+- case 19
+- case 22
+- case 33
+- case 40
+- case 45
+- case 67
+- case 93
+- case 25
+- case 1
+- case 4
+- case 7
+- case 11
+- case 15
+- case 21
+- case 12
+- case 5
+- case 14
+- case 17
+- case 20
+- case 26
+- case 35
+- case 41
+- case 47
+- case 89
+- case 102
+- case 0
+- case 2
+- case 6
+- case 10
+- case 13
+- case 18
+- case 23
+- the cases run 21 of 21 instructions
+
 ### FUN_8c0e8bc8 (`8C0E8BC8`, 40 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c0e8bc8.json`
 - case 0
@@ -98467,6 +99863,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 57
 - the cases run 16 of 16 instructions
 
+### FUN_8c0e8ce4 (`8C0E8CE4`, 164 bytes, `src/FUN_8c0e8ce4.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c0e8ce4/FUN_8c0e8ce4.json`
+- case 6
+- case 45
+- case 6
+- case 0
+- case 2
+- case 4
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 43
+- case 6
+- case 93
+- case 1
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- the cases run 16 of 16 instructions
+
 ### FUN_8c0e8d94 (`8C0E8D94`, 354 bytes, `src/gen_do.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_do/FUN_8c0e8d94.json`
 - case 105
@@ -98587,6 +100023,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 80
 - the cases run 20 of 20 instructions
 
+### FUN_8c0e8fc4 (`8C0E8FC4`, 356 bytes, `src/FUN_8c0e8fc4.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c0e8fc4/FUN_8c0e8fc4.json`
+- case 0
+- case 0
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 0
+- case 2
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- the cases run 178 of 178 instructions
+
 ### FUN_8c0e9144 (`8C0E9144`, 104 bytes, `src/gen_ak.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/FUN_8c0e9144.json`
 - case 1
@@ -98626,6 +100102,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 91
 - case 132
 - the cases run 52 of 52 instructions
+
+### FUN_8c0e91e0 (`8C0E91E0`, 414 bytes, `src/FUN_8c0e91e0.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c0e91e0/FUN_8c0e91e0.json`
+- case 22
+- case 2
+- case 30
+- case 1
+- case 4
+- case 6
+- case 8
+- case 11
+- case 13
+- case 15
+- case 17
+- case 20
+- case 23
+- case 25
+- case 27
+- case 29
+- case 32
+- case 34
+- case 0
+- case 19
+- case 10
+- case 3
+- case 5
+- case 7
+- case 9
+- case 12
+- case 14
+- case 16
+- case 18
+- case 21
+- case 24
+- case 26
+- case 28
+- case 31
+- case 33
+- case 35
+- the cases run 36 of 36 instructions
 
 ### FUN_8c0e93ac (`8C0E93AC`, 192 bytes, `src/gen_bl.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bl/FUN_8c0e93ac.json`
@@ -98987,6 +100503,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 58
 - the cases run 10 of 10 instructions
 
+### FUN_8c0e98e0 (`8C0E98E0`, 510 bytes, `src/FUN_8c0e98e0.c`)
+- equivalent on 25 development and 17 holdout cases, in `tests/FUN_8c0e98e0/FUN_8c0e98e0.json`
+- case 32
+- case 49
+- case 39
+- case 8
+- case 1
+- case 32
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 20
+- case 22
+- case 24
+- case 26
+- state 1, timer 7500
+- state 1, timer 7499
+- state 1, timer 100
+- state 1, timer 9000
+- state 1, timer 100
+- state 1 advances to 2 and 3
+- state 5 done
+- case 36
+- case 32
+- case 59
+- case 19
+- case 0
+- case 3
+- case 5
+- case 7
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 21
+- case 23
+- case 25
+- case 27
+- the cases run 31 of 31 instructions
+
 ### FUN_8c0e9b60 (`8C0E9B60`, 4 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0e9b60.json`
 - case 0
@@ -99280,7 +100842,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 11 of 11 instructions
 
 ### FUN_8c0e9eac (`8C0E9EAC`, 104 bytes, `src/FUN_8c0e9eac.c`)
-- equivalent on 22 development and 22 holdout cases, in `tests/FUN_8c0e9eac/FUN_8c0e9eac.json`
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c0e9eac/FUN_8c0e9eac.json`
 - case 0
 - case 0
 - case 12
@@ -99299,10 +100861,6 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 80
 - case 82
 - case 86
-- hand: parent 0C920000 n 5, no action 96
-- hand: parent 0C920000 n -1, no action 96
-- hand: parent 00000000 n 0, no action 96
-- hand: parent 00000000 n -300, no action 96
 - case 10
 - case 7
 - case 13
@@ -99321,11 +100879,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 81
 - case 84
 - case 88
-- hand: parent 0C920000 n 5, no action 96
-- hand: parent 0C920000 n -1, no action 96
-- hand: parent 00000000 n 0, no action 96
-- hand: parent 00000000 n -300, no action 96
-- the cases run 50 of 51 instructions
+- the cases run 43 of 51 instructions
 
 ### FUN_8c0ea160 (`8C0EA160`, 66 bytes, `src/gen_ab.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ab/FUN_8c0ea160.json`
@@ -99778,6 +101332,110 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 119
 - case 40
 - the cases run 2 of 2 instructions
+
+### FUN_8c0eaa08 (`8C0EAA08`, 854 bytes, `src/FUN_8c0eaa08.c`)
+- equivalent on 82 development and 18 holdout cases, in `tests/FUN_8c0eaa08/FUN_8c0eaa08.json`
+- case 65
+- case 63
+- case 0
+- case 2
+- case 4
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- hand: state 0 counter 128 of 200
+- hand: state 0 counter A9 of 200
+- hand: state 0 counter 3 of 200
+- hand: state 0 counter 1FF of 200
+- hand: state 0, option 4, held effect to release
+- hand: state 0, held effect to update
+- hand: state 0, cue with no effect
+- hand: state 1 counter 128 of 200
+- hand: state 1 counter A9 of 200
+- hand: state 1 counter 3 of 200
+- hand: state 1 counter 1FF of 200
+- hand: state 1, option 4, held effect to release
+- hand: state 1, held effect to update
+- hand: state 1, cue with no effect
+- hand: state 2 counter 128 of 200
+- hand: state 2 counter A9 of 200
+- hand: state 2 counter 3 of 200
+- hand: state 2 counter 1FF of 200
+- hand: state 2, option 4, held effect to release
+- hand: state 2, held effect to update
+- hand: state 2, cue with no effect
+- hand: state 3 counter 128 of 200
+- hand: state 3 counter A9 of 200
+- hand: state 3 counter 3 of 200
+- hand: state 3 counter 1FF of 200
+- hand: state 3, option 4, held effect to release
+- hand: state 3, held effect to update
+- hand: state 3, cue with no effect
+- hand: state 4 counter 128 of 200
+- hand: state 4 counter A9 of 200
+- hand: state 4 counter 3 of 200
+- hand: state 4 counter 1FF of 200
+- hand: state 4, option 4, held effect to release
+- hand: state 4, held effect to update
+- hand: state 4, cue with no effect
+- hand: state 5 counter 128 of 200
+- hand: state 5 counter A9 of 200
+- hand: state 5 counter 3 of 200
+- hand: state 5 counter 1FF of 200
+- hand: state 5, option 4, held effect to release
+- hand: state 5, held effect to update
+- hand: state 5, cue with no effect
+- hand: state 6 counter 128 of 200
+- hand: state 6 counter A9 of 200
+- hand: state 6 counter 3 of 200
+- hand: state 6 counter 1FF of 200
+- hand: state 6, option 4, held effect to release
+- hand: state 6, held effect to update
+- hand: state 6, cue with no effect
+- hand: state 7 counter 128 of 200
+- hand: state 7 counter A9 of 200
+- hand: state 7 counter 3 of 200
+- hand: state 7 counter 1FF of 200
+- hand: state 7, option 4, held effect to release
+- hand: state 7, held effect to update
+- hand: state 7, cue with no effect
+- hand: state 0, held effect to update, cue releases it
+- hand: state 1, held effect to update, cue releases it
+- hand: state 2, held effect to update, cue releases it
+- hand: state 3, held effect to update, cue releases it
+- hand: state 4, held effect to update, cue releases it
+- hand: state 5, held effect to update, cue releases it
+- hand: state 6, held effect to update, cue releases it
+- hand: state 7, held effect to update, cue releases it
+- case 6
+- case 33
+- case 1
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- the cases run 92 of 93 instructions
 
 ### FUN_8c0eada0 (`8C0EADA0`, 102 bytes, `src/gen_gu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gu/FUN_8c0eada0.json`
@@ -105988,6 +107646,167 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 158
 - the cases run 94 of 94 instructions
 
+### FUN_8c0f704c (`8C0F704C`, 1274 bytes, `src/FUN_8c0f704c.c`)
+- equivalent on 139 development and 18 holdout cases, in `tests/FUN_8c0f704c/FUN_8c0f704c.json`
+- case 21
+- case 8
+- case 21
+- case 88
+- case 23
+- case 0
+- case 3
+- case 5
+- case 9
+- case 11
+- case 13
+- case 15
+- case 18
+- case 20
+- case 25
+- case 27
+- case 29
+- case 31
+- state -1 panel 1 fade 1
+- state -1 panel 1 fade 0
+- state -1 panel 0 fade 1
+- state -1 panel 0 fade 0
+- state 0 panel 1 fade 1
+- state 0 panel 1 fade 0
+- state 0 panel 0 fade 1
+- state 0 panel 0 fade 0
+- state 1 panel 1 fade 1
+- state 1 panel 1 fade 0
+- state 1 panel 0 fade 1
+- state 1 panel 0 fade 0
+- state 2 panel 1 fade 1
+- state 2 panel 1 fade 0
+- state 2 panel 0 fade 1
+- state 2 panel 0 fade 0
+- state 3 panel 1 fade 1
+- state 3 panel 1 fade 0
+- state 3 panel 0 fade 1
+- state 3 panel 0 fade 0
+- state 4 panel 1 fade 1
+- state 4 panel 1 fade 0
+- state 4 panel 0 fade 1
+- state 4 panel 0 fade 0
+- state 5 panel 1 fade 1
+- state 5 panel 1 fade 0
+- state 5 panel 0 fade 1
+- state 5 panel 0 fade 0
+- state 6 panel 1 fade 1
+- state 6 panel 1 fade 0
+- state 6 panel 0 fade 1
+- state 6 panel 0 fade 0
+- state 2 btn 4 rep 0
+- state 2 btn 4 rep 0
+- state 2 btn 4 rep 0
+- state 2 btn 4 rep 0
+- state 2 btn 4 rep 0
+- state 2 btn 4 rep 0
+- state 2 btn 4 rep 0
+- state 2 btn 4 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 2 rep 0
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 64
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 128
+- state 2 btn 0 rep 0
+- state 2 btn 0 rep 0
+- state 2 btn 0 rep 0
+- state 2 btn 0 rep 0
+- state 2 btn 0 rep 0
+- state 2 btn 0 rep 0
+- state 2 btn 0 rep 0
+- state 2 btn 0 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 4 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 2 rep 0
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 64
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 128
+- state 3 btn 0 rep 0
+- state 3 btn 0 rep 0
+- state 3 btn 0 rep 0
+- state 3 btn 0 rep 0
+- state 3 btn 0 rep 0
+- state 3 btn 0 rep 0
+- state 3 btn 0 rep 0
+- state 3 btn 0 rep 0
+- slide 59.9 20
+- slide 61 0
+- slide 29.5 15
+- slide 3 3
+- left/right by call 1 0
+- left/right by call 0 1
+- leave 0
+- leave 1
+- leave 3
+- case 21
+- case 21
+- case 6
+- case 39
+- case 1
+- case 2
+- case 4
+- case 7
+- case 10
+- case 12
+- case 14
+- case 17
+- case 19
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- the cases run 34 of 67 instructions
+
 ### FUN_8c0f7558 (`8C0F7558`, 778 bytes, `src/gen_hb.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_hb/FUN_8c0f7558.json`
 - rescue: empty case
@@ -106597,6 +108416,118 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 97
 - case 151
 - the cases run 138 of 138 instructions
+
+### FUN_8c0f9358 (`8C0F9358`, 1264 bytes, `src/FUN_8c0f9358.c`)
+- equivalent on 90 development and 18 holdout cases, in `tests/FUN_8c0f9358/FUN_8c0f9358.json`
+- case 40
+- case 6
+- case 87
+- case 0
+- case 40
+- case 2
+- case 4
+- case 8
+- case 10
+- case 12
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 29
+- case 31
+- state 0 slot 0 v 0
+- state 0 slot 0 v 1
+- state 0 slot 0 v 2
+- state 0 slot 0 v 3
+- state 0 slot 1 v 0
+- state 0 slot 1 v 1
+- state 0 slot 1 v 2
+- state 0 slot 1 v 3
+- state 1 slot 0 v 0
+- state 1 slot 0 v 1
+- state 1 slot 0 v 2
+- state 1 slot 0 v 3
+- state 1 slot 1 v 0
+- state 1 slot 1 v 1
+- state 1 slot 1 v 2
+- state 1 slot 1 v 3
+- state 2 slot 0 v 0
+- state 2 slot 0 v 1
+- state 2 slot 0 v 2
+- state 2 slot 0 v 3
+- state 2 slot 1 v 0
+- state 2 slot 1 v 1
+- state 2 slot 1 v 2
+- state 2 slot 1 v 3
+- state 3 slot 0 v 0
+- state 3 slot 0 v 1
+- state 3 slot 0 v 2
+- state 3 slot 0 v 3
+- state 3 slot 1 v 0
+- state 3 slot 1 v 1
+- state 3 slot 1 v 2
+- state 3 slot 1 v 3
+- state 4 slot 0 v 0
+- state 4 slot 0 v 1
+- state 4 slot 0 v 2
+- state 4 slot 0 v 3
+- state 4 slot 1 v 0
+- state 4 slot 1 v 1
+- state 4 slot 1 v 2
+- state 4 slot 1 v 3
+- state 5 slot 0 v 0
+- state 5 slot 0 v 1
+- state 5 slot 0 v 2
+- state 5 slot 0 v 3
+- state 5 slot 1 v 0
+- state 5 slot 1 v 1
+- state 5 slot 1 v 2
+- state 5 slot 1 v 3
+- state 6 slot 0 v 0
+- state 6 slot 0 v 1
+- state 6 slot 0 v 2
+- state 6 slot 0 v 3
+- state 6 slot 1 v 0
+- state 6 slot 1 v 1
+- state 6 slot 1 v 2
+- state 6 slot 1 v 3
+- state 7 slot 0 v 0
+- state 7 slot 0 v 1
+- state 7 slot 0 v 2
+- state 7 slot 0 v 3
+- state 7 slot 1 v 0
+- state 7 slot 1 v 1
+- state 7 slot 1 v 2
+- state 7 slot 1 v 3
+- state 8 slot 0 v 0
+- state 8 slot 0 v 1
+- state 8 slot 0 v 2
+- state 8 slot 0 v 3
+- state 8 slot 1 v 0
+- state 8 slot 1 v 1
+- state 8 slot 1 v 2
+- state 8 slot 1 v 3
+- case 5
+- case 53
+- case 71
+- case 13
+- case 1
+- case 3
+- case 7
+- case 9
+- case 11
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 28
+- case 30
+- case 32
+- the cases run 44 of 44 instructions
 
 ### FUN_8c0f98b4 (`8C0F98B4`, 116 bytes, `src/gen_gu.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_gu/FUN_8c0f98b4.json`
@@ -108371,6 +110302,12 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 115
 - case 252
 - the cases run 32 of 77 instructions
+
+### FUN_8c0ff750 (`8C0FF750`, 284 bytes, `src/gen_hw.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hw/FUN_8c0ff750.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 133 of 141 instructions
 
 ### FUN_8c0ff8b0 (`8C0FF8B0`, 38 bytes, `src/gen_j.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_j/FUN_8c0ff8b0.json`
@@ -110162,6 +112099,144 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 154
 - case 108
 - the cases run 12 of 97 instructions
+
+### FUN_8c1045a0 (`8C1045A0`, 44 bytes, `src/FUN_8c1045a0.c`)
+- equivalent on 24 development and 18 holdout cases, in `tests/FUN_8c1045a0/FUN_8c1045a0.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: XMTRX loaded, angle 00000000, set 0
+- hand: XMTRX loaded, angle 00000001, set 1
+- hand: XMTRX loaded, angle 00002000, set 2
+- hand: XMTRX loaded, angle 00004000, set 3
+- hand: XMTRX loaded, angle 00009123, set 4
+- hand: XMTRX loaded, angle FFFFE000, set 5
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 22 of 22 instructions
+
+### FUN_8c1045cc (`8C1045CC`, 44 bytes, `src/FUN_8c1045cc.c`)
+- equivalent on 24 development and 18 holdout cases, in `tests/FUN_8c1045cc/FUN_8c1045cc.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: XMTRX loaded, angle 00000000, set 0
+- hand: XMTRX loaded, angle 00000001, set 1
+- hand: XMTRX loaded, angle 00002000, set 2
+- hand: XMTRX loaded, angle 00004000, set 3
+- hand: XMTRX loaded, angle 00009123, set 4
+- hand: XMTRX loaded, angle FFFFE000, set 5
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 22 of 22 instructions
+
+### FUN_8c1045f8 (`8C1045F8`, 42 bytes, `src/FUN_8c1045f8.c`)
+- equivalent on 24 development and 18 holdout cases, in `tests/FUN_8c1045f8/FUN_8c1045f8.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: XMTRX loaded, angle 00000000, set 0
+- hand: XMTRX loaded, angle 00000001, set 1
+- hand: XMTRX loaded, angle 00002000, set 2
+- hand: XMTRX loaded, angle 00004000, set 3
+- hand: XMTRX loaded, angle 00009123, set 4
+- hand: XMTRX loaded, angle FFFFE000, set 5
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 21 of 21 instructions
 
 ### FUN_8c104670 (`8C104670`, 46 bytes, `src/gen_h.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_h/FUN_8c104670.json`
@@ -113231,6 +115306,61 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 36
 - the cases run 14 of 14 instructions
 
+### FUN_8c230ffc (`8C230FFC`, 170 bytes, `src/FUN_8c230ffc.c`)
+- equivalent on 33 development and 18 holdout cases, in `tests/FUN_8c230ffc/FUN_8c230ffc.json`
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- hand: matrix 0 count 0 to 0C900000
+- hand: matrix 0 count -1 to 0C900000
+- hand: matrix 0 count 1 to 0C900000
+- hand: matrix 0 count 2 to 0C900000
+- hand: matrix 0 count 5 to 0C900000
+- hand: matrix 0 count 6 to 0C810000
+- hand: matrix 0 count 4 to 0C81000C
+- hand: matrix 0 count 3 to 0C810004
+- hand: matrix 1 count 0 to 0C900000
+- hand: matrix 1 count 1 to 0C900000
+- hand: matrix 1 count 2 to 0C900000
+- hand: matrix 1 count 5 to 0C900000
+- hand: matrix 1 count 4 to 0C810000
+- hand: matrix 1 count 3 to 0C81000C
+- hand: matrix 1 count 3 to 0C820000
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 85 of 85 instructions
+
 ### FUN_8c231118 (`8C231118`, 166 bytes, `src/gen_bu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bu/FUN_8c231118.json`
 - case 15
@@ -114033,6 +116163,26 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 155
 - the cases run 114 of 117 instructions
 
+### FUN_8c2336c4 (`8C2336C4`, 186 bytes, `src/FUN_8c2336c4.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c2336c4/FUN_8c2336c4.json`
+- hand: all inside
+- hand: some outside
+- hand: on the planes
+- hand: user words
+- hand: all outside
+- hand: one cut vertex
+- the cases run 93 of 93 instructions
+
+### FUN_8c233798 (`8C233798`, 428 bytes, `src/FUN_8c233798.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c233798/FUN_8c233798.json`
+- hand: all inside
+- hand: some outside
+- hand: on the planes
+- hand: user words
+- hand: all outside
+- hand: one cut vertex
+- the cases run 214 of 214 instructions
+
 ### FUN_8c233960 (`8C233960`, 1178 bytes, `src/gen_fr.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fr/FUN_8c233960.json`
 - case 1
@@ -114072,6 +116222,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 103
 - case 154
 - the cases run 371 of 570 instructions
+
+### FUN_8c233e0c (`8C233E0C`, 256 bytes, `src/FUN_8c233e0c.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c233e0c/FUN_8c233e0c.json`
+- hand: all inside
+- hand: some outside
+- hand: on the planes
+- hand: user words
+- hand: all outside
+- hand: one cut vertex
+- the cases run 128 of 128 instructions
+
+### FUN_8c234238 (`8C234238`, 1152 bytes, `src/FUN_8c234238.c`)
+- equivalent on 5 development and 3 holdout cases, in `tests/FUN_8c234238/FUN_8c234238.json`
+- hand: all inside
+- hand: runs broken by one outside vertex
+- hand: mixed z, two user words
+- hand: all outside
+- hand: mixed z
+- hand: holdout mixed
+- hand: holdout three-vertex strips
+- hand: holdout runs
+- the cases run 539 of 539 instructions
 
 ### FUN_8c2346d4 (`8C2346D4`, 822 bytes, `src/gen_ew.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ew/FUN_8c2346d4.json`
@@ -114203,6 +116375,56 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - the cases run 53 of 55 instructions
 
+### FUN_8c2351dc (`8C2351DC`, 180 bytes, `src/FUN_8c2351dc.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c2351dc/FUN_8c2351dc.json`
+- case 0
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 36
+- hand: 1 points ambient 0.2 mode 0
+- hand: 2 points ambient 0.2 mode 0
+- hand: 3 points ambient 0.5 mode 1
+- hand: 6 points ambient 0.1 mode 2
+- hand: 7 points ambient -5.0 mode 1
+- hand: 4 points ambient 100.0 mode 2
+- hand: 5 points ambient 0.0 mode 300
+- hand: 8 points ambient 0.3 mode 100
+- hand: 4 points ambient 0.25 mode ff00
+- hand: 3 points ambient 0.2 mode 201
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- case 37
+- the cases run 90 of 90 instructions
+
 ### FUN_8c235294 (`8C235294`, 110 bytes, `src/gen_ak.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/FUN_8c235294.json`
 - case 15
@@ -114283,6 +116505,106 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - the cases run 53 of 55 instructions
 
+### FUN_8c235474 (`8C235474`, 186 bytes, `src/FUN_8c235474.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c235474/FUN_8c235474.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: 1 points ambient 0.2 mode 0
+- hand: 2 points ambient 0.2 mode 0
+- hand: 3 points ambient 0.5 mode 1
+- hand: 6 points ambient 0.1 mode 2
+- hand: 7 points ambient -5.0 mode 1
+- hand: 4 points ambient 100.0 mode 2
+- hand: 5 points ambient 0.0 mode 300
+- hand: 8 points ambient 0.3 mode 100
+- hand: 4 points ambient 0.25 mode ff00
+- hand: 3 points ambient 0.2 mode 201
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 93 of 93 instructions
+
+### FUN_8c235534 (`8C235534`, 186 bytes, `src/FUN_8c235534.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c235534/FUN_8c235534.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: 1 points ambient 0.2 mode 0
+- hand: 2 points ambient 0.2 mode 0
+- hand: 3 points ambient 0.5 mode 1
+- hand: 6 points ambient 0.1 mode 2
+- hand: 7 points ambient -5.0 mode 1
+- hand: 4 points ambient 100.0 mode 2
+- hand: 5 points ambient 0.0 mode 300
+- hand: 8 points ambient 0.3 mode 100
+- hand: 4 points ambient 0.25 mode ff00
+- hand: 3 points ambient 0.2 mode 201
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 93 of 93 instructions
+
 ### FUN_8c2355f4 (`8C2355F4`, 112 bytes, `src/gen_ai.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ai/FUN_8c2355f4.json`
 - case 15
@@ -114322,6 +116644,140 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 15
 - the cases run 54 of 56 instructions
+
+### FUN_8c235668 (`8C235668`, 254 bytes, `src/FUN_8c235668.c`)
+- equivalent on 30 development and 0 holdout cases, in `tests/FUN_8c235668/FUN_8c235668.json`
+- hand: 1 points ambient 0.2 mode 0
+- hand: 2 points ambient 0.2 mode 0
+- hand: 3 points ambient 0.5 mode 1
+- hand: 6 points ambient 0.1 mode 2
+- hand: 7 points ambient -5.0 mode 1
+- hand: 4 points ambient 100.0 mode 2
+- hand: 5 points ambient 0.0 mode 300
+- hand: 8 points ambient 0.3 mode 100
+- hand: 4 points ambient 0.25 mode ff00
+- hand: 3 points ambient 0.2 mode 201
+- hand: 8 points ambient 1.231484570499843 mode 3e7
+- hand: 9 points ambient 1.2100912718085173 mode 15e
+- hand: 9 points ambient 0.45152647241775257 mode 130
+- hand: 8 points ambient 0.10680252524905098 mode 15
+- hand: 7 points ambient 1.4295155622511335 mode 107
+- hand: 9 points ambient -0.37367015988303565 mode 61
+- hand: 4 points ambient 0.699236169905701 mode 3a7
+- hand: 8 points ambient 0.681918886936115 mode 177
+- hand: 5 points ambient 0.4995463044135833 mode ea
+- hand: 5 points ambient 0.3135574757703572 mode 82
+- hand: 6 points ambient 1.0159800980935378 mode 20f
+- hand: 2 points ambient 0.6262845213158112 mode cd
+- hand: 2 points ambient 1.1931672437623573 mode 322
+- hand: 1 points ambient 1.1946195466056089 mode 6d
+- hand: 4 points ambient 1.3540842966775883 mode f0
+- hand: 7 points ambient 1.4607178823485842 mode 3d6
+- hand: 2 points ambient 0.6324834917404489 mode 18a
+- hand: 6 points ambient -0.32571160329565974 mode 207
+- hand: 7 points ambient 1.0160810339875177 mode 44
+- hand: 4 points ambient 0.9140320584333883 mode 1e
+- the cases run 127 of 127 instructions
+
+### FUN_8c235770 (`8C235770`, 242 bytes, `src/FUN_8c235770.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c235770/FUN_8c235770.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: 1 points ambient 0.2 mode 0
+- hand: 2 points ambient 0.2 mode 0
+- hand: 3 points ambient 0.5 mode 1
+- hand: 6 points ambient 0.1 mode 2
+- hand: 7 points ambient -5.0 mode 1
+- hand: 4 points ambient 100.0 mode 2
+- hand: 5 points ambient 0.0 mode 300
+- hand: 8 points ambient 0.3 mode 100
+- hand: 4 points ambient 0.25 mode ff00
+- hand: 3 points ambient 0.2 mode 201
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 121 of 121 instructions
+
+### FUN_8c23586c (`8C23586C`, 244 bytes, `src/FUN_8c23586c.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c23586c/FUN_8c23586c.json`
+- case 4
+- case 3
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 36
+- hand: 1 points ambient 0.2 mode 0
+- hand: 2 points ambient 0.2 mode 0
+- hand: 3 points ambient 0.5 mode 1
+- hand: 6 points ambient 0.1 mode 2
+- hand: 7 points ambient -5.0 mode 1
+- hand: 4 points ambient 100.0 mode 2
+- hand: 5 points ambient 0.0 mode 300
+- hand: 8 points ambient 0.3 mode 100
+- hand: 4 points ambient 0.25 mode ff00
+- hand: 3 points ambient 0.2 mode 201
+- case 2
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- case 37
+- the cases run 122 of 122 instructions
 
 ### FUN_8c235968 (`8C235968`, 262 bytes, `src/gen_gf.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gf/FUN_8c235968.json`
@@ -115013,6 +117469,80 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 50
 - the cases run 12 of 12 instructions
 
+### FUN_8c2379dc (`8C2379DC`, 202 bytes, `src/FUN_8c2379dc.c`)
+- equivalent on 15 development and 15 holdout cases, in `tests/FUN_8c2379dc/FUN_8c2379dc.json`
+- case 0
+- case 2
+- case 6
+- case 8
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 26
+- case 28
+- case 33
+- case 35
+- case 1
+- case 5
+- case 7
+- case 9
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 25
+- case 27
+- case 30
+- case 34
+- case 36
+- the cases run 101 of 101 instructions
+
+### FUN_8c237ab8 (`8C237AB8`, 112 bytes, `src/FUN_8c237ab8.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c237ab8/FUN_8c237ab8.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 56 of 56 instructions
+
 ### FUN_8c237b34 (`8C237B34`, 184 bytes, `src/gen_bn.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bn/FUN_8c237b34.json`
 - case 0
@@ -115145,6 +117675,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 50 of 72 instructions
+
+### FUN_8c238f04 (`8C238F04`, 202 bytes, `src/FUN_8c238f04.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c238f04/FUN_8c238f04.json`
+- case 3
+- case 3
+- case 1
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 2
+- case 0
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 82 of 82 instructions
 
 ### FUN_8c23971c (`8C23971C`, 314 bytes, `src/gen_cx.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_cx/FUN_8c23971c.json`
@@ -115747,6 +118317,104 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 154
 - case 50
 - the cases run 551 of 598 instructions
+
+### FUN_8c241b04 (`8C241B04`, 606 bytes, `src/FUN_8c241b04.c`)
+- equivalent on 26 development and 18 holdout cases, in `tests/FUN_8c241b04/FUN_8c241b04.json`
+- case 26 (clip words 0 or 1: 0); the mocked callees fill only their output vector
+- case 1 (clip words 0 or 1: 1); the mocked callees fill only their output vector
+- case 3 (clip words 0 or 1: 2); the mocked callees fill only their output vector
+- case 5 (clip words 0 or 1: 3); the mocked callees fill only their output vector
+- case 7 (clip words 0 or 1: 4); the mocked callees fill only their output vector
+- case 9 (clip words 0 or 1: 5); the mocked callees fill only their output vector
+- case 11 (clip words 0 or 1: 6); the mocked callees fill only their output vector
+- case 13 (clip words 0 or 1: 7); the mocked callees fill only their output vector
+- case 15 (clip words 0 or 1: 0); the mocked callees fill only their output vector
+- case 17 (clip words 0 or 1: 1); the mocked callees fill only their output vector
+- case 19 (clip words 0 or 1: 2); the mocked callees fill only their output vector
+- case 21 (clip words 0 or 1: 3); the mocked callees fill only their output vector
+- case 23 (clip words 0 or 1: 4); the mocked callees fill only their output vector
+- case 25 (clip words 0 or 1: 5); the mocked callees fill only their output vector
+- case 28 (clip words 0 or 1: 6); the mocked callees fill only their output vector
+- case 30 (clip words 0 or 1: 7); the mocked callees fill only their output vector
+- case 32 (clip words 0 or 1: 0); the mocked callees fill only their output vector
+- case 34 (clip words 0 or 1: 1); the mocked callees fill only their output vector
+- hand: output pointer in the store queue, clip pattern 0
+- hand: output pointer in the store queue, clip pattern 1
+- hand: output pointer in the store queue, clip pattern 2
+- hand: output pointer in the store queue, clip pattern 3
+- hand: output pointer in the store queue, clip pattern 4
+- hand: output pointer in the store queue, clip pattern 5
+- hand: output pointer in the store queue, clip pattern 6
+- hand: output pointer in the store queue, clip pattern 7
+- case 0 (clip words 0 or 1: 0); the mocked callees fill only their output vector
+- case 2 (clip words 0 or 1: 1); the mocked callees fill only their output vector
+- case 4 (clip words 0 or 1: 2); the mocked callees fill only their output vector
+- case 6 (clip words 0 or 1: 3); the mocked callees fill only their output vector
+- case 8 (clip words 0 or 1: 4); the mocked callees fill only their output vector
+- case 10 (clip words 0 or 1: 5); the mocked callees fill only their output vector
+- case 12 (clip words 0 or 1: 6); the mocked callees fill only their output vector
+- case 14 (clip words 0 or 1: 7); the mocked callees fill only their output vector
+- case 16 (clip words 0 or 1: 0); the mocked callees fill only their output vector
+- case 18 (clip words 0 or 1: 1); the mocked callees fill only their output vector
+- case 20 (clip words 0 or 1: 2); the mocked callees fill only their output vector
+- case 22 (clip words 0 or 1: 3); the mocked callees fill only their output vector
+- case 24 (clip words 0 or 1: 4); the mocked callees fill only their output vector
+- case 27 (clip words 0 or 1: 5); the mocked callees fill only their output vector
+- case 29 (clip words 0 or 1: 6); the mocked callees fill only their output vector
+- case 31 (clip words 0 or 1: 7); the mocked callees fill only their output vector
+- case 33 (clip words 0 or 1: 0); the mocked callees fill only their output vector
+- case 35 (clip words 0 or 1: 1); the mocked callees fill only their output vector
+- the cases run 289 of 289 instructions
+
+### FUN_8c241d7c (`8C241D7C`, 708 bytes, `src/FUN_8c241d7c.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c241d7c/FUN_8c241d7c.json`
+- case 0; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 2; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 4; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 6; clip words 0 or 1 (3); the mocked callees fill only their output vector; faces the viewer
+- case 8; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 10; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 12; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 14; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 16; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 18; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 20; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 22; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 24; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 26; clip words 0 or 1 (5); the mocked callees fill only their output vector; faces the viewer
+- case 28; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 30; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 32; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 34; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- hand: output pointer in the store queue, clip pattern 0; faces the viewer
+- hand: output pointer in the store queue, clip pattern 1; faces the viewer
+- hand: output pointer in the store queue, clip pattern 2; faces the viewer
+- hand: output pointer in the store queue, clip pattern 3; faces the viewer
+- hand: output pointer in the store queue, clip pattern 4; faces the viewer
+- hand: output pointer in the store queue, clip pattern 5
+- hand: output pointer in the store queue, clip pattern 6; faces the viewer
+- hand: output pointer in the store queue, clip pattern 7; faces the viewer
+- hand: side factor negative and the triple product positive (output 0C830000)
+- hand: side factor negative and the triple product positive (output E0000000)
+- case 1; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 3; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 5; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 7; clip words 0 or 1 (3); the mocked callees fill only their output vector; faces the viewer
+- case 9; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 11; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 13; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 15; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 17; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 19; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 21; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 23; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 25; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 27; clip words 0 or 1 (5); the mocked callees fill only their output vector; faces the viewer
+- case 29; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 31; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 33; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 35; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- the cases run 333 of 333 instructions
 
 ### FUN_8c242978 (`8C242978`, 1072 bytes, `src/gen_ft.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ft/FUN_8c242978.json`
@@ -116468,6 +119136,19 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 63
 - the cases run 217 of 400 instructions
 
+### FUN_8c251700 (`8C251700`, 1232 bytes, `src/FUN_8c251700.c`)
+- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c251700/FUN_8c251700.json`
+- hand: all near-passing
+- hand: runs broken by one near vertex
+- hand: mixed near, two user words, flag set
+- hand: all failing near
+- hand: mixed near
+- hand: negative winding, flag set
+- hand: holdout mixed
+- hand: holdout three-vertex strips
+- hand: holdout runs
+- the cases run 568 of 568 instructions
+
 ### FUN_8c251be8 (`8C251BE8`, 902 bytes, `src/gen_eu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_eu/FUN_8c251be8.json`
 - case 0
@@ -117108,6 +119789,108 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 117
 - the cases run 580 of 581 instructions
 
+### FUN_8c261658 (`8C261658`, 870 bytes, `src/FUN_8c261658.c`)
+- equivalent on 26 development and 18 holdout cases, in `tests/FUN_8c261658/FUN_8c261658.json`
+- case 33; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 1; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 3; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 5; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 7; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 9; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 11; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 13; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 15; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 17; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 19; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 21; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 23; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 25; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 27; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 29; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 31; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 34; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- hand: output pointer in the store queue, clip pattern 0
+- hand: output pointer in the store queue, clip pattern 1
+- hand: output pointer in the store queue, clip pattern 2
+- hand: output pointer in the store queue, clip pattern 3
+- hand: output pointer in the store queue, clip pattern 4
+- hand: output pointer in the store queue, clip pattern 5
+- hand: output pointer in the store queue, clip pattern 6
+- hand: output pointer in the store queue, clip pattern 7
+- case 0; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 2; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 4; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 6; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 8; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 10; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 12; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 14; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 16; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 18; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 20; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 22; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 24; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 26; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 28; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 30; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 32; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 35; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- the cases run 422 of 422 instructions
+
+### FUN_8c2619d8 (`8C2619D8`, 966 bytes, `src/FUN_8c2619d8.c`)
+- equivalent on 32 development and 18 holdout cases, in `tests/FUN_8c2619d8/FUN_8c2619d8.json`
+- case 34; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 1; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 3; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 5; clip words 0 or 1 (3); the mocked callees fill only their output vector; faces the viewer
+- case 7; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 9; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 11; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 13; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 15; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 17; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 19; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 21; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 23; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 25; clip words 0 or 1 (5); the mocked callees fill only their output vector; faces the viewer
+- case 27; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 29; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 31; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 33; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- hand: output pointer in the store queue, clip pattern 0; faces the viewer
+- hand: output pointer in the store queue, clip pattern 1; faces the viewer
+- hand: output pointer in the store queue, clip pattern 2; faces the viewer
+- hand: output pointer in the store queue, clip pattern 3; faces the viewer
+- hand: output pointer in the store queue, clip pattern 4; faces the viewer
+- hand: output pointer in the store queue, clip pattern 5
+- hand: output pointer in the store queue, clip pattern 6; faces the viewer
+- hand: output pointer in the store queue, clip pattern 7; faces the viewer
+- hand: side factor negative, triple product positive (clip 1, output 0C830000)
+- hand: side factor negative, triple product positive (clip 2, output 0C830000)
+- hand: side factor negative, triple product positive (clip 5, output 0C830000)
+- hand: side factor negative, triple product positive (clip 1, output E0000000)
+- hand: side factor negative, triple product positive (clip 2, output E0000000)
+- hand: side factor negative, triple product positive (clip 5, output E0000000)
+- case 0; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 2; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 4; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 6; clip words 0 or 1 (3); the mocked callees fill only their output vector; faces the viewer
+- case 8; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 10; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 12; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 14; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 16; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 18; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 20; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 22; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 24; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 26; clip words 0 or 1 (5); the mocked callees fill only their output vector; faces the viewer
+- case 28; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 30; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 32; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 34; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- the cases run 463 of 463 instructions
+
 ### FUN_8c261dac (`8C261DAC`, 1194 bytes, `src/gen_fq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fq/FUN_8c261dac.json`
 - case 0
@@ -117147,6 +119930,108 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 112
 - case 101
 - the cases run 75 of 576 instructions
+
+### FUN_8c26333c (`8C26333C`, 902 bytes, `src/FUN_8c26333c.c`)
+- equivalent on 26 development and 18 holdout cases, in `tests/FUN_8c26333c/FUN_8c26333c.json`
+- case 1; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 2; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 4; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 6; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 8; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 10; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 12; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 14; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 16; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 18; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 20; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 22; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 24; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 26; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 28; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 30; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 32; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 34; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- hand: output pointer in the store queue, clip pattern 0
+- hand: output pointer in the store queue, clip pattern 1
+- hand: output pointer in the store queue, clip pattern 2
+- hand: output pointer in the store queue, clip pattern 3
+- hand: output pointer in the store queue, clip pattern 4
+- hand: output pointer in the store queue, clip pattern 5
+- hand: output pointer in the store queue, clip pattern 6
+- hand: output pointer in the store queue, clip pattern 7
+- case 0; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 3; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 5; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 7; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 9; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 11; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 13; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 15; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 17; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 19; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- case 21; clip words 0 or 1 (2); the mocked callees fill only their output vector
+- case 23; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 25; clip words 0 or 1 (4); the mocked callees fill only their output vector
+- case 27; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 29; clip words 0 or 1 (6); the mocked callees fill only their output vector
+- case 31; clip words 0 or 1 (7); the mocked callees fill only their output vector
+- case 33; clip words 0 or 1 (0); the mocked callees fill only their output vector
+- case 35; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- the cases run 428 of 428 instructions
+
+### FUN_8c2636d0 (`8C2636D0`, 986 bytes, `src/FUN_8c2636d0.c`)
+- equivalent on 32 development and 18 holdout cases, in `tests/FUN_8c2636d0/FUN_8c2636d0.json`
+- case 60; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 1; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 3; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 5; clip words 0 or 1 (3); the mocked callees fill only their output vector; faces the viewer
+- case 7; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 9; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 11; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 13; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 15; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 17; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 19; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 21; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 23; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 25; clip words 0 or 1 (5); the mocked callees fill only their output vector; faces the viewer
+- case 27; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 29; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 31; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 33; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- hand: output pointer in the store queue, clip pattern 0; faces the viewer
+- hand: output pointer in the store queue, clip pattern 1; faces the viewer
+- hand: output pointer in the store queue, clip pattern 2; faces the viewer
+- hand: output pointer in the store queue, clip pattern 3; faces the viewer
+- hand: output pointer in the store queue, clip pattern 4; faces the viewer
+- hand: output pointer in the store queue, clip pattern 5
+- hand: output pointer in the store queue, clip pattern 6; faces the viewer
+- hand: output pointer in the store queue, clip pattern 7; faces the viewer
+- hand: side factor negative, triple product positive (clip 1, output 0C830000)
+- hand: side factor negative, triple product positive (clip 2, output 0C830000)
+- hand: side factor negative, triple product positive (clip 5, output 0C830000)
+- hand: side factor negative, triple product positive (clip 1, output E0000000)
+- hand: side factor negative, triple product positive (clip 2, output E0000000)
+- hand: side factor negative, triple product positive (clip 5, output E0000000)
+- case 0; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 2; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 4; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 6; clip words 0 or 1 (3); the mocked callees fill only their output vector; faces the viewer
+- case 8; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 10; clip words 0 or 1 (5); the mocked callees fill only their output vector
+- case 12; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 14; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 16; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 18; clip words 0 or 1 (1); the mocked callees fill only their output vector; faces the viewer
+- case 20; clip words 0 or 1 (2); the mocked callees fill only their output vector; faces the viewer
+- case 22; clip words 0 or 1 (3); the mocked callees fill only their output vector
+- case 24; clip words 0 or 1 (4); the mocked callees fill only their output vector; faces the viewer
+- case 26; clip words 0 or 1 (5); the mocked callees fill only their output vector; faces the viewer
+- case 28; clip words 0 or 1 (6); the mocked callees fill only their output vector; faces the viewer
+- case 30; clip words 0 or 1 (7); the mocked callees fill only their output vector; faces the viewer
+- case 32; clip words 0 or 1 (0); the mocked callees fill only their output vector; faces the viewer
+- case 34; clip words 0 or 1 (1); the mocked callees fill only their output vector
+- the cases run 470 of 470 instructions
 
 ### FUN_8c264950 (`8C264950`, 1808 bytes, `src/gen_fi.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fi/FUN_8c264950.json`
@@ -118047,44 +120932,68 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 94
 - the cases run 136 of 136 instructions
 
-### FUN_8c27409c (`8C27409C`, 240 bytes, `src/gen_bz.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bz/FUN_8c27409c.json`
-- case 0
+### FUN_8c27409c (`8C27409C`, 240 bytes, `src/FUN_8c27409c.c`)
+- equivalent on 30 development and 30 holdout cases, in `tests/FUN_8c27409c/FUN_8c27409c.json`
 - case 0
 - case 1
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: 0 out=0
+- hand: 1 out=1
+- hand: 2 out=0
+- hand: 3 out=1
+- hand: 4 out=0
+- hand: 5 out=1
+- hand: 6 out=0
+- hand: 7 out=1
+- hand: 8 out=0
+- hand: 9 out=1
+- hand: 10 out=0
+- hand: 11 out=1
 - case 2
 - case 3
-- case 4
 - case 5
-- case 6
 - case 7
-- case 8
 - case 9
-- case 10
 - case 11
-- case 12
 - case 13
-- case 14
 - case 15
-- case 16
-- case 115
-- case 106
-- case 75
-- case 105
-- case 62
-- case 45
-- case 41
-- case 52
-- case 119
-- case 97
-- case 38
-- case 109
-- case 42
-- case 93
-- case 64
-- case 71
-- case 91
-- case 90
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- hand: 0 out=0
+- hand: 1 out=1
+- hand: 2 out=0
+- hand: 3 out=1
+- hand: 4 out=0
+- hand: 5 out=1
+- hand: 6 out=0
+- hand: 7 out=1
+- hand: 8 out=0
+- hand: 9 out=1
+- hand: 10 out=0
+- hand: 11 out=1
 - the cases run 120 of 120 instructions
 
 ### FUN_8c274194 (`8C274194`, 54 bytes, `src/gen_p.c`)
@@ -118126,6 +121035,60 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 116
 - case 114
 - the cases run 27 of 27 instructions
+
+### FUN_8c274280 (`8C274280`, 562 bytes, `src/FUN_8c274280.c`)
+- equivalent on 32 development and 18 holdout cases, in `tests/FUN_8c274280/FUN_8c274280.json`
+- case 2
+- case 1
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 0 out 00000000
+- hand: random planes, parallel 0 out 0C820000
+- hand: random planes, parallel 1 out 0C820000
+- hand: random planes, parallel 1 out 0C820000
+- hand: random planes, parallel 1 out 00000000
+- case 0
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 281 of 281 instructions
 
 ### FUN_8c274934 (`8C274934`, 424 bytes, `src/gen_eo.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_eo/FUN_8c274934.json`
@@ -120120,6 +123083,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - hand: count 4 flags [0, 0, 1, 0]
 - the cases run 36 of 36 instructions
 
+### FUN_8c279f68 (`8C279F68`, 248 bytes, `src/FUN_8c279f68.c`)
+- equivalent on 24 development and 18 holdout cases, in `tests/FUN_8c279f68/FUN_8c279f68.json`
+- case 4
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- hand: flip=1 fog=0 z=5
+- hand: flip=1 fog=1 z=5
+- hand: flip=0 fog=1 z=15
+- hand: flip=1 fog=1 z=25
+- hand: flip=0 fog=1 z=5
+- hand: flip=0 fog=1 z=20
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 94 of 94 instructions
+
 ### FUN_8c27a064 (`8C27A064`, 152 bytes, `src/gen_ar.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ar/FUN_8c27a064.json`
 - case 1
@@ -120159,6 +123168,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 42
 - case 52
 - the cases run 76 of 76 instructions
+
+### FUN_8c27a12c (`8C27A12C`, 270 bytes, `src/gen_hw.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hw/FUN_8c27a12c.json`
+- case 9
+- case 0
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 18
+- case 19
+- case 20
+- case 21
+- case 22
+- case 23
+- case 24
+- case 25
+- case 98
+- case 149
+- case 146
+- case 88
+- case 62
+- case 104
+- case 138
+- case 103
+- case 45
+- case 96
+- case 92
+- case 124
+- case 134
+- case 142
+- case 64
+- case 95
+- case 145
+- case 119
+- the cases run 110 of 111 instructions
 
 ### FUN_8c27a240 (`8C27A240`, 40 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c27a240.json`
@@ -120459,6 +123508,54 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 15
 - the cases run 24 of 24 instructions
+
+### FUN_8c27a9f8 (`8C27A9F8`, 66 bytes, `src/FUN_8c27a9f8.c`)
+- equivalent on 26 development and 18 holdout cases, in `tests/FUN_8c27a9f8/FUN_8c27a9f8.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: max 8 depth 0 matrix 0
+- hand: max 8 depth 3 matrix 1
+- hand: max 8 depth 7 matrix 0
+- hand: max 8 depth 8 matrix 1
+- hand: max 4 depth 9 matrix 0
+- hand: max 16 depth 5 matrix 1
+- hand: max 1 depth 0 matrix 0
+- hand: max 0 depth 0 matrix 1
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 29 of 29 instructions
 
 ### FUN_8c27aa44 (`8C27AA44`, 456 bytes, `src/gen_em.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_em/FUN_8c27aa44.json`
@@ -121070,6 +124167,58 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 113
 - the cases run 101 of 127 instructions
 
+### FUN_8c27bdb0 (`8C27BDB0`, 148 bytes, `src/FUN_8c27bdb0.c`)
+- equivalent on 30 development and 18 holdout cases, in `tests/FUN_8c27bdb0/FUN_8c27bdb0.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: angles 0 0 0 order 0
+- hand: angles 0 0 0 order 1
+- hand: angles 1234 0 0 order 0
+- hand: angles 0 2345 0 order 0
+- hand: angles 0 0 3456 order 0
+- hand: angles 1000 2000 3000 order 0
+- hand: angles 1000 2000 3000 order 1
+- hand: angles 9999 fffff000 4000 order -1
+- hand: angles 1234 0 0 order 2
+- hand: angles 0 2345 0 order 1
+- hand: angles 0 0 3456 order 1
+- hand: angles 5 7 9 order 2147483647
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 74 of 74 instructions
+
 ### FUN_8c27c3bc (`8C27C3BC`, 32 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/FUN_8c27c3bc.json`
 - case 8
@@ -121549,6 +124698,26 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 43
 - case 56
 - the cases run 6 of 6 instructions
+
+### FUN_8c27c8cc (`8C27C8CC`, 174 bytes, `src/FUN_8c27c8cc.c`)
+- equivalent on 8 development and 8 holdout cases, in `tests/FUN_8c27c8cc/FUN_8c27c8cc.json`
+- case 24
+- case 57
+- case 91
+- hand: cur 9 idx 1 stored 5 entry 6
+- hand: cur 9 idx -1 stored 5 entry 6
+- hand: cur 7 idx 1 stored 5 entry 6
+- hand: cur 7 idx 1 stored 6 entry 6
+- hand: cur 7 idx -1 stored 5 entry 6
+- case 100
+- case 58
+- case 100
+- hand: cur 0 idx 1 stored 1 entry 2
+- hand: cur 1 idx -5 stored 0 entry 0
+- hand: cur 7 idx 1 stored 0 entry 9
+- hand: cur 7 idx 1 stored 9 entry 9
+- hand: cur 7 idx -2 stored 1 entry 1
+- the cases run 87 of 87 instructions
 
 ### FUN_8c27c9f2 (`8C27C9F2`, 196 bytes, `src/gen_bj.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bj/FUN_8c27c9f2.json`
@@ -122427,6 +125596,54 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 144
 - case 92
 - the cases run 201 of 249 instructions
+
+### FUN_8c27f988 (`8C27F988`, 122 bytes, `src/FUN_8c27f988.c`)
+- equivalent on 22 development and 22 holdout cases, in `tests/FUN_8c27f988/FUN_8c27f988.json`
+- case 3
+- case 13
+- case 19
+- case 23
+- case 29
+- case 32
+- case 35
+- case 41
+- case 44
+- case 47
+- case 50
+- case 54
+- case 56
+- case 59
+- case 62
+- case 68
+- case 70
+- case 74
+- hand: dot, same
+- hand: dot, other
+- hand: no dot
+- hand: long prefix
+- case 9
+- case 14
+- case 21
+- case 24
+- case 31
+- case 34
+- case 38
+- case 43
+- case 45
+- case 48
+- case 53
+- case 55
+- case 58
+- case 61
+- case 63
+- case 69
+- case 73
+- case 75
+- hand: dot, same
+- hand: dot, other
+- hand: no dot
+- hand: long prefix
+- the cases run 61 of 61 instructions
 
 ### FUN_8c27fa02 (`8C27FA02`, 40 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c27fa02.json`
@@ -123422,32 +126639,6 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 38
 - case 44
 - the cases run 28 of 79 instructions
-
-### FUN_8c2807ec (`8C2807EC`, 106 bytes, `src/FUN_8c2807ec.c`)
-- equivalent on 11 development and 11 holdout cases, in `tests/FUN_8c2807ec/FUN_8c2807ec.json`
-- case 3
-- case 8
-- case 12
-- hand: header 0, loader 0, a6 00400000
-- hand: header 0, loader 0, a6 00000000
-- hand: header 0, loader 1, a6 00400000
-- hand: header 0, loader 1, a6 00000000
-- hand: header 5, loader 0, a6 00400000
-- hand: header 5, loader 0, a6 00000000
-- hand: header -1, loader 0, a6 00400000
-- hand: header -1, loader 0, a6 00000000
-- case 4
-- case 11
-- case 14
-- hand: header 0, loader 0, a6 00400000
-- hand: header 0, loader 0, a6 00000000
-- hand: header 0, loader 1, a6 00400000
-- hand: header 0, loader 1, a6 00000000
-- hand: header 5, loader 0, a6 00400000
-- hand: header 5, loader 0, a6 00000000
-- hand: header -1, loader 0, a6 00400000
-- hand: header -1, loader 0, a6 00000000
-- the cases run 44 of 53 instructions
 
 ### FUN_8c280870 (`8C280870`, 70 bytes, `src/gen_aa.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_aa/FUN_8c280870.json`
@@ -125448,6 +128639,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 109
 - the cases run 44 of 44 instructions
 
+### FUN_8c28af1c (`8C28AF1C`, 356 bytes, `src/FUN_8c28af1c.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c28af1c/FUN_8c28af1c.json`
+- case 3
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 22
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 23
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 36
+- the cases run 133 of 143 instructions
+
 ### FUN_8c28bf56 (`8C28BF56`, 6 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c28bf56.json`
 - case 0
@@ -126684,6 +129915,26 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 62
 - the cases run 12 of 12 instructions
 
+### FUN_8c2960ac (`8C2960AC`, 382 bytes, `src/FUN_8c2960ac.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c2960ac/FUN_8c2960ac.json`
+- hand: one long strip
+- hand: negative winding and two strips
+- hand: hidden vertices
+- hand: three strips
+- hand: w exactly 1
+- hand: all hidden
+- the cases run 191 of 191 instructions
+
+### FUN_8c29622a (`8C29622A`, 558 bytes, `src/FUN_8c29622a.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c29622a/FUN_8c29622a.json`
+- hand: one long strip
+- hand: negative winding and two strips
+- hand: hidden vertices
+- hand: three strips
+- hand: w exactly 1
+- hand: all hidden
+- the cases run 270 of 270 instructions
+
 ### FUN_8c29645c (`8C29645C`, 770 bytes, `src/gen_ey.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ey/FUN_8c29645c.json`
 - case 0
@@ -126733,6 +129984,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - hand: w exactly 1
 - hand: all hidden
 - the cases run 204 of 204 instructions
+
+### FUN_8c296908 (`8C296908`, 586 bytes, `src/FUN_8c296908.c`)
+- equivalent on 8 development and 7 holdout cases, in `tests/FUN_8c296908/FUN_8c296908.json`
+- hand: one long strip
+- hand: negative winding and two strips
+- hand: hidden vertices
+- hand: mixed near and far, mixed clip flags
+- hand: mostly near, mixed clip flags
+- hand: one long strip, every vertex past the near test
+- hand: negative winding and two strips, every vertex past the near test
+- hand: hidden vertices, every vertex past the near test
+- hand: three strips
+- hand: w exactly 1
+- hand: all hidden
+- hand: holdout mixed
+- hand: three strips, every vertex past the near test
+- hand: w exactly 1, every vertex past the near test
+- hand: all hidden, every vertex past the near test
+- the cases run 285 of 285 instructions
+
+### FUN_8c296b58 (`8C296B58`, 292 bytes, `src/FUN_8c296b58.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c296b58/FUN_8c296b58.json`
+- hand: one long strip
+- hand: negative winding and two strips
+- hand: hidden vertices
+- hand: three strips
+- hand: w exactly 1
+- hand: all hidden
+- the cases run 146 of 146 instructions
+
+### FUN_8c296c7c (`8C296C7C`, 488 bytes, `src/FUN_8c296c7c.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c296c7c/FUN_8c296c7c.json`
+- hand: one long strip
+- hand: negative winding and two strips
+- hand: hidden vertices
+- hand: three strips
+- hand: w exactly 1
+- hand: all hidden
+- the cases run 236 of 236 instructions
 
 ### FUN_8c296e64 (`8C296E64`, 622 bytes, `src/gen_fd.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fd/FUN_8c296e64.json`
@@ -126793,6 +130083,56 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - hand: w exactly 1
 - hand: all hidden
 - the cases run 228 of 247 instructions
+
+### FUN_8c297420 (`8C297420`, 190 bytes, `src/FUN_8c297420.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c297420/FUN_8c297420.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: 1 points ambient 0.2 mode 0
+- hand: 2 points ambient 0.2 mode 0
+- hand: 3 points ambient 0.5 mode 1
+- hand: 6 points ambient 0.1 mode 2
+- hand: 7 points ambient -5.0 mode 1
+- hand: 4 points ambient 100.0 mode 2
+- hand: 5 points ambient 0.0 mode 300
+- hand: 8 points ambient 0.3 mode 100
+- hand: 4 points ambient 0.25 mode ff00
+- hand: 3 points ambient 0.2 mode 201
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 95 of 95 instructions
 
 ### FUN_8c2974e4 (`8C2974E4`, 102 bytes, `src/gen_am.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_am/FUN_8c2974e4.json`
@@ -128479,6 +131819,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 126
 - case 156
 - the cases run 46 of 62 instructions
+
+### FUN_8c29a84c (`8C29A84C`, 178 bytes, `src/FUN_8c29a84c.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c29a84c/FUN_8c29a84c.json`
+- case 32
+- case 0
+- case 32
+- case 2
+- case 4
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 5
+- case 76
+- case 1
+- case 3
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 33
+- the cases run 84 of 88 instructions
 
 ### FUN_8c29a956 (`8C29A956`, 244 bytes, `src/gen_ct.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ct/FUN_8c29a956.json`
@@ -134648,6 +138028,96 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 106
 - the cases run 92 of 111 instructions
 
+### _in_exps (`8C011B90`, 320 bytes, `src/_in_exps.c`)
+- equivalent on 68 development and 18 holdout cases, in `tests/_in_exps/_in_exps.json`
+- case 28
+- case 13
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 30
+- case 32
+- case 34
+- hand: x bits 7FC00000
+- hand: x bits 7F800001
+- hand: x bits 7F800000
+- hand: x bits FF800000
+- hand: x bits 00000000
+- hand: x bits 80000000
+- hand: x bits 47000000
+- hand: x bits C7000000
+- hand: x bits 46FFFFFF
+- hand: x bits 47800000
+- hand: x bits C7800000
+- hand: x bits 3F800000
+- hand: x bits BF800000
+- hand: x bits 3E99999A
+- hand: x bits BE99999A
+- hand: x bits 3F000000
+- hand: x bits BF000000
+- hand: x bits 3DCCCCCD
+- hand: x bits BDCCCCCD
+- hand: x bits 402CCCCD
+- hand: x bits C02CCCCD
+- hand: x bits 42C88000
+- hand: x bits C2C9CCCD
+- hand: x bits 0DA24260
+- hand: x bits 8DA24260
+- hand: x bits 00000001
+- hand: x bits 469C4100
+- hand: x bits C69C4100
+- hand: x bits 3EB126E9
+- hand: x bits BEB1A9FC
+- hand: x bits C036DCCE
+- hand: x bits 406586A5
+- hand: x bits 41CB9EFF
+- hand: x bits C003E75B
+- hand: x bits 3EF0E248
+- hand: x bits 40A7C764
+- hand: x bits C1975CF0
+- hand: x bits 3F36EAAD
+- hand: x bits 40F95FF4
+- hand: x bits 418CA100
+- hand: x bits C1C2D21C
+- hand: x bits C13CBC1B
+- hand: x bits C1C47A68
+- hand: x bits 4194A11F
+- hand: x bits 4139B371
+- hand: x bits C1DBE5BF
+- hand: x bits 41E773ED
+- hand: x bits 41DF1570
+- hand: x bits 4113C400
+- hand: x bits 40DDE161
+- case 1
+- case 0
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 160 of 160 instructions
+
 ### _in_floors (`8C0117BC`, 78 bytes, `src/gen_y.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_y/_in_floors.json`
 - case 1
@@ -139203,6 +142673,96 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 50
 - the cases run 89 of 97 instructions
 
+### exGamePlayer (`8C0FFD98`, 1036 bytes, `src/exGamePlayer.c`)
+- equivalent on 68 development and 18 holdout cases, in `tests/exGamePlayer/exGamePlayer.json`
+- case 6
+- case 0
+- case 37
+- case 109
+- case 14
+- case 66
+- case 6
+- case 6
+- case 6
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 15
+- case 17
+- case 19
+- case 21
+- goal -1 met
+- goal -1 not
+- goal 0 met
+- goal 0 not
+- goal 1 met
+- goal 1 not
+- goal 2 met
+- goal 2 not
+- goal 3 met
+- goal 3 not
+- goal 4 met
+- goal 4 not
+- goal 5 met
+- goal 5 not
+- goal 6 met
+- goal 6 not
+- goal 7 met
+- goal 7 not
+- goal 8 met
+- goal 8 not
+- goal 9 met
+- goal 9 not
+- goal 10 met
+- goal 10 not
+- goal 11 met
+- goal 11 not
+- goal 12 met
+- goal 12 not
+- goal 13 met
+- goal 13 not
+- goal 14 met
+- goal 14 not
+- goal 15 met
+- goal 15 not
+- goal 16 met
+- goal 16 not
+- goal 17 met
+- goal 17 not
+- goal 18 met
+- goal 18 not
+- goal 19 met
+- goal 19 not
+- goal 20 met
+- goal 20 not
+- goal 21 met
+- goal 21 not
+- goal 22 met
+- goal 22 not
+- goal 23 met
+- goal 23 not
+- case 6
+- case 55
+- case 106
+- case 6
+- case 51
+- case 6
+- case 6
+- case 1
+- case 2
+- case 4
+- case 7
+- case 9
+- case 11
+- case 13
+- case 16
+- case 18
+- case 20
+- case 22
+- the cases run 43 of 43 instructions
+
 ### filter_row (`8C22BA00`, 922 bytes, `src/gen_eu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_eu/filter_row.json`
 - case 0
@@ -140785,6 +144345,175 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 91
 - case 60
 - the cases run 12 of 12 instructions
+
+### jtGetVMFileBlock (`8C0DD4B0`, 202 bytes, `src/jtGetVMFileBlock.c`)
+- equivalent on 52 development and 52 holdout cases, in `tests/jtGetVMFileBlock/jtGetVMFileBlock.json`
+- case 73
+- case 43
+- case 41
+- case 43
+- case 45
+- case 47
+- case 49
+- case 53
+- case 56
+- case 58
+- case 60
+- case 62
+- case 64
+- case 66
+- case 68
+- case 70
+- case 72
+- case 75
+- hand: op 0, info 0, word 0
+- hand: op 0, info 1, word 0
+- hand: op 1, info 0, word 0
+- hand: op 1, info 1, word 0
+- hand: op 1, info 1, word 1234
+- hand: op 2, info 0, word 0
+- hand: op 2, info 1, word 0
+- hand: op 2, info 1, word 1234
+- hand: op 3, info 0, word 0
+- hand: op 3, info 1, word 0
+- hand: op 4, info 0, word 0
+- hand: op 4, info 1, word 0
+- hand: op 5, info 0, word 0
+- hand: op 5, info 1, word 0
+- hand: op 6, info 0, word 0
+- hand: op 6, info 1, word 0
+- hand: op 6, info 1, word 1234
+- hand: op 7, info 0, word 0
+- hand: op 7, info 1, word 0
+- hand: op 8, info 0, word 0
+- hand: op 8, info 1, word 0
+- hand: op 9, info 0, word 0
+- hand: op 9, info 1, word 0
+- hand: op 10, info 0, word 0
+- hand: op 10, info 1, word 0
+- hand: op 11, info 0, word 0
+- hand: op 11, info 1, word 0
+- hand: op 12, info 0, word 0
+- hand: op 12, info 1, word 0
+- hand: op 13, info 0, word 0
+- hand: op 13, info 1, word 0
+- hand: op 13, info 1, word 1234
+- hand: op 14, info 0, word 0
+- hand: op 14, info 1, word 0
+- case 39
+- case 40
+- case 42
+- case 44
+- case 46
+- case 48
+- case 50
+- case 54
+- case 57
+- case 59
+- case 61
+- case 63
+- case 65
+- case 67
+- case 69
+- case 71
+- case 74
+- case 76
+- hand: op 0, info 0, word 0
+- hand: op 0, info 1, word 0
+- hand: op 1, info 0, word 0
+- hand: op 1, info 1, word 0
+- hand: op 1, info 1, word FFFF
+- hand: op 2, info 0, word 0
+- hand: op 2, info 1, word 0
+- hand: op 2, info 1, word FFFF
+- hand: op 3, info 0, word 0
+- hand: op 3, info 1, word 0
+- hand: op 4, info 0, word 0
+- hand: op 4, info 1, word 0
+- hand: op 5, info 0, word 0
+- hand: op 5, info 1, word 0
+- hand: op 6, info 0, word 0
+- hand: op 6, info 1, word 0
+- hand: op 6, info 1, word FFFF
+- hand: op 7, info 0, word 0
+- hand: op 7, info 1, word 0
+- hand: op 8, info 0, word 0
+- hand: op 8, info 1, word 0
+- hand: op 9, info 0, word 0
+- hand: op 9, info 1, word 0
+- hand: op 10, info 0, word 0
+- hand: op 10, info 1, word 0
+- hand: op 11, info 0, word 0
+- hand: op 11, info 1, word 0
+- hand: op 12, info 0, word 0
+- hand: op 12, info 1, word 0
+- hand: op 13, info 0, word 0
+- hand: op 13, info 1, word 0
+- hand: op 13, info 1, word FFFF
+- hand: op 14, info 0, word 0
+- hand: op 14, info 1, word 0
+- the cases run 21 of 21 instructions
+
+### jtGetVMFileInfo (`8C0DD290`, 374 bytes, `src/jtGetVMFileInfo.c`)
+- equivalent on 39 development and 18 holdout cases, in `tests/jtGetVMFileInfo/jtGetVMFileInfo.json`
+- case 84
+- case 7
+- case 11
+- case 84
+- case 4
+- case 26
+- case 2
+- case 5
+- case 9
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 27
+- case 29
+- case 31
+- hand: op 0 index 1 count 3
+- hand: op 1 index 1 count 3
+- hand: op 1 index 3 count 3
+- hand: op 1 index 5 count 3
+- hand: op 2 index 1 count 3
+- hand: op 2 index 3 count 3
+- hand: op 2 index 5 count 3
+- hand: op 3 index 1 count 3
+- hand: op 3 index 3 count 3
+- hand: op 3 index 5 count 3
+- hand: op 4 index 1 count 3
+- hand: op 5 index 1 count 3
+- hand: op 6 index 1 count 3
+- hand: op 7 index 1 count 3
+- hand: op 8 index 1 count 3
+- hand: op 9 index 1 count 3
+- hand: op 12 index 1 count 3
+- hand: op 13 index 1 count 3
+- hand: op 13 index 3 count 3
+- hand: op 13 index 5 count 3
+- hand: op 14 index 1 count 3
+- case 49
+- case 6
+- case 12
+- case 0
+- case 7
+- case 74
+- case 3
+- case 8
+- case 10
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 28
+- case 30
+- case 32
+- the cases run 18 of 18 instructions
 
 ### jtInitPeripheral (`8C0B307C`, 26 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/jtInitPeripheral.json`
@@ -150127,6 +153856,105 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 114
 - the cases run 17 of 17 instructions
 
+### kmytex_ABSalloc (`8C222A94`, 766 bytes, `src/kmytex_ABSalloc.c`)
+- equivalent on 77 development and 18 holdout cases, in `tests/kmytex_ABSalloc/kmytex_ABSalloc.json`
+- case 3
+- case 2
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 18
+- case 20
+- case 26
+- case 29
+- case 32
+- case 34
+- case 38
+- case 40
+- case 42
+- case 45
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: exact fit
+- hand: block starts at the address
+- hand: block ends at the end
+- hand: middle of a block
+- hand: size rounded up
+- hand: negative size
+- hand: negative multiple of 32
+- hand: first blocks do not hold the range
+- hand: block starts past the end
+- hand: block ends before the end
+- hand: empty free list
+- hand: no entry, start
+- hand: no entry, end
+- hand: no entry, middle
+- hand: no second entry
+- case 1
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 19
+- case 25
+- case 28
+- case 31
+- case 33
+- case 36
+- case 39
+- case 41
+- case 43
+- case 46
+- the cases run 310 of 310 instructions
+
 ### kmytex_FBAllocEntry (`8C223500`, 44 bytes, `src/gen_h.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_h/kmytex_FBAllocEntry.json`
 - case 0
@@ -150406,6 +154234,18 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 39
 - case 119
 - the cases run 30 of 39 instructions
+
+### loopStep (`8C29A126`, 180 bytes, `src/loopStep.c`)
+- equivalent on 4 development and 4 holdout cases, in `tests/loopStep/loopStep.json`
+- hand: at once
+- hand: a few fails
+- hand: waits
+- hand: both
+- hand: other once
+- hand: other fails
+- hand: long wait
+- hand: negative then ok
+- the cases run 59 of 69 instructions
 
 ### lsc_ExecHndl (`8C29E906`, 108 bytes, `src/gen_ak.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/lsc_ExecHndl.json`
@@ -151189,6 +155029,56 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 15 of 56 instructions
+
+### mwRnaDiscardData (`8C21F1A4`, 456 bytes, `src/mwRnaDiscardData.c`)
+- equivalent on 28 development and 18 holdout cases, in `tests/mwRnaDiscardData/mwRnaDiscardData.json`
+- case 2
+- case 5
+- case 0
+- case 3
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 21
+- case 24
+- case 26
+- case 28
+- case 31
+- case 33
+- case 35
+- hand: null renderer
+- hand: playing
+- hand: zero count
+- hand: flush transfer, switch 1
+- hand: flush transfer, switch 0
+- hand: within the buffer
+- hand: past the buffer, 1 ch, chunks 200 100
+- hand: past the buffer, 2 ch, chunks 200 100
+- hand: past the buffer, 2 ch, chunks 100 200
+- hand: past the buffer, 2 ch, chunks 64 64
+- case 67
+- case 19
+- case 1
+- case 4
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 20
+- case 23
+- case 25
+- case 27
+- case 29
+- case 32
+- case 34
+- case 36
+- the cases run 217 of 217 instructions
 
 ### mwRnaEntryErrFunc (`8C21F8DE`, 6 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/mwRnaEntryErrFunc.json`
@@ -152679,6 +156569,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 113
 - case 84
 - the cases run 16 of 16 instructions
+
+### mwRnaSetStmHdInfo (`8C21F968`, 310 bytes, `src/mwRnaSetStmHdInfo.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/mwRnaSetStmHdInfo/mwRnaSetStmHdInfo.json`
+- case 5
+- case 9
+- case 12
+- case 17
+- case 20
+- case 24
+- case 29
+- case 34
+- case 52
+- case 58
+- case 65
+- case 72
+- case 75
+- case 84
+- case 88
+- case 92
+- case 94
+- case 97
+- case 2
+- case 11
+- case 13
+- case 19
+- case 23
+- case 28
+- case 31
+- case 49
+- case 54
+- case 59
+- case 67
+- case 73
+- case 82
+- case 86
+- case 89
+- case 93
+- case 96
+- case 99
+- the cases run 140 of 146 instructions
 
 ### mwRnaSetTransSw (`8C21EA86`, 216 bytes, `src/gen_bx.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bx/mwRnaSetTransSw.json`
@@ -154662,6 +158592,48 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 144
 - the cases run 0 of 124 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
 
+### njCnkEasyDrawObject (`8C238FCE`, 334 bytes, `src/njCnkEasyDrawObject.c`)
+- equivalent on 20 development and 18 holdout cases, in `tests/njCnkEasyDrawObject/njCnkEasyDrawObject.json`
+- case 0
+- case 8
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: no motion record
+- hand: flags 0x2000
+- case 1
+- case 24
+- case 3
+- case 5
+- case 7
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 132 of 132 instructions
+
 ### njCnkSetEasyLight (`8C236388`, 56 bytes, `src/gen_p.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_p/njCnkSetEasyLight.json`
 - case 0
@@ -155221,6 +159193,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 15
 - the cases run 90 of 172 instructions
+
+### njDistanceL2PL (`8C273FC4`, 208 bytes, `src/njDistanceL2PL.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/njDistanceL2PL/njDistanceL2PL.json`
+- case 1
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 0
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 104 of 104 instructions
 
 ### njDistanceP2P (`8C010A50`, 50 bytes, `src/njDistanceP2P.c`)
 - equivalent on 21 development and 21 holdout cases, in `tests/njDistanceP2P/njDistanceP2P.json`
@@ -155863,6 +159875,74 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 82
 - the cases run 50 of 50 instructions
 
+### njInvertMatrix (`8C276A18`, 2046 bytes, `src/njInvertMatrix.c`)
+- equivalent on 46 development and 18 holdout cases, in `tests/njInvertMatrix/njInvertMatrix.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: determinant 0.0 matrix in memory 1
+- hand: determinant 0.0 matrix in memory 0
+- hand: determinant 2.5 matrix in memory 1
+- hand: determinant 2.5 matrix in memory 0
+- hand: determinant -0.7 matrix in memory 1
+- hand: determinant -0.7 matrix in memory 0
+- hand: determinant 13.0 matrix in memory 1
+- hand: determinant 13.0 matrix in memory 0
+- hand: determinant 0.013 matrix in memory 1
+- hand: determinant 0.013 matrix in memory 0
+- hand: determinant -0.0 matrix in memory 1
+- hand: determinant nan matrix in memory 1
+- hand: determinant -11.572232696731895 matrix in memory 0
+- hand: determinant 18.12612061985994 matrix in memory 1
+- hand: determinant -35.04439345929011 matrix in memory 0
+- hand: determinant 22.239038443587383 matrix in memory 1
+- hand: determinant -19.46932050964446 matrix in memory 0
+- hand: determinant 4.851539688989732 matrix in memory 1
+- hand: determinant 2.2479767529512173 matrix in memory 0
+- hand: determinant -5.984562023339386 matrix in memory 1
+- hand: determinant -32.23864468215928 matrix in memory 0
+- hand: determinant 31.578193018535387 matrix in memory 1
+- hand: determinant -28.489764870733374 matrix in memory 0
+- hand: determinant 39.280830404272336 matrix in memory 1
+- hand: determinant -19.162846514725622 matrix in memory 0
+- hand: determinant 2.766115100944795 matrix in memory 1
+- hand: determinant -11.22324045041519 matrix in memory 0
+- hand: determinant -13.467322917666138 matrix in memory 1
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 1019 of 1019 instructions
+
 ### njInvertSqrt (`8C27D83C`, 20 bytes, `src/gen_e.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_e/njInvertSqrt.json`
 - case 4
@@ -156183,6 +160263,54 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - the cases run 66 of 66 instructions
 
+### njPushMatrix (`8C27A974`, 128 bytes, `src/njPushMatrix.c`)
+- equivalent on 26 development and 18 holdout cases, in `tests/njPushMatrix/njPushMatrix.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: max 8 depth 0 matrix 0
+- hand: max 8 depth 3 matrix 1
+- hand: max 8 depth 7 matrix 0
+- hand: max 8 depth 8 matrix 1
+- hand: max 4 depth 9 matrix 0
+- hand: max 16 depth 5 matrix 1
+- hand: max 1 depth 0 matrix 0
+- hand: max 0 depth 0 matrix 1
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 58 of 58 instructions
+
 ### njReleaseTexture (`8C27ADAC`, 80 bytes, `src/gen_y.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_y/njReleaseTexture.json`
 - case 0
@@ -156229,6 +160357,66 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 73 of 73 instructions
 
+### njRotate (`8C27BA2C`, 894 bytes, `src/njRotate.c`)
+- equivalent on 38 development and 18 holdout cases, in `tests/njRotate/njRotate.json`
+- case 0
+- case 1
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 32
+- case 34
+- hand: axis (1, 0, 0) XMTRX
+- hand: axis (1, 0, 0) memory
+- hand: axis (0, 1, 0) XMTRX
+- hand: axis (0, 1, 0) memory
+- hand: axis (0, 0, 1) XMTRX
+- hand: axis (0, 0, 1) memory
+- hand: axis (0, -1, 0) XMTRX
+- hand: axis (0, -1, 0) memory
+- hand: axis (0, 0, -1) XMTRX
+- hand: axis (0, 0, -1) memory
+- hand: axis (0, 0, 0) XMTRX
+- hand: axis (0, 0, 0) memory
+- hand: axis (-1, 0, 0) XMTRX
+- hand: axis (-1, 0, 0) memory
+- hand: axis (0.5, 0.5, 0) XMTRX
+- hand: axis (0.5, 0.5, 0) memory
+- hand: axis (0.6, 0, -0.8) XMTRX
+- hand: axis (0.6, 0, -0.8) memory
+- hand: axis (0.48, 0.6, 0.64) XMTRX
+- hand: axis (0.48, 0.6, 0.64) memory
+- case 15
+- case 31
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 33
+- case 35
+- the cases run 447 of 447 instructions
+
 ### njRotateX (`8C27BE48`, 144 bytes, `src/gen_au.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_au/njRotateX.json`
 - case 15
@@ -156268,6 +160456,60 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 15
 - the cases run 54 of 72 instructions
+
+### njRotateXYZ (`8C27BEDC`, 462 bytes, `src/njRotateXYZ.c`)
+- equivalent on 32 development and 18 holdout cases, in `tests/njRotateXYZ/njRotateXYZ.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: matrix 0 angles 0 0 0
+- hand: matrix 0 angles 1234 0 0
+- hand: matrix 0 angles 0 2345 0
+- hand: matrix 0 angles 0 0 3456
+- hand: matrix 0 angles 1111 2222 3333
+- hand: matrix 0 angles fffffffb 8000 4000
+- hand: matrix 1 angles 0 0 0
+- hand: matrix 1 angles 1234 0 0
+- hand: matrix 1 angles 0 2345 0
+- hand: matrix 1 angles 0 0 3456
+- hand: matrix 1 angles 1111 2222 3333
+- hand: matrix 1 angles fffffffb 8000 4000
+- hand: matrix 1 angles 10000 1 2
+- hand: matrix 1 angles 7 0 9
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 231 of 231 instructions
 
 ### njRotateY (`8C27C0B0`, 150 bytes, `src/gen_ar.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ar/njRotateY.json`
@@ -156348,6 +160590,60 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 15
 - the cases run 55 of 75 instructions
+
+### njRotateZXY (`8C27C1E8`, 464 bytes, `src/njRotateZXY.c`)
+- equivalent on 32 development and 18 holdout cases, in `tests/njRotateZXY/njRotateZXY.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: matrix 0 angles 0 0 0
+- hand: matrix 0 angles 1234 0 0
+- hand: matrix 0 angles 0 2345 0
+- hand: matrix 0 angles 0 0 3456
+- hand: matrix 0 angles 1111 2222 3333
+- hand: matrix 0 angles fffffffb 8000 4000
+- hand: matrix 1 angles 0 0 0
+- hand: matrix 1 angles 1234 0 0
+- hand: matrix 1 angles 0 2345 0
+- hand: matrix 1 angles 0 0 3456
+- hand: matrix 1 angles 1111 2222 3333
+- hand: matrix 1 angles fffffffb 8000 4000
+- hand: matrix 1 angles 10000 1 2
+- hand: matrix 1 angles 7 0 9
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 232 of 232 instructions
 
 ### njScale (`8C27C3E0`, 166 bytes, `src/gen_bu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bu/njScale.json`
@@ -162341,6 +166637,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 124
 - case 38
 - the cases run 38 of 41 instructions
+
+### search_fat_dir (`8C292042`, 102 bytes, `src/search_fat_dir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/search_fat_dir/search_fat_dir.json`
+- case 8
+- case 0
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 32
+- case 34
+- case 41
+- case 1
+- case 3
+- case 5
+- case 7
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 33
+- case 35
+- the cases run 51 of 51 instructions
 
 ### search_fat_free (`8C293DF4`, 82 bytes, `src/gen_x.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_x/search_fat_free.json`

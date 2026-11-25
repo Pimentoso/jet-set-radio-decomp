@@ -106,6 +106,7 @@ FUN_8c0139ec
 FUN_8c013b0c
 FUN_8c013b38
 FUN_8c013bcc
+FUN_8c013c7c
 FUN_8c013c98
 FUN_8c013ca8
 FUN_8c013d48
@@ -203,6 +204,7 @@ FUN_8c01e378
 FUN_8c01e3fc
 FUN_8c01ec5c
 FUN_8c01f128
+FUN_8c01f37c
 FUN_8c01f620
 FUN_8c01f8bc
 FUN_8c01f9c0
@@ -211,6 +213,7 @@ FUN_8c01fe48
 FUN_8c020068
 FUN_8c020298
 FUN_8c0202cc
+FUN_8c020518
 FUN_8c02065c
 FUN_8c0207b8
 FUN_8c0208d0
@@ -312,6 +315,7 @@ FUN_8c0281e8
 FUN_8c028258
 FUN_8c0283ec
 FUN_8c028430
+FUN_8c028484
 FUN_8c028a94
 FUN_8c028cd4
 FUN_8c028cd8
@@ -333,6 +337,7 @@ FUN_8c02c284
 FUN_8c02c70c
 FUN_8c02c904
 FUN_8c02c978
+FUN_8c02caf4
 FUN_8c02cbe0
 FUN_8c02cd24
 FUN_8c02ce44
@@ -432,6 +437,7 @@ FUN_8c032a2c
 FUN_8c032a30
 FUN_8c032cc4
 FUN_8c032d48
+FUN_8c032e04
 FUN_8c03321c
 FUN_8c0332c0
 FUN_8c0334fc
@@ -475,10 +481,13 @@ FUN_8c036de8
 FUN_8c037174
 FUN_8c037d34
 FUN_8c037f30
+FUN_8c038194
 FUN_8c038348
 FUN_8c0383a8
 FUN_8c038410
 FUN_8c038654
+FUN_8c0387cc
+FUN_8c0388a0
 FUN_8c038f64
 FUN_8c038fa4
 FUN_8c038fd8
@@ -508,6 +517,9 @@ FUN_8c03a3a0
 FUN_8c03a47c
 FUN_8c03a584
 FUN_8c03a618
+FUN_8c03a63c
+FUN_8c03a884
+FUN_8c03a9dc
 FUN_8c03b010
 FUN_8c03b06c
 FUN_8c03b0cc
@@ -716,6 +728,7 @@ FUN_8c0452c4
 FUN_8c0456bc
 FUN_8c045abc
 FUN_8c045ac4
+FUN_8c045f04
 FUN_8c0465f8
 FUN_8c0466c0
 FUN_8c04671c
@@ -755,6 +768,7 @@ FUN_8c048c68
 FUN_8c048cb0
 FUN_8c048dc4
 FUN_8c048e20
+FUN_8c048e50
 FUN_8c0491e4
 FUN_8c049280
 FUN_8c0492e0
@@ -797,12 +811,14 @@ FUN_8c04ae58
 FUN_8c04ae64
 FUN_8c04ae70
 FUN_8c04ae88
+FUN_8c04afac
 FUN_8c04b418
 FUN_8c04b538
 FUN_8c04b638
 FUN_8c04b9ac
 FUN_8c04b9b8
 FUN_8c04b9fc
+FUN_8c04bbf0
 FUN_8c04c188
 FUN_8c04c774
 FUN_8c04c778
@@ -914,6 +930,7 @@ FUN_8c0512bc
 FUN_8c05148c
 FUN_8c0514d0
 FUN_8c051548
+FUN_8c0515a4
 FUN_8c051afc
 FUN_8c051bcc
 FUN_8c051bf0
@@ -1027,6 +1044,7 @@ FUN_8c059a04
 FUN_8c059af8
 FUN_8c059bd0
 FUN_8c059c18
+FUN_8c059d28
 FUN_8c05a0e4
 FUN_8c05a0e8
 FUN_8c05a0ec
@@ -1405,6 +1423,7 @@ FUN_8c073a30
 FUN_8c0748f4
 FUN_8c074bc4
 FUN_8c075130
+FUN_8c075528
 FUN_8c07563c
 FUN_8c07572c
 FUN_8c075750
@@ -1417,10 +1436,12 @@ FUN_8c07689c
 FUN_8c077640
 FUN_8c077f4c
 FUN_8c078188
+FUN_8c078b70
 FUN_8c078c84
 FUN_8c078e04
 FUN_8c078e74
 FUN_8c078eec
+FUN_8c079034
 FUN_8c079198
 FUN_8c07923c
 FUN_8c0793b0
@@ -1570,6 +1591,7 @@ FUN_8c08f470
 FUN_8c08f668
 FUN_8c08f66c
 FUN_8c08f6b0
+FUN_8c08f71c
 FUN_8c08fab0
 FUN_8c090024
 FUN_8c090028
@@ -1953,6 +1975,7 @@ FUN_8c0b30a8
 FUN_8c0b3308
 FUN_8c0b35d4
 FUN_8c0b37c0
+FUN_8c0b3904
 FUN_8c0b3bf4
 FUN_8c0b3c74
 FUN_8c0b3ca8
@@ -2336,6 +2359,7 @@ FUN_8c0c7b00
 FUN_8c0c7b20
 FUN_8c0c7b54
 FUN_8c0c7b68
+FUN_8c0c7bdc
 FUN_8c0c7c90
 FUN_8c0c7cb4
 FUN_8c0c7d14
@@ -2488,6 +2512,7 @@ FUN_8c0ccc50
 FUN_8c0cccb0
 FUN_8c0cccdc
 FUN_8c0ccf0c
+FUN_8c0ccf20
 FUN_8c0cd218
 FUN_8c0cd380
 FUN_8c0cd3a8
@@ -2767,6 +2792,7 @@ FUN_8c0dcd84
 FUN_8c0dd070
 FUN_8c0dd078
 FUN_8c0dd080
+FUN_8c0dd0a8
 FUN_8c0dd24c
 FUN_8c0dd43c
 FUN_8c0dd598
@@ -2852,6 +2878,7 @@ FUN_8c0e16bc
 FUN_8c0e16ec
 FUN_8c0e18f0
 FUN_8c0e1934
+FUN_8c0e19b0
 FUN_8c0e1d58
 FUN_8c0e1d90
 FUN_8c0e2088
@@ -2987,14 +3014,18 @@ FUN_8c0e83e0
 FUN_8c0e8404
 FUN_8c0e8558
 FUN_8c0e8588
+FUN_8c0e8890
 FUN_8c0e8bc8
 FUN_8c0e8c04
 FUN_8c0e8c14
 FUN_8c0e8cb8
+FUN_8c0e8ce4
 FUN_8c0e8d94
 FUN_8c0e8f00
 FUN_8c0e8f90
+FUN_8c0e8fc4
 FUN_8c0e9144
+FUN_8c0e91e0
 FUN_8c0e93ac
 FUN_8c0e94a0
 FUN_8c0e9588
@@ -3004,6 +3035,7 @@ FUN_8c0e96fc
 FUN_8c0e9834
 FUN_8c0e98ac
 FUN_8c0e98cc
+FUN_8c0e98e0
 FUN_8c0e9b60
 FUN_8c0e9b64
 FUN_8c0e9b68
@@ -3027,6 +3059,7 @@ FUN_8c0ea7a8
 FUN_8c0ea900
 FUN_8c0ea958
 FUN_8c0eaa04
+FUN_8c0eaa08
 FUN_8c0eada0
 FUN_8c0eb4d0
 FUN_8c0eb6c0
@@ -3233,6 +3266,7 @@ FUN_8c0f6ee8
 FUN_8c0f6ef4
 FUN_8c0f6f28
 FUN_8c0f6f6c
+FUN_8c0f704c
 FUN_8c0f7558
 FUN_8c0f792c
 FUN_8c0f7ae8
@@ -3252,6 +3286,7 @@ FUN_8c0f90f4
 FUN_8c0f9118
 FUN_8c0f9164
 FUN_8c0f91cc
+FUN_8c0f9358
 FUN_8c0f98b4
 FUN_8c0f9960
 FUN_8c0f99a8
@@ -3308,6 +3343,7 @@ FUN_8c0ff290
 FUN_8c0ff2cc
 FUN_8c0ff484
 FUN_8c0ff67c
+FUN_8c0ff750
 FUN_8c0ff8b0
 FUN_8c0ff8f0
 FUN_8c0ff904
@@ -3367,6 +3403,9 @@ FUN_8c102600
 FUN_8c102608
 FUN_8c10260c
 FUN_8c102698
+FUN_8c1045a0
+FUN_8c1045cc
+FUN_8c1045f8
 FUN_8c104670
 FUN_8c1046b4
 FUN_8c1046f0
@@ -3447,6 +3486,7 @@ FUN_8c22efa0
 FUN_8c22f0aa
 FUN_8c22f0c8
 FUN_8c22f110
+FUN_8c230ffc
 FUN_8c231118
 FUN_8c23145c
 FUN_8c23151e
@@ -3468,14 +3508,24 @@ FUN_8c2333a2
 FUN_8c2333ee
 FUN_8c233448
 FUN_8c233548
+FUN_8c2336c4
+FUN_8c233798
 FUN_8c233960
+FUN_8c233e0c
+FUN_8c234238
 FUN_8c2346d4
 FUN_8c234a20
 FUN_8c234c44
 FUN_8c235168
+FUN_8c2351dc
 FUN_8c235294
 FUN_8c23537c
+FUN_8c235474
+FUN_8c235534
 FUN_8c2355f4
+FUN_8c235668
+FUN_8c235770
+FUN_8c23586c
 FUN_8c235968
 FUN_8c235aa4
 FUN_8c235b50
@@ -3499,12 +3549,15 @@ FUN_8c237768
 FUN_8c2378d4
 FUN_8c237992
 FUN_8c2379a6
+FUN_8c2379dc
+FUN_8c237ab8
 FUN_8c237b34
 FUN_8c238274
 FUN_8c23833c
 FUN_8c23861c
 FUN_8c2386ac
 FUN_8c238e74
+FUN_8c238f04
 FUN_8c23971c
 FUN_8c239856
 FUN_8c239904
@@ -3521,6 +3574,8 @@ FUN_8c23a6a8
 FUN_8c23c5a4
 FUN_8c23ddbc
 FUN_8c23ea10
+FUN_8c241b04
+FUN_8c241d7c
 FUN_8c242978
 FUN_8c243ba0
 FUN_8c244040
@@ -3539,6 +3594,7 @@ FUN_8c24d924
 FUN_8c24e5ec
 FUN_8c24f034
 FUN_8c250dfc
+FUN_8c251700
 FUN_8c251be8
 FUN_8c252a80
 FUN_8c253b88
@@ -3555,7 +3611,11 @@ FUN_8c25d218
 FUN_8c25d870
 FUN_8c25e9e0
 FUN_8c260208
+FUN_8c261658
+FUN_8c2619d8
 FUN_8c261dac
+FUN_8c26333c
+FUN_8c2636d0
 FUN_8c264950
 FUN_8c265e9c
 FUN_8c266608
@@ -3581,6 +3641,7 @@ FUN_8c27319c
 FUN_8c2732d2
 FUN_8c27409c
 FUN_8c274194
+FUN_8c274280
 FUN_8c274934
 FUN_8c275114
 FUN_8c275220
@@ -3633,7 +3694,9 @@ FUN_8c279c94
 FUN_8c279c98
 FUN_8c279d98
 FUN_8c279f08
+FUN_8c279f68
 FUN_8c27a064
+FUN_8c27a12c
 FUN_8c27a240
 FUN_8c27a274
 FUN_8c27a3c0
@@ -3642,6 +3705,7 @@ FUN_8c27a488
 FUN_8c27a498
 FUN_8c27a748
 FUN_8c27a8a0
+FUN_8c27a9f8
 FUN_8c27aa44
 FUN_8c27ac10
 FUN_8c27ac46
@@ -3658,6 +3722,7 @@ FUN_8c27b6f0
 FUN_8c27b774
 FUN_8c27b7f6
 FUN_8c27b876
+FUN_8c27bdb0
 FUN_8c27c3bc
 FUN_8c27c48c
 FUN_8c27c4cc
@@ -3670,6 +3735,7 @@ FUN_8c27c86c
 FUN_8c27c894
 FUN_8c27c8ac
 FUN_8c27c8ba
+FUN_8c27c8cc
 FUN_8c27c9f2
 FUN_8c27cc70
 FUN_8c27cc7c
@@ -3695,6 +3761,7 @@ FUN_8c27f20e
 FUN_8c27f3ec
 FUN_8c27f454
 FUN_8c27f45c
+FUN_8c27f988
 FUN_8c27fa02
 FUN_8c27fa2a
 FUN_8c27fb50
@@ -3722,7 +3789,6 @@ FUN_8c28051e
 FUN_8c28054c
 FUN_8c28056e
 FUN_8c2805c4
-FUN_8c2807ec
 FUN_8c280870
 FUN_8c280938
 FUN_8c280950
@@ -3777,6 +3843,7 @@ FUN_8c28a9e6
 FUN_8c28a9f0
 FUN_8c28ac92
 FUN_8c28acea
+FUN_8c28af1c
 FUN_8c28bf56
 FUN_8c28ca7c
 FUN_8c28d0c4
@@ -3810,11 +3877,17 @@ FUN_8c295f48
 FUN_8c295fa2
 FUN_8c296062
 FUN_8c296076
+FUN_8c2960ac
+FUN_8c29622a
 FUN_8c29645c
 FUN_8c296770
+FUN_8c296908
+FUN_8c296b58
+FUN_8c296c7c
 FUN_8c296e64
 FUN_8c2970e0
 FUN_8c29721e
+FUN_8c297420
 FUN_8c2974e4
 FUN_8c297550
 FUN_8c297568
@@ -3859,6 +3932,7 @@ FUN_8c299cec
 FUN_8c29a0ec
 FUN_8c29a0f6
 FUN_8c29a5be
+FUN_8c29a84c
 FUN_8c29a956
 FUN_8c29aa4a
 FUN_8c29ac30
@@ -4034,6 +4108,7 @@ _in_asins
 _in_atans
 _in_ceils
 _in_coss
+_in_exps
 _in_floors
 _in_fmods
 _in_ldexps
@@ -4161,6 +4236,7 @@ drGamePlayer
 drSoundEx
 edge_plain
 exFirstCheckVm
+exGamePlayer
 filter_row
 fmMngAddData
 fmMngBit2Num
@@ -4209,6 +4285,8 @@ jtColiMoveGroundMalloc
 jtColiMoveMalloc
 jtColiObjectMalloc
 jtDrePassInit
+jtGetVMFileBlock
+jtGetVMFileInfo
 jtInitPeripheral
 jtMotionSetLightVector
 jtSndActAdxManagerSet
@@ -4465,6 +4543,7 @@ kmutex_ConvertToTwiddled
 kmutex_DitherMap
 kmyConvertAddress32to64
 kmyConvertAddress64to32
+kmytex_ABSalloc
 kmytex_FBAllocEntry
 kmytex_FBDeQueueEntry
 kmytex_FBEnQueueEntry
@@ -4472,6 +4551,7 @@ kmytex_FBEnQueueTop
 kmytex_FBFreeEntry
 kmytex_VQFreeEntry
 load_net_info
+loopStep
 lsc_ExecHndl
 lsc_ReqRead
 lsc_StatEnd
@@ -4495,6 +4575,7 @@ mwRnaClearOvrflwFlg
 mwRnaContinue
 mwRnaCreate
 mwRnaDestroy
+mwRnaDiscardData
 mwRnaEntryErrFunc
 mwRnaErrCallFunc
 mwRnaErrEntryFunc
@@ -4534,6 +4615,7 @@ mwRnaSetPitch
 mwRnaSetPlaySw
 mwRnaSetSfreq
 mwRnaSetStartSmpl
+mwRnaSetStmHdInfo
 mwRnaSetTransSw
 mwRnaSetupSnd
 mwRnaStart
@@ -4598,6 +4680,7 @@ njCalcTexture
 njCalcVector
 njClearMatrix
 njCnkEasyDrawMotion
+njCnkEasyDrawObject
 njCnkSetEasyLight
 njCnkSetEasyLightColor
 njCnkSetEasyLightIntensity
@@ -4612,6 +4695,7 @@ njCollisionCheckSS
 njColorBlendingMode
 njControl3D
 njDetMatrix
+njDistanceL2PL
 njDistanceP2P
 njDistanceP2PL
 njDrawPolygon
@@ -4630,6 +4714,7 @@ njInitMatrix
 njInitSystem
 njInitTexture
 njInitView
+njInvertMatrix
 njInvertSqrt
 njIsParalellL2PL
 njLightSystemInit
@@ -4638,11 +4723,15 @@ njOuterProduct
 njPopMatrix
 njPrintSize
 njProjectScreen
+njPushMatrix
 njReleaseTexture
 njRollCameraInterest
+njRotate
 njRotateX
+njRotateXYZ
 njRotateY
 njRotateZ
+njRotateZXY
 njScale
 njSearchTexList3
 njSetBackColor
@@ -4841,6 +4930,7 @@ sdUtilCalculationFade
 search_exec_file
 search_fat
 search_fat_backward
+search_fat_dir
 search_fat_free
 search_fat_free_xross
 search_fat_used

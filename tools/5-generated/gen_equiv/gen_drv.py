@@ -6,7 +6,6 @@ _CODE=_layout.region('code') or (0,0)      # the code the cases may not write to
 import sys,re,json,os,subprocess,struct,random,zlib,time
 sys.path.insert(0,os.path.dirname(__file__))
 import gen_core as G
-import runtime
 import unpoke_code
 Skip=G.Skip
 def build(name,ret,passthru=False):
@@ -475,8 +474,7 @@ def stack_top():
         return sh4sim.STACK_TOP-0x100
     except Exception: raise Skip('no simulator for stack arguments')
 LAST_READS=[]
-_ORDINARY=runtime.ordinary(open('functions.txt'),G.BIN,G.BASE)
-RUNTIME={a for a,n in G.FUNCS.items() if (n.startswith('_') and n not in _ORDINARY) or n in G.HELPER_OF}       # the compiler's runtime helpers run for real, as equiv.py runs them
+RUNTIME={a for a,n in G.FUNCS.items() if n.startswith('_') or n in G.HELPER_OF}       # the compiler's runtime helpers run for real, as equiv.py runs them
 ERRS={}             # why the original did not finish on the cases drawn, counted (for the failure report)
 HW=[True]           # whether the function names a hardware address: only then are its device accesses part of a case
 HWNAMED=[set()]     # the addresses outside RAM the function's code names (masked to 29 bits): its hardware

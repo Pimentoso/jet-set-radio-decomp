@@ -24,7 +24,6 @@ import zlib
 
 import re
 import equiv
-import runtime
 import layout
 import sh4sim
 import shdis
@@ -79,9 +78,8 @@ def main(argv):
     CODE[:] = [phys(start), phys(start + size + 512)]            # the function's own bytes and the pool after them: a case must not change them
     CONSTS[:] = consts(start, size)
     base = int(open('BASE').read().strip(), 16)
-    ordinary = runtime.ordinary(open('functions.txt'), open('1ST_READ.BIN', 'rb').read(), base)
-    run = {a for n, a in table.items() if n.startswith('_') and n not in ordinary}
-    helpers = lambda t: t in run
+    runtime = {a for n, a in table.items() if n.startswith('_')}
+    helpers = lambda t: t in runtime
     reads = set()
     Base = sh4sim.Memory
 
