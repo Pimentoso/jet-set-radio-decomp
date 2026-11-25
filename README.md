@@ -1,6 +1,6 @@
 # Jet Set Radio decomp
 
-![decomp progress](badges/progress.svg?p=96.2&b=89.4&a=61&s=0)
+![decomp progress](badges/progress.svg?p=96.3&b=89.5&a=61&s=0)
 
 **Explore this decomp project with [Shuriken Explorer](https://consolesplayingconsoles.github.io/dc-shuriken-explorer/) and see the game's models, skeletons, animations, textures, images, sounds, text and side-by-side C and assembly code directly in your browser.**
 

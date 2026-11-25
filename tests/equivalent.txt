@@ -183,6 +183,7 @@ FUN_8c01b51c
 FUN_8c01b82c
 FUN_8c01b85c
 FUN_8c01bb54
+FUN_8c01bb84
 FUN_8c01bc30
 FUN_8c01bcfc
 FUN_8c01bf30
@@ -484,6 +485,7 @@ FUN_8c0392a0
 FUN_8c0392d0
 FUN_8c039418
 FUN_8c039490
+FUN_8c0394d8
 FUN_8c039540
 FUN_8c0395ac
 FUN_8c039658
@@ -548,6 +550,7 @@ FUN_8c03cf24
 FUN_8c03d5a4
 FUN_8c03d64c
 FUN_8c03d724
+FUN_8c03d7b0
 FUN_8c03db74
 FUN_8c03dcd0
 FUN_8c03dce0
@@ -701,6 +704,7 @@ FUN_8c0452c4
 FUN_8c0456bc
 FUN_8c045abc
 FUN_8c045ac4
+FUN_8c0466c0
 FUN_8c04671c
 FUN_8c0468ac
 FUN_8c0468ec
@@ -861,6 +865,7 @@ FUN_8c04fb90
 FUN_8c04fba8
 FUN_8c04fbb4
 FUN_8c04fbf0
+FUN_8c04fc40
 FUN_8c04fc80
 FUN_8c04fca8
 FUN_8c04fd50
@@ -1930,6 +1935,7 @@ FUN_8c0b3c74
 FUN_8c0b3ca8
 FUN_8c0b3ccc
 FUN_8c0b3cf4
+FUN_8c0b3e84
 FUN_8c0b3f58
 FUN_8c0b3fb4
 FUN_8c0b3fe4
@@ -2713,11 +2719,13 @@ FUN_8c0dbe68
 FUN_8c0dc00c
 FUN_8c0dc038
 FUN_8c0dc0e8
+FUN_8c0dc1e4
 FUN_8c0dc244
 FUN_8c0dc260
 FUN_8c0dc43c
 FUN_8c0dc468
 FUN_8c0dc51c
+FUN_8c0dc618
 FUN_8c0dc6c4
 FUN_8c0dc7d0
 FUN_8c0dcaa0
@@ -2932,6 +2940,7 @@ FUN_8c0e7760
 FUN_8c0e7840
 FUN_8c0e7844
 FUN_8c0e7848
+FUN_8c0e7870
 FUN_8c0e7904
 FUN_8c0e7908
 FUN_8c0e79a8
@@ -4452,6 +4461,7 @@ mwRnaGetAutoSw
 mwRnaGetBitPerSmpl
 mwRnaGetDrctLvl
 mwRnaGetFilter
+mwRnaGetFx
 mwRnaGetNumData
 mwRnaGetNumRoom
 mwRnaGetOutPan
@@ -4477,6 +4487,7 @@ mwRnaSetOutPan
 mwRnaSetOutVol
 mwRnaSetPitch
 mwRnaSetPlaySw
+mwRnaSetSfreq
 mwRnaSetStartSmpl
 mwRnaSetTransSw
 mwRnaSetupSnd
