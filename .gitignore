@@ -28,3 +28,6 @@ overlays/*/symbols.txt
 overlays/*/state/
 overlays/*/src/
 overlays/*/BASE
+
+# crash dumps of the SDK tools
+/core
