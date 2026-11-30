@@ -1708,62 +1708,6 @@ int FUN_8c098f14(int a4, int a5, int a6, int a7)
     return t0;
 }
 
-int kmCreateTABuffer(int a4, int a5)
-{
-    int stk[8];
-    register int t0;
-    register int t1;
-    register int t27;
-    register int t34;
-    register int t40;
-    register int t53;
-
-    (((struct o0_uint *)0x8C32FB24)->v) = 0x2;
-    (((struct o0_uint *)0x8C32FAD0)->v) = a4;
-    (((struct o4_uint *)0x8C32FB24)->v) = a5;
-    t0 = (((struct o0_int *)0x8C2AAEE8)->v);
-    *(unsigned int *)(((int)stk + 12)) = t0;
-    if (t0 != 0x80000000) {
-        t1 = (((struct o0_int *)0x8C2AAEE8)->v);
-        (((struct o0_uint *)0x8C2AAEE8)->v) = (t1 | 0x100);
-        if ((t1 | 0x100) == 0xB00) {
-            (((struct o0_uint *)0x8C2AAEE8)->v) = 0x80000000;
-            t53 = (kmiAllocSysConfig(((((struct o0_int *)0x8C32FB24)->v))));
-        }
-    } else {
-        (((struct o4_uint *)0x8C2AAEE8)->v) = 0x1;
-        (((struct o8_uint *)0x8C32F838)->v) = ((((struct o0_int *)0x8C32F838)->v));
-        *(unsigned int *)(((((((struct o0_int *)0x8C32F838)->v)) << 2) + 0x8C32F828)) = 0x2;
-        *(unsigned int *)0x8C32F6E8 = 0x0;
-        (((struct o18_uint *)0x8C32F838)->v) = 0x1;
-        *(unsigned int *)(((((int)stk + 12) + 0x4) + 0x0)) = ((*(int *)((a4 + 0x10))) & 0x1);
-        *(unsigned int *)((((((int)stk + 12) + 0x4) + 0x4) + 0x0)) = (0x2 & (*(int *)((a4 + 0x10))));
-        *(unsigned int *)((((((int)stk + 12) + 0x4) + 0x8) + 0x0)) = ((*(int *)((a4 + 0x10))) & 0x4);
-        *(unsigned int *)((((((int)stk + 12) + 0x4) + 0xC) + 0x0)) = ((*(int *)((a4 + 0x10))) & 0x8);
-        *(int *)((int)stk + 8) = 0x0;
-        kmiChkActiveListType((*(int *)(((((int)stk + 12) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x8) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0xC) + 0x0))), 0x0);
-        *(int *)((int)stk + 4) = 0x1;
-        *(int *)((int)stk + 0) = 0x0;
-        t27 = kmiGetPackOBPParam((*(int *)(((((int)stk + 12) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x8) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0xC) + 0x0))), 0x0, 0x1);
-        kmiGetNativeRegOBPSize(t27);
-        (((struct o4_uint *)0x8C32FB24)->v) = ((unsigned int)((((struct o4_int *)0x8C32FB24)->v)) >> 1);
-        kmiGetDisplayData(0xFF, ((((struct o18_int *)0x8C32FAD0)->v)), ((((struct o24_int *)0x8C32FAD0)->v)));
-        t34 = (((struct oC_int *)0x8C32FB24)->v);
-        if ((unsigned int)((((struct o4_int *)0x8C32FB24)->v)) > (unsigned int)((-t34) + 0x200000)) {
-            (((struct o4_uint *)0x8C32FB24)->v) = ((-t34) + 0x200000);
-        }
-        t53 = kmiTAallocEx(((((struct o4_int *)0x8C32FB24)->v)), 0x8C32FBB0, 0x8C32FBB4);
-        if (t53 == 0) {
-            *(unsigned int *)0x8C32F934 = ((((struct o4_int *)0x8C32FB24)->v));
-            *(int *)((int)stk + 8) = 0x0;
-            t40 = (((struct o18_int *)0x8C32FAD0)->v);
-            *(int *)((int)stk + 4) = (t27 & (~t40));
-            kmiSetTAEnvironment(((unsigned int)((((struct o0_int *)0x8C32F548)->v)) >> 7), ((unsigned int)((((struct o4_int *)0x8C32F548)->v)) >> 7), ((unsigned int)((((struct o8_int *)0x8C32F548)->v)) >> 7), ((unsigned int)((((struct oC_int *)0x8C32F548)->v)) >> 7), (t27 & (~t40)));
-            *(unsigned int *)0x8C32F6E8 = 0x1;
-        }
-    }
-    return t53;
-}
 
 int FUN_8c275d64(int a4, int a5, int a6, float f4)
 {
@@ -1937,3 +1881,61 @@ int FUN_8c275d64(int a4, int a5, int a6, float f4)
     }
     return t93;
 }
+
+int kmCreateTABuffer(int a4, int a5)
+{
+    int stk[8];
+    register int t0;
+    register int t1;
+    register int t27;
+    register int t34;
+    register int t40;
+    register int t53;
+
+    (((struct o0_uint *)0x8C32FB24)->v) = 0x2;
+    (((struct o0_uint *)0x8C32FAD0)->v) = a4;
+    (((struct o4_uint *)0x8C32FB24)->v) = a5;
+    t0 = (((struct o0_int *)0x8C2AAEE8)->v);
+    *(unsigned int *)(((int)stk + 12)) = t0;
+    if (t0 != 0x80000000) {
+        t1 = (((struct o0_int *)0x8C2AAEE8)->v);
+        (((struct o0_uint *)0x8C2AAEE8)->v) = (t1 | 0x100);
+        if ((t1 | 0x100) == 0xB00) {
+            (((struct o0_uint *)0x8C2AAEE8)->v) = 0x80000000;
+            t53 = (kmiAllocSysConfig(((((struct o0_int *)0x8C32FB24)->v))));
+        }
+    } else {
+        (((struct o4_uint *)0x8C2AAEE8)->v) = 0x1;
+        (((struct o8_uint *)0x8C32F838)->v) = ((((struct o0_int *)0x8C32F838)->v));
+        *(unsigned int *)(((((((struct o0_int *)0x8C32F838)->v)) << 2) + 0x8C32F828)) = 0x2;
+        *(unsigned int *)0x8C32F6E8 = 0x0;
+        (((struct o18_uint *)0x8C32F838)->v) = 0x1;
+        *(unsigned int *)(((((int)stk + 12) + 0x4) + 0x0)) = ((*(int *)((a4 + 0x10))) & 0x1);
+        *(unsigned int *)((((((int)stk + 12) + 0x4) + 0x4) + 0x0)) = (0x2 & (*(int *)((a4 + 0x10))));
+        *(unsigned int *)((((((int)stk + 12) + 0x4) + 0x8) + 0x0)) = ((*(int *)((a4 + 0x10))) & 0x4);
+        *(unsigned int *)((((((int)stk + 12) + 0x4) + 0xC) + 0x0)) = ((*(int *)((a4 + 0x10))) & 0x8);
+        *(int *)((int)stk + 8) = 0x0;
+        kmiChkActiveListType((*(int *)(((((int)stk + 12) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x8) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0xC) + 0x0))), 0x0);
+        *(int *)((int)stk + 4) = 0x1;
+        *(int *)((int)stk + 0) = 0x0;
+        t27 = kmiGetPackOBPParam((*(int *)(((((int)stk + 12) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x4) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0x8) + 0x0))), (*(int *)((((((int)stk + 12) + 0x4) + 0xC) + 0x0))), 0x0, 0x1);
+        kmiGetNativeRegOBPSize(t27);
+        (((struct o4_uint *)0x8C32FB24)->v) = ((unsigned int)((((struct o4_int *)0x8C32FB24)->v)) >> 1);
+        kmiGetDisplayData(0xFF, ((((struct o18_int *)0x8C32FAD0)->v)), ((((struct o24_int *)0x8C32FAD0)->v)));
+        t34 = (((struct oC_int *)0x8C32FB24)->v);
+        if ((unsigned int)((((struct o4_int *)0x8C32FB24)->v)) > (unsigned int)((-t34) + 0x200000)) {
+            (((struct o4_uint *)0x8C32FB24)->v) = ((-t34) + 0x200000);
+        }
+        t53 = kmiTAallocEx(((((struct o4_int *)0x8C32FB24)->v)), 0x8C32FBB0, 0x8C32FBB4);
+        if (t53 == 0) {
+            *(unsigned int *)0x8C32F934 = ((((struct o4_int *)0x8C32FB24)->v));
+            *(int *)((int)stk + 8) = 0x0;
+            t40 = (((struct o18_int *)0x8C32FAD0)->v);
+            *(int *)((int)stk + 4) = (t27 & (~t40));
+            kmiSetTAEnvironment(((unsigned int)((((struct o0_int *)0x8C32F548)->v)) >> 7), ((unsigned int)((((struct o4_int *)0x8C32F548)->v)) >> 7), ((unsigned int)((((struct o8_int *)0x8C32F548)->v)) >> 7), ((unsigned int)((((struct oC_int *)0x8C32F548)->v)) >> 7), (t27 & (~t40)));
+            *(unsigned int *)0x8C32F6E8 = 0x1;
+        }
+    }
+    return t53;
+}
+

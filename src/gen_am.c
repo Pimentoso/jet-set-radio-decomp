@@ -90,11 +90,11 @@ int FUN_8c0b5484(int, int);
 int FUN_8c0b5d68(int, int);
 int FUN_8c0c1bd4(int);
 int FUN_8c0c2c54(void);
-int FUN_8c0c85a8(void);
-int FUN_8c0c85bc(void);
-int FUN_8c0c85d0(void);
-int FUN_8c0c87d4(void);
-int FUN_8c0c87e8(void);
+int FUN_8c0c85a8(int);
+int FUN_8c0c85bc(int);
+int FUN_8c0c85d0(int);
+int FUN_8c0c87d4(int);
+int FUN_8c0c87e8(int);
 int FUN_8c0c8b1c(int, int);
 int FUN_8c0ca8a4(int, float);
 int FUN_8c0d9040(int, int, int);
@@ -857,15 +857,15 @@ int FUN_8c08b958(int a4, int a5, int a6, int a7, int a8)
             for (;;) {
             }
         }
-        *(unsigned int *)((a6 + 0x0)) = (FUN_8c0c85bc());
-        *(unsigned int *)((a8 + 0x0)) = (FUN_8c0c87e8());
-        t0 = FUN_8c0c85d0();
+        *(unsigned int *)((a6 + 0x0)) = (FUN_8c0c85bc(a4));
+        *(unsigned int *)((a8 + 0x0)) = (FUN_8c0c87e8(a4));
+        t0 = FUN_8c0c85d0(a4);
         *(unsigned int *)((a7 + 0x0)) = t0;
         t1 = t0;
     } else {
-        *(unsigned int *)((a6 + 0x0)) = (FUN_8c0c85a8());
-        *(unsigned int *)((a8 + 0x0)) = (FUN_8c0c87d4());
-        t0 = FUN_8c0c85d0();
+        *(unsigned int *)((a6 + 0x0)) = (FUN_8c0c85a8(a4));
+        *(unsigned int *)((a8 + 0x0)) = (FUN_8c0c87d4(a4));
+        t0 = FUN_8c0c85d0(a4);
         *(unsigned int *)((a7 + 0x0)) = t0;
         t1 = t0;
     }

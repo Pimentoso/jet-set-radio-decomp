@@ -2,7 +2,7 @@
    to the game or library function at the address, with the arguments in r4-r7 and fr4-fr11 as set. */
 
 int FUN_8c0275b4(int);
-int _slow_strcmp1(int, int);
+int _c_strcmp1(int, int);
 int strlen(int a4);
 int FUN_8c01143e(int a4);
 void FUN_8c013c98(int a4, int a5);
@@ -64,7 +64,7 @@ void FUN_8c013c98(int a4, int a5)
 
 int FUN_8c013b38(int a4, int a5)
 {
-    return (_slow_strcmp1(a4, a5));
+    return (_c_strcmp1(a4, a5));
 }
 
 void FUN_8c013b0c(int a4)

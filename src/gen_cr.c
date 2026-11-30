@@ -202,7 +202,7 @@ int njUnitVector(int);
 int rand(void);
 extern int sdMemBlkDestroy();
 int sdPstmResetPrmMw(int, int);
-int syFree(void);
+int syFree(int);
 int syMalloc(int, int, int, int);
 int thunk_kmSetCheapShadowMode(int);
 int thunk_sdPstmClosePort(int, int, int, int);
@@ -247,92 +247,6 @@ int FUN_8c09ef60(int a4);
 int FUN_8c0ee1b4(int a4);
 int kmfSetVirticalFilterMode(int a4);
 
-int mwSbClosePort(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-
-    if (a4 != 0) {
-        t0 = a4;
-        t1 = 0x0;
-        for (;;) {
-            if ((int)t1 >= (int)(*(int *)((a4 + 0x8)))) {
-                break;
-            }
-            t0 = a4;
-            t3 = t1;
-            t0 = (t0 + 0x18);
-            t3 = (t3 << 2);
-            t0 = (t0 + t3);
-            t0 = (*(int *)((t0 + 0x0)));
-            t2 = (mwSndBufDestroy(t0));
-            t0 = a4;
-            t0 = (t0 + 0x20);
-            t0 = (t0 + t3);
-            t0 = (*(int *)((t0 + 0x0)));
-            t2 = (((int (*)(int))(sdMemBlkDestroy))(t0));
-            t0 = t2;
-            if (t0 != 0) {
-                t2 = (mwRnaErrCallFunc(t0, 0x0, 0x0, 0x0, 0x8C2A5C44));
-            } else {
-                t3 = t0;
-            }
-            t1 = (t1 + 0x1);
-            t0 = t3;
-        }
-        t1 = t2;
-        t2 = t0;
-        t0 = 0x0;
-        for (;;) {
-            if ((int)t0 >= (int)(*(int *)((a4 + 0x8)))) {
-                break;
-            }
-            t2 = t0;
-            t2 = (t2 << 2);
-            t2 = (t2 + (a4 + 0x28));
-            t2 = (*(int *)((t2 + 0x0)));
-            t1 = (((int (*)(int, int, int, int))(sdMemBlkDestroy))(t2, a5, a6, a7));
-            t2 = t1;
-            if (t2 != 0) {
-                t1 = (mwRnaErrCallFunc(t2, 0x0, 0x0, 0x0, 0x8C2A5C44));
-            } else {
-                t3 = t2;
-            }
-            t0 = (t0 + 0x1);
-            t2 = t3;
-        }
-        t0 = t1;
-        t1 = t2;
-        t2 = 0x0;
-        for (;;) {
-            if ((int)t2 >= (int)(*(int *)((a4 + 0x8)))) {
-                break;
-            }
-            t1 = (*(int *)((a4 + 0x30)));
-            t0 = (sdPstmResetPrmMw(t1, t2));
-            t1 = t0;
-            if (t1 != 0) {
-                t0 = (mwRnaErrCallFunc(t1, 0x0, 0x0, 0x0, 0x8C2A5C7C));
-            } else {
-                t3 = t1;
-            }
-            t2 = (t2 + 0x1);
-            t1 = t3;
-        }
-        t0 = thunk_sdPstmClosePort((*(int *)((a4 + 0x30))), a5, a6, a7);
-        if (t0 != 0) {
-            mwRnaErrCallFunc(t0, 0x0, 0x0, 0x0, 0x8C2A5CB0);
-        }
-        *(unsigned int *)((a4 + 0x8)) = 0x0;
-        *(unsigned int *)((a4 + 0xC)) = 0x0;
-        t0 = memset(a4, 0x0, 0x68);
-        *(unsigned int *)((a4 + 0x4)) = 0x0;
-        t1 = t0;
-    }
-    return t1;
-}
 
 int FUN_8c2890f6(void)
 {
@@ -1126,7 +1040,7 @@ int FUN_8c014478(void)
         FUN_8c27e74e();
         FUN_8c27e74e();
     }
-    syFree();
+    syFree(t8);
     return (njReleaseTexture(((int)stk + 0)));
 }
 
@@ -1434,127 +1348,7 @@ int FUN_8c09e744(int a4)
     return t29;
 }
 
-int mwlRnaAddWrPos(int a4, int a5, int a6, int a7)
-{
-    int stk[8];
-    register int t4;
-    register int t16;
-    register int t17;
-    register int t29;
-    register int t33;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t10;
-    register int t11;
-    register int t12;
-    register int t15;
 
-    mwRnaLockCs(((int)stk + 4));
-    t4 = 0x0;
-    for (;;) {
-        if ((int)t4 >= (int)(unsigned char)(*(signed char *)((a4 + 0x3)))) {
-            break;
-        }
-        t2 = a4;
-        t3 = t4;
-        t2 = (t2 + 0x10);
-        t3 = (t3 << 2);
-        t3 = (t3 + t2);
-        t1 = (*(int *)((t3 + 0x0)));
-        if (t1 == 0) {
-            *(int *)((int)stk + 0) = 0x8C2A5970;
-            mwRnaErrCallFunc(0x0, 0x0, 0x0, 0x0, 0x8C2A5970);
-        } else {
-            t10 = t1;
-            t11 = t2;
-            t12 = t3;
-        }
-        t1 = t10;
-        t4 = (t4 + 0x1);
-        t2 = t11;
-        t3 = t12;
-    }
-    t16 = 0x8C21FAF6;
-    t17 = 0x0;
-    for (;;) {
-        if ((int)t17 >= (int)(unsigned char)(*(signed char *)((a4 + 0x3)))) {
-            break;
-        }
-        *(unsigned int *)(((int)stk + 24)) = (*(int *)((((a4 + 0x18) + ((t17 << 2) << 1)) + 0x0)));
-        *(unsigned int *)(((int)stk + 28)) = (*(int *)(((((t17 << 2) << 1) + (a4 + 0x18)) + 0x4)));
-        SJ_SplitChunk((((int)stk + 4) + 0x14), ((int)((int)((*(int *)((a4 + 0x3C))) * (*(int *)((a4 + 0x8)))) / (int)0x8)), (((int)stk + 4) + 0xC), (((int)stk + 4) + 0x4));
-        t15 = a4;
-        t16 = t17;
-        t15 = (t15 + 0x10);
-        t16 = (t16 << 2);
-        t15 = (t15 + t16);
-        t15 = (*(int *)((t15 + 0x0)));
-        t29 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t15 + 0x0))) + 0x20)))))(t15, 0x0, (((int)stk + 4) + 0xC), a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-        t15 = a4;
-        t15 = (t15 + 0x10);
-        t15 = (t15 + t16);
-        t15 = (*(int *)((t15 + 0x0)));
-        t33 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t15 + 0x0))) + 0x1C)))))(t15, 0x1, (((int)stk + 4) + 0x4), a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-        t17 = (t17 + 0x1);
-    }
-    *(unsigned int *)((a4 + 0x2C)) = ((int)((int)((*(int *)((a4 + 0x2C))) + (*(int *)((a4 + 0x3C)))) % (int)(*(int *)((a4 + 0x28)))));
-    *(unsigned int *)((a4 + 0x34)) = ((*(int *)((a4 + 0x34))) + (*(int *)((a4 + 0x3C))));
-    (((struct o4C_uint *)(a4))->v) = (((((struct o4C_int *)(a4))->v)) + (*(int *)((a4 + 0x3C))));
-    *(unsigned int *)((a4 + 0x3C)) = 0x0;
-    return (mwRnaUnlockCs(((int)stk + 4)));
-}
-
-int vmsfs_init(int a4, int a5, int a6)
-{
-    register int t0;
-    register int t5;
-    int t6;
-    register int t19;
-    register int t4;
-
-    *(unsigned int *)0x8C3407F4 = 0x8C3407E0;
-    t0 = 0x8C341238;
-    for (;;) {
-        *(unsigned int *)((t0 + 0x0)) = 0x0;
-        t0 = (t0 + 0x4);
-        if ((unsigned int)t0 >= (unsigned int)0x8C341258) {
-            break;
-        }
-    }
-    memset(0x8C3407E0, 0x0, 0x14);
-    memset(0x8C3407F8, 0x0, 0xA40);
-    vmsfs_setdevicetype(0x0);
-    (((struct o8_uint *)0x8C3456F8)->v) = 0x0;
-    t5 = 0x0;
-    t6 = 0x1;
-    for (;;) {
-        t5 = (t5 + 0x1);
-        if ((a5 & t6) != 0) {
-            t4 = ((((struct o8_int *)0x8C3456F8)->v));
-            t4 = (t4 + 0x1);
-            (((struct o8_uint *)0x8C3456F8)->v) = t4;
-        }
-        t6 = (t6 << 1);
-        if ((int)t5 >= (int)0x8) {
-            break;
-        }
-    }
-    if (a6 != 0) {
-        vmsfs_init_work_normal(a4, a5);
-        *(unsigned int *)(((*(int *)0x8C3407F4) + 0x8)) = 0x0;
-    } else {
-        vmsfs_init_work_new(a4);
-        *(unsigned int *)(((*(int *)0x8C3407F4) + 0x8)) = 0x1;
-    }
-    (((struct o0_uint *)0x8C3456F8)->v) = 0x8;
-    (((struct o4_uint *)0x8C3456F8)->v) = 0x0;
-    vmsfs_setretry(0xA);
-    t19 = (((struct o0_int *)0x8C3456F8)->v);
-    memset(0x8C3454B8, 0x0, (((((t19 << 2) << 1) + t19) << 2) << 1));
-    vmsio_init();
-    return 0x0;
-}
 
 int vmsfs_fgettime(int a4, int a5, int a6)
 {

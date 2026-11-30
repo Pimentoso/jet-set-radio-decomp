@@ -1358,19 +1358,6 @@ int FUN_8c026cec(float f4)
     return 0x6C;
 }
 
-int FUN_8c01da10(int a4, int a5)
-{
-    register int t2;
-    register int t4;
-
-    if (a5 != 0) {
-        t4 = (FUN_8c0b3ccc(a4, 0x8C01DD1C, 0x8C01E140, 0x8C01DB98, 0x8C01DCC8, 0x27C, a5));
-    } else {
-        t2 = (_jtActionGetFreeID(0x6E, 0x72));
-        t4 = (_jtActionSetInit(a4, 0x8C01DD1C, 0x0, 0x8C01DB98, 0x0, 0x27C, t2, a5, 0x0));
-    }
-    return t4;
-}
 
 int FUN_8c038348(int a4)
 {
@@ -1743,19 +1730,6 @@ int FUN_8c0d70f4(int a4)
     return (*(int *)(((int)stk + 4)));
 }
 
-int mwSbSetPan(int a4, int a5, int a6)
-{
-    register int t3;
-    register int t5;
-
-    t3 = sdPstmSetPanMw((*(int *)((a4 + 0x30))), a5, ((int)((int)(((((a6 << 2) << 2) << 2) << 1) - a6) / (int)0xF)), 0x0);
-    t5 = t3;
-    if (t3 != 0) {
-        t5 = (mwRnaErrCallFunc(t3, 0x0, 0x0, 0x0, 0x8C2A5E1C));
-    }
-    *(unsigned int *)((((a5 << 2) + (a4 + 0x4C)) + 0x0)) = a6;
-    return t5;
-}
 
 int kmSetFogTableColor(Stk4 s)
 {

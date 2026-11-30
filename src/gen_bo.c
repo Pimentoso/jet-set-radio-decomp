@@ -30,32 +30,6 @@ int njPushMatrix(int);
 int FUN_8c035000(int a4, int a5, int a6, int a7, int a8, int a9, int a10, float f4, float f5);
 int FUN_8c050a7c(int a4);
 
-int FUN_8c035000(int a4, int a5, int a6, int a7, int a8, int a9, int a10, float f4, float f5)
-{
-    register int t0;
-    register float u0;
-    register float u1;
-
-    FUN_8c0c2c54();
-    FUN_8c034f18();
-    njPushMatrix(0x0);
-    u0 = (((((struct oC_float *)(((((struct o80_int *)(a4))->v))))->v)) * 0.0120000001f);
-    u1 = (*(float *)&a10 * (0.0102399997f - u0));
-    u1 = -u1;
-    jtTranslate((*(float *)&a8 * (0.0102399997f - u0)), u1, f5);
-    u0 = (((struct oC_float *)(((((struct o80_int *)(a4))->v))))->v);
-    FUN_8c104670(((f4 * 0.0350000001f) / u0), ((f4 * 0.0350000001f) / u0), (0.0350000001f / u0));
-    FUN_8c1045f8(a5);
-    if (a7 == 0) {
-        FUN_8c02f3c0(a6, -0.5f);
-    } else {
-        *(volatile short *)((a7 + 0x2));
-        *(volatile int *)((a4 + 0x88));
-        t0 = FUN_8c013de0();
-        FUN_8c0baad0(a6, a7, (float)t0, 0.0f, 0.0f, 1.0f);
-    }
-    return (njPopMatrix(0x1));
-}
 
 int FUN_8c050a7c(int a4)
 {

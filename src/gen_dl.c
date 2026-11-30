@@ -111,54 +111,6 @@ int FUN_8c0e96fc(int a4, int a5, int a6, int a7)
     return t1;
 }
 
-int FUN_8c0880f4(int a4)
-{
-
-    register int R10;
-    register int R11;
-    register int T_;
-    register int v0_0;
-    register int v0_1;
-    register int v0_2;
-    register int v0_3;
-    register int v0_4;
-    v0_0 = a4;
-    v0_4 = (((struct o70_int *)(((((struct oF4_int *)(((((struct o6C_int *)(v0_0))->v))))->v))))->v);
-    v0_2 = (0xB);
-    v0_1 = (v0_4);
-    v0_3 = (((((struct o160_int *)(v0_0))->v)));
-    if (((int)v0_4 > (int)0xB)) goto L_8C08813C;
-    v0_2 = (0x6);
-    if (((int)v0_1 < (int)0x6)) goto L_8C08813C;
-    switch ((((v0_1 - v0_2) << 2))) { case 0: goto L_8C088138; case 4: goto L_8C08813C; case 8: goto L_8C088138; case 12: goto L_8C088138; case 16: goto L_8C088138; case 20: goto L_8C088138; }
-    L_8C08813C:;
-    if ((v0_3 == 0)) goto L_8C0881C2;
-    L_8C088140:;
-    v0_1 = *(int *)((v0_3 + 0x4));
-    v0_2 = (v0_1);
-    if ((v0_1 != 106)) goto L_8C0881BC;
-    v0_3 = *(int *)((v0_3 + 0xC));
-    v0_2 = (((struct o54_int *)(v0_3))->v);
-    v0_1 = (v0_2);
-    v0_3 = (v0_3);
-    if (((unsigned int)v0_2 > (unsigned int)0x10)) goto L_8C0881B2;
-    if (((int)v0_1 < 0)) goto L_8C0881B2;
-    switch (((v0_1 << 2))) { case 0: goto L_8C0881A8; case 4: goto L_8C0881A8; case 8: goto L_8C0881A8; case 12: goto L_8C0881B2; case 16: goto L_8C0881A8; case 20: goto L_8C0881A8; case 24: goto L_8C0881A8; case 28: goto L_8C0881B2; case 32: goto L_8C0881B2; case 36: goto L_8C0881B2; case 40: goto L_8C0881B2; case 44: goto L_8C0881B2; case 48: goto L_8C0881A8; case 52: goto L_8C0881A8; case 56: goto L_8C0881B2; case 60: goto L_8C0881A8; case 64: goto L_8C0881A8; }
-    L_8C0881B2:;
-    v0_2 = ((FUN_8c0881d8(v0_0, v0_3)));
-    L_8C0881C2:;
-    return v0_2;
-    L_8C0881A8:;
-    v0_2 = ((FUN_8c088224(v0_0, v0_3)));
-    goto L_8C0881C2;
-    L_8C0881BC:;
-    v0_1 = *(int *)((v0_3 + 0x10));
-    v0_3 = (v0_1);
-    if ((v0_1 != 0)) goto L_8C088140;
-    goto L_8C0881C2;
-    L_8C088138:;
-    goto L_8C0881C2;
-}
 
 int FUN_8c06fc40(int a4)
 {

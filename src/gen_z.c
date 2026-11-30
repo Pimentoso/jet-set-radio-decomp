@@ -36,20 +36,3 @@ int sdMemBlkCheck(int a4, int a5, int a6, int a7)
     return t17;
 }
 
-int mwRnaStart(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        return (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    }
-    mwRnaLockCs(((int)stk + 4));
-    if ((*(signed char *)((a4 + 0x1))) != 0) {
-        mwRnaStop(a4);
-    }
-    *(unsigned char *)((a4 + 0x1)) = 0x4;
-    (((struct o40_uint *)(a4))->v) = ((((struct o44_int *)(a4))->v));
-    mwRnaSetTransSw(a4, 0x1);
-    return (mwRnaUnlockCs(((int)stk + 4)));
-}

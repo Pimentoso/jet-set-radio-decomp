@@ -38,7 +38,7 @@ struct oBC_int { char p[0xBC]; int v; };
 struct oBC_uint { char p[0xBC]; unsigned int v; };
 struct oC_int { char p[0xC]; int v; };
 int FUN_8c02d310(int, int);
-int FUN_8c059d28(void);
+int FUN_8c059d28(int, int);
 int FUN_8c0dac54(int);
 int FUN_8c27a488(int, int, int);
 int FUN_8c27b6f0(int, int, int, int);
@@ -121,15 +121,15 @@ int FUN_8c0b4228(int a4);
 int FUN_8c0c54d8(int a4);
 int FUN_8c29c6ba(int a4, int a5, int a6, int a7);
 int FUN_8c0b2ebc(void);
-int thunk_FUN_8c059d28(void);
-int thunk_FUN_8c059d28_8c05ddb8(void);
-int thunk_FUN_8c059d28_8c05dce0(void);
-int thunk_FUN_8c059d28_8c05db40(void);
-int thunk_FUN_8c059d28_8c06988c(void);
-int thunk_FUN_8c059d28_8c0699c4(void);
-int thunk_FUN_8c059d28_8c09b5ec(void);
-int thunk_FUN_8c059d28_8c069aa0(void);
-int thunk_FUN_8c059d28_8c0de290(void);
+int thunk_FUN_8c059d28(int, int);
+int thunk_FUN_8c059d28_8c05ddb8(int, int);
+int thunk_FUN_8c059d28_8c05dce0(int, int);
+int thunk_FUN_8c059d28_8c05db40(int, int);
+int thunk_FUN_8c059d28_8c06988c(int, int);
+int thunk_FUN_8c059d28_8c0699c4(int, int);
+int thunk_FUN_8c059d28_8c09b5ec(int, int);
+int thunk_FUN_8c059d28_8c069aa0(int, int);
+int thunk_FUN_8c059d28_8c0de290(int, int);
 int thunk_FUN_8c02d310_8c0f60e4(int a4, int a5);
 int thunk_FUN_8c02d310(int a4, int a5);
 int thunk_FUN_8c02d310_8c0f6f1c(int a4, int a5);
@@ -153,63 +153,6 @@ int thunk_sdPstmStop(int a4, int a5, int a6, int a7);
 int thunk_sdPstmSetVol(int a4, int a5, int a6, int a7);
 int thunk_sdPstmClosePort(int a4, int a5, int a6, int a7);
 
-int mwRnaSetTransSw(int a4, int a5, int a6, int a7)
-{
-    int stk[3];
-    register int t3;
-    register int t16;
-    register int t23;
-    register int t36;
-
-    *(unsigned int *)(((int)stk + 8)) = a5;
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        t36 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        (((struct o8C_uint *)(a4))->v) = 0x1;
-        if ((unsigned char)(*(signed char *)((a4 + 0x5))) == 1) {
-            mwlRnaWaitTransEnd(a4, a5, a6, a7);
-            t3 = mwRnaGetTransSw(a4);
-            if (t3 == 1) {
-                mwlRnaAddWrPos(a4);
-            } else {
-                mwlRnaAddFlshPos(a4);
-            }
-            *(unsigned char *)((a4 + 0x5)) = 0x0;
-        }
-        mwRnaLockCs(((int)stk + 4));
-        (((struct o8C_uint *)(a4))->v) = 0x0;
-        if ((*(int *)(((int)stk + 8))) == 0) {
-            t16 = mwRnaGetTransSw(a4);
-            if (t16 != 0) {
-                (((struct o50_uint *)(a4))->v) = (*(int *)((a4 + 0x2C)));
-                (((struct o54_uint *)(a4))->v) = 0x0;
-                (((struct o58_uint *)(a4))->v) = 0x0;
-                *(unsigned char *)((a4 + 0x1)) = ((*(signed char *)((a4 + 0x1))) & 0x6);
-            }
-        } else {
-            if ((*(int *)(((int)stk + 8))) == 1) {
-                t23 = mwRnaGetTransSw(a4);
-                if (t23 != 1) {
-                    *(unsigned int *)((a4 + 0x2C)) = 0x0;
-                    *(unsigned int *)((a4 + 0x30)) = 0x0;
-                    *(unsigned int *)((a4 + 0x34)) = 0x0;
-                    *(unsigned char *)((a4 + 0x6)) = 0x0;
-                    (((struct o5C_uint *)(a4))->v) = 0x0;
-                    (((struct o48_uint *)(a4))->v) = 0x0;
-                    (((struct o4C_uint *)(a4))->v) = 0x0;
-                    *(unsigned int *)((a4 + 0x3C)) = 0x0;
-                    *(unsigned char *)((a4 + 0x4)) = 0x0;
-                    (((struct o50_uint *)(a4))->v) = (*(int *)((a4 + 0x2C)));
-                    (((struct o54_uint *)(a4))->v) = 0x0;
-                    *(unsigned char *)((a4 + 0x1)) = ((*(signed char *)((a4 + 0x1))) | 0x1);
-                }
-            }
-        }
-        t36 = (mwRnaUnlockCs(((int)stk + 4)));
-    }
-    return t36;
-}
 
 int FUN_8c0d9ff8(void)
 {
@@ -278,43 +221,6 @@ int FUN_8c0d9ff8(void)
     return 0x0;
 }
 
-int mwRnaSetPlaySw(int a4, int a5, int a6, int a7)
-{
-    int stk[5];
-    register int t4;
-    register int t5;
-    register int t8;
-    register int t13;
-    register int t14;
-    register int t17;
-
-    *(unsigned int *)(((int)stk + 4)) = a5;
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        return (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    }
-    mwRnaLockCs((((int)stk + 4) + 0x4));
-    if ((*(int *)(((int)stk + 4))) == 0) {
-        t4 = mwRnaGetPlaySw(a4);
-        if (t4 != 0) {
-            t5 = *(int *)((a4 + 0x38));
-            *(unsigned int *)(((int)stk + 4)) = t5;
-            t8 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t5 + 0x0))) + 0x14)))))(t5, a5, a6, a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-            *(unsigned char *)((a4 + 0x1)) = ((*(signed char *)((a4 + 0x1))) & 0x5);
-        }
-    } else {
-        if ((*(int *)(((int)stk + 4))) == 1) {
-            t13 = mwRnaGetPlaySw(a4);
-            if (t13 != 1) {
-                t14 = *(int *)((a4 + 0x38));
-                *(unsigned int *)(((int)stk + 4)) = t14;
-                t17 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t14 + 0x0))) + 0x10)))))(t14, a5, a6, a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-                *(unsigned char *)((a4 + 0x1)) = ((*(signed char *)((a4 + 0x1))) | 0x2);
-            }
-        }
-    }
-    return (mwRnaUnlockCs((((int)stk + 4) + 0x4)));
-}
 
 void lsc_StatEnd(int a4, int a5, int a6, int a7)
 {
@@ -378,26 +284,6 @@ int kmStopDisplayFrameBuffer(void)
     return 0x0;
 }
 
-int mwSbGetPlayPos(int a4, int a5)
-{
-    int stk[4];
-    register int t16;
-    register int t5;
-
-    *(unsigned int *)(((int)stk + 12)) = a5;
-    *(unsigned int *)(((int)stk + 4)) = 0x1;
-    sdPstmGetFlg((*(int *)((a4 + 0x30))), 0x0, ((int)stk + 4));
-    t16 = 0x0;
-    if (((*(int *)(((int)stk + 4))) & 1) != 0) {
-        t5 = thunk_sdPstmGetCurAdr((*(int *)((a4 + 0x30))), (*(int *)(((int)stk + 12))), (((int)stk + 4) + 0x4));
-        if (t5 != 0) {
-            *(int *)((int)stk + 0) = 0x8C2A5DB4;
-            mwRnaErrCallFunc(t5, 0x0, 0x0, 0x0, 0x8C2A5DB4);
-        }
-        t16 = ((((int)((int)(*(int *)(((int)stk + 8))) / (int)(*(int *)((a4 + 0x10))))) << 2) << 1);
-    }
-    return t16;
-}
 
 int mwRnaExecServer(void)
 {
@@ -800,14 +686,6 @@ int FUN_8c031cb4(int a4)
     return 0xA;
 }
 
-int ADXT_SetOutPan(int a4, int a5, int a6, int a7)
-{
-    *(unsigned short *)((((a5 << 1) + (a4 + 0x42)) + 0x0)) = a6;
-    if ((int)a5 < (int)(*(signed char *)((a4 + 0x3)))) {
-        return thunk_mwRnaSetOutPan((*(int *)((a4 + 0xC))), a5, a6, a7);
-    }
-    return (FUN_8c299c96(a4, a5, a6, a7, 0x8C2A8D38));
-}
 
 int ADXT_DiscardSmpl(int a4, int a5, int a6, int a7)
 {
@@ -833,16 +711,6 @@ int FUN_8c02beb4(int a4)
     return (a4 << 2);
 }
 
-int mwSbStop(int a4, int a5, int a6, int a7)
-{
-    register int t1;
-
-    t1 = thunk_sdPstmStop((*(int *)((a4 + 0x30))), a5, a6, a7);
-    if (t1 != 0) {
-        mwRnaErrCallFunc(t1, 0x0, 0x0, 0x0, 0x8C2A5D50);
-    }
-    return mwlSbFlushCmd(a4, 0x0);
-}
 
 int BupExit(int a4)
 {
@@ -906,49 +774,49 @@ int FUN_8c0b2ebc(void)
     return syFree((*(int *)0x8C2EB990));
 }
 
-int thunk_FUN_8c059d28(void)
+int thunk_FUN_8c059d28(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c05ddb8(void)
+int thunk_FUN_8c059d28_8c05ddb8(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c05dce0(void)
+int thunk_FUN_8c059d28_8c05dce0(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c05db40(void)
+int thunk_FUN_8c059d28_8c05db40(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c06988c(void)
+int thunk_FUN_8c059d28_8c06988c(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c0699c4(void)
+int thunk_FUN_8c059d28_8c0699c4(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c09b5ec(void)
+int thunk_FUN_8c059d28_8c09b5ec(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c069aa0(void)
+int thunk_FUN_8c059d28_8c069aa0(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
-int thunk_FUN_8c059d28_8c0de290(void)
+int thunk_FUN_8c059d28_8c0de290(int a4, int a5)
 {
-    return FUN_8c059d28();
+    return FUN_8c059d28(a4, a5);
 }
 
 int thunk_FUN_8c02d310_8c0f60e4(int a4, int a5)

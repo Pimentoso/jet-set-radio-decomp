@@ -165,6 +165,269 @@ int FUN_8c060b3c(int a4, int a5, int a6, int a7);
 int FUN_8c062750(int a4);
 int FUN_8c090070(int a4);
 
+int FUN_8c090070(int a4)
+{
+    int stk[32];
+    register int t4;
+    register int t5;
+    register int t8;
+    register int t11;
+    register int t12;
+    register int t222;
+    register int t17;
+    register int t18;
+    register int t20;
+    register int t22;
+    register int t25;
+    register int t29;
+    register int t38;
+    register int t40;
+    register int t41;
+    register int t47;
+    register int t52;
+    register int t61;
+    register int t62;
+    register int t68;
+    register int t95;
+    register int t106;
+    register int t107;
+    register int t108;
+    register int t113;
+    register float u119;
+    register int t122;
+    register int t123;
+    register float u124;
+    register int t126;
+    register int t149;
+    register int t151;
+    register float u156;
+    register float u157;
+    register int t161;
+    register float u166;
+    register float u167;
+    register int t169;
+    register int t175;
+    register int t181;
+    register int t192;
+    register int t198;
+    register int t204;
+    register int t210;
+    register int t220;
+    register int t16;
+    register int t19;
+    register float u21;
+    register int t50;
+    int t81;
+    register int t102;
+    register int t136;
+    register float u137;
+    register int t130;
+    register float u131;
+    register int t217;
+
+    FUN_8c0c1d70(0x0);
+    t4 = (((struct oE8_int *)(((*(int *)0x8C80034C) + ((FUN_8c013ca8(((((struct o70_int *)(a4))->v)), 0x4)) << 2))))->v);
+    t5 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))(0x78, 0x5A, t4, 0xFF00A2FF, -0.200000003f, 0.800000012f);
+    t8 = *(signed char *)((0x8C110714 + (FUN_8c013ca8(((((struct o70_int *)(a4))->v)), 0x4))));
+    FUN_8c02f6f0((unsigned char)t8, (((int)stk + 8) + 0xC));
+    *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
+    *(int *)((int)stk + 0) = 0x8C1BB673;
+    sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
+    t11 = FUN_8c0c1bec((((int)stk + 8) + 0x3E), 0.800000012f);
+    t12 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((0x136 - t11), 0x5A, (((int)stk + 8) + 0x3E), 0xFF00A2FF, -0.200000003f, 0.800000012f);
+    t222 = (((struct o70_int *)(a4))->v);
+    if ((t222 != 0) && (t222 != 4)) {
+        *(unsigned int *)(((int)stk + 16)) = 0x5;
+    } else {
+        *(unsigned int *)(((int)stk + 16)) = 0x4;
+    }
+    if ((int)(*(int *)(((int)stk + 16))) > 0) {
+        *(unsigned int *)(((int)stk + 8)) = 0x0;
+        t17 = 0x0;
+        t18 = 0x0;
+        t20 = 0x0;
+        for (;;) {
+            t22 = (((struct o70_int *)(a4))->v);
+            *(unsigned int *)(((int)stk + 12)) = (*(int *)(((0x8C110340 + ((((t22 << 2) + t22) << 2) << 1)) + t18)));
+            t25 = *(signed char *)(((0x8C110344 + ((((t22 << 2) + t22) << 2) << 1)) + t18));
+            FUN_8c0c1d70(0x1);
+            if ((*(int *)(((int)stk + 12))) != 0) {
+                t29 = FUN_8c013de0(((((struct o70_int *)(a4))->v)), 0x4);
+                if (t29 == 0) {
+                    t16 = 0x8C104340;
+                    t38 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((*(float *)((t16 + 0x0))) + (*(float *)(((t18 + 0x8C104290) + 0x0)))), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o4_float *)(t16))->v))), ((((struct oD0_int *)(((*(int *)0x8C80034C) + ((signed char)t25 << 2))))->v)), (*(int *)((((signed char)t25 << 2) + 0x8C1BB610))), -0.200000003f, ((((struct oC_float *)0x8C1043AC)->v)));
+                    t50 = t16;
+                } else {
+                    t16 = (signed char)t25;
+                    t16 = (t16 << 2);
+                    t40 = *(int *)((t16 + 0x8C1BB610));
+                    t41 = (((struct oD0_int *)(((*(int *)0x8C80034C) + t16)))->v);
+                    t16 = 0x8C090028;
+                    t47 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C104318) + 0x0)))), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C10431C + t18) + 0x0)))), t41, t40, -0.200000003f, (*(float *)(((0x8C104368 + t17) + 0x0))));
+                    t50 = 0x8C090028;
+                }
+                t16 = t50;
+                t52 = (((struct o70_int *)(a4))->v);
+                FUN_8c090900((signed char)(*(signed char *)(((((((t52 << 2) + t52) << 2) << 1) + 0x8C110345) + t18))), t20);
+            }
+            FUN_8c0c1d70(0x0);
+            t61 = (((struct o70_int *)(a4))->v);
+            t62 = FUN_8c013de0(t61, 0x4);
+            if (t62 != 0) {
+                t68 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(*(float *)(((t18 + 0x8C104268) + 0x0))), (int)(*(float *)(((0x8C10426C + t18) + 0x0))), (*(int *)(((*(int *)(((int)stk + 8))) + 0x8C1BB5FC))), 0xFF00A2FF, -0.200000003f, (*(float *)(((t17 + 0x8C10435C) + 0x0))));
+            } else {
+                if ((int)t61 <= (int)0x8) {
+                    if ((int)t61 >= (int)0x8) {
+                        t19 = t61;
+                        t19 = (t19 + t20);
+                        t19 = (t19 + 0x1);
+                    } else {
+                        if ((int)t61 <= 0) {
+                            if (t61 != 0) {
+                            } else {
+                                t19 = t61;
+                                t19 = (t19 + t20);
+                                t19 = (t19 + 0x1);
+                            }
+                        } else {
+                            if (t61 != 4) {
+                            } else {
+                                t19 = t61;
+                                t19 = (t19 + t20);
+                                t19 = (t19 + 0x1);
+                            }
+                        }
+                    }
+                } else {
+                    if ((int)t61 <= (int)0xC) {
+                        if (t61 != 12) {
+                        } else {
+                            t19 = 0x16;
+                        }
+                    } else {
+                        if (t61 != 16) {
+                        } else {
+                            t19 = 0x1B;
+                        }
+                    }
+                }
+                if (((unsigned char)(*(signed char *)((0x8C11066F + t19))) != 1) && (t81 = *(int *)0x8C11033C, t81 == 0)) {
+                } else {
+                    if (t61 == 12) {
+                        t95 = (((struct oFC_int *)((*(int *)0x8C80034C)))->v);
+                        if ((int)t20 > 0) {
+                            break;
+                        }
+                        t102 = t95;
+                    } else {
+                        if (t61 == 16) {
+                            t102 = (((struct o100_int *)((*(int *)0x8C80034C)))->v);
+                            if ((int)t20 > 0) {
+                                return 0x100;
+                            }
+                        } else {
+                            t102 = (*(int *)(((((t61 + 0x8) + t20) << 2) + (*(int *)0x8C80034C))));
+                        }
+                    }
+                    t106 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(*(float *)(((t18 + 0x8C104290) + 0x0))), (int)(*(float *)(((0x8C104294 + t18) + 0x0))), t102, 0xFF00A2FF, -0.200000003f, ((((struct o0_float *)0x8C1043AC)->v)));
+                }
+            }
+            t107 = (((struct o70_int *)(a4))->v);
+            t108 = FUN_8c013de0(t107, 0x4);
+            if (t108 != 1) {
+                FUN_8c02f6f0((*(int *)(((int)stk + 12))), (((int)stk + 8) + 0xC));
+                *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
+                *(int *)((int)stk + 0) = 0x8C1BB673;
+                sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
+            } else {
+                t113 = *(int *)(((((((t107 << 2) + t107) << 2) << 1) + 0x8C110340) + t18));
+                u21 = (float)t113;
+                if (0.0f > u21) {
+                    u21 = (u21 + 4.2949673e+09f);
+                }
+                u119 = (float)t113;
+                if (0.0f > (float)t113) {
+                    u119 = ((float)t113 + 4.2949673e+09f);
+                }
+                if (u119 == 0.0f) {
+                    *(int *)((int)stk + 4) = 0x8C1BB676;
+                    sprintf((((int)stk + 4) + 0x42), 0x0, 0x0, 0x0, 0x8C1BB676);
+                } else {
+                    u21 = (u21 / 100000.0f);
+                    if ((int)0xD > (int)0x0) {
+                        t122 = (((((t107 << 2) + t107) << 2) << 1) + 0x8C110340);
+                        t123 = 0x0;
+                        u124 = u119;
+                        for (;;) {
+                            if (t123 == 8) {
+                                *(int *)((int)stk + 4) = 0x8C1BB679;
+                                sprintf((t123 + (((int)stk + 4) + 0x10)), 0x0, 0x0, 0x0, 0x8C1BB679);
+                                t123 = (t123 - 1);
+                            } else {
+                                if (!(1.0f > u21)) {
+                                    t126 = FUN_8c013de0((int)u21, 0xA);
+                                    FUN_8c02f6f0(t126, (t123 + (((int)stk + 8) + 0xC)));
+                                } else {
+                                    *(unsigned char *)((t123 + (((int)stk + 8) + 0xC))) = 0x20;
+                                    *(unsigned char *)((t123 + (((int)stk + 8) + 0xD))) = 0x20;
+                                    t130 = t122;
+                                    u131 = u124;
+                                }
+                                u124 = u131;
+                                t122 = t130;
+                                u21 = (u21 * 10.0f);
+                                t136 = t122;
+                                u137 = u124;
+                            }
+                            u124 = u137;
+                            t122 = t136;
+                            t123 = (t123 + 0x2);
+                            if ((int)0xD <= (int)t123) {
+                                break;
+                            }
+                        }
+                    }
+                    *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
+                    *(int *)((int)stk + 0) = 0x8C1BB67B;
+                    sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB67B);
+                }
+            }
+            t149 = FUN_8c013de0(((((struct o70_int *)(a4))->v)), 0x4);
+            if (t149 != 0) {
+                if (t149 == 1) {
+                    t151 = FUN_8c0c1bec((((int)stk + 8) + 0x3E), (*(float *)(((0x8C104364 + t17) + 0x0))));
+                    u156 = *(float *)(((0x8C10426C + t18) + 0x0));
+                    u157 = *(float *)(((0x8C1042BC + t18) + 0x0));
+                    t217 = (((int (*)(int, int, int, int, float, float, float))(FUN_8c090028))((int)(((((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042B8) + 0x0)))) + (float)(*(int *)(((*(int *)(((int)stk + 8))) + 0x8C104348)))) - (float)t151) + 36.0f), (int)(u156 + u157), (((int)stk + 8) + 0x3E), 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104364 + t17) + 0x0))), (u156 + u157)));
+                } else {
+                    t161 = FUN_8c0c1bec((((int)stk + 8) + 0xC), (*(float *)(((0x8C104364 + t17) + 0x0))));
+                    u166 = *(float *)(((0x8C10426C + t18) + 0x0));
+                    u167 = *(float *)(((0x8C1042BC + t18) + 0x0));
+                    t169 = ((int (*)(int, int, int, int, float, float, float))(FUN_8c090028))((int)((((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042B8) + 0x0)))) + (float)(*(int *)(((*(int *)(((int)stk + 8))) + 0x8C104348)))) - (float)t161), (int)(u166 + u167), (((int)stk + 8) + 0x3E), 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104364 + t17) + 0x0))), (u166 + u167));
+                    t175 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042E8) + 0x0)))), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C1042EC + t18) + 0x0)))), 0x8C1BB684, 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104360 + t17) + 0x0))));
+                    t181 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042E8) + 0x0)))) + 12.0f), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C1042EC + t18) + 0x0)))), 0x8C1BB687, 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104360 + t17) + 0x0))));
+                    t217 = (((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042E8) + 0x0)))) + 24.0f), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C1042EC + t18) + 0x0)))), 0x8C1BB68A, 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104360 + t17) + 0x0)))));
+                }
+            } else {
+                t192 = FUN_8c0c1bec((((int)stk + 8) + 0xC), ((((struct o8_float *)0x8C1043AC)->v)));
+                t198 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((((((struct o0_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))) + 134.0f) - (float)t192), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o4_float *)0x8C1042E0)->v))), (((int)stk + 8) + 0x3E), 0xFFF0F000, -0.200000003f, ((((struct o8_float *)0x8C1043AC)->v)));
+                t204 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((((struct o30_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o34_float *)0x8C1042E0)->v))), 0x8C1BB684, 0xFFF0F000, -0.200000003f, ((((struct o4_float *)0x8C1043AC)->v)));
+                t210 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((((((struct o30_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))) + 12.0f), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o34_float *)0x8C1042E0)->v))), 0x8C1BB687, 0xFFF0F000, -0.200000003f, ((((struct o4_float *)0x8C1043AC)->v)));
+                t217 = (((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((((((struct o30_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))) + 24.0f), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o34_float *)0x8C1042E0)->v))), 0x8C1BB68A, 0xFFF0F000, -0.200000003f, ((((struct o4_float *)0x8C1043AC)->v))));
+            }
+            t220 = *(int *)(((int)stk + 16));
+            t20 = (t20 + 0x1);
+            t18 = (t18 + 0x8);
+            t17 = (t17 + 0x10);
+            *(unsigned int *)(((int)stk + 8)) = ((*(int *)(((int)stk + 8))) + 0x4);
+            if ((int)t220 > (int)t20) continue;
+            return t217;
+        }
+        t222 = 0xFC;
+    }
+    return t222;
+}
+
 int FUN_8c0aa6c4(int a4)
 {
     int stk[109];
@@ -517,335 +780,6 @@ int FUN_8c0aa6c4(int a4)
     return (FUN_8c27a9f8());
 }
 
-int FUN_8c060b3c(int a4, int a5, int a6, int a7)
-{
-
-    register int R1;
-    register int R8;
-    register int R9;
-    register int R10;
-    register int R12;
-    register int T_;
-    register int v0_0;
-    register int v0_1;
-    register int v0_2;
-    register int v0_3;
-    register int v0_4;
-    register int v0_5;
-    register int v0_6;
-    register int v0_7;
-    register int v0_8;
-    register float w0_0;
-    v0_8 = a4;
-    v0_3 = a5;
-    v0_1 = a6;
-    v0_2 = a7;
-    v0_0 = (v0_8);
-    v0_4 = (((((struct o30C_int *)(v0_8))->v)));
-    if ((((*(int *)0x8C2E65D0) & 0x40) != 0)) goto L_8C060B5C;
-    v0_5 = (FUN_8c04a9ac(0x40)) == 0;
-    if (v0_5) goto L_8C060C14;
-    L_8C060B5C:;
-    v0_6 = (((struct o30C_int *)(v0_0))->v);
-    v0_5 = (0x30C);
-    v0_7 = (v0_6);
-    if (((int)v0_6 <= 0)) goto L_8C060B94;
-    if (((int)0x7 < (int)v0_7)) goto L_8C060B94;
-    *(unsigned int *)((v0_0 + v0_5)) = (v0_7 - 1);
-    _jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x0, 0xFFFFFFFF);
-    L_8C060CD0:;
-    v0_5 = (((struct o30C_int *)(v0_0))->v);
-    v0_6 = (v0_5);
-    if (!(((int)v0_5 <= (int)0x11))) goto L_8C061070;
-    if (((int)v0_6 >= 0)) goto L_8C060CE6;
-    goto L_8C061070;
-    L_8C061070:;
-    (((struct o310_uint *)(v0_0))->v) = 0x0;
-    v0_5 = (((struct o30C_int *)(v0_0))->v);
-    v0_7 = (v0_5);
-    v0_8 = (0x30C);
-    if (((int)v0_5 < (int)0xA)) goto L_8C06111E;
-    if (((int)0x11 <= (int)v0_7)) goto L_8C06111E;
-    (((struct o27C_uint *)(v0_0))->v) = (v0_7 - 10);
-    v0_6 = (0x27C);
-    if (((*(int *)((v0_0 + v0_8))) == v0_4)) goto L_8C06111E;
-    v0_6 = *(int *)((v0_0 + v0_6));
-    v0_4 = (((struct o6C_int *)(v0_0))->v);
-    v0_5 = (v0_4);
-    v0_6 = ((((((((v0_6 << 2) << 1) + v0_6) << 2) << 1) + v0_0) + 0x80));
-    if ((v0_4 == 3)) goto L_8C0610D4;
-    if ((v0_5 == 4)) goto L_8C0610F0;
-    if (!((v0_5 == 5))) goto L_8C06111E;
-    (((struct o2DC_uint *)(v0_0))->v) = (*(int *)((v0_6 + 0x30)));
-    (((struct o2E0_uint *)(v0_0))->v) = (*(int *)((v0_6 + 0x34)));
-    (((struct o2E4_uint *)(v0_0))->v) = (*(int *)((v0_6 + 0x38)));
-    goto L_8C06111E;
-    L_8C06111E:;
-    v0_4 = *(int *)0x8C2E65D0;
-    v0_6 = (v0_4);
-    if (((v0_4 & 0x4) != 0)) goto L_8C06112E;
-    if (((v0_6 & 0x2) == 0)) goto L_8C0613BE;
-    v0_4 = (((struct o30C_int *)(v0_0))->v);
-    v0_5 = (v0_4);
-    v0_7 = (0x30C);
-    if ((v0_4 != 6)) goto L_8C0613A0;
-    FUN_8c05e944(v0_0, v0_3, v0_1, v0_2);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x3, 0xFFFFFFFF)));
-    L_8C0613D0:;
-    return v0_5;
-    L_8C0613A0:;
-    if (((int)v0_5 < (int)0x8)) goto L_8C0613B8;
-    v0_1 = FUN_8c05eabc(v0_0, v0_3, v0_1, v0_2);
-    v0_5 = (v0_1);
-    if ((v0_1 == 0)) goto L_8C0613BE;
-    goto L_8C0613D0;
-    L_8C0613BE:;
-    v0_5 = (0x200);
-    if ((((*(int *)0x8C2E65D0) & 0x200) == 0)) goto L_8C0613D0;
-    (((struct o2F8_uint *)(v0_0))->v) = 0x1;
-    v0_5 = (0x2F8);
-    goto L_8C0613D0;
-    L_8C0613B8:;
-    *(unsigned int *)((v0_0 + v0_7)) = 0x6;
-    goto L_8C0613BE;
-    L_8C06112E:;
-    v0_4 = (((struct o30C_int *)(v0_0))->v);
-    v0_6 = (v0_4);
-    v0_7 = (v0_4);
-    if (!(((int)v0_4 <= (int)0x11))) goto L_8C06134C;
-    if (((int)v0_7 >= 0)) goto L_8C061146;
-    goto L_8C06134C;
-    L_8C06134C:;
-    if (((int)v0_7 < (int)0x8)) goto L_8C0613BE;
-    v0_1 = FUN_8c05eabc(v0_0, v0_3, v0_1, v0_2);
-    v0_5 = (v0_1);
-    if ((v0_1 == 0)) goto L_8C0613BE;
-    goto L_8C0613D0;
-    L_8C061146:;
-    switch (((v0_6 << 2))) { case 0: goto L_8C0611AC; case 4: goto L_8C0611E0; case 8: goto L_8C061214; case 12: goto L_8C061248; case 16: goto L_8C06126C; case 20: goto L_8C061290; case 24: goto L_8C0612C0; case 28: goto L_8C0612E8; case 32: goto L_8C06134C; case 36: goto L_8C06134C; case 40: goto L_8C06134C; case 44: goto L_8C06134C; case 48: goto L_8C06134C; case 52: goto L_8C06134C; case 56: goto L_8C06134C; case 60: goto L_8C06134C; case 64: goto L_8C06134C; case 68: goto L_8C061318; }
-    L_8C061318:;
-    (((struct o27C_uint *)(v0_0))->v) = ((((struct o278_int *)(v0_0))->v));
-    (((struct o2F4_uint *)(v0_0))->v) = 0x1;
-    _jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x1, 0xFFFFFFFF);
-    goto L_8C0613BE;
-    L_8C0612E8:;
-    FUN_8c065a38(v0_0);
-    FUN_8c04a980(0x4);
-    v0_5 = ((_jtSndActSeSet(0x2, 0x0, 0x0, 0x1, 0x4, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C0612C0:;
-    FUN_8c05e944(v0_0, v0_3, v0_1, v0_2);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x3, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C061290:;
-    FUN_8c065a38(v0_0);
-    FUN_8c04a980(0x5);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x1, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C06126C:;
-    FUN_8c05ec50(v0_0);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x1, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C061248:;
-    FUN_8c05ec34(v0_0);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x1, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C061214:;
-    if ((((((struct o6C_int *)(v0_0))->v)) != 5)) goto L_8C061222;
-    goto L_8C0613BE;
-    L_8C061222:;
-    FUN_8c05ebd8(v0_0);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x1, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C0611E0:;
-    if ((((((struct o6C_int *)(v0_0))->v)) != 4)) goto L_8C0611EE;
-    goto L_8C0613BE;
-    L_8C0611EE:;
-    FUN_8c05eb94(v0_0);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x1, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C0611AC:;
-    if ((((((struct o6C_int *)(v0_0))->v)) != 3)) goto L_8C0611BA;
-    goto L_8C0613BE;
-    L_8C0611BA:;
-    FUN_8c05eb50(v0_0);
-    v0_5 = ((_jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x1, 0xFFFFFFFF)));
-    goto L_8C0613D0;
-    L_8C0610F0:;
-    v0_3 = *(int *)(((v0_6 + 0x3C) + 0x4));
-    (((struct o2E8_uint *)(v0_0))->v) = (*(int *)(((v0_6 + 0x3C) + 0x0)));
-    *(unsigned int *)(((v0_0 + 0x2E8) + 0x4)) = v0_3;
-    *(unsigned int *)(((v0_0 + 0x2E8) + 0x8)) = (*(int *)(((v0_6 + 0x3C) + 0x8)));
-    v0_3 = (0x2E8);
-    goto L_8C06111E;
-    L_8C0610D4:;
-    v0_3 = *(int *)(((v0_6 + 0x24) + 0x4));
-    (((struct o2D0_uint *)(v0_0))->v) = (*(int *)(((v0_6 + 0x24) + 0x0)));
-    *(unsigned int *)(((v0_0 + 0x2D0) + 0x4)) = v0_3;
-    *(unsigned int *)(((v0_0 + 0x2D0) + 0x8)) = (*(int *)(((v0_6 + 0x24) + 0x8)));
-    v0_3 = (0x2D0);
-    goto L_8C06111E;
-    L_8C060CE6:;
-    switch (((v0_6 << 2))) { case 0: goto L_8C060D40; case 4: goto L_8C060D68; case 8: goto L_8C060D98; case 12: goto L_8C060DC8; case 16: goto L_8C060DF8; case 20: goto L_8C060E28; case 24: goto L_8C060E50; case 28: goto L_8C060E78; case 32: goto L_8C060EA8; case 36: goto L_8C060F84; case 40: goto L_8C061070; case 44: goto L_8C061070; case 48: goto L_8C061070; case 52: goto L_8C061070; case 56: goto L_8C061070; case 60: goto L_8C061070; case 64: goto L_8C061070; case 68: goto L_8C061030; }
-    L_8C061030:;
-    (((struct o314_float *)(v0_0))->v) = 67.0f;
-    (((struct o318_float *)(v0_0))->v) = 83.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x2;
-    (((struct o27C_uint *)(v0_0))->v) = 0x9;
-    w0_0 = (83.0f);
-    goto L_8C06111E;
-    L_8C060F84:;
-    (((struct o314_float *)(v0_0))->v) = 0.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x0;
-    (((struct o27C_uint *)(v0_0))->v) = 0x8;
-    w0_0 = (0.0f);
-    if ((((((struct o30C_int *)(v0_0))->v)) != v0_4)) goto L_8C060FAE;
-    goto L_8C06111E;
-    L_8C060FAE:;
-    if ((((((struct o278_int *)(v0_0))->v)) == 0)) goto L_8C060FF8;
-    (((struct o2DC_uint *)(v0_0))->v) = (*(int *)(((v0_0 + 0xC8) + 0x30)));
-    (((struct o2E0_uint *)(v0_0))->v) = (*(int *)(((v0_0 + 0xC8) + 0x34)));
-    (((struct o2E4_uint *)(v0_0))->v) = (*(int *)(((v0_0 + 0xC8) + 0x38)));
-    goto L_8C06111E;
-    L_8C060FF8:;
-    (((struct o2DC_uint *)(v0_0))->v) = ((((struct o2A8_int *)(v0_0))->v));
-    (((struct o2E0_uint *)(v0_0))->v) = ((((struct o2AC_int *)(v0_0))->v));
-    (((struct o2E4_uint *)(v0_0))->v) = ((((struct o2B0_int *)(v0_0))->v));
-    goto L_8C06111E;
-    L_8C060EA8:;
-    (((struct o314_float *)(v0_0))->v) = 0.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x0;
-    (((struct o27C_uint *)(v0_0))->v) = ((((struct o278_int *)(v0_0))->v));
-    w0_0 = (0.0f);
-    if ((((((struct o30C_int *)(v0_0))->v)) != v0_4)) goto L_8C060ED6;
-    goto L_8C06111E;
-    L_8C060ED6:;
-    v0_4 = (((struct o6C_int *)(v0_0))->v);
-    v0_5 = (v0_4);
-    if ((v0_4 == 3)) goto L_8C060F04;
-    if ((v0_5 == 4)) goto L_8C060F28;
-    if ((v0_5 == 5)) goto L_8C060F4C;
-    goto L_8C06111E;
-    L_8C060F4C:;
-    (((struct o2DC_uint *)(v0_0))->v) = ((((struct o2A8_int *)(v0_0))->v));
-    (((struct o2E0_uint *)(v0_0))->v) = ((((struct o2AC_int *)(v0_0))->v));
-    (((struct o2E4_uint *)(v0_0))->v) = ((((struct o2B0_int *)(v0_0))->v));
-    goto L_8C06111E;
-    L_8C060F28:;
-    v0_3 = *(int *)(((v0_0 + 0x2B4) + 0x4));
-    (((struct o2E8_uint *)(v0_0))->v) = ((((struct o2B4_int *)(v0_0))->v));
-    *(unsigned int *)(((v0_0 + 0x2E8) + 0x4)) = v0_3;
-    *(unsigned int *)(((v0_0 + 0x2E8) + 0x8)) = (*(int *)(((v0_0 + 0x2B4) + 0x8)));
-    v0_3 = (0x2E8);
-    goto L_8C06111E;
-    L_8C060F04:;
-    v0_3 = *(int *)(((v0_0 + 0x29C) + 0x4));
-    (((struct o2D0_uint *)(v0_0))->v) = ((((struct o29C_int *)(v0_0))->v));
-    *(unsigned int *)(((v0_0 + 0x2D0) + 0x4)) = v0_3;
-    *(unsigned int *)(((v0_0 + 0x2D0) + 0x8)) = (*(int *)(((v0_0 + 0x29C) + 0x8)));
-    v0_3 = (0x2D0);
-    goto L_8C06111E;
-    L_8C060E78:;
-    (((struct o314_float *)(v0_0))->v) = 67.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x2;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060E50:;
-    (((struct o314_float *)(v0_0))->v) = 0.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x2;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060E28:;
-    (((struct o314_float *)(v0_0))->v) = 0.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x3;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060DF8:;
-    (((struct o314_float *)(v0_0))->v) = 160.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x1;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060DC8:;
-    (((struct o314_float *)(v0_0))->v) = 120.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x1;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060D98:;
-    (((struct o314_float *)(v0_0))->v) = 80.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x1;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060D68:;
-    (((struct o314_float *)(v0_0))->v) = 40.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x1;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060D40:;
-    (((struct o314_float *)(v0_0))->v) = 0.0f;
-    (((struct o318_float *)(v0_0))->v) = 0.0f;
-    (((struct o310_uint *)(v0_0))->v) = 0x1;
-    w0_0 = (0.0f);
-    goto L_8C06111E;
-    L_8C060B94:;
-    if (((int)v0_7 <= (int)0x8)) goto L_8C060BE0;
-    if (((int)0x11 <= (int)v0_7)) goto L_8C060BE0;
-    (((struct o30C_uint *)(v0_0))->v) = (((((struct o30C_int *)(v0_0))->v)) - 1);
-    v0_5 = (((struct o30C_int *)(v0_0))->v);
-    v0_6 = (v0_5);
-    v0_7 = (0x30C);
-    if ((v0_5 != 9)) goto L_8C060BC2;
-    if ((((((struct o6C_int *)(v0_0))->v)) == 5)) goto L_8C060BC2;
-    *(unsigned int *)((v0_0 + v0_7)) = (v0_6 - 1);
-    L_8C060BC2:;
-    _jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x0, 0xFFFFFFFF);
-    goto L_8C060CD0;
-    L_8C060BE0:;
-    if ((v0_7 != 17)) goto L_8C060CD0;
-    (((struct o30C_uint *)(v0_0))->v) = (((((struct o278_int *)(v0_0))->v)) + 0x9);
-    _jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x0, 0xFFFFFFFF);
-    goto L_8C060CD0;
-    L_8C060C14:;
-    v0_8 = (0x80);
-    if ((((*(int *)0x8C2E65D0) & 0x80) != 0)) goto L_8C060C2A;
-    v0_5 = (FUN_8c04a9ac(v0_8)) == 0;
-    if (v0_5) goto L_8C060CD0;
-    L_8C060C2A:;
-    v0_6 = (((struct o30C_int *)(v0_0))->v);
-    v0_5 = (0x30C);
-    v0_7 = (v0_6);
-    v0_8 = (0x30C);
-    if (((int)0x7 <= (int)v0_6)) goto L_8C060C64;
-    *(unsigned int *)((v0_0 + v0_5)) = (v0_7 + 0x1);
-    _jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x0, 0xFFFFFFFF);
-    goto L_8C060CD0;
-    L_8C060C64:;
-    if (((int)v0_7 < (int)0x8)) goto L_8C060CD0;
-    v0_6 = (0x11);
-    if (((int)0x11 <= (int)v0_7)) goto L_8C060CD0;
-    if (((unsigned int)(((((struct o278_int *)(v0_0))->v)) + 0x9) <= (unsigned int)v0_7)) goto L_8C060CB8;
-    *(unsigned int *)((v0_0 + v0_8)) = (v0_7 + 0x1);
-    v0_5 = *(int *)((v0_0 + v0_8));
-    v0_6 = (v0_5);
-    if ((v0_5 != 9)) goto L_8C060C98;
-    if ((((((struct o6C_int *)(v0_0))->v)) == 5)) goto L_8C060C98;
-    *(unsigned int *)((v0_0 + v0_8)) = (v0_6 + 0x1);
-    L_8C060C98:;
-    _jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x0, 0xFFFFFFFF);
-    goto L_8C060CD0;
-    L_8C060CB8:;
-    *(unsigned int *)((v0_0 + v0_8)) = v0_6;
-    _jtSndActSeSet(0x1, 0x0, 0x0, 0x0, 0x0, 0xFFFFFFFF);
-    goto L_8C060CD0;
-}
 
 int FUN_8c062750(int a4)
 {
@@ -1086,267 +1020,4 @@ int FUN_8c062750(int a4)
         }
     }
     return (FUN_8c0c78fc(0xFF787878, 0x0, (u26 - u31), (u28 - u32), (u26 + u33), (u28 + u34), -1.0f));
-}
-
-int FUN_8c090070(int a4)
-{
-    int stk[32];
-    register int t4;
-    register int t5;
-    register int t8;
-    register int t11;
-    register int t12;
-    register int t222;
-    register int t17;
-    register int t18;
-    register int t20;
-    register int t22;
-    register int t25;
-    register int t29;
-    register int t38;
-    register int t40;
-    register int t41;
-    register int t47;
-    register int t52;
-    register int t61;
-    register int t62;
-    register int t68;
-    register int t95;
-    register int t106;
-    register int t107;
-    register int t108;
-    register int t113;
-    register float u119;
-    register int t122;
-    register int t123;
-    register float u124;
-    register int t126;
-    register int t149;
-    register int t151;
-    register float u156;
-    register float u157;
-    register int t161;
-    register float u166;
-    register float u167;
-    register int t169;
-    register int t175;
-    register int t181;
-    register int t192;
-    register int t198;
-    register int t204;
-    register int t210;
-    register int t220;
-    register int t16;
-    register int t19;
-    register float u21;
-    register int t50;
-    int t81;
-    register int t102;
-    register int t136;
-    register float u137;
-    register int t130;
-    register float u131;
-    register int t217;
-
-    FUN_8c0c1d70(0x0);
-    t4 = (((struct oE8_int *)(((*(int *)0x8C80034C) + ((FUN_8c013ca8(((((struct o70_int *)(a4))->v)), 0x4)) << 2))))->v);
-    t5 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))(0x78, 0x5A, t4, 0xFF00A2FF, -0.200000003f, 0.800000012f);
-    t8 = *(signed char *)((0x8C110714 + (FUN_8c013ca8(((((struct o70_int *)(a4))->v)), 0x4))));
-    FUN_8c02f6f0((unsigned char)t8, (((int)stk + 8) + 0xC));
-    *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
-    *(int *)((int)stk + 0) = 0x8C1BB673;
-    sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
-    t11 = FUN_8c0c1bec((((int)stk + 8) + 0x3E), 0.800000012f);
-    t12 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((0x136 - t11), 0x5A, (((int)stk + 8) + 0x3E), 0xFF00A2FF, -0.200000003f, 0.800000012f);
-    t222 = (((struct o70_int *)(a4))->v);
-    if ((t222 != 0) && (t222 != 4)) {
-        *(unsigned int *)(((int)stk + 16)) = 0x5;
-    } else {
-        *(unsigned int *)(((int)stk + 16)) = 0x4;
-    }
-    if ((int)(*(int *)(((int)stk + 16))) > 0) {
-        *(unsigned int *)(((int)stk + 8)) = 0x0;
-        t17 = 0x0;
-        t18 = 0x0;
-        t20 = 0x0;
-        for (;;) {
-            t22 = (((struct o70_int *)(a4))->v);
-            *(unsigned int *)(((int)stk + 12)) = (*(int *)(((0x8C110340 + ((((t22 << 2) + t22) << 2) << 1)) + t18)));
-            t25 = *(signed char *)(((0x8C110344 + ((((t22 << 2) + t22) << 2) << 1)) + t18));
-            FUN_8c0c1d70(0x1);
-            if ((*(int *)(((int)stk + 12))) != 0) {
-                t29 = FUN_8c013de0(((((struct o70_int *)(a4))->v)), 0x4);
-                if (t29 == 0) {
-                    t16 = 0x8C104340;
-                    t38 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((*(float *)((t16 + 0x0))) + (*(float *)(((t18 + 0x8C104290) + 0x0)))), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o4_float *)(t16))->v))), ((((struct oD0_int *)(((*(int *)0x8C80034C) + ((signed char)t25 << 2))))->v)), (*(int *)((((signed char)t25 << 2) + 0x8C1BB610))), -0.200000003f, ((((struct oC_float *)0x8C1043AC)->v)));
-                    t50 = t16;
-                } else {
-                    t16 = (signed char)t25;
-                    t16 = (t16 << 2);
-                    t40 = *(int *)((t16 + 0x8C1BB610));
-                    t41 = (((struct oD0_int *)(((*(int *)0x8C80034C) + t16)))->v);
-                    t16 = 0x8C090028;
-                    t47 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C104318) + 0x0)))), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C10431C + t18) + 0x0)))), t41, t40, -0.200000003f, (*(float *)(((0x8C104368 + t17) + 0x0))));
-                    t50 = 0x8C090028;
-                }
-                t16 = t50;
-                t52 = (((struct o70_int *)(a4))->v);
-                FUN_8c090900((signed char)(*(signed char *)(((((((t52 << 2) + t52) << 2) << 1) + 0x8C110345) + t18))), t20);
-            }
-            FUN_8c0c1d70(0x0);
-            t61 = (((struct o70_int *)(a4))->v);
-            t62 = FUN_8c013de0(t61, 0x4);
-            if (t62 != 0) {
-                t68 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(*(float *)(((t18 + 0x8C104268) + 0x0))), (int)(*(float *)(((0x8C10426C + t18) + 0x0))), (*(int *)(((*(int *)(((int)stk + 8))) + 0x8C1BB5FC))), 0xFF00A2FF, -0.200000003f, (*(float *)(((t17 + 0x8C10435C) + 0x0))));
-            } else {
-                if ((int)t61 <= (int)0x8) {
-                    if ((int)t61 >= (int)0x8) {
-                        t19 = t61;
-                        t19 = (t19 + t20);
-                        t19 = (t19 + 0x1);
-                    } else {
-                        if ((int)t61 <= 0) {
-                            if (t61 != 0) {
-                            } else {
-                                t19 = t61;
-                                t19 = (t19 + t20);
-                                t19 = (t19 + 0x1);
-                            }
-                        } else {
-                            if (t61 != 4) {
-                            } else {
-                                t19 = t61;
-                                t19 = (t19 + t20);
-                                t19 = (t19 + 0x1);
-                            }
-                        }
-                    }
-                } else {
-                    if ((int)t61 <= (int)0xC) {
-                        if (t61 != 12) {
-                        } else {
-                            t19 = 0x16;
-                        }
-                    } else {
-                        if (t61 != 16) {
-                        } else {
-                            t19 = 0x1B;
-                        }
-                    }
-                }
-                if (((unsigned char)(*(signed char *)((0x8C11066F + t19))) != 1) && (t81 = *(int *)0x8C11033C, t81 == 0)) {
-                } else {
-                    if (t61 == 12) {
-                        t95 = (((struct oFC_int *)((*(int *)0x8C80034C)))->v);
-                        if ((int)t20 > 0) {
-                            break;
-                        }
-                        t102 = t95;
-                    } else {
-                        if (t61 == 16) {
-                            t102 = (((struct o100_int *)((*(int *)0x8C80034C)))->v);
-                            if ((int)t20 > 0) {
-                                return 0x100;
-                            }
-                        } else {
-                            t102 = (*(int *)(((((t61 + 0x8) + t20) << 2) + (*(int *)0x8C80034C))));
-                        }
-                    }
-                    t106 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(*(float *)(((t18 + 0x8C104290) + 0x0))), (int)(*(float *)(((0x8C104294 + t18) + 0x0))), t102, 0xFF00A2FF, -0.200000003f, ((((struct o0_float *)0x8C1043AC)->v)));
-                }
-            }
-            t107 = (((struct o70_int *)(a4))->v);
-            t108 = FUN_8c013de0(t107, 0x4);
-            if (t108 != 1) {
-                FUN_8c02f6f0((*(int *)(((int)stk + 12))), (((int)stk + 8) + 0xC));
-                *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
-                *(int *)((int)stk + 0) = 0x8C1BB673;
-                sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
-            } else {
-                t113 = *(int *)(((((((t107 << 2) + t107) << 2) << 1) + 0x8C110340) + t18));
-                u21 = (float)t113;
-                if (0.0f > u21) {
-                    u21 = (u21 + 4.2949673e+09f);
-                }
-                u119 = (float)t113;
-                if (0.0f > (float)t113) {
-                    u119 = ((float)t113 + 4.2949673e+09f);
-                }
-                if (u119 == 0.0f) {
-                    *(int *)((int)stk + 4) = 0x8C1BB676;
-                    sprintf((((int)stk + 4) + 0x42), 0x0, 0x0, 0x0, 0x8C1BB676);
-                } else {
-                    u21 = (u21 / 100000.0f);
-                    if ((int)0xD > (int)0x0) {
-                        t122 = (((((t107 << 2) + t107) << 2) << 1) + 0x8C110340);
-                        t123 = 0x0;
-                        u124 = u119;
-                        for (;;) {
-                            if (t123 == 8) {
-                                *(int *)((int)stk + 4) = 0x8C1BB679;
-                                sprintf((t123 + (((int)stk + 4) + 0x10)), 0x0, 0x0, 0x0, 0x8C1BB679);
-                                t123 = (t123 - 1);
-                            } else {
-                                if (!(1.0f > u21)) {
-                                    t126 = FUN_8c013de0((int)u21, 0xA);
-                                    FUN_8c02f6f0(t126, (t123 + (((int)stk + 8) + 0xC)));
-                                } else {
-                                    *(unsigned char *)((t123 + (((int)stk + 8) + 0xC))) = 0x20;
-                                    *(unsigned char *)((t123 + (((int)stk + 8) + 0xD))) = 0x20;
-                                    t130 = t122;
-                                    u131 = u124;
-                                }
-                                u124 = u131;
-                                t122 = t130;
-                                u21 = (u21 * 10.0f);
-                                t136 = t122;
-                                u137 = u124;
-                            }
-                            u124 = u137;
-                            t122 = t136;
-                            t123 = (t123 + 0x2);
-                            if ((int)0xD <= (int)t123) {
-                                break;
-                            }
-                        }
-                    }
-                    *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
-                    *(int *)((int)stk + 0) = 0x8C1BB67B;
-                    sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB67B);
-                }
-            }
-            t149 = FUN_8c013de0(((((struct o70_int *)(a4))->v)), 0x4);
-            if (t149 != 0) {
-                if (t149 == 1) {
-                    t151 = FUN_8c0c1bec((((int)stk + 8) + 0x3E), (*(float *)(((0x8C104364 + t17) + 0x0))));
-                    u156 = *(float *)(((0x8C10426C + t18) + 0x0));
-                    u157 = *(float *)(((0x8C1042BC + t18) + 0x0));
-                    t217 = (((int (*)(int, int, int, int, float, float, float))(FUN_8c090028))((int)(((((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042B8) + 0x0)))) + (float)(*(int *)(((*(int *)(((int)stk + 8))) + 0x8C104348)))) - (float)t151) + 36.0f), (int)(u156 + u157), (((int)stk + 8) + 0x3E), 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104364 + t17) + 0x0))), (u156 + u157)));
-                } else {
-                    t161 = FUN_8c0c1bec((((int)stk + 8) + 0xC), (*(float *)(((0x8C104364 + t17) + 0x0))));
-                    u166 = *(float *)(((0x8C10426C + t18) + 0x0));
-                    u167 = *(float *)(((0x8C1042BC + t18) + 0x0));
-                    t169 = ((int (*)(int, int, int, int, float, float, float))(FUN_8c090028))((int)((((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042B8) + 0x0)))) + (float)(*(int *)(((*(int *)(((int)stk + 8))) + 0x8C104348)))) - (float)t161), (int)(u166 + u167), (((int)stk + 8) + 0x3E), 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104364 + t17) + 0x0))), (u166 + u167));
-                    t175 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042E8) + 0x0)))), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C1042EC + t18) + 0x0)))), 0x8C1BB684, 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104360 + t17) + 0x0))));
-                    t181 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042E8) + 0x0)))) + 12.0f), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C1042EC + t18) + 0x0)))), 0x8C1BB687, 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104360 + t17) + 0x0))));
-                    t217 = (((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((*(float *)(((t18 + 0x8C104268) + 0x0))) + (*(float *)(((t18 + 0x8C1042E8) + 0x0)))) + 24.0f), (int)((*(float *)(((0x8C10426C + t18) + 0x0))) + (*(float *)(((0x8C1042EC + t18) + 0x0)))), 0x8C1BB68A, 0xFFF0F000, -0.200000003f, (*(float *)(((0x8C104360 + t17) + 0x0)))));
-                }
-            } else {
-                t192 = FUN_8c0c1bec((((int)stk + 8) + 0xC), ((((struct o8_float *)0x8C1043AC)->v)));
-                t198 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((((((struct o0_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))) + 134.0f) - (float)t192), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o4_float *)0x8C1042E0)->v))), (((int)stk + 8) + 0x3E), 0xFFF0F000, -0.200000003f, ((((struct o8_float *)0x8C1043AC)->v)));
-                t204 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)(((((struct o30_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o34_float *)0x8C1042E0)->v))), 0x8C1BB684, 0xFFF0F000, -0.200000003f, ((((struct o4_float *)0x8C1043AC)->v)));
-                t210 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((((((struct o30_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))) + 12.0f), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o34_float *)0x8C1042E0)->v))), 0x8C1BB687, 0xFFF0F000, -0.200000003f, ((((struct o4_float *)0x8C1043AC)->v)));
-                t217 = (((int (*)(int, int, int, int, float, float))(FUN_8c090028))((int)((((((struct o30_float *)0x8C1042E0)->v)) + (*(float *)(((t18 + 0x8C104290) + 0x0)))) + 24.0f), (int)((*(float *)(((0x8C104294 + t18) + 0x0))) + ((((struct o34_float *)0x8C1042E0)->v))), 0x8C1BB68A, 0xFFF0F000, -0.200000003f, ((((struct o4_float *)0x8C1043AC)->v))));
-            }
-            t220 = *(int *)(((int)stk + 16));
-            t20 = (t20 + 0x1);
-            t18 = (t18 + 0x8);
-            t17 = (t17 + 0x10);
-            *(unsigned int *)(((int)stk + 8)) = ((*(int *)(((int)stk + 8))) + 0x4);
-            if ((int)t220 > (int)t20) continue;
-            return t217;
-        }
-        t222 = 0xFC;
-    }
-    return t222;
 }

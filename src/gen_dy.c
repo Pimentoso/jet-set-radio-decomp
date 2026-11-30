@@ -438,26 +438,6 @@ float FUN_8c020be4(int a4, int a5, int a6)
     return u0;
 }
 
-int FUN_8c026970(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register float u0;
-    register float u1;
-
-    t0 = *(int *)((((*(int *)0x8C2EB97C) << 2) + 0x8C10F358));
-    FUN_8c0c1d70(0x0);
-    FUN_8c0c1778((int)(*(float *)((t0 + 0x0))), (int)((((struct o4_float *)(t0))->v)), ((((struct o7C_int *)((*(int *)0x8C80034C)))->v)), 0xFFAA0000, -2.0f);
-    FUN_8c0c1778((int)((((struct o8_float *)(t0))->v)), (int)((((struct oC_float *)(t0))->v)), ((((struct o80_int *)((*(int *)0x8C80034C)))->v)), 0xFFE6E600, -2.0f);
-    FUN_8c0c1778((int)((((struct o10_float *)(t0))->v)), (int)((((struct o14_float *)(t0))->v)), ((((struct o84_int *)((*(int *)0x8C80034C)))->v)), 0xFF0096FF, -2.0f);
-    t0 = *(int *)((((*(int *)(((a5 << 2) + 0x8C2C49E8))) << 2) + 0x8C183B2C));
-    FUN_8c0c78fc(0xFF00DC00, 0x20, 524.0f, 301.0f, (((((float)(*(int *)((t0 + 0x0))) / 150.0f) * 86.0f)) + 524.0f), 319.0f, -1.5f);
-    u0 = ((1.0f - (((((struct o4C_float *)(t0))->v)) / ((((struct o68_float *)(t0))->v)))) * ((((struct oA4_float *)(t0))->v)));
-    u1 = ((u0 + ((((struct oA0_float *)(t0))->v))) * 2.29999995f);
-    FUN_8c0c78fc(0xFF00DC00, 0x20, 524.0f, 333.0f, (((u1 * 86.0f)) + 524.0f), 351.0f, -1.5f);
-    t1 = *(int *)((t0 + 0x8));
-    return (FUN_8c0c78fc(0xFF00DC00, 0x20, 524.0f, 365.0f, (((((float)((((((0x3 - t1) << 2) << 2) - (0x3 - t1)) << 1) + ((*(int *)((t0 + 0xC))) - 10)) / 100.0f) * 86.0f)) + 524.0f), 383.0f, -1.5f));
-}
 
 int FUN_8c0711cc(int a4)
 {
@@ -1075,26 +1055,6 @@ int FUN_8c0bbf78(int a4, int a5, int a6, int a7, int a8, float f4)
     return t0;
 }
 
-int FUN_8c0f7ae8(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register float u0;
-    register float u1;
-
-    t0 = *(int *)((((*(int *)0x8C2EB97C) << 2) + 0x8C21C430));
-    FUN_8c0c1d70(0x0);
-    FUN_8c0c1778((int)(*(float *)((t0 + 0x0))), (int)((((struct o4_float *)(t0))->v)), ((((struct o7C_int *)((*(int *)0x8C80034C)))->v)), 0xFFAA0000, -2.0f);
-    FUN_8c0c1778((int)((((struct o8_float *)(t0))->v)), (int)((((struct oC_float *)(t0))->v)), ((((struct o80_int *)((*(int *)0x8C80034C)))->v)), 0xFFE6E600, -2.0f);
-    FUN_8c0c1778((int)((((struct o10_float *)(t0))->v)), (int)((((struct o14_float *)(t0))->v)), ((((struct o84_int *)((*(int *)0x8C80034C)))->v)), 0xFF0096FF, -2.0f);
-    t0 = *(int *)((((*(int *)(((a5 << 2) + 0x8C21C3F8))) << 2) + 0x8C183B2C));
-    FUN_8c0c78fc(0xFF00DC00, 0x20, 524.0f, 301.0f, (((((float)(*(int *)((t0 + 0x0))) / 150.0f) * 86.0f)) + 524.0f), 319.0f, -1.5f);
-    u0 = ((1.0f - (((((struct o4C_float *)(t0))->v)) / ((((struct o68_float *)(t0))->v)))) * ((((struct oA4_float *)(t0))->v)));
-    u1 = ((u0 + ((((struct oA0_float *)(t0))->v))) * 2.29999995f);
-    FUN_8c0c78fc(0xFF00DC00, 0x20, 524.0f, 333.0f, (((u1 * 86.0f)) + 524.0f), 351.0f, -1.5f);
-    t1 = *(int *)((t0 + 0x8));
-    return (FUN_8c0c78fc(0xFF00DC00, 0x20, 524.0f, 365.0f, (((((float)((((((0x3 - t1) << 2) << 2) - (0x3 - t1)) << 1) + ((*(int *)((t0 + 0xC))) - 10)) / 100.0f) * 86.0f)) + 524.0f), 383.0f, -1.5f));
-}
 
 int FUN_8c0877fc(int a4)
 {

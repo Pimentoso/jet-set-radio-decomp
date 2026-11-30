@@ -99,7 +99,7 @@ int FUN_8c0b736c(int, int, int);
 int FUN_8c0bee14(int, int, float);
 int FUN_8c0c54c0(int);
 int FUN_8c0c7ad8(int);
-int FUN_8c0c86d8(void);
+int FUN_8c0c86d8(int);
 int FUN_8c0cff78(int);
 int FUN_8c0cffa4(void);
 int FUN_8c0db124(int);
@@ -158,7 +158,7 @@ int _jtSndActSeSet(int, int, int, int, int, int);
 int buFbrEndFiber(int, int, int, int);
 int fmMngFormat(int);
 int fmMngInit(int, int, int);
-int gdFsChangeDir(void);
+int gdFsChangeDir(int);
 int gdFsClose(int);
 int gdFsTell(int);
 static float iaFsrra(float x)
@@ -504,7 +504,7 @@ int FUN_8c08ba08(int a4, int a5, int a6)
 {
     register int t2;
 
-    t2 = *(int *)(((FUN_8c0c86d8()) + ((*(int *)((((a5 << 2) << 2) + 0x8C10BA88))) << 2)));
+    t2 = *(int *)(((FUN_8c0c86d8(a4)) + ((*(int *)((((a5 << 2) << 2) + 0x8C10BA88))) << 2)));
     *(unsigned int *)((a6 + 0x0)) = t2;
     return t2;
 }
@@ -545,7 +545,7 @@ int FUN_8c0b11fc(int a4)
 
 int jtSndActAllManagerSet(void)
 {
-    *(unsigned int *)0x8C2CBA74 = (gdFsChangeDir());
+    *(unsigned int *)0x8C2CBA74 = (gdFsChangeDir(0x8C1CE3B0));
     jtSndActAdxManagerSet(0x0, 0xFFFFFFFF);
     jtSndActSeManagerSet(0x0);
     return (jtSoundExRegist(0x0));
@@ -1787,14 +1787,6 @@ int gdFsGetSearchID(int a4)
     return (unsigned char)((unsigned int)t1 >> 2);
 }
 
-int FUN_8c28dfac(void)
-{
-    int stk[1];
-
-    *(unsigned short *)(((int)stk + 0)) = (_builtin_get_imask());
-    _builtin_set_imask(0xF);
-    return ((int (*)(void))(0xAC28DFD8))();
-}
 
 void syChainMasterHandlerPVR_H(int a4, int a5, int a6, int a7)
 {
@@ -1924,14 +1916,6 @@ void ADXCRS_Unlock(void)
     }
 }
 
-int FUN_8c299cec(void)
-{
-    int stk[1];
-
-    *(unsigned short *)(((int)stk + 0)) = (_builtin_get_imask());
-    _builtin_set_imask(0xF);
-    return ((int (*)(void))(0xAC299D18))();
-}
 
 int adxf_AllocAdxFs(void)
 {
@@ -1968,16 +1952,6 @@ int FUN_8c235b70(int a4)
     return FUN_8c27a3c0();
 }
 
-int FUN_8c29aff8(int a4, int a5)
-{
-    register int t1;
-
-    t1 = FUN_8c29dca0(((((struct o94_int *)(a4))->v)), a5);
-    if ((int)t1 < 0) {
-        return FUN_8c299c96(0x8C2A8400, a5);
-    }
-    return t1;
-}
 
 int FUN_8c01b370(int a4)
 {
@@ -3226,3 +3200,5 @@ int FUN_8c0a0710(int a4)
     *(unsigned int *)0x8C1CA3E0 = t1;
     return 0x1;
 }
+
+

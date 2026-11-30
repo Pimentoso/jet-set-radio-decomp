@@ -134,8 +134,8 @@ int FUN_8c0c4480(int, int, float);
 int FUN_8c0c47b4(int, int);
 int FUN_8c0c7bdc(int, int, int, int);
 int FUN_8c0c7cb4(int, int);
-int FUN_8c0c89b0(void);
-int FUN_8c0c89f4(void);
+int FUN_8c0c89b0(int);
+int FUN_8c0c89f4(int);
 int FUN_8c0d5d80(int);
 int FUN_8c0d80cc(int, int, int, int);
 int FUN_8c0d8f54(int);
@@ -2556,15 +2556,6 @@ int FUN_8c0e83e0(int a4)
     return 0x1;
 }
 
-int ntInfIsNetworkInfo(void)
-{
-    register int t1;
-
-    ntInfInit();
-    t1 = check_valid(0x0);
-    ntInfExit();
-    return t1;
-}
 
 float FUN_8c0e9e00(int a4)
 {
@@ -3285,17 +3276,17 @@ int FUN_8c0b6ec8(int a4)
 
 int FUN_8c0c8660(int a4, int a5)
 {
-    return ((((struct o48_int *)(((FUN_8c0c89b0()) + (a5 << 2))))->v));
+    return ((((struct o48_int *)(((FUN_8c0c89b0(a4)) + (a5 << 2))))->v));
 }
 
 int FUN_8c0c8680(int a4, int a5)
 {
-    return ((((struct o58_int *)(((FUN_8c0c89b0()) + (a5 << 2))))->v));
+    return ((((struct o58_int *)(((FUN_8c0c89b0(a4)) + (a5 << 2))))->v));
 }
 
 int FUN_8c0c88c4(int a4, int a5)
 {
-    return ((((struct o58_int *)(((FUN_8c0c89f4()) + (a5 << 2))))->v));
+    return ((((struct o58_int *)(((FUN_8c0c89f4(a4)) + (a5 << 2))))->v));
 }
 
 int FUN_8c0cca64(int a4, float f4, float f5, float f6)

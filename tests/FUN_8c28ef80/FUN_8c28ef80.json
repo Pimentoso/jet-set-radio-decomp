@@ -1,0 +1,1 @@
+{"dev": [{"about": "hand: plain", "regs": {}}, {"about": "hand: registers set", "regs": {"r0": "11111111", "r1": "22222222", "r4": "33333333"}}], "holdout": [{"about": "hand: others", "regs": {"r2": "44444444", "r8": "55555555"}}]}

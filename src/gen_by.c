@@ -5,46 +5,46 @@ int kmStopDisplayFrameBuffer(int);
 int mwRnaExecServer(int);
 int mwRnaSetPlaySw(int, int);
 int mwRnaSetTransSw(int, int);
-int syFree(void);
-int thunk_syFree(void);
-int thunk_syFree_8c0b6ebc(void);
-int thunk_syFree_8c0b6fe0(void);
-int thunk_syFree_8c0b75f8(void);
-int thunk_syFree_8c0b78c4(void);
-int thunk_syFree_8c0c9904(void);
+int syFree(int);
+int thunk_syFree(int);
+int thunk_syFree_8c0b6ebc(int);
+int thunk_syFree_8c0b6fe0(int);
+int thunk_syFree_8c0b75f8(int);
+int thunk_syFree_8c0b78c4(int);
+int thunk_syFree_8c0c9904(int);
 int thunk_kmStopDisplayFrameBuffer(int a4);
 int thunk_mwRnaSetTransSw(int a4, int a5);
 int thunk_mwRnaSetPlaySw(int a4, int a5);
 int thunk_mwRnaExecServer(int a4);
 
-int thunk_syFree(void)
+int thunk_syFree(int a4)
 {
-    return syFree();
+    return syFree(a4);
 }
 
-int thunk_syFree_8c0b6ebc(void)
+int thunk_syFree_8c0b6ebc(int a4)
 {
-    return syFree();
+    return syFree(a4);
 }
 
-int thunk_syFree_8c0b6fe0(void)
+int thunk_syFree_8c0b6fe0(int a4)
 {
-    return syFree();
+    return syFree(a4);
 }
 
-int thunk_syFree_8c0b75f8(void)
+int thunk_syFree_8c0b75f8(int a4)
 {
-    return syFree();
+    return syFree(a4);
 }
 
-int thunk_syFree_8c0b78c4(void)
+int thunk_syFree_8c0b78c4(int a4)
 {
-    return syFree();
+    return syFree(a4);
 }
 
-int thunk_syFree_8c0c9904(void)
+int thunk_syFree_8c0c9904(int a4)
 {
-    return syFree();
+    return syFree(a4);
 }
 
 int thunk_kmStopDisplayFrameBuffer(int a4)

@@ -132,7 +132,7 @@ int FUN_8c0be7d8(int, int, int, float);
 int FUN_8c0c37b4(int);
 int FUN_8c0c54c0(int);
 int FUN_8c0c8680(int, int);
-int FUN_8c0c86f0(void);
+int FUN_8c0c86f0(int);
 int FUN_8c0c88c4(int, int);
 int FUN_8c0cd3a8(int);
 int FUN_8c0cd4a0(void);
@@ -462,86 +462,9 @@ int mwlRnaSetInitMember(int a4)
     return 0x88;
 }
 
-int mwRnaSetFilter(int a4, int a5, int a6, int a7)
-{
-    register int t1;
-    register int t3;
 
-    if (a4 == 0) {
-        return (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    }
-    (((struct o7C_uint *)(a4))->v) = a5;
-    (((struct o80_uint *)(a4))->v) = a6;
-    t1 = *(int *)((a4 + 0x38));
-    t3 = (((struct o44_int *)((*(int *)((t1 + 0x0)))))->v);
-    return ((int (*)(int, int, int, int))(t3))(t1, 0x3, a5, a6);
-}
 
-int mwSbPlay(int a4, int a5, float f4)
-{
-    register int t0;
-    register int t1;
-    register int t2;
 
-    t0 = *(int *)((a4 + 0x10));
-    t1 = *(int *)((a4 + 0x14));
-    t2 = 0x1;
-    if (t0 == 16) {
-    } else {
-        t2 = 0x0;
-        if (t0 == 8) {
-        } else {
-            t2 = a5;
-            if (t0 == 4) {
-                t2 = 0x2;
-            }
-        }
-    }
-    *(unsigned int *)((a4 + 0x10)) = t0;
-    t0 = sdPstmPlayMw((*(int *)((a4 + 0x30))), t2, t1, f4);
-    if (t0 != 0) {
-        mwRnaErrCallFunc(t0, 0x0, 0x0, 0x0, 0x8C2A5D24);
-    }
-    return mwlSbFlushCmd(a4, 0x1);
-}
-
-int mwRnaStop(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-    register int t2;
-    register int t8;
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        return (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    }
-    t2 = *(signed char *)((a4 + 0x1));
-    t8 = t2;
-    if (t2 != 0) {
-        mwRnaLockCs(((int)stk + 4));
-        mwRnaSetPlaySw(a4, 0x0);
-        mwRnaSetTransSw(a4, 0x0);
-        mwlRnaClearBuf();
-        *(unsigned char *)((a4 + 0x7)) = 0x0;
-        *(unsigned char *)((a4 + 0x1)) = 0x0;
-        t8 = (mwRnaUnlockCs(((int)stk + 4)));
-    }
-    return t8;
-}
-
-int mwlSbCopySndToWrk(int a4, int a5, int a6, int a7, int a8)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)((a4 + 0x10));
-    t1 = sdMoveSndMemToWrkMem(((*(int *)((((a5 << 2) + (a4 + 0x38)) + 0x0))) + ((int)((int)(a7 * t0) / (int)0x8))), a6, ((int)((int)(a8 * t0) / (int)0x8)));
-    t0 = t1;
-    if (t1 != 0) {
-        t0 = (mwRnaErrCallFunc(t1, 0x0, 0x0, 0x0, 0x8C2A5F88));
-    }
-    return t0;
-}
 
 int mwSbTrns(int a4, int a5, int a6, int a7, int a8)
 {
@@ -919,23 +842,6 @@ int sdDrvMidiSetVol(int a4, int a5)
     return t10;
 }
 
-int FUN_8c29ccd6(int a4, int a5, int a6, int a7)
-{
-    register int t3;
-
-    ADXT_Stop(a4, a5, a6, a7);
-    ADXCRS_Lock();
-    t3 = ADXSTM_OpenFname(a5, (*(int *)((a4 + 0x10))));
-    *(unsigned int *)((a4 + 0x8)) = t3;
-    if (t3 == 0) {
-        ADXCRS_Unlock();
-        FUN_8c299c96(0x0, 0x0, 0x0, 0x0, 0x8C2A8D98, a5);
-    } else {
-        adxt_start_stm(a4);
-        (((struct o98_uchar *)(a4))->v) = 0x0;
-    }
-    return ADXCRS_Unlock();
-}
 
 float _in_ceils(float f4)
 {
@@ -1119,57 +1025,6 @@ int FUN_8c048c08(int a4, int a5)
     return t1;
 }
 
-int FUN_8c069a48(int a4)
-{
-    int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-
-    t0 = *(int *)0x8C2C7020;
-    if (t0 != 0) {
-        t1 = 0x8C2C7020;
-        t2 = a4;
-        t3 = t0;
-        for (;;) {
-            t0 = *(int *)((t3 + 0x0));
-            if (t0 == 0) {
-                break;
-            }
-            t1 = (*(int *)((t3 + 0x4)));
-            t4 = t2;
-            if ((t1 == 0) && (t0 != 0)) {
-                t1 = (*(int *)((t0 + 0x0)));
-                t4 = t2;
-                if (t1 == 12) {
-                    t1 = (*(int *)(((t0 + 0x4) + 0xC)));
-                    t4 = t2;
-                    if (t1 != 0) {
-                        t1 = (*(int *)(((t0 + 0x4) + 0x8)));
-                        if (t1 == 1) {
-                            t1 = 0x1;
-                            *(unsigned int *)((t3 + 0x4)) = t1;
-                            t2 = a4;
-                            t1 = 0x8C069AA0;
-                            *(volatile int *)((t3 + 0xC));
-                            t1 = (thunk_FUN_8c059d28_8c069aa0());
-                        } else {
-                            t0 = t2;
-                        }
-                        t4 = t0;
-                    }
-                }
-            }
-            t3 = (t3 + 0x10);
-            t2 = t4;
-        }
-        t0 = t1;
-    } else {
-        t0 = 0x8C2C7020;
-    }
-    return t0;
-}
 
 int FUN_8c084104(int a4)
 {
@@ -1413,43 +1268,6 @@ int ntInfExit(void)
     return 0x0;
 }
 
-int FUN_8c0cc970(int a4)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-
-    if ((int)a4 >= 0) {
-        t0 = 0x17;
-        if ((int)a4 >= (int)0x17) {
-        } else {
-            t1 = FUN_8c0cd3a8(a4);
-            if (t1 != 0) {
-                t1 = FUN_8c04231c();
-                t2 = t1;
-                if (t1 == 0) {
-                    t1 = FUN_8c04fba8();
-                    _jtActionGet(t1);
-                    FUN_8c06f830();
-                    *(unsigned char *)((a4 + 0x8C2FCAC0)) = 0x1;
-                    *(unsigned char *)((a4 + 0x8C2FCAD7)) = 0x1;
-                    t2 = 0x8C2FCAD7;
-                }
-                t1 = t2;
-            } else {
-                t2 = FUN_8c04fba8();
-                _jtActionGet(t2);
-                FUN_8c06f830();
-                *(unsigned char *)((a4 + 0x8C2FCAC0)) = 0x1;
-                *(unsigned char *)((a4 + 0x8C2FCAD7)) = 0x1;
-                t1 = 0x8C2FCAD7;
-            }
-            t0 = t1;
-        }
-        t1 = t0;
-    }
-    return t1;
-}
 
 int FUN_8c0e5640(int a4, float f4, float f5)
 {
@@ -2929,6 +2747,6 @@ int FUN_8c0cd3c4(int a4, int a5)
     (((struct o114_uint *)(a4))->v) = (FUN_8c0c88c4(((((struct o11C_int *)(a4))->v)), ((((struct o120_int *)(a4))->v))));
     (((struct o10C_uint *)(a4))->v) = (FUN_8c0c8680(((((struct o11C_int *)(a4))->v)), ((((struct o120_int *)(a4))->v))));
     *(volatile int *)((a4 + 0x11C));
-    (((struct o110_uint *)(a4))->v) = (*(int *)(((FUN_8c0c86f0()) + (a5 << 2))));
+    (((struct o110_uint *)(a4))->v) = (*(int *)(((FUN_8c0c86f0((*(int *)(a4 + 0x11C)))) + (a5 << 2))));
     return 0x110;
 }

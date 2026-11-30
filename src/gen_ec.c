@@ -55,7 +55,7 @@ int _jtActionGet(int);
 int sdMemBlkCreate(int);
 int sdMemBlkSetPrm(int, int, int, int, int);
 int sdMultiUnitDownload(int);
-int syFree(void);
+int syFree(int);
 int FUN_8c0b1cd8(int a4);
 int FUN_8c0b5ad8(int a4);
 int FUN_8c06d840(int a4, int a5);
@@ -100,7 +100,7 @@ int FUN_8c0b1cd8(int a4)
             t23 = (FUN_8c0b2098());
         }
         if (t0 != 0) {
-            t23 = (syFree());
+            t23 = (syFree(t0));
         }
     }
     return t23;

@@ -211,7 +211,7 @@ int FUN_8c0e712c(int a4, int a5, int a6, int a7);
 int FUN_8c0e95e4(int a4);
 int kmChangeContextDSTBlendMode(int a4);
 void FUN_8c0def20(int a4, int a5, int a6, int a7, float f4);
-int FUN_8c0e3894(int a4, int a5);
+void FUN_8c0e3894(int a4, int a5);
 
 int FUN_8c231faa(int a4, int a5)
 {
@@ -663,115 +663,7 @@ int kmSetHSyncLine(int a4)
     return 0x0;
 }
 
-int vmsfs_connect(int a4)
-{
-    register int t0;
-    register int t1;
 
-    *(unsigned int *)((((a4 * 0x148) + 0x8C3407F8) + 0x1C)) = ((a4 * 0x4C) + 0x8C345258);
-    *(unsigned int *)((((a4 * 0x148) + 0x8C3407F8) + 0x30)) = 0x1;
-    t0 = *(int *)((((a4 * 0x148) + 0x8C3407F8) + 0x4));
-    *(unsigned int *)((((a4 * 0x148) + 0x8C3407F8) + 0x34)) = (*(int *)((((((t0 << 2) + t0) << 2) << 2) + 0x8C2AF49C)));
-    t0 = *(int *)((((a4 * 0x148) + 0x8C3407F8) + 0x34));
-    t1 = *(int *)((((a4 * 0x148) + 0x8C3407F8) + 0x30));
-    *(unsigned int *)((((a4 * 0x148) + 0x8C3407F8) + 0x30)) = (t1 + 0x1);
-    vmsfs_c_progress(a4, (*(int *)(((((((a4 << 2) << 2) << 2) << 1) + 0x8C33E3D8) + 0x8))), ((t1 + 0x1) - 1), t0);
-    t0 = vmsfs_mediainfo_retry(a4, (*(int *)((((a4 * 0x148) + 0x8C3407F8) + 0x1C))));
-    if ((int)t0 < 0) {
-        *(unsigned char *)((((a4 * 0x148) + 0x8C3407F8) + 0x9)) = 0x0;
-        *(unsigned char *)((((a4 * 0x148) + 0x8C3407F8) + 0x8)) = 0x0;
-        t0 = 0xFFFFFF01;
-    } else {
-        t1 = check_caps(((a4 * 0x148) + 0x8C3407F8));
-        t0 = 0xFFFFFF83;
-        if ((int)t1 >= 0) {
-            t1 = *(int *)((((a4 * 0x148) + 0x8C3407F8) + 0x1C));
-            *(unsigned int *)((t1 + 0x30)) = (*(int *)((t1 + 0x1C)));
-            t1 = vmsio_block_read();
-            t0 = 0xFFFFFF01;
-            if ((int)t1 < 0) {
-            } else {
-                *(unsigned char *)((((a4 * 0x148) + 0x8C3407F8) + 0x9)) = 0x1;
-                *(unsigned char *)((((a4 * 0x148) + 0x8C3407F8) + 0xA)) = 0x0;
-                *(unsigned char *)((((a4 * 0x148) + 0x8C3407F8) + 0xB)) = 0x0;
-                *(unsigned char *)((((a4 * 0x148) + 0x8C3407F8) + 0xC)) = 0x0;
-                t1 = *(int *)((((a4 * 0x148) + 0x8C3407F8) + 0x4));
-                t0 = 0xF;
-                if (t1 != 0) {
-                    t0 = 0x21;
-                    if (t1 != 1) {
-                        t0 = 0x41;
-                        if (t1 != 2) {
-                            t0 = 0x7A;
-                            if (t1 != 3) {
-                                t0 = 0xFFFFFF83;
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
-    return t0;
-}
-
-int lsc_StatRead(int a4, int a5, int a6, int a7)
-{
-    int stk[9];
-    register int t4;
-    register int t6;
-    register int t8;
-    register int t10;
-    register int t13;
-    register int t14;
-    register int t17;
-    register int t18;
-    register int t21;
-    register int t44;
-    register int t52;
-
-    if ((*(int *)((a4 + 0x28))) == 0) {
-        t52 = (FUN_8c29e4d4(0x8C2A905C, a5, a6, a7, *(int *)((int)stk + 0)));
-    } else {
-        if ((*(signed char *)((a4 + 0x2))) == 1) {
-            t4 = *(int *)((a4 + 0x20));
-            t6 = thunk_FUN_8c287258((*(int *)((a4 + 0x28))));
-            if (t6 == 1) {
-                t8 = thunk_FUN_8c287270((*(int *)((a4 + 0x28))));
-                { struct mv2 { int w[2]; }; *(struct mv2 *)((((int)stk + 0) + 0xC)) = *(struct mv2 *)((a4 + 0xC)); }
-                SJ_SplitChunk((((int)stk + 0) + 0xC), t8, (((int)stk + 0) + 0xC), (((int)stk + 0) + 0x4));
-                t10 = *(int *)((a4 + 0x8));
-                *(unsigned int *)(((int)stk + 0)) = t10;
-                t13 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t10 + 0x0))) + 0x20)))))(t10, 0x1, (((int)stk + 0) + 0xC), a7, *(int *)((int)stk + 0), *(int *)((int)stk + 0 + 4), *(int *)((int)stk + 0 + 8), *(int *)((int)stk + 0 + 12), *(int *)((int)stk + 0 + 16), *(int *)((int)stk + 0 + 20), *(int *)((int)stk + 0 + 24));
-                t14 = *(int *)((a4 + 0x8));
-                *(unsigned int *)(((int)stk + 0)) = t14;
-                t17 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t14 + 0x0))) + 0x1C)))))(t14, 0x0, (((int)stk + 0) + 0x4), a7, *(int *)((int)stk + 0), *(int *)((int)stk + 0 + 4), *(int *)((int)stk + 0 + 8), *(int *)((int)stk + 0 + 12), *(int *)((int)stk + 0 + 16), *(int *)((int)stk + 0 + 20), *(int *)((int)stk + 0 + 24));
-                t18 = t8;
-                if ((int)t8 < 0) {
-                    t18 = (t8 + 0x7FF);
-                }
-                t21 = *(int *)((((t4 * 0x2C) + (a4 + 0x34)) + 0x28));
-                *(unsigned int *)((((t4 * 0x2C) + (a4 + 0x34)) + 0x28)) = (t21 + ((int)t18 >> 11));
-                if ((int)(t21 + ((int)t18 >> 11)) >= (int)(*(int *)((a4 + 0x2C)))) {
-                    *(unsigned int *)((((t4 * 0x2C) + (a4 + 0x34)) + 0x24)) = 0x2;
-                }
-                *(unsigned char *)((a4 + 0x2)) = 0x0;
-            } else {
-                if (t6 == 5) {
-                    FUN_8c29e4d4(0x8C2A9070, 0x0, 0x0, 0x0, *(int *)((int)stk + 0));
-                    *(unsigned char *)((a4 + 0x1)) = 0x3;
-                    *(unsigned char *)((a4 + 0x2)) = 0x0;
-                }
-            }
-        }
-        t44 = *(signed char *)((a4 + 0x2));
-        t52 = t44;
-        if (t44 == 0) {
-            t52 = (lsc_ReqRead(a4));
-        }
-    }
-    return t52;
-}
 
 float _in_fmods(int a4, float f4, float f5)
 {
@@ -1934,39 +1826,6 @@ int FUN_8c06f724(void)
     return 0x0;
 }
 
-int FUN_8c0e712c(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-
-    if ((int)a5 <= (int)0x1B) {
-        if ((int)a5 >= (int)0x1B) {
-            t0 = (_jtSndActSeSet(0x0, a4, a6, 0x10, a5, 0xFFFFFFFF));
-        } else {
-            t0 = 0x0;
-            if (((int)a5 <= (int)0xC) && ((int)a5 >= (int)0x7)) {
-                t0 = 0x0;
-                if ((a5 != 7) && ((a5 != 8) && (a5 != 12))) {
-                } else {
-                    t0 = (_jtSndActSeSet(0x0, a4, a6, 0x11, a5, 0xFFFFFFFF));
-                }
-            }
-        }
-        return t0;
-    }
-    if ((int)a5 <= (int)0x1C) {
-        t0 = 0x0;
-        if (a5 != 28) {
-        } else {
-            t0 = (_jtSndActSeSet(0x0, a4, a6, 0x10, a5, 0xFFFFFFFF));
-        }
-        return t0;
-    }
-    if (((int)a5 <= (int)0x2C) && ((int)a5 >= (int)0x1D)) {
-        t0 = *(int *)((((a5 - 0x1D) << 2) + 0x8C0E7188));
-        return ((int (*)(int, int, int, int))(t0))(a4, a5, a6, a7);
-    }
-    return 0x0;
-}
 
 int FUN_8c0e95e4(int a4)
 {
@@ -2095,76 +1954,4 @@ int kmChangeContextDSTBlendMode(int a4)
     return 0x0;
 }
 
-void FUN_8c0def20(int a4, int a5, int a6, int a7, float f4)
-{
-    register int t2;
-    register int t6;
-    register float u3;
-    register float u5;
 
-    if (a4 != 0) {
-        t2 = (*(int *)((a4 + 0x0)));
-        for (;;) {
-            t6 = *(int *)((t2 + 0x0));
-            if (t6 == 16) {
-                return;
-            }
-            if ((*(int *)((t2 + 0x4))) == a5) {
-                u3 = f4;
-                u3 = (u3 + (-1.20000005f));
-                u5 = (float)((*(int *)((t2 + 0x8))));
-                if ((u5 > u3) && !(u5 > f4)) {
-                    break;
-                }
-                t2 = (t2 + 0x1C);
-                continue;
-            }
-            t2 = (t2 + 0x1C);
-        }
-        if (((int)t6 <= (int)0x10) && ((int)t6 >= (int)0x1)) {
-            ((int (*)(int, int, int, int, float))((*(int *)((((t6 - 0x1) << 2) + 0x8C0DEF68)))))(a4, a5, a6, a7, f4);
-    return;
-        }
-        for (;;) {
-        }
-    }
-}
-
-int FUN_8c0e3894(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-
-    if (a4 == 0) {
-        return 0x0;
-    }
-    t1 = (*(int *)((a4 + 0x4)));
-    for (;;) {
-        t2 = *(short *)((t1 + 0x0));
-        if ((unsigned char)(short)t2 == 0xFF) {
-            return t0;
-        }
-        if ((int)(unsigned char)(short)t2 <= (int)0x40) {
-            if ((int)(unsigned char)(short)t2 >= (int)0x40) {
-                t0 = (*(short *)((t1 + 0x2)));
-                t1 = (t1 + 0x2);
-                t1 = (t1 + (((short)t0 + 0x1) << 1));
-                continue;
-            }
-            if (((int)(unsigned char)(short)t2 <= (int)0x17) && ((int)(unsigned char)(short)t2 >= 0)) {
-                break;
-            }
-            continue;
-        }
-        t0 = (unsigned char)(short)t2;
-        if (t0 != 65) {
-        } else {
-            t0 = (*(short *)((t1 + 0x2)));
-            t1 = (t1 + 0x2);
-            t1 = (t1 + (((short)t0 + 0x1) << 1));
-        }
-    }
-    t0 = *(int *)((((unsigned char)(short)t2 << 2) + 0x8C0E38C8));
-    return ((int (*)(int, int, int, int))(t0))(0x17, a5, 0x40, t1);
-}

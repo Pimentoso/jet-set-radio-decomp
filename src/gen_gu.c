@@ -215,7 +215,7 @@ int FUN_8c0ca95c(int, float);
 int FUN_8c0cbb08(void);
 int FUN_8c0cc84c(void);
 int FUN_8c0cc888(void);
-int FUN_8c0ced1c(int);
+void FUN_8c0ced1c(int);
 int FUN_8c0d0068(int);
 int FUN_8c0d0140(int);
 int FUN_8c0dda0c(int);

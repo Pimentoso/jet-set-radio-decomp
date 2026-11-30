@@ -1425,38 +1425,6 @@ int vmsfs_load_file(int a4, int a5, int a6, int a7)
     goto L_8C294E04;
 }
 
-int FUN_8c29a5be(int a4, int a5)
-{
-    int stk[5];
-    register int t18;
-
-    t18 = FUN_8c29bf72(a5, (((int)stk + 8) + 0x8));
-    if ((int)t18 < 0) {
-        *(int *)((int)stk + 4) = a5;
-        *(int *)((int)stk + 0) = 0x8C2A7F74;
-        FUN_8c299c96(0x0, 0x0, 0x0, 0x0, 0x8C2A7F74, a5);
-    } else {
-        t18 = ADXSTM_GetFsizeSct(a5, (((int)stk + 8) + 0x4));
-        if ((int)t18 < 0) {
-            *(int *)((int)stk + 4) = a5;
-            *(int *)((int)stk + 0) = 0x8C2A7F9C;
-            FUN_8c299c96(0x0, 0x0, 0x0, 0x0, 0x8C2A7F9C, a5);
-        } else {
-            t18 = FUN_8c29bfbe(a5, ((int)stk + 8));
-            if ((int)t18 < 0) {
-                *(int *)((int)stk + 4) = a5;
-                *(int *)((int)stk + 0) = 0x8C2A7FD0;
-                FUN_8c299c96(0x0, 0x0, 0x0, 0x0, 0x8C2A7FD0, a5);
-            } else {
-                *(unsigned int *)((a4 + 0xC)) = (*(int *)(((int)stk + 16)));
-                *(unsigned int *)((a4 + 0x10)) = (*(int *)(((int)stk + 12)));
-                *(unsigned int *)((a4 + 0x14)) = (*(int *)(((int)stk + 8)));
-                t18 = 0x0;
-            }
-        }
-    }
-    return t18;
-}
 
 int sdMemBlkCreate(int a4, int a5, int a6, int a7)
 {
@@ -1543,51 +1511,3 @@ int FUN_8c0ab1a4(int a4, float f4, float f5, float f6)
     return t13;
 }
 
-int FUN_8c02bf88(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-
-    njPushMatrix(0x0, f4, f5, f6, f7, f8, f9, f10, f11);
-    if (a4 == 0) {
-        t0 = (((struct o8_int *)0x8CF001F4)->v);
-        t1 = (((struct o10_int *)0x8CF001F4)->v);
-        if (a5 == 1) {
-            jtTranslate(30.5197601f, 0.0f, 0.0f);
-        }
-        if (t1 == 0) {
-            FUN_8c236c9a(t0);
-        } else {
-            t2 = (int)f4;
-            if ((int)(int)f4 >= (int)(unsigned short)(*(short *)((t1 + 0x2)))) {
-                t2 = (FUN_8c013de0());
-            }
-            FUN_8c0b93c4(t0, t1, 0x1, (float)t2);
-        }
-        t0 = (njPopMatrix(0x1));
-    } else {
-        t1 = a4;
-        if ((a4 == 1) || (a4 == 3)) {
-            t2 = (((struct o0_int *)0x8CF001F4)->v);
-            if (a5 == 0) {
-                jtTranslate(-30.5197601f, 0.0f, 0.0f);
-            }
-            if (0x0 == 0) {
-                FUN_8c236c9a(t2);
-            } else {
-                t3 = *(volatile short *)0x2;
-                t4 = (int)f4;
-                if ((int)(int)f4 >= (int)(unsigned short)t3) {
-                    t4 = (FUN_8c013de0());
-                }
-                FUN_8c0b93c4(t2, 0x0, 0x1, (float)t4);
-            }
-            t1 = (njPopMatrix(0x1));
-        }
-        t0 = t1;
-    }
-    return t0;
-}

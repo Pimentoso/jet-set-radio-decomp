@@ -2,7 +2,7 @@
 int strlen(const char *);
 char *strupr(char *);
 char *strcat(char *, const char *);
-int _slow_strcmp1(const char *, const char *);
+int _c_strcmp1(const char *, const char *);
 
 #define COPY(to, from) for (i = 0; ; i++) { (to)[i] = (from)[i]; if ((to)[i] == 0) break; }
 
@@ -15,7 +15,7 @@ int FUN_8c27f988(char *dst, char *name, char *ext)
     p = name + strlen(name) - 4;
     COPY(tail, p);
     strupr(tail);
-    if (tail[0] == '.' && _slow_strcmp1(tail, ext) == 0) {
+    if (tail[0] == '.' && _c_strcmp1(tail, ext) == 0) {
         COPY(dst, (char *)0x8C32FE98);
         strcat(dst, name);
     } else {

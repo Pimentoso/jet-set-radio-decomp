@@ -688,6 +688,12 @@ int FUN_8c0d1a18(int a4, int a5)
     return t12;
 }
 
+
+int vmsfb_create(int a4, int a5, int a6)
+{
+    return buFbrCreateFiber((*(int *)0x8C3407D8), a4, a5, a6);
+}
+
 int mwRnaSetNumChan(int a4, int a5, int a6, int a7)
 {
     register int t0;
@@ -727,7 +733,3 @@ int mwRnaSetNumChan(int a4, int a5, int a6, int a7)
     return t0;
 }
 
-int vmsfb_create(int a4, int a5, int a6)
-{
-    return buFbrCreateFiber((*(int *)0x8C3407D8), a4, a5, a6);
-}

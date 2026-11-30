@@ -1161,53 +1161,6 @@ int FUN_8c0ee750(int a4)
     return 0xB8;
 }
 
-int FUN_8c29ceb0(int a4, int a5, int a6, int a7)
-{
-    int stk[10];
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t25;
-    register int t13;
-    register int t23;
-    register int t32;
-    register int t35;
-    register int t38;
-    int t7;
-    register int t42;
-
-    t0 = *(int *)((a4 + 0x14));
-    t1 = *(int *)((a4 + 0x4));
-    t2 = FUN_8c29b94e(t1);
-    t3 = FUN_8c29b95a(t1);
-    *(unsigned int *)(((int)stk + 4)) = (FUN_8c29b966(t1));
-    FUN_8c29b972(t1);
-    if (((*(int *)((a4 + 0x8))) == 0) && (t7 = *(signed char *)((a4 + 0x6C)), t7 == 0)) {
-        return (FUN_8c29b8b6((*(int *)((a4 + 0x4))), 0xFFFFFFFF));
-    } else {
-        t13 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x18)))))(t0, 0x1, ((((struct o50_int *)(a4))->v)), (((int)stk + 4) + 0x4), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-        if ((int)(*(int *)(((int)stk + 12))) < (int)((((struct o50_int *)(a4))->v))) {
-            *(int *)((int)stk + 0) = 0x8C2A8E50;
-            FUN_8c299c96(0x0, 0x0, 0x0, 0x0, 0x8C2A8E50);
-        }
-        t23 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x20)))))(t0, 0x0, (((int)stk + 4) + 0x4), a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-        FUN_8c29b8be(t1, 0x0);
-        t25 = *(int *)(((int)stk + 4));
-        (((struct o90_uint *)(a4))->v) = (t25 - t2);
-        FUN_8c29b8b6(t1, (t25 - t2));
-        FUN_8c29b8ca(t1, t3);
-        FUN_8c29b89a(t1, t2);
-        if ((*(signed char *)((a4 + 0x2))) == 2) {
-            t32 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x14)))))(t0, a5, a6, a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-            t35 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x18)))))(t0, 0x1, t3, (((int)stk + 4) + 0x4), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-            t38 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x20)))))(t0, 0x0, (((int)stk + 4) + 0x4), a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-        }
-        (((struct o4C_uint *)(a4))->v) = (((((struct o4C_int *)(a4))->v)) + 0x1);
-        return 0x4C;
-    }
-    return t42;
-}
 
 float FUN_8c041f40(int a4, int a5)
 {

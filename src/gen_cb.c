@@ -1502,33 +1502,3 @@ int kmiVQFBfree(int a4)
     return t61;
 }
 
-int kmiCopyToFrameBuffer(int a4, int a5, int a6)
-{
-    int stk[2];
-    register int t2;
-
-    if (((a4 & 0x1F) == 0) && (((a5 & 0x1F) == 0) && ((_builtin_get_imask()) == 0))) {
-        kmiPurgeMemory(a5, a6);
-        if ((0xFFFFFFE0 & a6) != 0) {
-            for (;;) {
-                *(int *)((int)stk + 0) = ((int)stk + 4);
-                t2 = kmiDMAtoTARequest(((int)stk + 4));
-                if (t2 != 0x100) {
-                    break;
-                }
-            }
-            (((struct o0_uint *)0x8C32F908)->v) = (*(int *)(((*(int *)(((int)stk + 4))) + 0x0)));
-        } else {
-            (((struct o0_uint *)0x8C32F908)->v) = 0x0;
-        }
-        if ((a6 & 0x1F) != 0) {
-            FUN_8c2259de((0xA4000000 + (a4 + (0xFFFFFFE0 & a6))), (a5 + (0xFFFFFFE0 & a6)), (a6 & 0x1F));
-        }
-        if (((((struct o4_int *)0x8C32F908)->v)) == 1) {
-            kmiWaitForFinishDMA(((((struct o0_int *)0x8C32F908)->v)));
-        }
-    } else {
-        FUN_8c2259de((0xA4000000 + a4), a5, a6);
-    }
-    return 0x1;
-}

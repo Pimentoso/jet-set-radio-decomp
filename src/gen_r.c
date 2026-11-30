@@ -648,17 +648,6 @@ int FUN_8c0c5808(int a4, int a5, int a6)
     return t0;
 }
 
-float FUN_8c0ca748(int a4)
-{
-    register int t0;
-    register float t3;
-
-    t0 = *(int *)((a4 + 0x1C));
-    (((struct o0_float *)0x8C2FCA28)->v) = (1.0f / (FUN_8c272f90((int)((float)(t0 >> 1) * 1.20000005f))));
-    t3 = FUN_8c27f3ec((int)((float)(t0 >> 1) * 1.20000005f));
-    (((struct o4_float *)0x8C2FCA28)->v) = t3;
-    return t3;
-}
 
 int FUN_8c0cc8f8(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {

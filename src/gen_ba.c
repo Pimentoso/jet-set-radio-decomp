@@ -362,30 +362,6 @@ int FUN_8c08467c(int a4)
     return t15;
 }
 
-int FUN_8c08f158(int a4)
-{
-    int stk[4];
-    register int t1;
-    register int t3;
-    register int t4;
-    register int t7;
-
-    t1 = (((struct o4_int *)0x8C1BB3D4)->v);
-    *(unsigned int *)((((int)stk + 0) + 0x0)) = ((((struct o0_int *)0x8C1BB3D4)->v));
-    *(unsigned int *)((((int)stk + 0) + 0x4)) = t1;
-    *(unsigned int *)((((int)stk + 0) + 0x8)) = ((((struct o8_int *)0x8C1BB3D4)->v));
-    t3 = (((struct o78_int *)(a4))->v);
-    t4 = ((int)t3 >> 9);
-    if ((t3 & 0x1FF) != 0) {
-        t4 = (((int)t3 >> 9) + 0x1);
-    }
-    t7 = syMalloc(((t4 << 8) << 1), ((int)stk + 0));
-    jtZeroMemory(t7, ((t4 << 8) << 1));
-    FUN_8c27a488(t7, 0x8C800000, ((((struct o78_int *)(a4))->v)));
-    FUN_8c02be98((*(int *)(((((((struct o70_int *)(a4))->v)) << 2) + ((int)stk + 0)))), t7, t4);
-    (((struct o7C_uint *)(a4))->v) = (FUN_8c029088());
-    return 0x7C;
-}
 
 int FUN_8c0c1e20(int a4, int a5, int a6, int a7, int a8, float f4, float f5, float f6)
 {
@@ -1143,38 +1119,6 @@ int FUN_8c070e84(int a4, int a5)
     return t15;
 }
 
-int FUN_8c06e680(int a4, float f4)
-{
-    register int t0;
-    register float u0;
-    register float u1;
-    register float u2;
-    register float u3;
-    register float u4;
-    register float u5;
-    register float u6;
-
-    t0 = (((struct oF4_int *)(a4))->v);
-    u0 = (((struct o6C_float *)(a4))->v);
-    u1 = (((struct oB8_float *)(t0))->v);
-    u2 = (((struct o4_float *)((t0 + 0xB8)))->v);
-    u3 = (((struct o4_float *)((a4 + 0x6C)))->v);
-    u4 = (((struct o8_float *)((t0 + 0xB8)))->v);
-    u5 = (((struct o8_float *)((a4 + 0x6C)))->v);
-    u6 = ((u1 - u0) * (u1 - u0));
-    u0 = ((u2 - u3) * (u2 - u3));
-    u1 = ((u4 - u5) * (u4 - u5));
-    if (((u6 + u0) + u1) > (f4 * f4)) {
-        *(unsigned int *)((((((struct o90_int *)(a4))->v)) + 0x0)) = ((((struct o8C_int *)(a4))->v));
-        *(unsigned int *)((((((struct o90_int *)(a4))->v)) + 0x8)) = 0x0;
-        *(unsigned int *)((((((struct o90_int *)(a4))->v)) + 0x4)) = (((*(int *)(((*(int *)0x8C2C7234) + 0x4))) + (((((struct o8C_int *)(a4))->v)) * 0x2C)) + 0x18);
-        *(unsigned int *)(((*(int *)((((((struct o90_int *)(a4))->v)) + 0xC))) + 0x0)) = 0xFFFFFFFF;
-        t0 = 0x0;
-    } else {
-        t0 = (FUN_8c06f608(a4));
-    }
-    return t0;
-}
 
 float FUN_8c098328(int a4, float f4)
 {

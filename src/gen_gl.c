@@ -12,28 +12,6 @@ int ADXB_ExecHndl(int a4, int a5, int a6, int a7);
 int FUN_8c298b7a(int a4, int a5, int a6, int a7);
 int FUN_8c29e468(void);
 
-int ADXB_ExecHndl(int a4, int a5, int a6, int a7)
-{
-    register int t14;
-
-    if (((((struct oA8_short *)(a4))->v)) != 0) {
-        if (((((struct oA8_short *)(a4))->v)) == 2) {
-            return FUN_8c298d84(a4, a5, a6, a7);
-        }
-        if (((((struct oA8_short *)(a4))->v)) == 3) {
-            return ADXB_ExecOneAiff(a4);
-        }
-        if (((((struct oA8_short *)(a4))->v)) == 4) {
-            return FUN_8c2983a0(a4);
-        }
-        t14 = (((struct oA8_short *)(a4))->v);
-        if (t14 == 1) {
-            return ADXB_ExecOneWav(a4);
-        }
-        return t14;
-    }
-    return FUN_8c298ac0(a4, a5, a6, a7);
-}
 
 int FUN_8c298b7a(int a4, int a5, int a6, int a7)
 {

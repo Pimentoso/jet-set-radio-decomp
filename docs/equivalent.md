@@ -402,8 +402,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 45
 - the cases run 65 of 93 instructions
 
-### ADXB_DecodeHeaderAdx (`8C2984E8`, 270 bytes, `src/gen_co.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_co/ADXB_DecodeHeaderAdx.json`
+### ADXB_DecodeHeaderAdx (`8C2984E8`, 270 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/ADXB_DecodeHeaderAdx.json`
 - case 0
 - case 12
 - case 1
@@ -562,10 +562,10 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 144
 - the cases run 113 of 113 instructions
 
-### ADXB_DecodeHeaderWav (`8C299054`, 226 bytes, `src/gen_cc.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cc/ADXB_DecodeHeaderWav.json`
+### ADXB_DecodeHeaderWav (`8C299054`, 226 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/ADXB_DecodeHeaderWav.json`
 - case 0
-- case 33
+- case 51
 - case 1
 - case 2
 - case 3
@@ -582,24 +582,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
+- case 136
+- case 156
+- case 124
+- case 129
+- case 67
+- case 69
+- case 103
+- case 70
+- case 106
+- case 35
+- case 64
+- case 151
 - case 71
-- case 42
-- case 58
-- case 56
-- case 54
-- case 47
-- case 66
-- case 62
-- case 48
-- case 57
-- case 50
-- case 51
-- case 52
-- case 59
-- case 55
-- case 36
-- case 46
-- case 37
+- case 143
+- case 87
+- case 63
+- case 145
+- case 105
 - the cases run 113 of 113 instructions
 
 ### ADXB_Destroy (`8C2984A0`, 36 bytes, `src/gen_j.c`)
@@ -842,8 +842,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 117
 - the cases run 27 of 27 instructions
 
-### ADXB_ExecHndl (`8C298B38`, 64 bytes, `src/gen_gl.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gl/ADXB_ExecHndl.json`
+### ADXB_ExecHndl (`8C298B38`, 66 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/ADXB_ExecHndl.json`
 - case 1
 - case 2
 - case 3
@@ -880,7 +880,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 105
 - case 96
 - case 45
-- the cases run 32 of 32 instructions
+- the cases run 33 of 33 instructions
 
 ### ADXB_ExecOneAiff (`8C297C52`, 16 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/ADXB_ExecOneAiff.json`
@@ -1648,11 +1648,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 66
 - the cases run 21 of 21 instructions
 
-### ADXF_LoadPartition (`8C29A1DA`, 432 bytes, `src/gen_eo.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_eo/ADXF_LoadPartition.json`
+### ADXF_LoadPartition (`8C29A1DA`, 432 bytes, `src/gen_jo.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jo/ADXF_LoadPartition.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 51 of 197 instructions
+- the cases run 51 of 198 instructions
 
 ### ADXF_Open (`8C29A660`, 92 bytes, `src/gen_u.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_u/ADXF_Open.json`
@@ -1706,8 +1706,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 70
 - the cases run 58 of 60 instructions
 
-### ADXPD_ExecHndl (`8C29DAEC`, 154 bytes, `src/gen_ar.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ar/ADXPD_ExecHndl.json`
+### ADXPD_ExecHndl (`8C29DAEC`, 154 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/ADXPD_ExecHndl.json`
 - case 67
 - case 0
 - case 1
@@ -2466,15 +2466,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 44
 - the cases run 21 of 44 instructions
 
-### ADXT_SetOutPan (`8C29C67C`, 50 bytes, `src/gen_bx.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bx/ADXT_SetOutPan.json`
+### ADXT_SetOutPan (`8C29C67C`, 50 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/ADXT_SetOutPan.json`
 - case 0
-- case 0
+- case 5
 - case 1
 - case 2
 - case 3
 - case 4
-- case 5
 - case 6
 - case 7
 - case 8
@@ -2486,24 +2485,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 105
-- case 70
-- case 54
-- case 74
-- case 38
-- case 65
-- case 93
-- case 81
+- case 17
 - case 116
-- case 104
-- case 56
-- case 61
-- case 68
+- case 53
+- case 43
+- case 59
+- case 44
+- case 51
+- case 46
+- case 89
+- case 37
+- case 73
+- case 75
+- case 109
 - case 107
-- case 69
-- case 95
-- case 35
-- case 47
+- case 77
+- case 84
+- case 48
+- case 119
+- case 40
 - the cases run 25 of 25 instructions
 
 ### ADXT_Stop (`8C29C4F0`, 50 bytes, `src/gen_r.c`)
@@ -3329,6 +3329,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 59 of 134 instructions
+
+### FUN_8c010000 (`8C010000`, 32 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c010000.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 91
+- case 71
+- case 106
+- case 47
+- case 105
+- case 95
+- case 86
+- case 65
+- case 92
+- case 97
+- case 80
+- case 108
+- case 45
+- case 57
+- case 93
+- case 102
+- case 44
+- case 110
+- the cases run 16 of 16 instructions
 
 ### FUN_8c0106ec (`8C0106EC`, 32 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/FUN_8c0106ec.json`
@@ -4639,6 +4679,1209 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 65
 - the cases run 40 of 40 instructions
 
+### FUN_8c014818 (`8C014818`, 118 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c014818.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 59 of 59 instructions
+
+### FUN_8c0148d0 (`8C0148D0`, 64 bytes, `src/gen_ic.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ic/FUN_8c0148d0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 32 of 32 instructions
+
+### FUN_8c014934 (`8C014934`, 34 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c014934.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 74
+- case 64
+- case 55
+- case 78
+- case 116
+- case 61
+- case 60
+- case 73
+- case 87
+- case 106
+- case 85
+- case 93
+- case 49
+- case 100
+- case 101
+- case 117
+- case 88
+- case 43
+- the cases run 17 of 17 instructions
+
+### FUN_8c014968 (`8C014968`, 14 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c014968.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 49
+- case 53
+- case 102
+- case 46
+- case 68
+- case 76
+- case 57
+- case 74
+- case 84
+- case 107
+- case 72
+- case 83
+- case 79
+- case 38
+- case 78
+- case 118
+- case 100
+- case 98
+- the cases run 7 of 7 instructions
+
+### FUN_8c014984 (`8C014984`, 110 bytes, `src/FUN_8c014984.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c014984/FUN_8c014984.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 1
+- hand: 3
+- hand: 5
+- the cases run 55 of 55 instructions
+
+### FUN_8c014a28 (`8C014A28`, 170 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 7 holdout cases, in `tests/gen_ic/FUN_8c014a28.json`
+- case 5
+- case 2
+- case 3
+- case 7
+- case 17
+- case 20
+- case 22
+- case 24
+- case 26
+- case 31
+- case 36
+- case 37
+- case 39
+- case 45
+- case 47
+- case 49
+- case 62
+- case 63
+- case 136
+- case 144
+- case 157
+- case 156
+- case 132
+- case 138
+- case 133
+- the cases run 85 of 85 instructions
+
+### FUN_8c014b10 (`8C014B10`, 28 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c014b10.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 119
+- case 87
+- case 40
+- case 69
+- case 89
+- case 45
+- case 56
+- case 95
+- case 112
+- case 65
+- case 84
+- case 58
+- case 47
+- case 60
+- case 97
+- case 81
+- case 36
+- case 114
+- the cases run 14 of 14 instructions
+
+### FUN_8c014b38 (`8C014B38`, 98 bytes, `src/FUN_8c014b38.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c014b38/FUN_8c014b38.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 6
+- hand: 8
+- hand: 1
+- hand: 3
+- hand: 5
+- hand: 7
+- hand: 9
+- the cases run 49 of 49 instructions
+
+### FUN_8c014bc8 (`8C014BC8`, 24 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c014bc8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 110
+- case 105
+- case 65
+- case 36
+- case 117
+- case 115
+- case 92
+- case 58
+- case 96
+- case 116
+- case 44
+- case 93
+- case 48
+- case 38
+- case 57
+- case 68
+- case 85
+- case 83
+- the cases run 12 of 12 instructions
+
+### FUN_8c014bec (`8C014BEC`, 44 bytes, `src/gen_ii.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ii/FUN_8c014bec.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 22 of 22 instructions
+
+### FUN_8c014c2c (`8C014C2C`, 34 bytes, `src/gen_ij.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ij/FUN_8c014c2c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 85
+- case 41
+- case 103
+- case 81
+- case 66
+- case 61
+- case 79
+- case 96
+- case 116
+- case 64
+- case 65
+- case 71
+- case 42
+- case 114
+- case 97
+- case 119
+- case 92
+- case 53
+- the cases run 17 of 17 instructions
+
+### FUN_8c014c60 (`8C014C60`, 24 bytes, `src/gen_ik.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ik/FUN_8c014c60.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 59
+- case 49
+- case 108
+- case 57
+- case 81
+- case 80
+- case 42
+- case 70
+- case 55
+- case 87
+- case 73
+- case 65
+- case 67
+- case 99
+- case 96
+- case 103
+- case 84
+- case 118
+- the cases run 12 of 12 instructions
+
+### FUN_8c014c84 (`8C014C84`, 102 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c014c84.json`
+- case 124
+- case 0
+- case 1
+- case 2
+- case 3
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 96
+- case 71
+- case 153
+- case 109
+- case 58
+- case 98
+- case 73
+- case 77
+- case 47
+- case 85
+- case 144
+- case 48
+- case 146
+- case 112
+- case 42
+- case 97
+- case 130
+- case 151
+- the cases run 51 of 51 instructions
+
+### FUN_8c014d1c (`8C014D1C`, 34 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c014d1c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 57
+- case 73
+- case 60
+- case 83
+- case 76
+- case 58
+- case 77
+- case 66
+- case 50
+- case 70
+- case 110
+- case 94
+- case 105
+- case 41
+- case 51
+- case 48
+- case 42
+- case 108
+- the cases run 17 of 17 instructions
+
+### FUN_8c014d50 (`8C014D50`, 8 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c014d50.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 70
+- case 112
+- case 68
+- case 87
+- case 52
+- case 71
+- case 49
+- case 105
+- case 42
+- case 60
+- case 72
+- case 76
+- case 54
+- case 46
+- case 62
+- case 66
+- case 58
+- case 47
+- the cases run 4 of 4 instructions
+
+### FUN_8c014ecc (`8C014ECC`, 134 bytes, `src/FUN_8c014ecc.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c014ecc/FUN_8c014ecc.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 1
+- hand: 3
+- hand: 5
+- the cases run 67 of 67 instructions
+
+### FUN_8c014f88 (`8C014F88`, 40 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c014f88.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 55
+- case 116
+- case 71
+- case 108
+- case 91
+- case 70
+- case 104
+- case 88
+- case 86
+- case 100
+- case 37
+- case 68
+- case 98
+- case 80
+- case 60
+- case 62
+- case 118
+- case 49
+- the cases run 20 of 20 instructions
+
+### FUN_8c014fc4 (`8C014FC4`, 30 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c014fc4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 64
+- case 42
+- case 85
+- case 92
+- case 118
+- case 84
+- case 81
+- case 80
+- case 75
+- case 72
+- case 109
+- case 102
+- case 86
+- case 103
+- case 78
+- case 108
+- case 38
+- case 115
+- the cases run 15 of 15 instructions
+
+### FUN_8c014ff4 (`8C014FF4`, 68 bytes, `src/gen_if.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_if/FUN_8c014ff4.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 27 of 34 instructions
+
+### FUN_8c015058 (`8C015058`, 90 bytes, `src/FUN_8c015058.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c015058/FUN_8c015058.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 6
+- hand: 8
+- hand: 1
+- hand: 3
+- hand: 5
+- hand: 7
+- hand: 9
+- the cases run 45 of 45 instructions
+
+### FUN_8c0150e0 (`8C0150E0`, 40 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c0150e0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 83
+- case 72
+- case 62
+- case 87
+- case 118
+- case 69
+- case 53
+- case 51
+- case 76
+- case 92
+- case 113
+- case 99
+- case 94
+- case 63
+- case 93
+- case 54
+- case 49
+- case 106
+- the cases run 20 of 20 instructions
+
+### FUN_8c01511c (`8C01511C`, 30 bytes, `src/gen_ii.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ii/FUN_8c01511c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 54
+- case 101
+- case 57
+- case 107
+- case 47
+- case 115
+- case 66
+- case 51
+- case 116
+- case 60
+- case 98
+- case 37
+- case 100
+- case 102
+- case 103
+- case 112
+- case 108
+- case 49
+- the cases run 15 of 15 instructions
+
+### FUN_8c01514c (`8C01514C`, 32 bytes, `src/gen_ij.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ij/FUN_8c01514c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 98
+- case 55
+- case 114
+- case 48
+- case 65
+- case 69
+- case 60
+- case 51
+- case 103
+- case 75
+- case 86
+- case 38
+- case 44
+- case 115
+- case 57
+- case 39
+- case 89
+- case 110
+- the cases run 16 of 16 instructions
+
+### FUN_8c015180 (`8C015180`, 56 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c015180.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 22 of 27 instructions
+
+### FUN_8c0151d4 (`8C0151D4`, 40 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c0151d4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 61
+- case 84
+- case 111
+- case 96
+- case 49
+- case 41
+- case 90
+- case 98
+- case 76
+- case 110
+- case 80
+- case 44
+- case 67
+- case 93
+- case 57
+- case 95
+- case 58
+- the cases run 20 of 20 instructions
+
+### FUN_8c015210 (`8C015210`, 94 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c015210.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 153
+- case 82
+- case 85
+- case 126
+- case 105
+- case 86
+- case 70
+- case 144
+- case 62
+- case 116
+- case 139
+- case 150
+- case 68
+- case 55
+- case 87
+- case 53
+- case 152
+- case 149
+- the cases run 43 of 47 instructions
+
+### FUN_8c015290 (`8C015290`, 362 bytes, `src/gen_if.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_if/FUN_8c015290.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 86 of 178 instructions
+
+### FUN_8c015450 (`8C015450`, 164 bytes, `src/FUN_8c015450.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/FUN_8c015450/FUN_8c015450.json`
+- hand: 0 -1 0 0
+- hand: 0 -1 0 8
+- hand: 0 -1 1 0
+- hand: 0 -1 1 8
+- hand: 0 0 0 0
+- hand: 0 0 0 8
+- hand: 0 0 1 0
+- hand: 0 0 1 8
+- hand: 0 7 0 0
+- hand: 0 7 0 8
+- hand: 0 7 1 0
+- hand: 0 7 1 8
+- hand: 1 -1 0 0
+- hand: 1 -1 0 8
+- hand: 1 -1 1 0
+- hand: 1 -1 1 8
+- hand: 1 0 0 0
+- hand: 1 0 0 8
+- hand: 1 0 1 0
+- hand: 1 0 1 8
+- hand: 1 7 0 0
+- hand: 1 7 0 8
+- hand: 1 7 1 0
+- hand: 1 7 1 8
+- hand: 0 -1 0 5
+- hand: 0 -1 0 12
+- hand: 0 -1 1 5
+- hand: 0 -1 1 12
+- hand: 0 0 0 5
+- hand: 0 0 0 12
+- hand: 0 0 1 5
+- hand: 0 0 1 12
+- hand: 0 7 0 5
+- hand: 0 7 0 12
+- hand: 0 7 1 5
+- hand: 0 7 1 12
+- hand: 1 -1 0 5
+- hand: 1 -1 0 12
+- hand: 1 -1 1 5
+- hand: 1 -1 1 12
+- hand: 1 0 0 5
+- hand: 1 0 0 12
+- hand: 1 0 1 5
+- hand: 1 0 1 12
+- hand: 1 7 0 5
+- hand: 1 7 0 12
+- hand: 1 7 1 5
+- hand: 1 7 1 12
+- the cases run 78 of 80 instructions
+
+### FUN_8c01552c (`8C01552C`, 90 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c01552c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 45 of 45 instructions
+
+### FUN_8c0155bc (`8C0155BC`, 74 bytes, `src/gen_ic.c`)
+- equivalent on 4 development and 3 holdout cases, in `tests/gen_ic/FUN_8c0155bc.json`
+- case 6
+- case 11
+- case 74
+- case 118
+- case 8
+- case 70
+- case 98
+- the cases run 37 of 37 instructions
+
+### FUN_8c015634 (`8C015634`, 566 bytes, `src/FUN_8c015634.c`)
+- equivalent on 10 development and 9 holdout cases, in `tests/FUN_8c015634/FUN_8c015634.json`
+- hand: 0 4
+- hand: 1 4
+- hand: 2 4
+- hand: 3 4
+- hand: 4 4
+- hand: 5 4
+- hand: 6 4
+- hand: 7 4
+- hand: -1 4
+- hand: object there
+- hand: 0 3
+- hand: 1 3
+- hand: 2 3
+- hand: 3 3
+- hand: 4 3
+- hand: 5 3
+- hand: 6 3
+- hand: 7 3
+- hand: -1 3
+- the cases run 241 of 241 instructions
+
+### FUN_8c0158c8 (`8C0158C8`, 90 bytes, `src/gen_ig.c`)
+- equivalent on 4 development and 4 holdout cases, in `tests/gen_ig/FUN_8c0158c8.json`
+- case 21
+- case 24
+- case 52
+- case 69
+- case 22
+- case 37
+- case 68
+- case 75
+- the cases run 45 of 45 instructions
+
+### FUN_8c01594c (`8C01594C`, 88 bytes, `src/FUN_8c01594c.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c01594c/FUN_8c01594c.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 6
+- hand: 8
+- hand: 1
+- hand: 3
+- hand: 5
+- hand: 7
+- hand: 9
+- the cases run 44 of 44 instructions
+
+### FUN_8c0159cc (`8C0159CC`, 70 bytes, `src/gen_ih.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ih/FUN_8c0159cc.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 35 of 35 instructions
+
+### FUN_8c015a34 (`8C015A34`, 28 bytes, `src/gen_ii.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ii/FUN_8c015a34.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 112
+- case 84
+- case 107
+- case 38
+- case 94
+- case 43
+- case 64
+- case 113
+- case 87
+- case 118
+- case 69
+- case 100
+- case 52
+- case 46
+- case 75
+- case 59
+- case 78
+- case 96
+- the cases run 14 of 14 instructions
+
+### FUN_8c015a5c (`8C015A5C`, 188 bytes, `src/gen_ij.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ij/FUN_8c015a5c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 47 of 90 instructions
+
+### FUN_8c015b5c (`8C015B5C`, 168 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c015b5c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 124
+- case 106
+- case 115
+- case 49
+- case 78
+- case 41
+- case 143
+- case 156
+- case 95
+- case 55
+- case 42
+- case 69
+- case 86
+- case 138
+- case 44
+- case 71
+- case 91
+- case 81
+- the cases run 84 of 84 instructions
+
+### FUN_8c015c28 (`8C015C28`, 114 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c015c28.json`
+- case 115
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 51
+- case 133
+- case 96
+- case 66
+- case 62
+- case 124
+- case 40
+- case 117
+- case 134
+- case 127
+- case 48
+- case 155
+- case 68
+- case 64
+- case 126
+- case 88
+- case 123
+- case 159
+- the cases run 57 of 57 instructions
+
+### FUN_8c015ccc (`8C015CCC`, 74 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c015ccc.json`
+- case 39
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 50
+- case 90
+- case 93
+- case 86
+- case 111
+- case 49
+- case 62
+- case 44
+- case 107
+- case 54
+- case 108
+- case 68
+- case 97
+- case 89
+- case 115
+- case 35
+- case 52
+- case 67
+- the cases run 37 of 37 instructions
+
+### FUN_8c015d44 (`8C015D44`, 106 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c015d44.json`
+- case 19
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 145
+- case 142
+- case 103
+- case 50
+- case 54
+- case 36
+- case 101
+- case 127
+- case 37
+- case 133
+- case 46
+- case 59
+- case 115
+- case 76
+- case 116
+- case 64
+- case 128
+- case 45
+- the cases run 44 of 53 instructions
+
+### FUN_8c015dd8 (`8C015DD8`, 84 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c015dd8.json`
+- case 5
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 53
+- case 48
+- case 108
+- case 91
+- case 39
+- case 67
+- case 55
+- case 97
+- case 116
+- case 110
+- case 105
+- case 76
+- case 95
+- case 77
+- case 52
+- case 90
+- case 85
+- case 89
+- the cases run 42 of 42 instructions
+
+### FUN_8c015e58 (`8C015E58`, 28 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c015e58.json`
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 52
+- case 106
+- case 99
+- case 55
+- case 105
+- case 82
+- case 84
+- case 97
+- case 41
+- case 56
+- case 91
+- case 96
+- case 110
+- case 93
+- case 90
+- case 115
+- case 100
+- case 95
+- the cases run 14 of 14 instructions
+
+### FUN_8c015e80 (`8C015E80`, 90 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c015e80.json`
+- case 88
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 71
+- case 99
+- case 79
+- case 36
+- case 65
+- case 59
+- case 57
+- case 116
+- case 53
+- case 101
+- case 90
+- case 113
+- case 63
+- case 81
+- case 52
+- case 89
+- case 117
+- case 85
+- the cases run 45 of 45 instructions
+
 ### FUN_8c015f0c (`8C015F0C`, 114 bytes, `src/gen_gu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gu/FUN_8c015f0c.json`
 - case 0
@@ -4725,6 +5968,394 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 94
 - the cases run 4 of 4 instructions
 
+### FUN_8c0160cc (`8C0160CC`, 90 bytes, `src/FUN_8c0160cc.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c0160cc/FUN_8c0160cc.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 1
+- hand: 3
+- hand: 5
+- the cases run 45 of 45 instructions
+
+### FUN_8c016154 (`8C016154`, 42 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c016154.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 118
+- case 84
+- case 58
+- case 95
+- case 53
+- case 97
+- case 91
+- case 76
+- case 86
+- case 49
+- case 93
+- case 71
+- case 111
+- case 81
+- case 117
+- case 104
+- case 39
+- case 116
+- the cases run 21 of 21 instructions
+
+### FUN_8c016194 (`8C016194`, 30 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c016194.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 110
+- case 119
+- case 45
+- case 113
+- case 48
+- case 61
+- case 96
+- case 66
+- case 80
+- case 41
+- case 102
+- case 38
+- case 78
+- case 76
+- case 67
+- case 118
+- case 47
+- case 108
+- the cases run 15 of 15 instructions
+
+### FUN_8c0161c4 (`8C0161C4`, 86 bytes, `src/FUN_8c0161c4.c`)
+- equivalent on 4 development and 4 holdout cases, in `tests/FUN_8c0161c4/FUN_8c0161c4.json`
+- hand: mode 0
+- hand: mode 3
+- hand: mode 0
+- hand: mode 3
+- hand: mode 2
+- hand: mode 5
+- hand: mode 2
+- hand: mode 5
+- the cases run 39 of 41 instructions
+
+### FUN_8c01623c (`8C01623C`, 90 bytes, `src/FUN_8c01623c.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c01623c/FUN_8c01623c.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 6
+- hand: 8
+- hand: 1
+- hand: 3
+- hand: 5
+- hand: 7
+- hand: 9
+- the cases run 45 of 45 instructions
+
+### FUN_8c0162c4 (`8C0162C4`, 42 bytes, `src/gen_ij.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ij/FUN_8c0162c4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 108
+- case 43
+- case 107
+- case 116
+- case 90
+- case 40
+- case 103
+- case 91
+- case 109
+- case 94
+- case 66
+- case 95
+- case 74
+- case 70
+- case 104
+- case 78
+- case 79
+- case 52
+- the cases run 21 of 21 instructions
+
+### FUN_8c016304 (`8C016304`, 30 bytes, `src/gen_ik.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ik/FUN_8c016304.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 115
+- case 108
+- case 69
+- case 74
+- case 58
+- case 60
+- case 113
+- case 119
+- case 97
+- case 73
+- case 72
+- case 88
+- case 92
+- case 95
+- case 51
+- case 53
+- case 42
+- case 68
+- the cases run 15 of 15 instructions
+
+### FUN_8c016334 (`8C016334`, 110 bytes, `src/gen_il.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_il/FUN_8c016334.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 29 of 52 instructions
+
+### FUN_8c0163c0 (`8C0163C0`, 30 bytes, `src/gen_ik.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ik/FUN_8c0163c0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 86
+- case 76
+- case 87
+- case 119
+- case 38
+- case 67
+- case 83
+- case 77
+- case 106
+- case 84
+- case 100
+- case 117
+- case 89
+- case 58
+- case 51
+- case 68
+- case 37
+- case 85
+- the cases run 15 of 15 instructions
+
+### FUN_8c0163f0 (`8C0163F0`, 30 bytes, `src/gen_il.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_il/FUN_8c0163f0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 92
+- case 42
+- case 114
+- case 93
+- case 64
+- case 36
+- case 81
+- case 58
+- case 84
+- case 112
+- case 101
+- case 82
+- case 115
+- case 78
+- case 99
+- case 91
+- case 117
+- case 67
+- the cases run 15 of 15 instructions
+
+### FUN_8c016420 (`8C016420`, 48 bytes, `src/gen_im.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_im/FUN_8c016420.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 20 of 24 instructions
+
+### FUN_8c016468 (`8C016468`, 100 bytes, `src/FUN_8c016468.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c016468/FUN_8c016468.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 6
+- hand: 8
+- hand: 1
+- hand: 3
+- hand: 5
+- hand: 7
+- hand: 9
+- the cases run 50 of 50 instructions
+
+### FUN_8c0164f8 (`8C0164F8`, 54 bytes, `src/gen_in.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_in/FUN_8c0164f8.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 77
+- case 71
+- case 60
+- case 38
+- case 56
+- case 45
+- case 35
+- case 93
+- case 111
+- case 103
+- case 59
+- case 106
+- case 104
+- case 57
+- case 54
+- case 96
+- case 115
+- case 114
+- the cases run 27 of 27 instructions
+
+### FUN_8c016548 (`8C016548`, 30 bytes, `src/gen_io.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_io/FUN_8c016548.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 77
+- case 49
+- case 111
+- case 56
+- case 65
+- case 101
+- case 89
+- case 116
+- case 43
+- case 45
+- case 119
+- case 83
+- case 80
+- case 73
+- case 69
+- case 104
+- case 58
+- case 91
+- the cases run 15 of 15 instructions
+
+### FUN_8c016578 (`8C016578`, 42 bytes, `src/gen_ip.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ip/FUN_8c016578.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 21 instructions
+
 ### FUN_8c016650 (`8C016650`, 112 bytes, `src/gen_gu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gu/FUN_8c016650.json`
 - case 0
@@ -4764,6 +6395,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 122
 - case 44
 - the cases run 19 of 55 instructions
+
+### FUN_8c0166e8 (`8C0166E8`, 60 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0166e8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 156
+- case 121
+- case 86
+- case 55
+- case 58
+- case 77
+- case 43
+- case 128
+- case 146
+- case 83
+- case 51
+- case 42
+- case 138
+- case 115
+- case 100
+- case 105
+- case 152
+- case 126
+- the cases run 30 of 30 instructions
 
 ### FUN_8c016740 (`8C016740`, 56 bytes, `src/gen_gw.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c016740.json`
@@ -5417,6 +7088,218 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 102
 - the cases run 9 of 9 instructions
 
+### FUN_8c017518 (`8C017518`, 408 bytes, `src/gen_ie.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ie/FUN_8c017518.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 51 of 68 instructions
+
+### FUN_8c0176f0 (`8C0176F0`, 98 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c0176f0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 148
+- case 110
+- case 165
+- case 156
+- case 41
+- case 50
+- case 43
+- case 91
+- case 126
+- case 75
+- case 115
+- case 160
+- case 180
+- case 56
+- case 95
+- case 177
+- case 51
+- case 58
+- the cases run 22 of 49 instructions
+
+### FUN_8c017788 (`8C017788`, 114 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c017788.json`
+- case 1
+- case 4
+- case 0
+- case 2
+- case 3
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 71
+- case 119
+- case 46
+- case 45
+- case 100
+- case 115
+- case 66
+- case 58
+- case 39
+- case 96
+- case 113
+- case 80
+- case 109
+- case 101
+- case 98
+- case 61
+- case 79
+- case 51
+- the cases run 57 of 57 instructions
+
+### FUN_8c017828 (`8C017828`, 1660 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c017828.json`
+- case 1
+- case 1
+- case 9
+- case 1
+- case 1
+- case 1
+- case 1
+- case 11
+- case 11
+- case 1
+- case 4
+- case 6
+- case 9
+- case 11
+- case 12
+- case 13
+- case 14
+- case 16
+- case 74
+- case 117
+- case 143
+- case 112
+- case 126
+- case 102
+- case 140
+- case 88
+- case 154
+- case 63
+- case 119
+- case 101
+- case 103
+- case 100
+- case 115
+- case 68
+- case 139
+- case 123
+- the cases run 317 of 631 instructions
+
+### FUN_8c017ed0 (`8C017ED0`, 1458 bytes, `src/gen_ji.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ji/FUN_8c017ed0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 232 of 552 instructions
+
+### FUN_8c0184b4 (`8C0184B4`, 28 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0184b4.json`
+- case 0
+- case 8
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 75
+- case 60
+- case 100
+- case 42
+- case 104
+- case 45
+- case 118
+- case 64
+- case 44
+- case 46
+- case 97
+- case 119
+- case 43
+- case 95
+- case 41
+- case 111
+- case 116
+- case 115
+- the cases run 14 of 14 instructions
+
+### FUN_8c0184d0 (`8C0184D0`, 78 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0184d0.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 36
+- case 135
+- case 149
+- case 136
+- case 104
+- case 40
+- case 108
+- case 127
+- case 93
+- case 122
+- case 76
+- case 138
+- case 129
+- case 99
+- case 74
+- case 90
+- case 44
+- case 152
+- the cases run 39 of 39 instructions
+
 ### FUN_8c018544 (`8C018544`, 42 bytes, `src/gen_h.c`)
 - equivalent on 8 development and 8 holdout cases, in `tests/gen_h/FUN_8c018544.json`
 - case 0
@@ -5957,6 +7840,1088 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 57
 - the cases run 3 of 3 instructions
 
+### FUN_8c018788 (`8C018788`, 244 bytes, `src/gen_iq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_iq/FUN_8c018788.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 119 of 122 instructions
+
+### FUN_8c0188ec (`8C0188EC`, 134 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0188ec.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 67 of 67 instructions
+
+### FUN_8c0189b0 (`8C0189B0`, 164 bytes, `src/gen_iq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_iq/FUN_8c0189b0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 79 of 82 instructions
+
+### FUN_8c018a9c (`8C018A9C`, 36 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c018a9c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 115
+- case 39
+- case 50
+- case 52
+- case 118
+- case 51
+- case 90
+- case 37
+- case 59
+- case 102
+- case 110
+- case 88
+- case 71
+- case 45
+- case 105
+- case 43
+- case 101
+- case 65
+- the cases run 18 of 18 instructions
+
+### FUN_8c018ad4 (`8C018AD4`, 1118 bytes, `src/FUN_8c018ad4.c`)
+- equivalent on 510 development and 510 holdout cases, in `tests/FUN_8c018ad4/FUN_8c018ad4.json`
+- hand: state 12 #20
+- hand: state 15 #54
+- hand: state 7 #34
+- hand: state 12 #56
+- hand: state 4 #35
+- hand: state 9 #44
+- hand: state 10 #13
+- hand: state 3 #6
+- hand: state 9 #38
+- hand: state 8 #17
+- hand: state -1 #13
+- hand: state 0 #19
+- hand: state 7 #24
+- hand: state 12 #35
+- hand: state -1 #6
+- hand: state 3 #23
+- hand: state 9 #4
+- hand: state 15 #45
+- hand: state 13 #36
+- hand: state 12 #15
+- hand: state 5 #15
+- hand: state 5 #28
+- hand: state 12 #48
+- hand: state 13 #33
+- hand: state 5 #24
+- hand: state 14 #13
+- hand: state 2 #44
+- hand: state 14 #45
+- hand: state 0 #58
+- hand: state 4 #32
+- hand: state 6 #37
+- hand: state 10 #47
+- hand: state 6 #52
+- hand: state 1 #8
+- hand: state 15 #23
+- hand: state -1 #33
+- hand: state 6 #6
+- hand: state -1 #46
+- hand: state 0 #2
+- hand: state 6 #33
+- hand: state 3 #34
+- hand: state 8 #4
+- hand: state 7 #33
+- hand: state 6 #16
+- hand: state 0 #3
+- hand: state 12 #18
+- hand: state 7 #35
+- hand: state 1 #57
+- hand: state 1 #23
+- hand: state 11 #25
+- hand: state 12 #22
+- hand: state -1 #4
+- hand: state 8 #32
+- hand: state 0 #49
+- hand: state 14 #9
+- hand: state 3 #21
+- hand: state 9 #10
+- hand: state 15 #8
+- hand: state -1 #30
+- hand: state 12 #27
+- hand: state 10 #37
+- hand: state 4 #41
+- hand: state 9 #49
+- hand: state 7 #11
+- hand: state 12 #21
+- hand: state 9 #1
+- hand: state 1 #35
+- hand: state 12 #40
+- hand: state 8 #35
+- hand: state 0 #8
+- hand: state 13 #56
+- hand: state 10 #30
+- hand: state 14 #2
+- hand: state -1 #55
+- hand: state 10 #40
+- hand: state 0 #39
+- hand: state 13 #15
+- hand: state -1 #2
+- hand: state 10 #48
+- hand: state 2 #34
+- hand: state 15 #40
+- hand: state 14 #22
+- hand: state 7 #38
+- hand: state 3 #54
+- hand: state 11 #15
+- hand: state 2 #48
+- hand: state 11 #18
+- hand: state 13 #37
+- hand: state 14 #27
+- hand: state 6 #38
+- hand: state 12 #12
+- hand: state 9 #40
+- hand: state 9 #6
+- hand: state 8 #18
+- hand: state 11 #19
+- hand: state 1 #10
+- hand: state 13 #24
+- hand: state 7 #40
+- hand: state 0 #57
+- hand: state 8 #28
+- hand: state 13 #54
+- hand: state 7 #48
+- hand: state 6 #51
+- hand: state 11 #10
+- hand: state 9 #51
+- hand: state 3 #43
+- hand: state 7 #31
+- hand: state 2 #25
+- hand: state 1 #53
+- hand: state 4 #14
+- hand: state 1 #19
+- hand: state 6 #30
+- hand: state 15 #20
+- hand: state 1 #32
+- hand: state 6 #58
+- hand: state 10 #14
+- hand: state 6 #48
+- hand: state 7 #14
+- hand: state 11 #0
+- hand: state -1 #34
+- hand: state 5 #37
+- hand: state 2 #41
+- hand: state 9 #47
+- hand: state 2 #21
+- hand: state 3 #10
+- hand: state 14 #49
+- hand: state 2 #23
+- hand: state 14 #39
+- hand: state 7 #22
+- hand: state 8 #44
+- hand: state 9 #7
+- hand: state 5 #53
+- hand: state 3 #48
+- hand: state 9 #42
+- hand: state -1 #26
+- hand: state 4 #10
+- hand: state 15 #0
+- hand: state 8 #38
+- hand: state 4 #40
+- hand: state 9 #13
+- hand: state 10 #12
+- hand: state 7 #49
+- hand: state 4 #42
+- hand: state 0 #27
+- hand: state 7 #53
+- hand: state 9 #26
+- hand: state 1 #13
+- hand: state 3 #29
+- hand: state -1 #35
+- hand: state 1 #4
+- hand: state 10 #10
+- hand: state 8 #20
+- hand: state 8 #33
+- hand: state 2 #9
+- hand: state -1 #0
+- hand: state 2 #35
+- hand: state -1 #22
+- hand: state 7 #16
+- hand: state 15 #36
+- hand: state 10 #16
+- hand: state -1 #54
+- hand: state 1 #31
+- hand: state 4 #58
+- hand: state 0 #52
+- hand: state 9 #55
+- hand: state 15 #34
+- hand: state 15 #47
+- hand: state 3 #33
+- hand: state 5 #44
+- hand: state 11 #42
+- hand: state 3 #14
+- hand: state 4 #59
+- hand: state 14 #32
+- hand: state 4 #37
+- hand: state 10 #6
+- hand: state 14 #47
+- hand: state 4 #50
+- hand: state 10 #33
+- hand: state 6 #28
+- hand: state 4 #53
+- hand: state 13 #29
+- hand: state 15 #27
+- hand: state 4 #3
+- hand: state 7 #51
+- hand: state 14 #30
+- hand: state 12 #24
+- hand: state 10 #7
+- hand: state 0 #13
+- hand: state 10 #15
+- hand: state 3 #4
+- hand: state 6 #1
+- hand: state 13 #31
+- hand: state 9 #56
+- hand: state 8 #45
+- hand: state 12 #16
+- hand: state 6 #0
+- hand: state 10 #52
+- hand: state 7 #15
+- hand: state 3 #24
+- hand: state 4 #11
+- hand: state 3 #58
+- hand: state -1 #9
+- hand: state 7 #47
+- hand: state 8 #40
+- hand: state 8 #57
+- hand: state 8 #50
+- hand: state 5 #6
+- hand: state 10 #5
+- hand: state 8 #51
+- hand: state 10 #45
+- hand: state 0 #28
+- hand: state 2 #57
+- hand: state 5 #52
+- hand: state -1 #16
+- hand: state 8 #48
+- hand: state 0 #41
+- hand: state 0 #23
+- hand: state 11 #27
+- hand: state 3 #0
+- hand: state 7 #32
+- hand: state 11 #41
+- hand: state -1 #49
+- hand: state 5 #1
+- hand: state 15 #16
+- hand: state 14 #36
+- hand: state 8 #34
+- hand: state 8 #54
+- hand: state 12 #37
+- hand: state 7 #1
+- hand: state 1 #25
+- hand: state 5 #29
+- hand: state 5 #16
+- hand: state 5 #43
+- hand: state 9 #29
+- hand: state 14 #0
+- hand: state -1 #17
+- hand: state 5 #3
+- hand: state 1 #15
+- hand: state 2 #15
+- hand: state 8 #59
+- hand: state 3 #13
+- hand: state 15 #29
+- hand: state -1 #32
+- hand: state 8 #19
+- hand: state 10 #9
+- hand: state 3 #44
+- hand: state 7 #29
+- hand: state 2 #17
+- hand: state 4 #1
+- hand: state 7 #57
+- hand: state 0 #10
+- hand: state 3 #46
+- hand: state 11 #5
+- hand: state 6 #34
+- hand: state 6 #59
+- hand: state 5 #13
+- hand: state 13 #5
+- hand: state 15 #15
+- hand: state 11 #23
+- hand: state 11 #43
+- hand: state 6 #10
+- hand: state 6 #53
+- hand: state 3 #56
+- hand: state 6 #27
+- hand: state 5 #10
+- hand: state 15 #25
+- hand: state 11 #31
+- hand: state 0 #55
+- hand: state 15 #2
+- hand: state 1 #9
+- hand: state 6 #42
+- hand: state 12 #52
+- hand: state 15 #44
+- hand: state 5 #45
+- hand: state 2 #7
+- hand: state 7 #52
+- hand: state 7 #10
+- hand: state 14 #41
+- hand: state 14 #7
+- hand: state 2 #24
+- hand: state 9 #23
+- hand: state 11 #57
+- hand: state 11 #47
+- hand: state 1 #51
+- hand: state 2 #59
+- hand: state 11 #33
+- hand: state 8 #24
+- hand: state 12 #54
+- hand: state 12 #45
+- hand: state 1 #3
+- hand: state 2 #42
+- hand: state -1 #41
+- hand: state 15 #50
+- hand: state 0 #9
+- hand: state -1 #58
+- hand: state 12 #4
+- hand: state 13 #34
+- hand: state 8 #30
+- hand: state 11 #16
+- hand: state 0 #4
+- hand: state 3 #28
+- hand: state 6 #55
+- hand: state 1 #11
+- hand: state 5 #12
+- hand: state 5 #48
+- hand: state 1 #1
+- hand: state 12 #7
+- hand: state 15 #58
+- hand: state 5 #57
+- hand: state 15 #6
+- hand: state 12 #9
+- hand: state 4 #30
+- hand: state 3 #55
+- hand: state 13 #40
+- hand: state 6 #35
+- hand: state 7 #30
+- hand: state 4 #47
+- hand: state 5 #51
+- hand: state 11 #7
+- hand: state 9 #16
+- hand: state 9 #21
+- hand: state 1 #27
+- hand: state 11 #1
+- hand: state 6 #5
+- hand: state 13 #39
+- hand: state 3 #50
+- hand: state 14 #20
+- hand: state 6 #31
+- hand: state 8 #10
+- hand: state 15 #5
+- hand: state 4 #17
+- hand: state 10 #41
+- hand: state 14 #5
+- hand: state 7 #19
+- hand: state 0 #59
+- hand: state 8 #22
+- hand: state 5 #31
+- hand: state -1 #23
+- hand: state 2 #45
+- hand: state 5 #54
+- hand: state -1 #31
+- hand: state 13 #9
+- hand: state 13 #26
+- hand: state 14 #52
+- hand: state -1 #40
+- hand: state 1 #22
+- hand: state 9 #0
+- hand: state 13 #8
+- hand: state 10 #1
+- hand: state 13 #50
+- hand: state 11 #59
+- hand: state 14 #19
+- hand: state 4 #0
+- hand: state 5 #25
+- hand: state 6 #25
+- hand: state 0 #47
+- hand: state 14 #8
+- hand: state 14 #51
+- hand: state 4 #57
+- hand: state -1 #57
+- hand: state 12 #49
+- hand: state 0 #24
+- hand: state 15 #19
+- hand: state -1 #7
+- hand: state 4 #5
+- hand: state 11 #38
+- hand: state 6 #15
+- hand: state 14 #46
+- hand: state 0 #32
+- hand: state 11 #9
+- hand: state 3 #8
+- hand: state 2 #51
+- hand: state 8 #3
+- hand: state 8 #23
+- hand: state 2 #2
+- hand: state 5 #22
+- hand: state 6 #24
+- hand: state -1 #10
+- hand: state 9 #12
+- hand: state 8 #27
+- hand: state -1 #11
+- hand: state 11 #12
+- hand: state 14 #55
+- hand: state 5 #32
+- hand: state 6 #29
+- hand: state 6 #43
+- hand: state 3 #7
+- hand: state 3 #45
+- hand: state 5 #36
+- hand: state 0 #5
+- hand: state 10 #28
+- hand: state 2 #18
+- hand: state 12 #42
+- hand: state 0 #54
+- hand: state 8 #1
+- hand: state -1 #24
+- hand: state 3 #53
+- hand: state 6 #46
+- hand: state 14 #23
+- hand: state 5 #21
+- hand: state 13 #2
+- hand: state 11 #26
+- hand: state 11 #17
+- hand: state 3 #25
+- hand: state 15 #37
+- hand: state 6 #17
+- hand: state 9 #35
+- hand: state 9 #28
+- hand: state 9 #37
+- hand: state 5 #2
+- hand: state 7 #59
+- hand: state 11 #56
+- hand: state 15 #33
+- hand: state 5 #17
+- hand: state 4 #28
+- hand: state 13 #18
+- hand: state 11 #6
+- hand: state 14 #35
+- hand: state 13 #21
+- hand: state 0 #46
+- hand: state 14 #57
+- hand: state 0 #43
+- hand: state 2 #16
+- hand: state 7 #56
+- hand: state 14 #24
+- hand: state 1 #47
+- hand: state 12 #31
+- hand: state 4 #6
+- hand: state -1 #38
+- hand: state 3 #52
+- hand: state 1 #2
+- hand: state 11 #51
+- hand: state 12 #19
+- hand: state 6 #44
+- hand: state -1 #36
+- hand: state 2 #56
+- hand: state 0 #42
+- hand: state 10 #44
+- hand: state 10 #3
+- hand: state 1 #14
+- hand: state 11 #36
+- hand: state 10 #51
+- hand: state 8 #14
+- hand: state 2 #4
+- hand: state 4 #36
+- hand: state 14 #21
+- hand: state 2 #28
+- hand: state 4 #18
+- hand: state 13 #12
+- hand: state 4 #26
+- hand: state 5 #8
+- hand: state 4 #34
+- hand: state 14 #48
+- hand: state 15 #49
+- hand: state 13 #11
+- hand: state 9 #27
+- hand: state 0 #30
+- hand: state 1 #54
+- hand: state 11 #30
+- hand: state 5 #4
+- hand: state -1 #27
+- hand: state 11 #32
+- hand: state 15 #43
+- hand: state 8 #7
+- hand: state 7 #3
+- hand: state 9 #15
+- hand: state 4 #25
+- hand: state 15 #48
+- hand: state 7 #44
+- hand: state 1 #12
+- hand: state 1 #45
+- hand: state 3 #41
+- hand: state 12 #39
+- hand: state 10 #57
+- hand: state 8 #26
+- hand: state 15 #56
+- hand: state 5 #26
+- hand: state 2 #12
+- hand: state 13 #23
+- hand: state 10 #56
+- hand: state 11 #11
+- hand: state 0 #35
+- hand: state 8 #42
+- hand: state 8 #5
+- hand: state 9 #31
+- hand: state 14 #25
+- hand: state 14 #1
+- hand: state 9 #18
+- hand: state 2 #53
+- hand: state 8 #8
+- hand: state -1 #1
+- hand: state 2 #47
+- hand: state -1 #18
+- hand: state 14 #43
+- hand: state 0 #18
+- hand: state 11 #20
+- hand: state 11 #28
+- hand: state 9 #22
+- hand: state 14 #26
+- hand: state 9 #59
+- hand: state 12 #51
+- hand: state 8 #11
+- hand: state 3 #1
+- hand: state 3 #36
+- hand: state 2 #30
+- hand: state 0 #0
+- hand: state 1 #42
+- hand: state 0 #34
+- hand: state 5 #47
+- hand: state 6 #32
+- hand: state 1 #17
+- hand: state 15 #4
+- hand: state 7 #27
+- hand: state 15 #3
+- hand: state 0 #56
+- hand: state 12 #14
+- hand: state 14 #44
+- hand: state 8 #16
+- hand: state 7 #50
+- hand: state 14 #56
+- hand: state 13 #59
+- hand: state 10 #23
+- hand: state 9 #25
+- hand: state 7 #25
+- hand: state 1 #58
+- hand: state 10 #42
+- hand: state 2 #6
+- hand: state 9 #5
+- hand: state 0 #6
+- hand: state 11 #52
+- hand: state 9 #30
+- hand: state 10 #19
+- hand: state 10 #11
+- hand: state 13 #42
+- hand: state 9 #17
+- hand: state 3 #35
+- hand: state 6 #14
+- hand: state 12 #8
+- hand: state 0 #38
+- hand: state 13 #3
+- hand: state 5 #40
+- hand: state 13 #46
+- hand: state 15 #24
+- hand: state 9 #52
+- hand: state 4 #27
+- hand: state 8 #12
+- hand: state 1 #50
+- hand: state 12 #36
+- hand: state -1 #53
+- hand: state 4 #33
+- hand: state 4 #55
+- hand: state 7 #18
+- hand: state 3 #42
+- hand: state 2 #40
+- hand: state 14 #14
+- hand: state 0 #33
+- hand: state 2 #26
+- hand: state 14 #58
+- hand: state 1 #18
+- hand: state 3 #11
+- hand: state 3 #18
+- hand: state 10 #4
+- hand: state 4 #44
+- hand: state 3 #37
+- hand: state -1 #52
+- hand: state 14 #15
+- hand: state 9 #36
+- hand: state 12 #43
+- hand: state 5 #35
+- hand: state 15 #42
+- hand: state 5 #23
+- hand: state 13 #48
+- hand: state 1 #30
+- hand: state 10 #26
+- hand: state 4 #24
+- hand: state 13 #6
+- hand: state 1 #43
+- hand: state 14 #12
+- hand: state 11 #14
+- hand: state 15 #18
+- hand: state 4 #13
+- hand: state -1 #43
+- hand: state 6 #39
+- hand: state 0 #40
+- hand: state 3 #51
+- hand: state 9 #2
+- hand: state 7 #36
+- hand: state 2 #8
+- hand: state 9 #11
+- hand: state 7 #5
+- hand: state 1 #41
+- hand: state -1 #3
+- hand: state 7 #28
+- hand: state 6 #49
+- hand: state 10 #18
+- hand: state 4 #19
+- hand: state 11 #24
+- hand: state -1 #45
+- hand: state 7 #43
+- hand: state 6 #56
+- hand: state 5 #0
+- hand: state 6 #8
+- hand: state 12 #2
+- hand: state 7 #7
+- hand: state 0 #36
+- hand: state 8 #21
+- hand: state 2 #37
+- hand: state 3 #22
+- hand: state 3 #3
+- hand: state 12 #26
+- hand: state 2 #27
+- hand: state 1 #5
+- hand: state 7 #13
+- hand: state 3 #40
+- hand: state 7 #21
+- hand: state 2 #38
+- hand: state 13 #17
+- hand: state 6 #4
+- hand: state 11 #58
+- hand: state 13 #32
+- hand: state 12 #17
+- hand: state 8 #58
+- hand: state 2 #20
+- hand: state 9 #46
+- hand: state 14 #16
+- hand: state 5 #38
+- hand: state 8 #6
+- hand: state 11 #45
+- hand: state 6 #3
+- hand: state 15 #10
+- hand: state 5 #20
+- hand: state 0 #50
+- hand: state 14 #34
+- hand: state -1 #29
+- hand: state 6 #45
+- hand: state 3 #15
+- hand: state 7 #12
+- hand: state 1 #48
+- hand: state 4 #4
+- hand: state 5 #56
+- hand: state 6 #2
+- hand: state 12 #29
+- hand: state 0 #48
+- hand: state 3 #20
+- hand: state 5 #33
+- hand: state 13 #35
+- hand: state 4 #9
+- hand: state 4 #39
+- hand: state 4 #56
+- hand: state 14 #11
+- hand: state 12 #1
+- hand: state 10 #49
+- hand: state 0 #22
+- hand: state 14 #10
+- hand: state 13 #51
+- hand: state 12 #5
+- hand: state 11 #29
+- hand: state 13 #41
+- hand: state 6 #22
+- hand: state 13 #43
+- hand: state 5 #19
+- hand: state 11 #13
+- hand: state 12 #30
+- hand: state 8 #15
+- hand: state 12 #0
+- hand: state 15 #14
+- hand: state 10 #59
+- hand: state 7 #42
+- hand: state 9 #45
+- hand: state 12 #38
+- hand: state 3 #2
+- hand: state 6 #54
+- hand: state 5 #39
+- hand: state 6 #11
+- hand: state 0 #17
+- hand: state 2 #52
+- hand: state 1 #34
+- hand: state 1 #55
+- hand: state 10 #46
+- hand: state 14 #53
+- hand: state 11 #44
+- hand: state -1 #44
+- hand: state 2 #11
+- hand: state 11 #34
+- hand: state 13 #47
+- hand: state 4 #12
+- hand: state 7 #45
+- hand: state 2 #13
+- hand: state 14 #6
+- hand: state 5 #34
+- hand: state 12 #6
+- hand: state 13 #7
+- hand: state 2 #46
+- hand: state 15 #51
+- hand: state 15 #53
+- hand: state 4 #29
+- hand: state 14 #37
+- hand: state 7 #58
+- hand: state 11 #37
+- hand: state 8 #25
+- hand: state 6 #7
+- hand: state 7 #8
+- hand: state 1 #16
+- hand: state 9 #14
+- hand: state 3 #16
+- hand: state 13 #14
+- hand: state 6 #12
+- hand: state 2 #36
+- hand: state 7 #9
+- hand: state 7 #54
+- hand: state 15 #59
+- hand: state 4 #2
+- hand: state 6 #47
+- hand: state 3 #12
+- hand: state 5 #50
+- hand: state 3 #39
+- hand: state 15 #39
+- hand: state 10 #2
+- hand: state 1 #44
+- hand: state 13 #30
+- hand: state 0 #51
+- hand: state 9 #8
+- hand: state 10 #32
+- hand: state 3 #30
+- hand: state 4 #54
+- hand: state 10 #31
+- hand: state 11 #2
+- hand: state 8 #29
+- hand: state 5 #30
+- hand: state 13 #25
+- hand: state 9 #20
+- hand: state 14 #28
+- hand: state 0 #12
+- hand: state 9 #34
+- hand: state 10 #29
+- hand: state 7 #46
+- hand: state 2 #1
+- hand: state 0 #7
+- hand: state 4 #8
+- hand: state 13 #53
+- hand: state 12 #25
+- hand: state 11 #4
+- hand: state 1 #59
+- hand: state 7 #37
+- hand: state 14 #40
+- hand: state 2 #55
+- hand: state 1 #38
+- hand: state 9 #19
+- hand: state 1 #24
+- hand: state 5 #41
+- hand: state 1 #36
+- hand: state 4 #7
+- hand: state 5 #9
+- hand: state 5 #42
+- hand: state 8 #41
+- hand: state 15 #41
+- hand: state 14 #29
+- hand: state 4 #31
+- hand: state 6 #26
+- hand: state 2 #29
+- hand: state 10 #8
+- hand: state 6 #18
+- hand: state 1 #28
+- hand: state -1 #28
+- hand: state 15 #28
+- hand: state 12 #32
+- hand: state 7 #26
+- hand: state 6 #50
+- hand: state 9 #43
+- hand: state 15 #11
+- hand: state -1 #39
+- hand: state 6 #19
+- hand: state 12 #10
+- hand: state 13 #4
+- hand: state 10 #0
+- hand: state 5 #27
+- hand: state 0 #14
+- hand: state 2 #49
+- hand: state -1 #19
+- hand: state 13 #58
+- hand: state 10 #36
+- hand: state 2 #39
+- hand: state 10 #43
+- hand: state 14 #59
+- hand: state 2 #14
+- hand: state 10 #35
+- hand: state 2 #22
+- hand: state 3 #9
+- hand: state 0 #29
+- hand: state 4 #51
+- hand: state 1 #6
+- hand: state 9 #57
+- hand: state 13 #1
+- hand: state 13 #38
+- hand: state 14 #31
+- hand: state -1 #37
+- hand: state 15 #22
+- hand: state 1 #0
+- hand: state 15 #52
+- hand: state 3 #19
+- hand: state 9 #48
+- hand: state 2 #43
+- hand: state 8 #31
+- hand: state 4 #49
+- hand: state 1 #29
+- hand: state 12 #41
+- hand: state 10 #24
+- hand: state 0 #21
+- hand: state 10 #27
+- hand: state 10 #39
+- hand: state 8 #52
+- hand: state 8 #0
+- hand: state 11 #40
+- hand: state 10 #22
+- hand: state 6 #21
+- hand: state 8 #46
+- hand: state 2 #31
+- hand: state 2 #58
+- hand: state 4 #22
+- hand: state 12 #13
+- hand: state 14 #33
+- hand: state 8 #53
+- hand: state 11 #54
+- hand: state 0 #1
+- hand: state 12 #44
+- hand: state 8 #37
+- hand: state 12 #58
+- hand: state 0 #53
+- hand: state 13 #28
+- hand: state 14 #18
+- hand: state 0 #25
+- hand: state -1 #47
+- hand: state 1 #40
+- hand: state 8 #36
+- hand: state 4 #45
+- hand: state 3 #59
+- hand: state 1 #49
+- hand: state 7 #2
+- hand: state 15 #26
+- hand: state 6 #57
+- hand: state 13 #19
+- hand: state 5 #14
+- hand: state 12 #3
+- hand: state 11 #8
+- hand: state 4 #20
+- hand: state -1 #56
+- hand: state 2 #10
+- hand: state 13 #10
+- hand: state 9 #50
+- hand: state 12 #47
+- hand: state -1 #42
+- hand: state 15 #31
+- hand: state 15 #30
+- hand: state 10 #58
+- hand: state 2 #19
+- hand: state 5 #5
+- hand: state 7 #23
+- hand: state 11 #53
+- hand: state 11 #49
+- hand: state 15 #1
+- hand: state 11 #39
+- hand: state -1 #14
+- hand: state 12 #34
+- hand: state 5 #46
+- hand: state 11 #48
+- hand: state 13 #0
+- hand: state 15 #12
+- hand: state 8 #2
+- hand: state 6 #36
+- hand: state 11 #50
+- hand: state 12 #55
+- hand: state 8 #47
+- hand: state 1 #26
+- hand: state 15 #13
+- hand: state 4 #21
+- hand: state 7 #55
+- hand: state 8 #9
+- hand: state 6 #40
+- hand: state 0 #16
+- hand: state 8 #56
+- hand: state 11 #55
+- hand: state 1 #7
+- hand: state 8 #39
+- hand: state 9 #3
+- hand: state 13 #20
+- hand: state 0 #15
+- hand: state 0 #26
+- hand: state 13 #49
+- hand: state 7 #4
+- hand: state 10 #20
+- hand: state 3 #26
+- hand: state 5 #18
+- hand: state 13 #16
+- hand: state 15 #32
+- hand: state 14 #38
+- hand: state 10 #34
+- hand: state 4 #52
+- hand: state 10 #50
+- hand: state 10 #55
+- hand: state 10 #17
+- hand: state 3 #49
+- hand: state -1 #15
+- hand: state 13 #27
+- hand: state 3 #47
+- hand: state 14 #42
+- hand: state 6 #41
+- hand: state -1 #20
+- hand: state 12 #46
+- hand: state 9 #33
+- hand: state 2 #3
+- hand: state 5 #7
+- hand: state 14 #3
+- hand: state 15 #55
+- hand: state 2 #54
+- hand: state 1 #52
+- hand: state 11 #21
+- hand: state 4 #43
+- hand: state 14 #50
+- hand: state 6 #13
+- hand: state 7 #17
+- hand: state 2 #5
+- hand: state 12 #33
+- hand: state 3 #27
+- hand: state 15 #35
+- hand: state 11 #35
+- hand: state 0 #37
+- hand: state 3 #5
+- hand: state 1 #39
+- hand: state 9 #54
+- hand: state 5 #59
+- hand: state 15 #21
+- hand: state 1 #20
+- hand: state -1 #51
+- hand: state 5 #58
+- hand: state 4 #48
+- hand: state -1 #59
+- hand: state 7 #20
+- hand: state 13 #44
+- hand: state 8 #55
+- hand: state 7 #41
+- hand: state 14 #17
+- hand: state 15 #38
+- hand: state -1 #48
+- hand: state 12 #57
+- hand: state 3 #17
+- hand: state 1 #21
+- hand: state -1 #25
+- hand: state 12 #11
+- hand: state 6 #23
+- hand: state 3 #31
+- hand: state 5 #49
+- hand: state 1 #56
+- hand: state 9 #53
+- hand: state 12 #59
+- hand: state 1 #33
+- hand: state 4 #23
+- hand: state 5 #55
+- hand: state 2 #32
+- hand: state 2 #50
+- hand: state 0 #11
+- hand: state 8 #43
+- hand: state 0 #45
+- hand: state 14 #4
+- hand: state 4 #15
+- hand: state 13 #55
+- hand: state 11 #46
+- hand: state 12 #23
+- hand: state 2 #33
+- hand: state 15 #57
+- hand: state 9 #24
+- hand: state 10 #38
+- hand: state 4 #16
+- hand: state 3 #38
+- hand: state 12 #53
+- hand: state 14 #54
+- hand: state 9 #39
+- hand: state 12 #50
+- hand: state 0 #44
+- hand: state 5 #11
+- hand: state 4 #46
+- hand: state 7 #6
+- hand: state 9 #32
+- hand: state 13 #22
+- hand: state 11 #22
+- hand: state 0 #20
+- hand: state 0 #31
+- hand: state 3 #32
+- hand: state 10 #53
+- hand: state 6 #9
+- hand: state 7 #0
+- hand: state 8 #49
+- hand: state -1 #50
+- hand: state 15 #7
+- hand: state 7 #39
+- hand: state 9 #9
+- hand: state 3 #57
+- hand: state 13 #57
+- hand: state 9 #58
+- hand: state 15 #9
+- hand: state 15 #17
+- hand: state 8 #13
+- hand: state 2 #0
+- hand: state 10 #54
+- hand: state 1 #46
+- hand: state -1 #8
+- hand: state 9 #41
+- hand: state 10 #21
+- hand: state 1 #37
+- hand: state 10 #25
+- hand: state -1 #21
+- hand: state 13 #45
+- hand: state 13 #52
+- hand: state -1 #5
+- hand: state 11 #3
+- hand: state 6 #20
+- hand: state -1 #12
+- hand: state 15 #46
+- hand: state 12 #28
+- hand: state 13 #13
+- hand: state 4 #38
+- the cases run 28 of 28 instructions
+
 ### FUN_8c018f48 (`8C018F48`, 48 bytes, `src/gen_h.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_h/FUN_8c018f48.json`
 - rescue: empty case
@@ -6002,6 +8967,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 122
 - case 155
 - the cases run 14 of 14 instructions
+
+### FUN_8c018fb4 (`8C018FB4`, 14 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c018fb4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 45
+- case 74
+- case 99
+- case 37
+- case 50
+- case 63
+- case 81
+- case 40
+- case 91
+- case 78
+- case 39
+- case 89
+- case 77
+- case 82
+- case 54
+- case 69
+- case 53
+- case 85
+- the cases run 7 of 7 instructions
 
 ### FUN_8c018fc4 (`8C018FC4`, 44 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c018fc4.json`
@@ -6162,6 +9167,184 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 103
 - case 93
 - the cases run 12 of 12 instructions
+
+### FUN_8c01907c (`8C01907C`, 2110 bytes, `src/gen_hx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hx/FUN_8c01907c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 492 of 683 instructions
+
+### FUN_8c0198c4 (`8C0198C4`, 210 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0198c4.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 88
+- case 131
+- case 132
+- case 41
+- case 110
+- case 75
+- case 44
+- case 117
+- case 112
+- case 153
+- case 38
+- case 138
+- case 129
+- case 140
+- case 73
+- case 159
+- case 62
+- case 102
+- the cases run 105 of 105 instructions
+
+### FUN_8c0199e0 (`8C0199E0`, 958 bytes, `src/gen_hx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hx/FUN_8c0199e0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 257 of 362 instructions
+
+### FUN_8c019dec (`8C019DEC`, 1292 bytes, `src/gen_hx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hx/FUN_8c019dec.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 159 of 519 instructions
+
+### FUN_8c01a3b4 (`8C01A3B4`, 110 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c01a3b4.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 152
+- case 50
+- case 58
+- case 124
+- case 158
+- case 91
+- case 110
+- case 106
+- case 41
+- case 118
+- case 65
+- case 96
+- case 134
+- case 140
+- case 99
+- case 48
+- case 57
+- case 80
+- the cases run 55 of 55 instructions
+
+### FUN_8c01a444 (`8C01A444`, 8 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c01a444.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 45
+- case 91
+- case 56
+- case 101
+- case 100
+- case 81
+- case 78
+- case 46
+- case 54
+- case 63
+- case 51
+- case 108
+- case 50
+- case 44
+- case 112
+- case 64
+- case 73
+- the cases run 4 of 4 instructions
+
+### FUN_8c01a450 (`8C01A450`, 142 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c01a450.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 106
+- case 47
+- case 109
+- case 49
+- case 39
+- case 103
+- case 86
+- case 50
+- case 92
+- case 73
+- case 40
+- case 53
+- case 82
+- case 93
+- case 69
+- case 111
+- case 78
+- case 41
+- the cases run 71 of 71 instructions
 
 ### FUN_8c01a4f8 (`8C01A4F8`, 108 bytes, `src/gen_ai.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ai/FUN_8c01a4f8.json`
@@ -6683,6 +9866,15 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 151
 - the cases run 18 of 18 instructions
 
+### FUN_8c01b398 (`8C01B398`, 340 bytes, `src/FUN_8c01b398.c`)
+- equivalent on 4 development and 1 holdout cases, in `tests/FUN_8c01b398/FUN_8c01b398.json`
+- hand: from matrix, keeps f
+- hand: from object, flat
+- hand: from object
+- hand: action missing, hangs
+- hand: holdout matrix flat
+- the cases run 170 of 170 instructions
+
 ### FUN_8c01b51c (`8C01B51C`, 206 bytes, `src/gen_ce.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ce/FUN_8c01b51c.json`
 - case 0
@@ -6722,6 +9914,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 57
 - case 83
 - the cases run 103 of 103 instructions
+
+### FUN_8c01b62c (`8C01B62C`, 72 bytes, `src/gen_id.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_id/FUN_8c01b62c.json`
+- case 7
+- case 0
+- case 7
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 114
+- case 156
+- case 128
+- case 103
+- case 109
+- case 131
+- case 126
+- case 46
+- case 110
+- case 77
+- case 150
+- case 123
+- case 112
+- case 101
+- case 105
+- case 89
+- case 157
+- case 53
+- the cases run 36 of 36 instructions
 
 ### FUN_8c01b82c (`8C01B82C`, 34 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c01b82c.json`
@@ -7141,8 +10373,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 81
 - the cases run 68 of 69 instructions
 
-### FUN_8c01cd68 (`8C01CD68`, 1410 bytes, `src/gen_fn.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_fn/FUN_8c01cd68.json`
+### FUN_8c01cd68 (`8C01CD68`, 1410 bytes, `src/gen_jb.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jb/FUN_8c01cd68.json`
 - case 1
 - case 1
 - case 1
@@ -7181,13 +10413,15 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 131
 - the cases run 121 of 145 instructions
 
-### FUN_8c01da10 (`8C01DA10`, 82 bytes, `src/gen_x.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_x/FUN_8c01da10.json`
+### FUN_8c01da10 (`8C01DA10`, 82 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/FUN_8c01da10.json`
+- case 0
 - case 1
 - case 2
 - case 3
 - case 4
 - case 5
+- case 6
 - case 7
 - case 8
 - case 9
@@ -7199,27 +10433,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 18
-- case 19
-- case 104
-- case 79
-- case 68
-- case 113
-- case 87
-- case 109
-- case 49
-- case 88
+- case 63
 - case 106
-- case 75
-- case 78
-- case 50
-- case 90
-- case 108
+- case 42
+- case 104
+- case 55
+- case 96
+- case 100
+- case 56
 - case 71
-- case 69
-- case 119
+- case 70
+- case 36
+- case 93
+- case 99
+- case 83
+- case 78
+- case 82
 - case 43
-- the cases run 24 of 41 instructions
+- case 68
+- the cases run 41 of 41 instructions
 
 ### FUN_8c01da84 (`8C01DA84`, 222 bytes, `src/gen_cc.c`)
 - equivalent on 6 development and 6 holdout cases, in `tests/gen_cc/FUN_8c01da84.json`
@@ -7277,8 +10509,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 105
 - the cases run 119 of 119 instructions
 
-### FUN_8c01dcc8 (`8C01DCC8`, 62 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c01dcc8.json`
+### FUN_8c01dcc8 (`8C01DCC8`, 62 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c01dcc8.json`
 - case 1
 - case 0
 - case 2
@@ -7316,6 +10548,60 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 47
 - case 36
 - the cases run 31 of 31 instructions
+
+### FUN_8c01dd1c (`8C01DD1C`, 902 bytes, `src/FUN_8c01dd1c.c`)
+- equivalent on 32 development and 18 holdout cases, in `tests/FUN_8c01dd1c/FUN_8c01dd1c.json`
+- case 2
+- case 20
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: mode 0
+- hand: mode 1
+- hand: mode 2
+- hand: mode 8
+- hand: mode 9
+- hand: restart flag
+- hand: path record
+- hand: idle mode
+- hand: key list, not reached
+- hand: key list, reached
+- hand: key list, frame 1
+- hand: key list, huge frame
+- hand: callee sets the copy flag
+- hand: draw hook
+- case 2
+- case 1
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 394 of 394 instructions
 
 ### FUN_8c01e140 (`8C01E140`, 14 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c01e140.json`
@@ -7357,6 +10643,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 101
 - the cases run 7 of 7 instructions
 
+### FUN_8c01e15c (`8C01E15C`, 142 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c01e15c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 89
+- case 43
+- case 113
+- case 79
+- case 134
+- case 45
+- case 132
+- case 126
+- case 124
+- case 107
+- case 98
+- case 150
+- case 75
+- case 102
+- case 104
+- case 78
+- case 36
+- case 51
+- the cases run 71 of 71 instructions
+
+### FUN_8c01e1f8 (`8C01E1F8`, 32 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c01e1f8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 43
+- case 37
+- case 44
+- case 83
+- case 56
+- case 118
+- case 76
+- case 112
+- case 109
+- case 66
+- case 97
+- case 119
+- case 45
+- case 58
+- case 55
+- case 36
+- case 68
+- case 87
+- the cases run 16 of 16 instructions
+
 ### FUN_8c01e21c (`8C01E21C`, 190 bytes, `src/gen_bl.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_bl/FUN_8c01e21c.json`
 - case 0
@@ -7396,6 +10762,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 48
 - case 103
 - the cases run 95 of 95 instructions
+
+### FUN_8c01e314 (`8C01E314`, 82 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c01e314.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 63
+- case 61
+- case 83
+- case 119
+- case 64
+- case 52
+- case 102
+- case 95
+- case 59
+- case 37
+- case 127
+- case 146
+- case 139
+- case 39
+- case 43
+- case 84
+- case 138
+- case 70
+- the cases run 41 of 41 instructions
 
 ### FUN_8c01e378 (`8C01E378`, 102 bytes, `src/gen_ak.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/FUN_8c01e378.json`
@@ -7476,6 +10882,159 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 144
 - case 123
 - the cases run 104 of 104 instructions
+
+### FUN_8c01e500 (`8C01E500`, 1782 bytes, `src/FUN_8c01e500.c`)
+- equivalent on 111 development and 38 holdout cases, in `tests/FUN_8c01e500/FUN_8c01e500.json`
+- case 28
+- case 42
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 23
+- case 25
+- case 27
+- case 32
+- case 34
+- hand: follow 0
+- hand: follow 1
+- hand: follow 2
+- hand: follow 3
+- hand: follow 4
+- hand: follow 5
+- hand: follow 6
+- hand: follow 7
+- hand: follow 8
+- hand: follow 9
+- hand: follow 10
+- hand: follow 11
+- hand: follow 12
+- hand: follow 13
+- hand: follow 14
+- hand: follow 15
+- hand: follow 16
+- hand: follow 17
+- hand: follow 18
+- hand: follow 19
+- hand: follow 20
+- hand: follow 21
+- hand: follow 22
+- hand: follow 23
+- hand: follow 24
+- hand: follow 25
+- hand: follow 26
+- hand: follow 27
+- hand: follow 28
+- hand: follow 29
+- hand: follow 30
+- hand: follow 31
+- hand: follow 32
+- hand: follow 33
+- hand: follow 34
+- hand: follow 35
+- hand: follow 36
+- hand: follow 37
+- hand: follow 38
+- hand: follow 39
+- hand: follow 40
+- hand: follow 41
+- hand: follow 42
+- hand: follow 43
+- hand: follow 44
+- hand: follow 45
+- hand: follow 46
+- hand: follow 47
+- hand: follow 48
+- hand: follow 49
+- hand: follow 50
+- hand: follow 51
+- hand: follow 52
+- hand: follow 53
+- hand: follow 54
+- hand: follow 55
+- hand: follow 56
+- hand: follow 57
+- hand: follow 58
+- hand: follow 59
+- hand: follow 60
+- hand: follow 61
+- hand: follow 62
+- hand: follow 63
+- hand: follow 64
+- hand: follow 65
+- hand: follow 66
+- hand: follow 67
+- hand: follow 68
+- hand: follow 69
+- hand: follow 70
+- hand: follow 71
+- hand: follow 72
+- hand: follow 73
+- hand: follow 74
+- hand: follow 75
+- hand: follow 76
+- hand: follow 77
+- hand: follow 78
+- hand: follow 79
+- hand: follow 80
+- hand: follow 81
+- hand: follow 82
+- hand: follow 83
+- hand: follow 84
+- hand: follow 85
+- hand: follow 86
+- hand: follow 87
+- hand: follow 88
+- hand: follow 89
+- hand: raise to the limit 0
+- hand: raise to the limit 1
+- hand: raise to the limit 2
+- case 21
+- case 31
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 22
+- case 24
+- case 26
+- case 29
+- case 33
+- case 35
+- hand holdout: follow 90
+- hand holdout: follow 91
+- hand holdout: follow 92
+- hand holdout: follow 93
+- hand holdout: follow 94
+- hand holdout: follow 95
+- hand holdout: follow 96
+- hand holdout: follow 97
+- hand holdout: follow 98
+- hand holdout: follow 99
+- hand holdout: follow 100
+- hand holdout: follow 101
+- hand holdout: follow 102
+- hand holdout: follow 103
+- hand holdout: follow 104
+- hand holdout: follow 105
+- hand holdout: follow 106
+- hand holdout: follow 107
+- hand holdout: follow 108
+- hand holdout: follow 109
+- the cases run 602 of 617 instructions
 
 ### FUN_8c01ec5c (`8C01EC5C`, 1134 bytes, `src/gen_fs.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fs/FUN_8c01ec5c.json`
@@ -8865,8 +12424,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 69
 - the cases run 56 of 70 instructions
 
-### FUN_8c021574 (`8C021574`, 1244 bytes, `src/gen_ho.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ho/FUN_8c021574.json`
+### FUN_8c021574 (`8C021574`, 1244 bytes, `src/gen_jb.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jb/FUN_8c021574.json`
 - case 1
 - case 0
 - case 0
@@ -9031,8 +12590,144 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 40
 - the cases run 63 of 63 instructions
 
-### FUN_8c02229c (`8C02229C`, 916 bytes, `src/gen_ha.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ha/FUN_8c02229c.json`
+### FUN_8c021b30 (`8C021B30`, 1888 bytes, `src/FUN_8c021b30.c`)
+- equivalent on 18 development and 114 holdout cases, in `tests/FUN_8c021b30/FUN_8c021b30.json`
+- case 82
+- case 14
+- case 17
+- case 21
+- case 48
+- case 2
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 18
+- case 20
+- case 23
+- case 25
+- case 27
+- case 29
+- case 84
+- case 4
+- case 55
+- case 0
+- case 1
+- case 3
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 19
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- hand open entry 4
+- hand open entry 5
+- hand open entry 6
+- hand open entry 7
+- hand open entry 8
+- hand open entry 9
+- hand open entry 10
+- hand open entry 11
+- hand open entry 12
+- hand open entry 9 two
+- hand open entry 10 flags [0, 1, 0, 0]
+- hand open entry 10 flags [1, 0, 0, 0]
+- hand open entry 10 flags [1, 1, 1, 0]
+- hand open entry 10 flags [1, 1, 0, 5]
+- hand open without panel
+- hand fade none
+- hand fade going
+- hand fade done pick 2 m78 3 panel c910000
+- hand fade done pick 2 m78 3 panel 0
+- hand fade done pick 2 m78 1 panel c910000
+- hand fade done pick 2 m78 1 panel 0
+- hand fade done pick 3 m78 0 panel c910000
+- hand fade done pick 3 m78 0 panel 0
+- hand fade done pick 4 m78 0 panel c910000
+- hand fade done pick 4 m78 0 panel 0
+- hand accept -1 panel c910000
+- hand accept -1 panel 0
+- hand accept 0 panel c910000
+- hand accept 0 panel 0
+- hand accept 4 panel c910000
+- hand accept 4 panel 0
+- hand left from 0 flags [1, 1, 0, 0]
+- hand left from 1 flags [1, 1, 0, 0]
+- hand left from 2 flags [1, 1, 0, 0]
+- hand left from 3 flags [1, 1, 0, 0]
+- hand left from 4 flags [1, 1, 0, 0]
+- hand left from 5 flags [1, 1, 0, 0]
+- hand left from 6 flags [1, 1, 0, 0]
+- hand left from 0 flags [0, 1, 0, 0]
+- hand left from 1 flags [0, 1, 0, 0]
+- hand left from 2 flags [0, 1, 0, 0]
+- hand left from 3 flags [0, 1, 0, 0]
+- hand left from 4 flags [0, 1, 0, 0]
+- hand left from 5 flags [0, 1, 0, 0]
+- hand left from 6 flags [0, 1, 0, 0]
+- hand left from 3 flags [1, 0, 0, 0]
+- hand left from 3 flags [1, 1, 1, 0]
+- hand left from 3 flags [1, 1, 0, 5]
+- hand left held no panel
+- hand right from 0 flags [1, 1, 0, 0]
+- hand right from 1 flags [1, 1, 0, 0]
+- hand right from 2 flags [1, 1, 0, 0]
+- hand right from 3 flags [1, 1, 0, 0]
+- hand right from 4 flags [1, 1, 0, 0]
+- hand right from 5 flags [1, 1, 0, 0]
+- hand right from 6 flags [1, 1, 0, 0]
+- hand right from 0 flags [0, 1, 0, 0]
+- hand right from 1 flags [0, 1, 0, 0]
+- hand right from 2 flags [0, 1, 0, 0]
+- hand right from 3 flags [0, 1, 0, 0]
+- hand right from 4 flags [0, 1, 0, 0]
+- hand right from 5 flags [0, 1, 0, 0]
+- hand right from 6 flags [0, 1, 0, 0]
+- hand right from 3 flags [1, 0, 0, 0]
+- hand right from 3 flags [1, 1, 1, 0]
+- hand right from 3 flags [1, 1, 0, 5]
+- hand right held no panel
+- hand idle
+- hand state 3 ready 0 panel c910000 x 0
+- hand state 3 ready 0 panel c910000 x 2
+- hand state 3 ready 0 panel 0 x 0
+- hand state 3 ready 0 panel 0 x 2
+- hand state 3 ready 1 panel c910000 x 0
+- hand state 3 ready 1 panel c910000 x 2
+- hand state 3 ready 1 panel 0 x 0
+- hand state 3 ready 1 panel 0 x 2
+- hand state 4 ready 0 panel c910000 x 0
+- hand state 4 ready 0 panel c910000 x 2
+- hand state 4 ready 0 panel 0 x 0
+- hand state 4 ready 0 panel 0 x 2
+- hand state 4 ready 1 panel c910000 x 0
+- hand state 4 ready 1 panel c910000 x 2
+- hand state 4 ready 1 panel 0 x 0
+- hand state 4 ready 1 panel 0 x 2
+- hand state 5 1 1
+- hand state 5 1 2
+- hand state 5 no panel
+- hand state 6 no screen 0
+- hand state 6 no screen 2
+- hand state 6 no screen no panel
+- hand state 6 screen 0
+- hand state 6 screen 1
+- hand state 7 choice 6
+- hand state 7 choice 3
+- hand state 8
+- hand state -1
+- the cases run 80 of 81 instructions
+
+### FUN_8c02229c (`8C02229C`, 916 bytes, `src/gen_iu.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_iu/FUN_8c02229c.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 253 of 455 instructions
@@ -9283,6 +12978,166 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 55
 - the cases run 3 of 3 instructions
 
+### FUN_8c0229b4 (`8C0229B4`, 12 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0229b4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 62
+- case 83
+- case 97
+- case 111
+- case 118
+- case 113
+- case 53
+- case 72
+- case 78
+- case 45
+- case 50
+- case 94
+- case 66
+- case 59
+- case 114
+- case 117
+- case 106
+- case 75
+- the cases run 6 of 6 instructions
+
+### FUN_8c0229c4 (`8C0229C4`, 216 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0229c4.json`
+- case 2
+- case 3
+- case 123
+- case 0
+- case 4
+- case 1
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 96
+- case 78
+- case 100
+- case 82
+- case 149
+- case 65
+- case 36
+- case 35
+- case 146
+- case 120
+- case 39
+- case 154
+- case 74
+- case 125
+- case 37
+- case 153
+- case 115
+- case 135
+- the cases run 83 of 108 instructions
+
+### FUN_8c022ab8 (`8C022AB8`, 94 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c022ab8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 93
+- case 73
+- case 49
+- case 42
+- case 57
+- case 118
+- case 102
+- case 117
+- case 90
+- case 112
+- case 71
+- case 65
+- case 107
+- case 88
+- case 104
+- case 109
+- case 47
+- case 76
+- the cases run 25 of 46 instructions
+
+### FUN_8c022b3c (`8C022B3C`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c022b3c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 79
+- case 52
+- case 102
+- case 92
+- case 57
+- case 62
+- case 95
+- case 66
+- case 54
+- case 104
+- case 70
+- case 107
+- case 43
+- case 75
+- case 88
+- case 44
+- case 45
+- case 53
+- the cases run 2 of 2 instructions
+
 ### FUN_8c022b40 (`8C022B40`, 38 bytes, `src/gen_j.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_j/FUN_8c022b40.json`
 - rescue: empty case
@@ -9307,6 +13162,102 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 9
 - case 11
 - the cases run 335 of 404 instructions
+
+### FUN_8c022f8c (`8C022F8C`, 2104 bytes, `src/FUN_8c022f8c.c`)
+- equivalent on 18 development and 74 holdout cases, in `tests/FUN_8c022f8c/FUN_8c022f8c.json`
+- case 15
+- case 1
+- case 54
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 17
+- case 19
+- case 21
+- case 24
+- case 27
+- case 29
+- case 31
+- case 33
+- case 94
+- case 23
+- case 0
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 16
+- case 18
+- case 20
+- case 22
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- state 0 without panel
+- state 1 busy 0 fade done
+- state 1 busy 1 fade done
+- state 2 busy 0 fade done
+- state 2 busy 1 fade done
+- state 2 skip
+- state 0 skip
+- state 4 fade
+- state 4 fade no panel
+- state 1 still fading
+- confirm
+- cancel
+- direction 40 same twice
+- direction 40 changes
+- direction 40 second answer new
+- direction 80 same twice
+- direction 80 changes
+- direction 80 second answer new
+- direction 10 same twice
+- direction 10 changes
+- direction 10 second answer new
+- direction 20 same twice
+- direction 20 changes
+- direction 20 second answer new
+- state 3 nothing
+- state 5 done
+- state 5 fading
+- state 7
+- state -1
+- leave back
+- leave dir 23
+- leave dir 0
+- leave dir 1
+- leave dir 2
+- leave dir 3
+- leave dir 4
+- leave dir 5
+- leave dir 6
+- leave dir 7
+- leave dir 8
+- leave dir 9
+- leave dir 10
+- leave dir 11
+- leave dir 12
+- leave dir 13
+- leave dir 14
+- leave dir 15
+- leave dir 16
+- leave dir 17
+- leave dir 18
+- leave dir 19
+- leave dir 20
+- leave dir 21
+- leave dir 22
+- leave dir 24
+- leave dir -2
+- the cases run 71 of 72 instructions
 
 ### FUN_8c0237d0 (`8C0237D0`, 8 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c0237d0.json`
@@ -9413,8 +13364,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 74
 - the cases run 13 of 13 instructions
 
-### FUN_8c023914 (`8C023914`, 2122 bytes, `src/gen_ge.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ge/FUN_8c023914.json`
+### FUN_8c023914 (`8C023914`, 2122 bytes, `src/gen_it.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_it/FUN_8c023914.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 306 of 567 instructions
@@ -9465,6 +13416,326 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 112 of 112 instructions
 
+### FUN_8c02430c (`8C02430C`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c02430c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 103
+- case 67
+- case 71
+- case 62
+- case 110
+- case 102
+- case 119
+- case 109
+- case 93
+- case 100
+- case 118
+- case 105
+- case 70
+- case 60
+- case 117
+- case 76
+- case 42
+- case 73
+- the cases run 2 of 2 instructions
+
+### FUN_8c024310 (`8C024310`, 4 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c024310.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 95
+- case 44
+- case 107
+- case 76
+- case 91
+- case 104
+- case 106
+- case 81
+- case 114
+- case 89
+- case 110
+- case 59
+- case 92
+- case 99
+- case 113
+- case 42
+- case 108
+- case 40
+- the cases run 2 of 2 instructions
+
+### FUN_8c024314 (`8C024314`, 372 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c024314.json`
+- case 5
+- case 2
+- case 6
+- case 0
+- case 3
+- case 95
+- case 7
+- case 12
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 15
+- case 17
+- case 19
+- case 20
+- case 59
+- case 80
+- case 58
+- case 65
+- case 111
+- case 82
+- case 86
+- case 43
+- case 71
+- case 99
+- case 89
+- case 101
+- case 119
+- case 56
+- case 44
+- case 94
+- case 45
+- case 85
+- the cases run 23 of 23 instructions
+
+### FUN_8c0244c8 (`8C0244C8`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0244c8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 75
+- case 56
+- case 55
+- case 58
+- case 109
+- case 115
+- case 94
+- case 48
+- case 52
+- case 80
+- case 76
+- case 66
+- case 70
+- case 91
+- case 106
+- case 118
+- case 119
+- case 107
+- the cases run 2 of 2 instructions
+
+### FUN_8c0244cc (`8C0244CC`, 4 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c0244cc.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 52
+- case 101
+- case 117
+- case 105
+- case 88
+- case 82
+- case 90
+- case 64
+- case 77
+- case 119
+- case 99
+- case 93
+- case 114
+- case 112
+- case 97
+- case 40
+- case 98
+- case 57
+- the cases run 2 of 2 instructions
+
+### FUN_8c0244d0 (`8C0244D0`, 4 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c0244d0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 76
+- case 51
+- case 56
+- case 67
+- case 61
+- case 62
+- case 108
+- case 36
+- case 115
+- case 75
+- case 94
+- case 102
+- case 60
+- case 57
+- case 97
+- case 82
+- case 106
+- case 40
+- the cases run 2 of 2 instructions
+
+### FUN_8c0244d4 (`8C0244D4`, 278 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c0244d4.json`
+- case 2
+- case 5
+- case 53
+- case 4
+- case 1
+- case 0
+- case 3
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 119
+- case 60
+- case 80
+- case 43
+- case 48
+- case 101
+- case 103
+- case 85
+- case 54
+- case 98
+- case 81
+- case 55
+- case 110
+- case 57
+- case 111
+- case 79
+- case 88
+- case 105
+- the cases run 19 of 19 instructions
+
+### FUN_8c024614 (`8C024614`, 158 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c024614.json`
+- case 5
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 119
+- case 123
+- case 79
+- case 90
+- case 110
+- case 58
+- case 117
+- case 141
+- case 134
+- case 38
+- case 104
+- case 39
+- case 69
+- case 111
+- case 86
+- case 49
+- case 146
+- case 130
+- the cases run 79 of 79 instructions
+
 ### FUN_8c0246cc (`8C0246CC`, 20 bytes, `src/gen_e.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_e/FUN_8c0246cc.json`
 - case 0
@@ -9504,6 +13775,452 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 89
 - case 40
 - the cases run 10 of 10 instructions
+
+### FUN_8c0246e4 (`8C0246E4`, 8 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0246e4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 72
+- case 98
+- case 114
+- case 51
+- case 65
+- case 103
+- case 64
+- case 54
+- case 93
+- case 47
+- case 52
+- case 112
+- case 75
+- case 46
+- case 69
+- case 74
+- case 87
+- case 99
+- the cases run 4 of 4 instructions
+
+### FUN_8c0246ec (`8C0246EC`, 4 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c0246ec.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 100
+- case 59
+- case 58
+- case 108
+- case 109
+- case 97
+- case 106
+- case 41
+- case 64
+- case 71
+- case 54
+- case 66
+- case 73
+- case 104
+- case 44
+- case 76
+- case 98
+- case 101
+- the cases run 2 of 2 instructions
+
+### FUN_8c0246f0 (`8C0246F0`, 338 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c0246f0.json`
+- case 23
+- case 2
+- case 1
+- case 5
+- case 23
+- case 0
+- case 23
+- case 6
+- case 12
+- case 3
+- case 4
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 85
+- case 80
+- case 62
+- case 118
+- case 46
+- case 52
+- case 105
+- case 95
+- case 92
+- case 48
+- case 91
+- case 90
+- case 43
+- case 109
+- case 53
+- case 42
+- case 103
+- case 115
+- the cases run 25 of 25 instructions
+
+### FUN_8c024878 (`8C024878`, 160 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c024878.json`
+- case 5
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 36
+- case 85
+- case 41
+- case 145
+- case 105
+- case 121
+- case 51
+- case 107
+- case 92
+- case 110
+- case 88
+- case 93
+- case 125
+- case 57
+- case 142
+- case 120
+- case 159
+- case 143
+- the cases run 80 of 80 instructions
+
+### FUN_8c024930 (`8C024930`, 8 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c024930.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 79
+- case 56
+- case 72
+- case 117
+- case 41
+- case 108
+- case 102
+- case 82
+- case 81
+- case 37
+- case 48
+- case 46
+- case 51
+- case 106
+- case 110
+- case 63
+- case 109
+- case 65
+- the cases run 4 of 4 instructions
+
+### FUN_8c024938 (`8C024938`, 4 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c024938.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 89
+- case 63
+- case 99
+- case 92
+- case 79
+- case 72
+- case 100
+- case 53
+- case 36
+- case 39
+- case 102
+- case 58
+- case 41
+- case 42
+- case 112
+- case 61
+- case 43
+- case 104
+- the cases run 2 of 2 instructions
+
+### FUN_8c02493c (`8C02493C`, 386 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c02493c.json`
+- case 80
+- case 2
+- case 4
+- case 5
+- case 0
+- case 3
+- case 61
+- case 66
+- case 6
+- case 27
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 72
+- case 97
+- case 95
+- case 81
+- case 44
+- case 106
+- case 76
+- case 87
+- case 56
+- case 38
+- case 118
+- case 71
+- case 43
+- case 91
+- case 40
+- case 46
+- case 113
+- case 52
+- the cases run 25 of 25 instructions
+
+### FUN_8c024af8 (`8C024AF8`, 160 bytes, `src/gen_if.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_if/FUN_8c024af8.json`
+- case 5
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 99
+- case 56
+- case 132
+- case 45
+- case 50
+- case 44
+- case 119
+- case 94
+- case 42
+- case 149
+- case 129
+- case 72
+- case 86
+- case 158
+- case 73
+- case 113
+- case 51
+- case 41
+- the cases run 80 of 80 instructions
+
+### FUN_8c024bb0 (`8C024BB0`, 548 bytes, `src/gen_jo.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jo/FUN_8c024bb0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 76 of 250 instructions
+
+### FUN_8c024e24 (`8C024E24`, 226 bytes, `src/gen_ij.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ij/FUN_8c024e24.json`
+- case 5
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 44
+- case 127
+- case 148
+- case 58
+- case 90
+- case 155
+- case 103
+- case 37
+- case 52
+- case 123
+- case 143
+- case 97
+- case 38
+- case 86
+- case 75
+- case 106
+- case 46
+- case 70
+- the cases run 18 of 18 instructions
+
+### FUN_8c024f28 (`8C024F28`, 48 bytes, `src/gen_ik.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ik/FUN_8c024f28.json`
+- case 0
+- case 2
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 115
+- case 54
+- case 76
+- case 110
+- case 75
+- case 81
+- case 89
+- case 68
+- case 116
+- case 80
+- case 74
+- case 69
+- case 40
+- case 57
+- case 82
+- case 61
+- case 98
+- case 84
+- the cases run 24 of 24 instructions
+
+### FUN_8c024f5c (`8C024F5C`, 40 bytes, `src/gen_ik.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ik/FUN_8c024f5c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 99
+- case 72
+- case 36
+- case 96
+- case 101
+- case 113
+- case 70
+- case 85
+- case 81
+- case 40
+- case 111
+- case 80
+- case 98
+- case 103
+- case 60
+- case 93
+- case 104
+- case 48
+- the cases run 20 of 20 instructions
 
 ### FUN_8c024f94 (`8C024F94`, 40 bytes, `src/gen_h.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_h/FUN_8c024f94.json`
@@ -9574,6 +14291,150 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 116
 - case 137
 - the cases run 111 of 135 instructions
+
+### FUN_8c025148 (`8C025148`, 2234 bytes, `src/FUN_8c025148.c`)
+- equivalent on 18 development and 122 holdout cases, in `tests/FUN_8c025148/FUN_8c025148.json`
+- case 21
+- case 2
+- case 46
+- case 56
+- case 1
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 21
+- case 80
+- case 35
+- case 0
+- case 3
+- case 5
+- case 7
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- hand start panel c910000 other c930000
+- hand start panel c910000 other 0
+- hand start panel 0 other c930000
+- hand start panel 0 other 0
+- hand state 1 busy 0
+- hand state 1 busy 1
+- hand state 5 busy 0
+- hand state 5 busy 1
+- hand accept in state 2 done 0 started 0 panel c910000
+- hand accept in state 3 done 0 started 0 panel c910000
+- hand accept in state 2 done 0 started 0 panel 0
+- hand accept in state 3 done 0 started 0 panel 0
+- hand accept in state 2 done 0 started 1 panel c910000
+- hand accept in state 3 done 0 started 1 panel c910000
+- hand accept in state 2 done 0 started 1 panel 0
+- hand accept in state 3 done 0 started 1 panel 0
+- hand forced accept done 0
+- hand accept in state 2 done 1 started 0 panel c910000
+- hand accept in state 3 done 1 started 0 panel c910000
+- hand accept in state 2 done 1 started 0 panel 0
+- hand accept in state 3 done 1 started 0 panel 0
+- hand accept in state 2 done 1 started 1 panel c910000
+- hand accept in state 3 done 1 started 1 panel c910000
+- hand accept in state 2 done 1 started 1 panel 0
+- hand accept in state 3 done 1 started 1 panel 0
+- hand forced accept done 1
+- hand back panel c910000
+- hand back panel 0
+- hand left from 0
+- hand left held from 0
+- hand right from 0
+- hand right held from 0
+- hand forced right from 0
+- hand left from 3
+- hand left held from 3
+- hand right from 3
+- hand right held from 3
+- hand forced right from 3
+- hand left from 14
+- hand left held from 14
+- hand right from 14
+- hand right held from 14
+- hand forced right from 14
+- hand idle
+- hand round 1 other mode
+- hand forced state 3
+- hand forced state 3 round only
+- hand gauge 0 0 held 0
+- hand gauge 0 0 held 10000
+- hand gauge 0 14.5 held 0
+- hand gauge 0 14.5 held 10000
+- hand gauge 0 20 held 0
+- hand gauge 0 20 held 10000
+- hand gauge 14.5 0 held 0
+- hand gauge 14.5 0 held 10000
+- hand gauge 14.5 14.5 held 0
+- hand gauge 14.5 14.5 held 10000
+- hand gauge 14.5 20 held 0
+- hand gauge 14.5 20 held 10000
+- hand gauge 20 0 held 0
+- hand gauge 20 0 held 10000
+- hand gauge 29.5 0 held 0
+- hand gauge 29.5 0 held 10000
+- hand gauge 45 0 held 0
+- hand gauge 45 0 held 10000
+- hand gauge 59.5 0 held 0
+- hand gauge 59.5 0 held 10000
+- hand gauge 60 0 held 0
+- hand gauge 60 0 held 10000
+- hand gauge 80 0 held 0
+- hand gauge 80 0 held 10000
+- hand gauge no panel
+- hand count 7 f80 4 b 0 other c930000
+- hand count 3 f80 4 b 0 other c930000
+- hand count 7 f80 4 b 0 other 0
+- hand count 3 f80 4 b 0 other 0
+- hand count 7 f80 0 b 4 other c930000
+- hand count 3 f80 0 b 4 other c930000
+- hand count 7 f80 0 b 4 other 0
+- hand count 3 f80 0 b 4 other 0
+- hand count 7 f80 0 b 0 other c930000
+- hand count 3 f80 0 b 0 other c930000
+- hand count 7 f80 0 b 0 other 0
+- hand count 3 f80 0 b 0 other 0
+- hand leave pick 16 mode 2 round 0 panel c910000
+- hand leave pick 16 mode 0 round 1 panel c910000
+- hand leave pick 16 mode 0 round 0 panel c910000
+- hand leave pick 2 mode 0 round 0 panel c910000
+- hand leave pick 2 mode 1 round 0 panel c910000
+- hand leave pick 2 mode 2 round 0 panel c910000
+- hand leave pick 2 mode 1 round 1 panel c910000
+- hand leave pick 2 mode 3 round 1 panel c910000
+- hand leave pick 2 mode 2 round 1 panel c910000
+- hand leave pick 16 mode 2 round 0 panel 0
+- hand leave pick 16 mode 0 round 1 panel 0
+- hand leave pick 16 mode 0 round 0 panel 0
+- hand leave pick 2 mode 0 round 0 panel 0
+- hand leave pick 2 mode 1 round 0 panel 0
+- hand leave pick 2 mode 2 round 0 panel 0
+- hand leave pick 2 mode 1 round 1 panel 0
+- hand leave pick 2 mode 3 round 1 panel 0
+- hand leave pick 2 mode 2 round 1 panel 0
+- hand state 7
+- hand state -1
+- the cases run 103 of 104 instructions
 
 ### FUN_8c025a08 (`8C025A08`, 32 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c025a08.json`
@@ -9667,8 +14528,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 121
 - the cases run 199 of 199 instructions
 
-### FUN_8c026970 (`8C026970`, 336 bytes, `src/gen_dy.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_dy/FUN_8c026970.json`
+### FUN_8c026970 (`8C026970`, 336 bytes, `src/gen_iu.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_iu/FUN_8c026970.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 168 of 168 instructions
@@ -10617,6 +15478,166 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 132
 - the cases run 114 of 114 instructions
 
+### FUN_8c027e9c (`8C027E9C`, 12 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c027e9c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 116
+- case 97
+- case 93
+- case 107
+- case 77
+- case 80
+- case 52
+- case 51
+- case 37
+- case 69
+- case 95
+- case 81
+- case 86
+- case 108
+- case 49
+- case 78
+- case 46
+- case 54
+- the cases run 6 of 6 instructions
+
+### FUN_8c027eac (`8C027EAC`, 8 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c027eac.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 104
+- case 102
+- case 40
+- case 56
+- case 53
+- case 70
+- case 113
+- case 99
+- case 74
+- case 101
+- case 36
+- case 118
+- case 48
+- case 119
+- case 59
+- case 62
+- case 47
+- case 65
+- the cases run 4 of 4 instructions
+
+### FUN_8c027eb8 (`8C027EB8`, 106 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c027eb8.json`
+- case 98
+- case 98
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 81
+- case 93
+- case 99
+- case 88
+- case 107
+- case 122
+- case 66
+- case 56
+- case 75
+- case 142
+- case 34
+- case 112
+- case 115
+- case 121
+- case 59
+- case 154
+- case 68
+- case 118
+- the cases run 53 of 53 instructions
+
+### FUN_8c027f40 (`8C027F40`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c027f40.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 50
+- case 95
+- case 104
+- case 78
+- case 44
+- case 79
+- case 77
+- case 98
+- case 58
+- case 48
+- case 112
+- case 99
+- case 107
+- case 115
+- case 105
+- case 87
+- case 42
+- the cases run 2 of 2 instructions
+
 ### FUN_8c027f44 (`8C027F44`, 116 bytes, `src/gen_gu.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_gu/FUN_8c027f44.json`
 - rescue: empty case
@@ -10783,8 +15804,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 71
 - the cases run 47 of 47 instructions
 
-### FUN_8c028258 (`8C028258`, 342 bytes, `src/gen_dw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_dw/FUN_8c028258.json`
+### FUN_8c028258 (`8C028258`, 342 bytes, `src/gen_iu.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iu/FUN_8c028258.json`
 - case 0
 - case 2
 - case 55
@@ -11044,14 +16065,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 138
 - the cases run 40 of 40 instructions
 
-### FUN_8c028d30 (`8C028D30`, 100 bytes, `src/gen_bv.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_bv/FUN_8c028d30.json`
+### FUN_8c028d30 (`8C028D30`, 100 bytes, `src/gen_ix.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ix/FUN_8c028d30.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 21 of 49 instructions
 
-### FUN_8c028da0 (`8C028DA0`, 118 bytes, `src/gen_bv.c`)
-- equivalent on 18 development and 6 holdout cases, in `tests/gen_bv/FUN_8c028da0.json`
+### FUN_8c028da0 (`8C028DA0`, 118 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 6 holdout cases, in `tests/gen_ix/FUN_8c028da0.json`
 - case 0
 - case 2
 - case 3
@@ -11078,8 +16099,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 159
 - the cases run 39 of 58 instructions
 
-### FUN_8c028e24 (`8C028E24`, 142 bytes, `src/gen_au.c`)
-- equivalent on 18 development and 6 holdout cases, in `tests/gen_au/FUN_8c028e24.json`
+### FUN_8c028e24 (`8C028E24`, 142 bytes, `src/gen_iy.c`)
+- equivalent on 18 development and 6 holdout cases, in `tests/gen_iy/FUN_8c028e24.json`
 - case 0
 - case 1
 - case 3
@@ -11106,8 +16127,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 104
 - the cases run 37 of 71 instructions
 
-### FUN_8c028ed0 (`8C028ED0`, 166 bytes, `src/gen_br.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_br/FUN_8c028ed0.json`
+### FUN_8c028ed0 (`8C028ED0`, 166 bytes, `src/gen_iy.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iy/FUN_8c028ed0.json`
 - case 1
 - case 2
 - case 6
@@ -11398,8 +16419,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 67
 - the cases run 16 of 16 instructions
 
-### FUN_8c02bf88 (`8C02BF88`, 158 bytes, `src/gen_bu.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bu/FUN_8c02bf88.json`
+### FUN_8c02bf88 (`8C02BF88`, 158 bytes, `src/gen_iz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iz/FUN_8c02bf88.json`
 - case 80
 - case 0
 - case 1
@@ -11407,7 +16428,6 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 3
 - case 4
 - case 5
-- case 6
 - case 7
 - case 8
 - case 9
@@ -11418,24 +16438,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 131
-- case 140
-- case 133
-- case 79
-- case 126
-- case 38
-- case 116
+- case 17
+- case 117
+- case 87
+- case 111
+- case 135
+- case 110
+- case 71
+- case 84
+- case 152
+- case 146
+- case 89
+- case 39
+- case 59
+- case 148
+- case 109
+- case 69
 - case 48
-- case 55
-- case 150
-- case 121
-- case 85
-- case 113
-- case 78
-- case 75
-- case 98
-- case 49
-- case 107
+- case 65
+- case 147
 - the cases run 45 of 75 instructions
 
 ### FUN_8c02c054 (`8C02C054`, 248 bytes, `src/gen_cr.c`)
@@ -11614,8 +16635,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - hand: random 13
 - the cases run 99 of 99 instructions
 
-### FUN_8c02cbe0 (`8C02CBE0`, 168 bytes, `src/gen_bq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bq/FUN_8c02cbe0.json`
+### FUN_8c02cbe0 (`8C02CBE0`, 168 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c02cbe0.json`
 - case 1
 - case 2
 - case 3
@@ -11634,25 +16655,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 16
 - case 17
 - case 18
-- case 48
 - case 95
-- case 68
-- case 97
-- case 41
-- case 39
-- case 119
-- case 142
-- case 71
+- case 148
 - case 61
-- case 124
-- case 152
-- case 75
-- case 43
-- case 107
-- case 60
-- case 47
+- case 59
+- case 97
+- case 109
+- case 39
+- case 67
+- case 73
+- case 156
 - case 140
-- the cases run 31 of 84 instructions
+- case 48
+- case 130
+- case 72
+- case 75
+- case 92
+- case 87
+- case 138
+- the cases run 34 of 84 instructions
 
 ### FUN_8c02cd24 (`8C02CD24`, 12 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c02cd24.json`
@@ -11733,6 +16754,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 81
 - case 113
 - the cases run 12 of 12 instructions
+
+### FUN_8c02ce6c (`8C02CE6C`, 108 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c02ce6c.json`
+- case 0
+- case 1
+- case 59
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 113
+- case 115
+- case 77
+- case 80
+- case 54
+- case 35
+- case 109
+- case 52
+- case 39
+- case 62
+- case 102
+- case 106
+- case 90
+- case 117
+- case 36
+- case 114
+- case 71
+- case 49
+- the cases run 41 of 54 instructions
+
+### FUN_8c02cee4 (`8C02CEE4`, 20 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c02cee4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 44
+- case 111
+- case 55
+- case 75
+- case 64
+- case 87
+- case 71
+- case 77
+- case 119
+- case 83
+- case 49
+- case 60
+- case 38
+- case 89
+- case 46
+- case 50
+- case 102
+- case 42
+- the cases run 10 of 10 instructions
 
 ### FUN_8c02cf54 (`8C02CF54`, 24 bytes, `src/gen_e.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_e/FUN_8c02cf54.json`
@@ -12192,6 +17293,8986 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 85
 - the cases run 4 of 4 instructions
 
+### FUN_8c02d7ec (`8C02D7EC`, 3256 bytes, `src/FUN_8c02d7ec.c`)
+- equivalent on 1 development and 8975 holdout cases, in `tests/FUN_8c02d7ec/FUN_8c02d7ec.json`
+- hand: all 0 0 -1 1 -1 6 0 25
+- hand: all 0 0 -1 1 0 6 0 25
+- hand: all 0 0 -1 1 1 6 0 25
+- hand: all 0 0 -1 1 2 6 0 25
+- hand: all 0 0 -1 1 3 6 0 25
+- hand: all 0 0 -1 1 4 6 0 25
+- hand: all 0 0 -1 1 5 6 0 25
+- hand: all 0 0 -1 1 6 6 0 25
+- hand: all 0 0 -1 1 7 6 0 25
+- hand: all 0 0 -1 1 8 6 0 25
+- hand: all 0 0 -1 1 9 6 0 25
+- hand: all 0 0 -1 1 10 6 0 25
+- hand: all 0 0 -1 1 11 6 0 25
+- hand: all 0 0 -1 1 12 6 0 25
+- hand: all 0 0 -1 1 13 6 0 25
+- hand: all 0 0 -1 1 14 6 0 25
+- hand: all 0 0 -1 1 15 6 0 25
+- hand: all 0 0 -1 1 16 6 0 25
+- hand: all 0 0 -1 1 17 6 0 25
+- hand: all 0 0 -1 1 18 6 0 25
+- hand: all 0 0 -1 1 19 6 0 25
+- hand: all 0 0 -1 1 20 6 0 25
+- hand: all 0 0 -1 1 21 6 0 25
+- hand: all 0 0 -1 2 -1 6 0 25
+- hand: all 0 0 -1 2 0 6 0 25
+- hand: all 0 0 -1 2 1 6 0 25
+- hand: all 0 0 -1 2 2 6 0 25
+- hand: all 0 0 -1 2 3 6 0 25
+- hand: all 0 0 -1 2 4 6 0 25
+- hand: all 0 0 -1 2 5 6 0 25
+- hand: all 0 0 -1 2 6 6 0 25
+- hand: all 0 0 -1 2 7 6 0 25
+- hand: all 0 0 -1 2 8 6 0 25
+- hand: all 0 0 -1 2 9 6 0 25
+- hand: all 0 0 -1 2 10 6 0 25
+- hand: all 0 0 -1 2 11 6 0 25
+- hand: all 0 0 -1 2 12 6 0 25
+- hand: all 0 0 -1 2 13 6 0 25
+- hand: all 0 0 -1 2 14 6 0 25
+- hand: all 0 0 -1 2 15 6 0 25
+- hand: all 0 0 -1 2 16 6 0 25
+- hand: all 0 0 -1 2 17 6 0 25
+- hand: all 0 0 -1 2 18 6 0 25
+- hand: all 0 0 -1 2 19 6 0 25
+- hand: all 0 0 -1 2 20 6 0 25
+- hand: all 0 0 -1 2 21 6 0 25
+- hand: all 0 0 -1 3 -1 6 0 25
+- hand: all 0 0 -1 3 0 6 0 25
+- hand: all 0 0 -1 3 1 6 0 25
+- hand: all 0 0 -1 3 2 6 0 25
+- hand: all 0 0 -1 3 3 6 0 25
+- hand: all 0 0 -1 3 4 6 0 25
+- hand: all 0 0 -1 3 5 6 0 25
+- hand: all 0 0 -1 3 6 6 0 25
+- hand: all 0 0 -1 3 7 6 0 25
+- hand: all 0 0 -1 3 8 6 0 25
+- hand: all 0 0 -1 3 9 6 0 25
+- hand: all 0 0 -1 3 10 6 0 25
+- hand: all 0 0 -1 3 11 6 0 25
+- hand: all 0 0 -1 3 12 6 0 25
+- hand: all 0 0 -1 3 13 6 0 25
+- hand: all 0 0 -1 3 14 6 0 25
+- hand: all 0 0 -1 3 15 6 0 25
+- hand: all 0 0 -1 3 16 6 0 25
+- hand: all 0 0 -1 3 17 6 0 25
+- hand: all 0 0 -1 3 18 6 0 25
+- hand: all 0 0 -1 3 19 6 0 25
+- hand: all 0 0 -1 3 20 6 0 25
+- hand: all 0 0 -1 3 21 6 0 25
+- hand: all 0 0 -1 4 -1 6 0 25
+- hand: all 0 0 -1 4 0 6 0 25
+- hand: all 0 0 -1 4 1 6 0 25
+- hand: all 0 0 -1 4 2 6 0 25
+- hand: all 0 0 -1 4 3 6 0 25
+- hand: all 0 0 -1 4 4 6 0 25
+- hand: all 0 0 -1 4 5 6 0 25
+- hand: all 0 0 -1 4 6 6 0 25
+- hand: all 0 0 -1 4 7 6 0 25
+- hand: all 0 0 -1 4 8 6 0 25
+- hand: all 0 0 -1 4 9 6 0 25
+- hand: all 0 0 -1 4 10 6 0 25
+- hand: all 0 0 -1 4 11 6 0 25
+- hand: all 0 0 -1 4 12 6 0 25
+- hand: all 0 0 -1 4 13 6 0 25
+- hand: all 0 0 -1 4 14 6 0 25
+- hand: all 0 0 -1 4 15 6 0 25
+- hand: all 0 0 -1 4 16 6 0 25
+- hand: all 0 0 -1 4 17 6 0 25
+- hand: all 0 0 -1 4 18 6 0 25
+- hand: all 0 0 -1 4 19 6 0 25
+- hand: all 0 0 -1 4 20 6 0 25
+- hand: all 0 0 -1 4 21 6 0 25
+- hand: all 0 0 -1 1 3 6 0 25
+- hand: all 0 0 -1 2 3 6 0 25
+- hand: all 0 0 -1 3 3 6 0 25
+- hand: all 0 0 -1 4 3 6 0 25
+- hand: all 0 0 -1 1 3 6 1 25
+- hand: all 0 0 -1 2 3 6 1 25
+- hand: all 0 0 -1 3 3 6 1 25
+- hand: all 0 0 -1 4 3 6 1 25
+- hand: all 0 0 -1 1 3 6 28 25
+- hand: all 0 0 -1 2 3 6 28 25
+- hand: all 0 0 -1 3 3 6 28 25
+- hand: all 0 0 -1 4 3 6 28 25
+- hand: all 0 0 -1 1 3 6 29 25
+- hand: all 0 0 -1 2 3 6 29 25
+- hand: all 0 0 -1 3 3 6 29 25
+- hand: all 0 0 -1 4 3 6 29 25
+- hand: all 0 0 -1 1 3 6 30 25
+- hand: all 0 0 -1 2 3 6 30 25
+- hand: all 0 0 -1 3 3 6 30 25
+- hand: all 0 0 -1 4 3 6 30 25
+- hand: all 0 0 -1 1 3 6 31 25
+- hand: all 0 0 -1 2 3 6 31 25
+- hand: all 0 0 -1 3 3 6 31 25
+- hand: all 0 0 -1 4 3 6 31 25
+- hand: all 0 0 -1 0 3 0 0 25
+- hand: all 0 0 -1 0 3 1 0 25
+- hand: all 0 0 -1 0 3 6 0 25
+- hand: all 0 0 -1 0 3 7 0 25
+- hand: all 0 0 0 1 -1 6 0 25
+- hand: all 0 0 0 1 0 6 0 25
+- hand: all 0 0 0 1 1 6 0 25
+- hand: all 0 0 0 1 2 6 0 25
+- hand: all 0 0 0 1 3 6 0 25
+- hand: all 0 0 0 1 4 6 0 25
+- hand: all 0 0 0 1 5 6 0 25
+- hand: all 0 0 0 1 6 6 0 25
+- hand: all 0 0 0 1 7 6 0 25
+- hand: all 0 0 0 1 8 6 0 25
+- hand: all 0 0 0 1 9 6 0 25
+- hand: all 0 0 0 1 10 6 0 25
+- hand: all 0 0 0 1 11 6 0 25
+- hand: all 0 0 0 1 12 6 0 25
+- hand: all 0 0 0 1 13 6 0 25
+- hand: all 0 0 0 1 14 6 0 25
+- hand: all 0 0 0 1 15 6 0 25
+- hand: all 0 0 0 1 16 6 0 25
+- hand: all 0 0 0 1 17 6 0 25
+- hand: all 0 0 0 1 18 6 0 25
+- hand: all 0 0 0 1 19 6 0 25
+- hand: all 0 0 0 1 20 6 0 25
+- hand: all 0 0 0 1 21 6 0 25
+- hand: all 0 0 0 2 -1 6 0 25
+- hand: all 0 0 0 2 0 6 0 25
+- hand: all 0 0 0 2 1 6 0 25
+- hand: all 0 0 0 2 2 6 0 25
+- hand: all 0 0 0 2 3 6 0 25
+- hand: all 0 0 0 2 4 6 0 25
+- hand: all 0 0 0 2 5 6 0 25
+- hand: all 0 0 0 2 6 6 0 25
+- hand: all 0 0 0 2 7 6 0 25
+- hand: all 0 0 0 2 8 6 0 25
+- hand: all 0 0 0 2 9 6 0 25
+- hand: all 0 0 0 2 10 6 0 25
+- hand: all 0 0 0 2 11 6 0 25
+- hand: all 0 0 0 2 12 6 0 25
+- hand: all 0 0 0 2 13 6 0 25
+- hand: all 0 0 0 2 14 6 0 25
+- hand: all 0 0 0 2 15 6 0 25
+- hand: all 0 0 0 2 16 6 0 25
+- hand: all 0 0 0 2 17 6 0 25
+- hand: all 0 0 0 2 18 6 0 25
+- hand: all 0 0 0 2 19 6 0 25
+- hand: all 0 0 0 2 20 6 0 25
+- hand: all 0 0 0 2 21 6 0 25
+- hand: all 0 0 0 3 -1 6 0 25
+- hand: all 0 0 0 3 0 6 0 25
+- hand: all 0 0 0 3 1 6 0 25
+- hand: all 0 0 0 3 2 6 0 25
+- hand: all 0 0 0 3 3 6 0 25
+- hand: all 0 0 0 3 4 6 0 25
+- hand: all 0 0 0 3 5 6 0 25
+- hand: all 0 0 0 3 6 6 0 25
+- hand: all 0 0 0 3 7 6 0 25
+- hand: all 0 0 0 3 8 6 0 25
+- hand: all 0 0 0 3 9 6 0 25
+- hand: all 0 0 0 3 10 6 0 25
+- hand: all 0 0 0 3 11 6 0 25
+- hand: all 0 0 0 3 12 6 0 25
+- hand: all 0 0 0 3 13 6 0 25
+- hand: all 0 0 0 3 14 6 0 25
+- hand: all 0 0 0 3 15 6 0 25
+- hand: all 0 0 0 3 16 6 0 25
+- hand: all 0 0 0 3 17 6 0 25
+- hand: all 0 0 0 3 18 6 0 25
+- hand: all 0 0 0 3 19 6 0 25
+- hand: all 0 0 0 3 20 6 0 25
+- hand: all 0 0 0 3 21 6 0 25
+- hand: all 0 0 0 4 -1 6 0 25
+- hand: all 0 0 0 4 0 6 0 25
+- hand: all 0 0 0 4 1 6 0 25
+- hand: all 0 0 0 4 2 6 0 25
+- hand: all 0 0 0 4 3 6 0 25
+- hand: all 0 0 0 4 4 6 0 25
+- hand: all 0 0 0 4 5 6 0 25
+- hand: all 0 0 0 4 6 6 0 25
+- hand: all 0 0 0 4 7 6 0 25
+- hand: all 0 0 0 4 8 6 0 25
+- hand: all 0 0 0 4 9 6 0 25
+- hand: all 0 0 0 4 10 6 0 25
+- hand: all 0 0 0 4 11 6 0 25
+- hand: all 0 0 0 4 12 6 0 25
+- hand: all 0 0 0 4 13 6 0 25
+- hand: all 0 0 0 4 14 6 0 25
+- hand: all 0 0 0 4 15 6 0 25
+- hand: all 0 0 0 4 16 6 0 25
+- hand: all 0 0 0 4 17 6 0 25
+- hand: all 0 0 0 4 18 6 0 25
+- hand: all 0 0 0 4 19 6 0 25
+- hand: all 0 0 0 4 20 6 0 25
+- hand: all 0 0 0 4 21 6 0 25
+- hand: all 0 0 0 1 3 6 0 25
+- hand: all 0 0 0 2 3 6 0 25
+- hand: all 0 0 0 3 3 6 0 25
+- hand: all 0 0 0 4 3 6 0 25
+- hand: all 0 0 0 1 3 6 1 25
+- hand: all 0 0 0 2 3 6 1 25
+- hand: all 0 0 0 3 3 6 1 25
+- hand: all 0 0 0 4 3 6 1 25
+- hand: all 0 0 0 1 3 6 28 25
+- hand: all 0 0 0 2 3 6 28 25
+- hand: all 0 0 0 3 3 6 28 25
+- hand: all 0 0 0 4 3 6 28 25
+- hand: all 0 0 0 1 3 6 29 25
+- hand: all 0 0 0 2 3 6 29 25
+- hand: all 0 0 0 3 3 6 29 25
+- hand: all 0 0 0 4 3 6 29 25
+- hand: all 0 0 0 1 3 6 30 25
+- hand: all 0 0 0 2 3 6 30 25
+- hand: all 0 0 0 3 3 6 30 25
+- hand: all 0 0 0 4 3 6 30 25
+- hand: all 0 0 0 1 3 6 31 25
+- hand: all 0 0 0 2 3 6 31 25
+- hand: all 0 0 0 3 3 6 31 25
+- hand: all 0 0 0 4 3 6 31 25
+- hand: all 0 0 0 0 3 0 0 25
+- hand: all 0 0 0 0 3 1 0 25
+- hand: all 0 0 0 0 3 6 0 25
+- hand: all 0 0 0 0 3 7 0 25
+- hand: all 0 0 1 1 -1 6 0 25
+- hand: all 0 0 1 1 0 6 0 25
+- hand: all 0 0 1 1 1 6 0 25
+- hand: all 0 0 1 1 2 6 0 25
+- hand: all 0 0 1 1 3 6 0 25
+- hand: all 0 0 1 1 4 6 0 25
+- hand: all 0 0 1 1 5 6 0 25
+- hand: all 0 0 1 1 6 6 0 25
+- hand: all 0 0 1 1 7 6 0 25
+- hand: all 0 0 1 1 8 6 0 25
+- hand: all 0 0 1 1 9 6 0 25
+- hand: all 0 0 1 1 10 6 0 25
+- hand: all 0 0 1 1 11 6 0 25
+- hand: all 0 0 1 1 12 6 0 25
+- hand: all 0 0 1 1 13 6 0 25
+- hand: all 0 0 1 1 14 6 0 25
+- hand: all 0 0 1 1 15 6 0 25
+- hand: all 0 0 1 1 16 6 0 25
+- hand: all 0 0 1 1 17 6 0 25
+- hand: all 0 0 1 1 18 6 0 25
+- hand: all 0 0 1 1 19 6 0 25
+- hand: all 0 0 1 1 20 6 0 25
+- hand: all 0 0 1 1 21 6 0 25
+- hand: all 0 0 1 2 -1 6 0 25
+- hand: all 0 0 1 2 0 6 0 25
+- hand: all 0 0 1 2 1 6 0 25
+- hand: all 0 0 1 2 2 6 0 25
+- hand: all 0 0 1 2 3 6 0 25
+- hand: all 0 0 1 2 4 6 0 25
+- hand: all 0 0 1 2 5 6 0 25
+- hand: all 0 0 1 2 6 6 0 25
+- hand: all 0 0 1 2 7 6 0 25
+- hand: all 0 0 1 2 8 6 0 25
+- hand: all 0 0 1 2 9 6 0 25
+- hand: all 0 0 1 2 10 6 0 25
+- hand: all 0 0 1 2 11 6 0 25
+- hand: all 0 0 1 2 12 6 0 25
+- hand: all 0 0 1 2 13 6 0 25
+- hand: all 0 0 1 2 14 6 0 25
+- hand: all 0 0 1 2 15 6 0 25
+- hand: all 0 0 1 2 16 6 0 25
+- hand: all 0 0 1 2 17 6 0 25
+- hand: all 0 0 1 2 18 6 0 25
+- hand: all 0 0 1 2 19 6 0 25
+- hand: all 0 0 1 2 20 6 0 25
+- hand: all 0 0 1 2 21 6 0 25
+- hand: all 0 0 1 3 -1 6 0 25
+- hand: all 0 0 1 3 0 6 0 25
+- hand: all 0 0 1 3 1 6 0 25
+- hand: all 0 0 1 3 2 6 0 25
+- hand: all 0 0 1 3 3 6 0 25
+- hand: all 0 0 1 3 4 6 0 25
+- hand: all 0 0 1 3 5 6 0 25
+- hand: all 0 0 1 3 6 6 0 25
+- hand: all 0 0 1 3 7 6 0 25
+- hand: all 0 0 1 3 8 6 0 25
+- hand: all 0 0 1 3 9 6 0 25
+- hand: all 0 0 1 3 10 6 0 25
+- hand: all 0 0 1 3 11 6 0 25
+- hand: all 0 0 1 3 12 6 0 25
+- hand: all 0 0 1 3 13 6 0 25
+- hand: all 0 0 1 3 14 6 0 25
+- hand: all 0 0 1 3 15 6 0 25
+- hand: all 0 0 1 3 16 6 0 25
+- hand: all 0 0 1 3 17 6 0 25
+- hand: all 0 0 1 3 18 6 0 25
+- hand: all 0 0 1 3 19 6 0 25
+- hand: all 0 0 1 3 20 6 0 25
+- hand: all 0 0 1 3 21 6 0 25
+- hand: all 0 0 1 4 -1 6 0 25
+- hand: all 0 0 1 4 0 6 0 25
+- hand: all 0 0 1 4 1 6 0 25
+- hand: all 0 0 1 4 2 6 0 25
+- hand: all 0 0 1 4 3 6 0 25
+- hand: all 0 0 1 4 4 6 0 25
+- hand: all 0 0 1 4 5 6 0 25
+- hand: all 0 0 1 4 6 6 0 25
+- hand: all 0 0 1 4 7 6 0 25
+- hand: all 0 0 1 4 8 6 0 25
+- hand: all 0 0 1 4 9 6 0 25
+- hand: all 0 0 1 4 10 6 0 25
+- hand: all 0 0 1 4 11 6 0 25
+- hand: all 0 0 1 4 12 6 0 25
+- hand: all 0 0 1 4 13 6 0 25
+- hand: all 0 0 1 4 14 6 0 25
+- hand: all 0 0 1 4 15 6 0 25
+- hand: all 0 0 1 4 16 6 0 25
+- hand: all 0 0 1 4 17 6 0 25
+- hand: all 0 0 1 4 18 6 0 25
+- hand: all 0 0 1 4 19 6 0 25
+- hand: all 0 0 1 4 20 6 0 25
+- hand: all 0 0 1 4 21 6 0 25
+- hand: all 0 0 1 1 3 6 0 25
+- hand: all 0 0 1 2 3 6 0 25
+- hand: all 0 0 1 3 3 6 0 25
+- hand: all 0 0 1 4 3 6 0 25
+- hand: all 0 0 1 1 3 6 1 25
+- hand: all 0 0 1 2 3 6 1 25
+- hand: all 0 0 1 3 3 6 1 25
+- hand: all 0 0 1 4 3 6 1 25
+- hand: all 0 0 1 1 3 6 28 25
+- hand: all 0 0 1 2 3 6 28 25
+- hand: all 0 0 1 3 3 6 28 25
+- hand: all 0 0 1 4 3 6 28 25
+- hand: all 0 0 1 1 3 6 29 25
+- hand: all 0 0 1 2 3 6 29 25
+- hand: all 0 0 1 3 3 6 29 25
+- hand: all 0 0 1 4 3 6 29 25
+- hand: all 0 0 1 1 3 6 30 25
+- hand: all 0 0 1 2 3 6 30 25
+- hand: all 0 0 1 3 3 6 30 25
+- hand: all 0 0 1 4 3 6 30 25
+- hand: all 0 0 1 1 3 6 31 25
+- hand: all 0 0 1 2 3 6 31 25
+- hand: all 0 0 1 3 3 6 31 25
+- hand: all 0 0 1 4 3 6 31 25
+- hand: all 0 0 1 0 3 0 0 25
+- hand: all 0 0 1 0 3 1 0 25
+- hand: all 0 0 1 0 3 6 0 25
+- hand: all 0 0 1 0 3 7 0 25
+- hand: all 0 0 2 1 -1 6 0 25
+- hand: all 0 0 2 1 0 6 0 25
+- hand: all 0 0 2 1 1 6 0 25
+- hand: all 0 0 2 1 2 6 0 25
+- hand: all 0 0 2 1 3 6 0 25
+- hand: all 0 0 2 1 4 6 0 25
+- hand: all 0 0 2 1 5 6 0 25
+- hand: all 0 0 2 1 6 6 0 25
+- hand: all 0 0 2 1 7 6 0 25
+- hand: all 0 0 2 1 8 6 0 25
+- hand: all 0 0 2 1 9 6 0 25
+- hand: all 0 0 2 1 10 6 0 25
+- hand: all 0 0 2 1 11 6 0 25
+- hand: all 0 0 2 1 12 6 0 25
+- hand: all 0 0 2 1 13 6 0 25
+- hand: all 0 0 2 1 14 6 0 25
+- hand: all 0 0 2 1 15 6 0 25
+- hand: all 0 0 2 1 16 6 0 25
+- hand: all 0 0 2 1 17 6 0 25
+- hand: all 0 0 2 1 18 6 0 25
+- hand: all 0 0 2 1 19 6 0 25
+- hand: all 0 0 2 1 20 6 0 25
+- hand: all 0 0 2 1 21 6 0 25
+- hand: all 0 0 2 2 -1 6 0 25
+- hand: all 0 0 2 2 0 6 0 25
+- hand: all 0 0 2 2 1 6 0 25
+- hand: all 0 0 2 2 2 6 0 25
+- hand: all 0 0 2 2 3 6 0 25
+- hand: all 0 0 2 2 4 6 0 25
+- hand: all 0 0 2 2 5 6 0 25
+- hand: all 0 0 2 2 6 6 0 25
+- hand: all 0 0 2 2 7 6 0 25
+- hand: all 0 0 2 2 8 6 0 25
+- hand: all 0 0 2 2 9 6 0 25
+- hand: all 0 0 2 2 10 6 0 25
+- hand: all 0 0 2 2 11 6 0 25
+- hand: all 0 0 2 2 12 6 0 25
+- hand: all 0 0 2 2 13 6 0 25
+- hand: all 0 0 2 2 14 6 0 25
+- hand: all 0 0 2 2 15 6 0 25
+- hand: all 0 0 2 2 16 6 0 25
+- hand: all 0 0 2 2 17 6 0 25
+- hand: all 0 0 2 2 18 6 0 25
+- hand: all 0 0 2 2 19 6 0 25
+- hand: all 0 0 2 2 20 6 0 25
+- hand: all 0 0 2 2 21 6 0 25
+- hand: all 0 0 2 3 -1 6 0 25
+- hand: all 0 0 2 3 0 6 0 25
+- hand: all 0 0 2 3 1 6 0 25
+- hand: all 0 0 2 3 2 6 0 25
+- hand: all 0 0 2 3 3 6 0 25
+- hand: all 0 0 2 3 4 6 0 25
+- hand: all 0 0 2 3 5 6 0 25
+- hand: all 0 0 2 3 6 6 0 25
+- hand: all 0 0 2 3 7 6 0 25
+- hand: all 0 0 2 3 8 6 0 25
+- hand: all 0 0 2 3 9 6 0 25
+- hand: all 0 0 2 3 10 6 0 25
+- hand: all 0 0 2 3 11 6 0 25
+- hand: all 0 0 2 3 12 6 0 25
+- hand: all 0 0 2 3 13 6 0 25
+- hand: all 0 0 2 3 14 6 0 25
+- hand: all 0 0 2 3 15 6 0 25
+- hand: all 0 0 2 3 16 6 0 25
+- hand: all 0 0 2 3 17 6 0 25
+- hand: all 0 0 2 3 18 6 0 25
+- hand: all 0 0 2 3 19 6 0 25
+- hand: all 0 0 2 3 20 6 0 25
+- hand: all 0 0 2 3 21 6 0 25
+- hand: all 0 0 2 4 -1 6 0 25
+- hand: all 0 0 2 4 0 6 0 25
+- hand: all 0 0 2 4 1 6 0 25
+- hand: all 0 0 2 4 2 6 0 25
+- hand: all 0 0 2 4 3 6 0 25
+- hand: all 0 0 2 4 4 6 0 25
+- hand: all 0 0 2 4 5 6 0 25
+- hand: all 0 0 2 4 6 6 0 25
+- hand: all 0 0 2 4 7 6 0 25
+- hand: all 0 0 2 4 8 6 0 25
+- hand: all 0 0 2 4 9 6 0 25
+- hand: all 0 0 2 4 10 6 0 25
+- hand: all 0 0 2 4 11 6 0 25
+- hand: all 0 0 2 4 12 6 0 25
+- hand: all 0 0 2 4 13 6 0 25
+- hand: all 0 0 2 4 14 6 0 25
+- hand: all 0 0 2 4 15 6 0 25
+- hand: all 0 0 2 4 16 6 0 25
+- hand: all 0 0 2 4 17 6 0 25
+- hand: all 0 0 2 4 18 6 0 25
+- hand: all 0 0 2 4 19 6 0 25
+- hand: all 0 0 2 4 20 6 0 25
+- hand: all 0 0 2 4 21 6 0 25
+- hand: all 0 0 2 1 3 6 0 25
+- hand: all 0 0 2 2 3 6 0 25
+- hand: all 0 0 2 3 3 6 0 25
+- hand: all 0 0 2 4 3 6 0 25
+- hand: all 0 0 2 1 3 6 1 25
+- hand: all 0 0 2 2 3 6 1 25
+- hand: all 0 0 2 3 3 6 1 25
+- hand: all 0 0 2 4 3 6 1 25
+- hand: all 0 0 2 1 3 6 28 25
+- hand: all 0 0 2 2 3 6 28 25
+- hand: all 0 0 2 3 3 6 28 25
+- hand: all 0 0 2 4 3 6 28 25
+- hand: all 0 0 2 1 3 6 29 25
+- hand: all 0 0 2 2 3 6 29 25
+- hand: all 0 0 2 3 3 6 29 25
+- hand: all 0 0 2 4 3 6 29 25
+- hand: all 0 0 2 1 3 6 30 25
+- hand: all 0 0 2 2 3 6 30 25
+- hand: all 0 0 2 3 3 6 30 25
+- hand: all 0 0 2 4 3 6 30 25
+- hand: all 0 0 2 1 3 6 31 25
+- hand: all 0 0 2 2 3 6 31 25
+- hand: all 0 0 2 3 3 6 31 25
+- hand: all 0 0 2 4 3 6 31 25
+- hand: all 0 0 2 0 3 0 0 25
+- hand: all 0 0 2 0 3 1 0 25
+- hand: all 0 0 2 0 3 6 0 25
+- hand: all 0 0 2 0 3 7 0 25
+- hand: all 0 0 3 1 -1 6 0 25
+- hand: all 0 0 3 1 0 6 0 25
+- hand: all 0 0 3 1 1 6 0 25
+- hand: all 0 0 3 1 2 6 0 25
+- hand: all 0 0 3 1 3 6 0 25
+- hand: all 0 0 3 1 4 6 0 25
+- hand: all 0 0 3 1 5 6 0 25
+- hand: all 0 0 3 1 6 6 0 25
+- hand: all 0 0 3 1 7 6 0 25
+- hand: all 0 0 3 1 8 6 0 25
+- hand: all 0 0 3 1 9 6 0 25
+- hand: all 0 0 3 1 10 6 0 25
+- hand: all 0 0 3 1 11 6 0 25
+- hand: all 0 0 3 1 12 6 0 25
+- hand: all 0 0 3 1 13 6 0 25
+- hand: all 0 0 3 1 14 6 0 25
+- hand: all 0 0 3 1 15 6 0 25
+- hand: all 0 0 3 1 16 6 0 25
+- hand: all 0 0 3 1 17 6 0 25
+- hand: all 0 0 3 1 18 6 0 25
+- hand: all 0 0 3 1 19 6 0 25
+- hand: all 0 0 3 1 20 6 0 25
+- hand: all 0 0 3 1 21 6 0 25
+- hand: all 0 0 3 2 -1 6 0 25
+- hand: all 0 0 3 2 0 6 0 25
+- hand: all 0 0 3 2 1 6 0 25
+- hand: all 0 0 3 2 2 6 0 25
+- hand: all 0 0 3 2 3 6 0 25
+- hand: all 0 0 3 2 4 6 0 25
+- hand: all 0 0 3 2 5 6 0 25
+- hand: all 0 0 3 2 6 6 0 25
+- hand: all 0 0 3 2 7 6 0 25
+- hand: all 0 0 3 2 8 6 0 25
+- hand: all 0 0 3 2 9 6 0 25
+- hand: all 0 0 3 2 10 6 0 25
+- hand: all 0 0 3 2 11 6 0 25
+- hand: all 0 0 3 2 12 6 0 25
+- hand: all 0 0 3 2 13 6 0 25
+- hand: all 0 0 3 2 14 6 0 25
+- hand: all 0 0 3 2 15 6 0 25
+- hand: all 0 0 3 2 16 6 0 25
+- hand: all 0 0 3 2 17 6 0 25
+- hand: all 0 0 3 2 18 6 0 25
+- hand: all 0 0 3 2 19 6 0 25
+- hand: all 0 0 3 2 20 6 0 25
+- hand: all 0 0 3 2 21 6 0 25
+- hand: all 0 0 3 3 -1 6 0 25
+- hand: all 0 0 3 3 0 6 0 25
+- hand: all 0 0 3 3 1 6 0 25
+- hand: all 0 0 3 3 2 6 0 25
+- hand: all 0 0 3 3 3 6 0 25
+- hand: all 0 0 3 3 4 6 0 25
+- hand: all 0 0 3 3 5 6 0 25
+- hand: all 0 0 3 3 6 6 0 25
+- hand: all 0 0 3 3 7 6 0 25
+- hand: all 0 0 3 3 8 6 0 25
+- hand: all 0 0 3 3 9 6 0 25
+- hand: all 0 0 3 3 10 6 0 25
+- hand: all 0 0 3 3 11 6 0 25
+- hand: all 0 0 3 3 12 6 0 25
+- hand: all 0 0 3 3 13 6 0 25
+- hand: all 0 0 3 3 14 6 0 25
+- hand: all 0 0 3 3 15 6 0 25
+- hand: all 0 0 3 3 16 6 0 25
+- hand: all 0 0 3 3 17 6 0 25
+- hand: all 0 0 3 3 18 6 0 25
+- hand: all 0 0 3 3 19 6 0 25
+- hand: all 0 0 3 3 20 6 0 25
+- hand: all 0 0 3 3 21 6 0 25
+- hand: all 0 0 3 4 -1 6 0 25
+- hand: all 0 0 3 4 0 6 0 25
+- hand: all 0 0 3 4 1 6 0 25
+- hand: all 0 0 3 4 2 6 0 25
+- hand: all 0 0 3 4 3 6 0 25
+- hand: all 0 0 3 4 4 6 0 25
+- hand: all 0 0 3 4 5 6 0 25
+- hand: all 0 0 3 4 6 6 0 25
+- hand: all 0 0 3 4 7 6 0 25
+- hand: all 0 0 3 4 8 6 0 25
+- hand: all 0 0 3 4 9 6 0 25
+- hand: all 0 0 3 4 10 6 0 25
+- hand: all 0 0 3 4 11 6 0 25
+- hand: all 0 0 3 4 12 6 0 25
+- hand: all 0 0 3 4 13 6 0 25
+- hand: all 0 0 3 4 14 6 0 25
+- hand: all 0 0 3 4 15 6 0 25
+- hand: all 0 0 3 4 16 6 0 25
+- hand: all 0 0 3 4 17 6 0 25
+- hand: all 0 0 3 4 18 6 0 25
+- hand: all 0 0 3 4 19 6 0 25
+- hand: all 0 0 3 4 20 6 0 25
+- hand: all 0 0 3 4 21 6 0 25
+- hand: all 0 0 3 1 3 6 0 25
+- hand: all 0 0 3 2 3 6 0 25
+- hand: all 0 0 3 3 3 6 0 25
+- hand: all 0 0 3 4 3 6 0 25
+- hand: all 0 0 3 1 3 6 1 25
+- hand: all 0 0 3 2 3 6 1 25
+- hand: all 0 0 3 3 3 6 1 25
+- hand: all 0 0 3 4 3 6 1 25
+- hand: all 0 0 3 1 3 6 28 25
+- hand: all 0 0 3 2 3 6 28 25
+- hand: all 0 0 3 3 3 6 28 25
+- hand: all 0 0 3 4 3 6 28 25
+- hand: all 0 0 3 1 3 6 29 25
+- hand: all 0 0 3 2 3 6 29 25
+- hand: all 0 0 3 3 3 6 29 25
+- hand: all 0 0 3 4 3 6 29 25
+- hand: all 0 0 3 1 3 6 30 25
+- hand: all 0 0 3 2 3 6 30 25
+- hand: all 0 0 3 3 3 6 30 25
+- hand: all 0 0 3 4 3 6 30 25
+- hand: all 0 0 3 1 3 6 31 25
+- hand: all 0 0 3 2 3 6 31 25
+- hand: all 0 0 3 3 3 6 31 25
+- hand: all 0 0 3 4 3 6 31 25
+- hand: all 0 0 3 0 3 0 0 25
+- hand: all 0 0 3 0 3 1 0 25
+- hand: all 0 0 3 0 3 6 0 25
+- hand: all 0 0 3 0 3 7 0 25
+- hand: all 0 0 4 1 -1 6 0 25
+- hand: all 0 0 4 1 0 6 0 25
+- hand: all 0 0 4 1 1 6 0 25
+- hand: all 0 0 4 1 2 6 0 25
+- hand: all 0 0 4 1 3 6 0 25
+- hand: all 0 0 4 1 4 6 0 25
+- hand: all 0 0 4 1 5 6 0 25
+- hand: all 0 0 4 1 6 6 0 25
+- hand: all 0 0 4 1 7 6 0 25
+- hand: all 0 0 4 1 8 6 0 25
+- hand: all 0 0 4 1 9 6 0 25
+- hand: all 0 0 4 1 10 6 0 25
+- hand: all 0 0 4 1 11 6 0 25
+- hand: all 0 0 4 1 12 6 0 25
+- hand: all 0 0 4 1 13 6 0 25
+- hand: all 0 0 4 1 14 6 0 25
+- hand: all 0 0 4 1 15 6 0 25
+- hand: all 0 0 4 1 16 6 0 25
+- hand: all 0 0 4 1 17 6 0 25
+- hand: all 0 0 4 1 18 6 0 25
+- hand: all 0 0 4 1 19 6 0 25
+- hand: all 0 0 4 1 20 6 0 25
+- hand: all 0 0 4 1 21 6 0 25
+- hand: all 0 0 4 2 -1 6 0 25
+- hand: all 0 0 4 2 0 6 0 25
+- hand: all 0 0 4 2 1 6 0 25
+- hand: all 0 0 4 2 2 6 0 25
+- hand: all 0 0 4 2 3 6 0 25
+- hand: all 0 0 4 2 4 6 0 25
+- hand: all 0 0 4 2 5 6 0 25
+- hand: all 0 0 4 2 6 6 0 25
+- hand: all 0 0 4 2 7 6 0 25
+- hand: all 0 0 4 2 8 6 0 25
+- hand: all 0 0 4 2 9 6 0 25
+- hand: all 0 0 4 2 10 6 0 25
+- hand: all 0 0 4 2 11 6 0 25
+- hand: all 0 0 4 2 12 6 0 25
+- hand: all 0 0 4 2 13 6 0 25
+- hand: all 0 0 4 2 14 6 0 25
+- hand: all 0 0 4 2 15 6 0 25
+- hand: all 0 0 4 2 16 6 0 25
+- hand: all 0 0 4 2 17 6 0 25
+- hand: all 0 0 4 2 18 6 0 25
+- hand: all 0 0 4 2 19 6 0 25
+- hand: all 0 0 4 2 20 6 0 25
+- hand: all 0 0 4 2 21 6 0 25
+- hand: all 0 0 4 3 -1 6 0 25
+- hand: all 0 0 4 3 0 6 0 25
+- hand: all 0 0 4 3 1 6 0 25
+- hand: all 0 0 4 3 2 6 0 25
+- hand: all 0 0 4 3 3 6 0 25
+- hand: all 0 0 4 3 4 6 0 25
+- hand: all 0 0 4 3 5 6 0 25
+- hand: all 0 0 4 3 6 6 0 25
+- hand: all 0 0 4 3 7 6 0 25
+- hand: all 0 0 4 3 8 6 0 25
+- hand: all 0 0 4 3 9 6 0 25
+- hand: all 0 0 4 3 10 6 0 25
+- hand: all 0 0 4 3 11 6 0 25
+- hand: all 0 0 4 3 12 6 0 25
+- hand: all 0 0 4 3 13 6 0 25
+- hand: all 0 0 4 3 14 6 0 25
+- hand: all 0 0 4 3 15 6 0 25
+- hand: all 0 0 4 3 16 6 0 25
+- hand: all 0 0 4 3 17 6 0 25
+- hand: all 0 0 4 3 18 6 0 25
+- hand: all 0 0 4 3 19 6 0 25
+- hand: all 0 0 4 3 20 6 0 25
+- hand: all 0 0 4 3 21 6 0 25
+- hand: all 0 0 4 4 -1 6 0 25
+- hand: all 0 0 4 4 0 6 0 25
+- hand: all 0 0 4 4 1 6 0 25
+- hand: all 0 0 4 4 2 6 0 25
+- hand: all 0 0 4 4 3 6 0 25
+- hand: all 0 0 4 4 4 6 0 25
+- hand: all 0 0 4 4 5 6 0 25
+- hand: all 0 0 4 4 6 6 0 25
+- hand: all 0 0 4 4 7 6 0 25
+- hand: all 0 0 4 4 8 6 0 25
+- hand: all 0 0 4 4 9 6 0 25
+- hand: all 0 0 4 4 10 6 0 25
+- hand: all 0 0 4 4 11 6 0 25
+- hand: all 0 0 4 4 12 6 0 25
+- hand: all 0 0 4 4 13 6 0 25
+- hand: all 0 0 4 4 14 6 0 25
+- hand: all 0 0 4 4 15 6 0 25
+- hand: all 0 0 4 4 16 6 0 25
+- hand: all 0 0 4 4 17 6 0 25
+- hand: all 0 0 4 4 18 6 0 25
+- hand: all 0 0 4 4 19 6 0 25
+- hand: all 0 0 4 4 20 6 0 25
+- hand: all 0 0 4 4 21 6 0 25
+- hand: all 0 0 4 1 3 6 0 25
+- hand: all 0 0 4 2 3 6 0 25
+- hand: all 0 0 4 3 3 6 0 25
+- hand: all 0 0 4 4 3 6 0 25
+- hand: all 0 0 4 1 3 6 1 25
+- hand: all 0 0 4 2 3 6 1 25
+- hand: all 0 0 4 3 3 6 1 25
+- hand: all 0 0 4 4 3 6 1 25
+- hand: all 0 0 4 1 3 6 28 25
+- hand: all 0 0 4 2 3 6 28 25
+- hand: all 0 0 4 3 3 6 28 25
+- hand: all 0 0 4 4 3 6 28 25
+- hand: all 0 0 4 1 3 6 29 25
+- hand: all 0 0 4 2 3 6 29 25
+- hand: all 0 0 4 3 3 6 29 25
+- hand: all 0 0 4 4 3 6 29 25
+- hand: all 0 0 4 1 3 6 30 25
+- hand: all 0 0 4 2 3 6 30 25
+- hand: all 0 0 4 3 3 6 30 25
+- hand: all 0 0 4 4 3 6 30 25
+- hand: all 0 0 4 1 3 6 31 25
+- hand: all 0 0 4 2 3 6 31 25
+- hand: all 0 0 4 3 3 6 31 25
+- hand: all 0 0 4 4 3 6 31 25
+- hand: all 0 0 4 0 3 0 0 25
+- hand: all 0 0 4 0 3 1 0 25
+- hand: all 0 0 4 0 3 6 0 25
+- hand: all 0 0 4 0 3 7 0 25
+- hand: all 0 0 5 1 -1 6 0 25
+- hand: all 0 0 5 1 0 6 0 25
+- hand: all 0 0 5 1 1 6 0 25
+- hand: all 0 0 5 1 2 6 0 25
+- hand: all 0 0 5 1 3 6 0 25
+- hand: all 0 0 5 1 4 6 0 25
+- hand: all 0 0 5 1 5 6 0 25
+- hand: all 0 0 5 1 6 6 0 25
+- hand: all 0 0 5 1 7 6 0 25
+- hand: all 0 0 5 1 8 6 0 25
+- hand: all 0 0 5 1 9 6 0 25
+- hand: all 0 0 5 1 10 6 0 25
+- hand: all 0 0 5 1 11 6 0 25
+- hand: all 0 0 5 1 12 6 0 25
+- hand: all 0 0 5 1 13 6 0 25
+- hand: all 0 0 5 1 14 6 0 25
+- hand: all 0 0 5 1 15 6 0 25
+- hand: all 0 0 5 1 16 6 0 25
+- hand: all 0 0 5 1 17 6 0 25
+- hand: all 0 0 5 1 18 6 0 25
+- hand: all 0 0 5 1 19 6 0 25
+- hand: all 0 0 5 1 20 6 0 25
+- hand: all 0 0 5 1 21 6 0 25
+- hand: all 0 0 5 2 -1 6 0 25
+- hand: all 0 0 5 2 0 6 0 25
+- hand: all 0 0 5 2 1 6 0 25
+- hand: all 0 0 5 2 2 6 0 25
+- hand: all 0 0 5 2 3 6 0 25
+- hand: all 0 0 5 2 4 6 0 25
+- hand: all 0 0 5 2 5 6 0 25
+- hand: all 0 0 5 2 6 6 0 25
+- hand: all 0 0 5 2 7 6 0 25
+- hand: all 0 0 5 2 8 6 0 25
+- hand: all 0 0 5 2 9 6 0 25
+- hand: all 0 0 5 2 10 6 0 25
+- hand: all 0 0 5 2 11 6 0 25
+- hand: all 0 0 5 2 12 6 0 25
+- hand: all 0 0 5 2 13 6 0 25
+- hand: all 0 0 5 2 14 6 0 25
+- hand: all 0 0 5 2 15 6 0 25
+- hand: all 0 0 5 2 16 6 0 25
+- hand: all 0 0 5 2 17 6 0 25
+- hand: all 0 0 5 2 18 6 0 25
+- hand: all 0 0 5 2 19 6 0 25
+- hand: all 0 0 5 2 20 6 0 25
+- hand: all 0 0 5 2 21 6 0 25
+- hand: all 0 0 5 3 -1 6 0 25
+- hand: all 0 0 5 3 0 6 0 25
+- hand: all 0 0 5 3 1 6 0 25
+- hand: all 0 0 5 3 2 6 0 25
+- hand: all 0 0 5 3 3 6 0 25
+- hand: all 0 0 5 3 4 6 0 25
+- hand: all 0 0 5 3 5 6 0 25
+- hand: all 0 0 5 3 6 6 0 25
+- hand: all 0 0 5 3 7 6 0 25
+- hand: all 0 0 5 3 8 6 0 25
+- hand: all 0 0 5 3 9 6 0 25
+- hand: all 0 0 5 3 10 6 0 25
+- hand: all 0 0 5 3 11 6 0 25
+- hand: all 0 0 5 3 12 6 0 25
+- hand: all 0 0 5 3 13 6 0 25
+- hand: all 0 0 5 3 14 6 0 25
+- hand: all 0 0 5 3 15 6 0 25
+- hand: all 0 0 5 3 16 6 0 25
+- hand: all 0 0 5 3 17 6 0 25
+- hand: all 0 0 5 3 18 6 0 25
+- hand: all 0 0 5 3 19 6 0 25
+- hand: all 0 0 5 3 20 6 0 25
+- hand: all 0 0 5 3 21 6 0 25
+- hand: all 0 0 5 4 -1 6 0 25
+- hand: all 0 0 5 4 0 6 0 25
+- hand: all 0 0 5 4 1 6 0 25
+- hand: all 0 0 5 4 2 6 0 25
+- hand: all 0 0 5 4 3 6 0 25
+- hand: all 0 0 5 4 4 6 0 25
+- hand: all 0 0 5 4 5 6 0 25
+- hand: all 0 0 5 4 6 6 0 25
+- hand: all 0 0 5 4 7 6 0 25
+- hand: all 0 0 5 4 8 6 0 25
+- hand: all 0 0 5 4 9 6 0 25
+- hand: all 0 0 5 4 10 6 0 25
+- hand: all 0 0 5 4 11 6 0 25
+- hand: all 0 0 5 4 12 6 0 25
+- hand: all 0 0 5 4 13 6 0 25
+- hand: all 0 0 5 4 14 6 0 25
+- hand: all 0 0 5 4 15 6 0 25
+- hand: all 0 0 5 4 16 6 0 25
+- hand: all 0 0 5 4 17 6 0 25
+- hand: all 0 0 5 4 18 6 0 25
+- hand: all 0 0 5 4 19 6 0 25
+- hand: all 0 0 5 4 20 6 0 25
+- hand: all 0 0 5 4 21 6 0 25
+- hand: all 0 0 5 1 3 6 0 25
+- hand: all 0 0 5 2 3 6 0 25
+- hand: all 0 0 5 3 3 6 0 25
+- hand: all 0 0 5 4 3 6 0 25
+- hand: all 0 0 5 1 3 6 1 25
+- hand: all 0 0 5 2 3 6 1 25
+- hand: all 0 0 5 3 3 6 1 25
+- hand: all 0 0 5 4 3 6 1 25
+- hand: all 0 0 5 1 3 6 28 25
+- hand: all 0 0 5 2 3 6 28 25
+- hand: all 0 0 5 3 3 6 28 25
+- hand: all 0 0 5 4 3 6 28 25
+- hand: all 0 0 5 1 3 6 29 25
+- hand: all 0 0 5 2 3 6 29 25
+- hand: all 0 0 5 3 3 6 29 25
+- hand: all 0 0 5 4 3 6 29 25
+- hand: all 0 0 5 1 3 6 30 25
+- hand: all 0 0 5 2 3 6 30 25
+- hand: all 0 0 5 3 3 6 30 25
+- hand: all 0 0 5 4 3 6 30 25
+- hand: all 0 0 5 1 3 6 31 25
+- hand: all 0 0 5 2 3 6 31 25
+- hand: all 0 0 5 3 3 6 31 25
+- hand: all 0 0 5 4 3 6 31 25
+- hand: all 0 0 5 0 3 0 0 25
+- hand: all 0 0 5 0 3 1 0 25
+- hand: all 0 0 5 0 3 6 0 25
+- hand: all 0 0 5 0 3 7 0 25
+- hand: all 0 0 6 1 -1 6 0 25
+- hand: all 0 0 6 1 0 6 0 25
+- hand: all 0 0 6 1 1 6 0 25
+- hand: all 0 0 6 1 2 6 0 25
+- hand: all 0 0 6 1 3 6 0 25
+- hand: all 0 0 6 1 4 6 0 25
+- hand: all 0 0 6 1 5 6 0 25
+- hand: all 0 0 6 1 6 6 0 25
+- hand: all 0 0 6 1 7 6 0 25
+- hand: all 0 0 6 1 8 6 0 25
+- hand: all 0 0 6 1 9 6 0 25
+- hand: all 0 0 6 1 10 6 0 25
+- hand: all 0 0 6 1 11 6 0 25
+- hand: all 0 0 6 1 12 6 0 25
+- hand: all 0 0 6 1 13 6 0 25
+- hand: all 0 0 6 1 14 6 0 25
+- hand: all 0 0 6 1 15 6 0 25
+- hand: all 0 0 6 1 16 6 0 25
+- hand: all 0 0 6 1 17 6 0 25
+- hand: all 0 0 6 1 18 6 0 25
+- hand: all 0 0 6 1 19 6 0 25
+- hand: all 0 0 6 1 20 6 0 25
+- hand: all 0 0 6 1 21 6 0 25
+- hand: all 0 0 6 2 -1 6 0 25
+- hand: all 0 0 6 2 0 6 0 25
+- hand: all 0 0 6 2 1 6 0 25
+- hand: all 0 0 6 2 2 6 0 25
+- hand: all 0 0 6 2 3 6 0 25
+- hand: all 0 0 6 2 4 6 0 25
+- hand: all 0 0 6 2 5 6 0 25
+- hand: all 0 0 6 2 6 6 0 25
+- hand: all 0 0 6 2 7 6 0 25
+- hand: all 0 0 6 2 8 6 0 25
+- hand: all 0 0 6 2 9 6 0 25
+- hand: all 0 0 6 2 10 6 0 25
+- hand: all 0 0 6 2 11 6 0 25
+- hand: all 0 0 6 2 12 6 0 25
+- hand: all 0 0 6 2 13 6 0 25
+- hand: all 0 0 6 2 14 6 0 25
+- hand: all 0 0 6 2 15 6 0 25
+- hand: all 0 0 6 2 16 6 0 25
+- hand: all 0 0 6 2 17 6 0 25
+- hand: all 0 0 6 2 18 6 0 25
+- hand: all 0 0 6 2 19 6 0 25
+- hand: all 0 0 6 2 20 6 0 25
+- hand: all 0 0 6 2 21 6 0 25
+- hand: all 0 0 6 3 -1 6 0 25
+- hand: all 0 0 6 3 0 6 0 25
+- hand: all 0 0 6 3 1 6 0 25
+- hand: all 0 0 6 3 2 6 0 25
+- hand: all 0 0 6 3 3 6 0 25
+- hand: all 0 0 6 3 4 6 0 25
+- hand: all 0 0 6 3 5 6 0 25
+- hand: all 0 0 6 3 6 6 0 25
+- hand: all 0 0 6 3 7 6 0 25
+- hand: all 0 0 6 3 8 6 0 25
+- hand: all 0 0 6 3 9 6 0 25
+- hand: all 0 0 6 3 10 6 0 25
+- hand: all 0 0 6 3 11 6 0 25
+- hand: all 0 0 6 3 12 6 0 25
+- hand: all 0 0 6 3 13 6 0 25
+- hand: all 0 0 6 3 14 6 0 25
+- hand: all 0 0 6 3 15 6 0 25
+- hand: all 0 0 6 3 16 6 0 25
+- hand: all 0 0 6 3 17 6 0 25
+- hand: all 0 0 6 3 18 6 0 25
+- hand: all 0 0 6 3 19 6 0 25
+- hand: all 0 0 6 3 20 6 0 25
+- hand: all 0 0 6 3 21 6 0 25
+- hand: all 0 0 6 4 -1 6 0 25
+- hand: all 0 0 6 4 0 6 0 25
+- hand: all 0 0 6 4 1 6 0 25
+- hand: all 0 0 6 4 2 6 0 25
+- hand: all 0 0 6 4 3 6 0 25
+- hand: all 0 0 6 4 4 6 0 25
+- hand: all 0 0 6 4 5 6 0 25
+- hand: all 0 0 6 4 6 6 0 25
+- hand: all 0 0 6 4 7 6 0 25
+- hand: all 0 0 6 4 8 6 0 25
+- hand: all 0 0 6 4 9 6 0 25
+- hand: all 0 0 6 4 10 6 0 25
+- hand: all 0 0 6 4 11 6 0 25
+- hand: all 0 0 6 4 12 6 0 25
+- hand: all 0 0 6 4 13 6 0 25
+- hand: all 0 0 6 4 14 6 0 25
+- hand: all 0 0 6 4 15 6 0 25
+- hand: all 0 0 6 4 16 6 0 25
+- hand: all 0 0 6 4 17 6 0 25
+- hand: all 0 0 6 4 18 6 0 25
+- hand: all 0 0 6 4 19 6 0 25
+- hand: all 0 0 6 4 20 6 0 25
+- hand: all 0 0 6 4 21 6 0 25
+- hand: all 0 0 6 1 3 6 0 25
+- hand: all 0 0 6 2 3 6 0 25
+- hand: all 0 0 6 3 3 6 0 25
+- hand: all 0 0 6 4 3 6 0 25
+- hand: all 0 0 6 1 3 6 1 25
+- hand: all 0 0 6 2 3 6 1 25
+- hand: all 0 0 6 3 3 6 1 25
+- hand: all 0 0 6 4 3 6 1 25
+- hand: all 0 0 6 1 3 6 28 25
+- hand: all 0 0 6 2 3 6 28 25
+- hand: all 0 0 6 3 3 6 28 25
+- hand: all 0 0 6 4 3 6 28 25
+- hand: all 0 0 6 1 3 6 29 25
+- hand: all 0 0 6 2 3 6 29 25
+- hand: all 0 0 6 3 3 6 29 25
+- hand: all 0 0 6 4 3 6 29 25
+- hand: all 0 0 6 1 3 6 30 25
+- hand: all 0 0 6 2 3 6 30 25
+- hand: all 0 0 6 3 3 6 30 25
+- hand: all 0 0 6 4 3 6 30 25
+- hand: all 0 0 6 1 3 6 31 25
+- hand: all 0 0 6 2 3 6 31 25
+- hand: all 0 0 6 3 3 6 31 25
+- hand: all 0 0 6 4 3 6 31 25
+- hand: all 0 0 6 0 3 0 0 25
+- hand: all 0 0 6 0 3 1 0 25
+- hand: all 0 0 6 0 3 6 0 25
+- hand: all 0 0 6 0 3 7 0 25
+- hand: all 0 0 7 1 -1 6 0 25
+- hand: all 0 0 7 1 0 6 0 25
+- hand: all 0 0 7 1 1 6 0 25
+- hand: all 0 0 7 1 2 6 0 25
+- hand: all 0 0 7 1 3 6 0 25
+- hand: all 0 0 7 1 4 6 0 25
+- hand: all 0 0 7 1 5 6 0 25
+- hand: all 0 0 7 1 6 6 0 25
+- hand: all 0 0 7 1 7 6 0 25
+- hand: all 0 0 7 1 8 6 0 25
+- hand: all 0 0 7 1 9 6 0 25
+- hand: all 0 0 7 1 10 6 0 25
+- hand: all 0 0 7 1 11 6 0 25
+- hand: all 0 0 7 1 12 6 0 25
+- hand: all 0 0 7 1 13 6 0 25
+- hand: all 0 0 7 1 14 6 0 25
+- hand: all 0 0 7 1 15 6 0 25
+- hand: all 0 0 7 1 16 6 0 25
+- hand: all 0 0 7 1 17 6 0 25
+- hand: all 0 0 7 1 18 6 0 25
+- hand: all 0 0 7 1 19 6 0 25
+- hand: all 0 0 7 1 20 6 0 25
+- hand: all 0 0 7 1 21 6 0 25
+- hand: all 0 0 7 2 -1 6 0 25
+- hand: all 0 0 7 2 0 6 0 25
+- hand: all 0 0 7 2 1 6 0 25
+- hand: all 0 0 7 2 2 6 0 25
+- hand: all 0 0 7 2 3 6 0 25
+- hand: all 0 0 7 2 4 6 0 25
+- hand: all 0 0 7 2 5 6 0 25
+- hand: all 0 0 7 2 6 6 0 25
+- hand: all 0 0 7 2 7 6 0 25
+- hand: all 0 0 7 2 8 6 0 25
+- hand: all 0 0 7 2 9 6 0 25
+- hand: all 0 0 7 2 10 6 0 25
+- hand: all 0 0 7 2 11 6 0 25
+- hand: all 0 0 7 2 12 6 0 25
+- hand: all 0 0 7 2 13 6 0 25
+- hand: all 0 0 7 2 14 6 0 25
+- hand: all 0 0 7 2 15 6 0 25
+- hand: all 0 0 7 2 16 6 0 25
+- hand: all 0 0 7 2 17 6 0 25
+- hand: all 0 0 7 2 18 6 0 25
+- hand: all 0 0 7 2 19 6 0 25
+- hand: all 0 0 7 2 20 6 0 25
+- hand: all 0 0 7 2 21 6 0 25
+- hand: all 0 0 7 3 -1 6 0 25
+- hand: all 0 0 7 3 0 6 0 25
+- hand: all 0 0 7 3 1 6 0 25
+- hand: all 0 0 7 3 2 6 0 25
+- hand: all 0 0 7 3 3 6 0 25
+- hand: all 0 0 7 3 4 6 0 25
+- hand: all 0 0 7 3 5 6 0 25
+- hand: all 0 0 7 3 6 6 0 25
+- hand: all 0 0 7 3 7 6 0 25
+- hand: all 0 0 7 3 8 6 0 25
+- hand: all 0 0 7 3 9 6 0 25
+- hand: all 0 0 7 3 10 6 0 25
+- hand: all 0 0 7 3 11 6 0 25
+- hand: all 0 0 7 3 12 6 0 25
+- hand: all 0 0 7 3 13 6 0 25
+- hand: all 0 0 7 3 14 6 0 25
+- hand: all 0 0 7 3 15 6 0 25
+- hand: all 0 0 7 3 16 6 0 25
+- hand: all 0 0 7 3 17 6 0 25
+- hand: all 0 0 7 3 18 6 0 25
+- hand: all 0 0 7 3 19 6 0 25
+- hand: all 0 0 7 3 20 6 0 25
+- hand: all 0 0 7 3 21 6 0 25
+- hand: all 0 0 7 4 -1 6 0 25
+- hand: all 0 0 7 4 0 6 0 25
+- hand: all 0 0 7 4 1 6 0 25
+- hand: all 0 0 7 4 2 6 0 25
+- hand: all 0 0 7 4 3 6 0 25
+- hand: all 0 0 7 4 4 6 0 25
+- hand: all 0 0 7 4 5 6 0 25
+- hand: all 0 0 7 4 6 6 0 25
+- hand: all 0 0 7 4 7 6 0 25
+- hand: all 0 0 7 4 8 6 0 25
+- hand: all 0 0 7 4 9 6 0 25
+- hand: all 0 0 7 4 10 6 0 25
+- hand: all 0 0 7 4 11 6 0 25
+- hand: all 0 0 7 4 12 6 0 25
+- hand: all 0 0 7 4 13 6 0 25
+- hand: all 0 0 7 4 14 6 0 25
+- hand: all 0 0 7 4 15 6 0 25
+- hand: all 0 0 7 4 16 6 0 25
+- hand: all 0 0 7 4 17 6 0 25
+- hand: all 0 0 7 4 18 6 0 25
+- hand: all 0 0 7 4 19 6 0 25
+- hand: all 0 0 7 4 20 6 0 25
+- hand: all 0 0 7 4 21 6 0 25
+- hand: all 0 0 7 1 3 6 0 25
+- hand: all 0 0 7 2 3 6 0 25
+- hand: all 0 0 7 3 3 6 0 25
+- hand: all 0 0 7 4 3 6 0 25
+- hand: all 0 0 7 1 3 6 1 25
+- hand: all 0 0 7 2 3 6 1 25
+- hand: all 0 0 7 3 3 6 1 25
+- hand: all 0 0 7 4 3 6 1 25
+- hand: all 0 0 7 1 3 6 28 25
+- hand: all 0 0 7 2 3 6 28 25
+- hand: all 0 0 7 3 3 6 28 25
+- hand: all 0 0 7 4 3 6 28 25
+- hand: all 0 0 7 1 3 6 29 25
+- hand: all 0 0 7 2 3 6 29 25
+- hand: all 0 0 7 3 3 6 29 25
+- hand: all 0 0 7 4 3 6 29 25
+- hand: all 0 0 7 1 3 6 30 25
+- hand: all 0 0 7 2 3 6 30 25
+- hand: all 0 0 7 3 3 6 30 25
+- hand: all 0 0 7 4 3 6 30 25
+- hand: all 0 0 7 1 3 6 31 25
+- hand: all 0 0 7 2 3 6 31 25
+- hand: all 0 0 7 3 3 6 31 25
+- hand: all 0 0 7 4 3 6 31 25
+- hand: all 0 0 7 0 3 0 0 25
+- hand: all 0 0 7 0 3 1 0 25
+- hand: all 0 0 7 0 3 6 0 25
+- hand: all 0 0 7 0 3 7 0 25
+- hand: all 0 0 8 1 -1 6 0 25
+- hand: all 0 0 8 1 0 6 0 25
+- hand: all 0 0 8 1 1 6 0 25
+- hand: all 0 0 8 1 2 6 0 25
+- hand: all 0 0 8 1 3 6 0 25
+- hand: all 0 0 8 1 4 6 0 25
+- hand: all 0 0 8 1 5 6 0 25
+- hand: all 0 0 8 1 6 6 0 25
+- hand: all 0 0 8 1 7 6 0 25
+- hand: all 0 0 8 1 8 6 0 25
+- hand: all 0 0 8 1 9 6 0 25
+- hand: all 0 0 8 1 10 6 0 25
+- hand: all 0 0 8 1 11 6 0 25
+- hand: all 0 0 8 1 12 6 0 25
+- hand: all 0 0 8 1 13 6 0 25
+- hand: all 0 0 8 1 14 6 0 25
+- hand: all 0 0 8 1 15 6 0 25
+- hand: all 0 0 8 1 16 6 0 25
+- hand: all 0 0 8 1 17 6 0 25
+- hand: all 0 0 8 1 18 6 0 25
+- hand: all 0 0 8 1 19 6 0 25
+- hand: all 0 0 8 1 20 6 0 25
+- hand: all 0 0 8 1 21 6 0 25
+- hand: all 0 0 8 2 -1 6 0 25
+- hand: all 0 0 8 2 0 6 0 25
+- hand: all 0 0 8 2 1 6 0 25
+- hand: all 0 0 8 2 2 6 0 25
+- hand: all 0 0 8 2 3 6 0 25
+- hand: all 0 0 8 2 4 6 0 25
+- hand: all 0 0 8 2 5 6 0 25
+- hand: all 0 0 8 2 6 6 0 25
+- hand: all 0 0 8 2 7 6 0 25
+- hand: all 0 0 8 2 8 6 0 25
+- hand: all 0 0 8 2 9 6 0 25
+- hand: all 0 0 8 2 10 6 0 25
+- hand: all 0 0 8 2 11 6 0 25
+- hand: all 0 0 8 2 12 6 0 25
+- hand: all 0 0 8 2 13 6 0 25
+- hand: all 0 0 8 2 14 6 0 25
+- hand: all 0 0 8 2 15 6 0 25
+- hand: all 0 0 8 2 16 6 0 25
+- hand: all 0 0 8 2 17 6 0 25
+- hand: all 0 0 8 2 18 6 0 25
+- hand: all 0 0 8 2 19 6 0 25
+- hand: all 0 0 8 2 20 6 0 25
+- hand: all 0 0 8 2 21 6 0 25
+- hand: all 0 0 8 3 -1 6 0 25
+- hand: all 0 0 8 3 0 6 0 25
+- hand: all 0 0 8 3 1 6 0 25
+- hand: all 0 0 8 3 2 6 0 25
+- hand: all 0 0 8 3 3 6 0 25
+- hand: all 0 0 8 3 4 6 0 25
+- hand: all 0 0 8 3 5 6 0 25
+- hand: all 0 0 8 3 6 6 0 25
+- hand: all 0 0 8 3 7 6 0 25
+- hand: all 0 0 8 3 8 6 0 25
+- hand: all 0 0 8 3 9 6 0 25
+- hand: all 0 0 8 3 10 6 0 25
+- hand: all 0 0 8 3 11 6 0 25
+- hand: all 0 0 8 3 12 6 0 25
+- hand: all 0 0 8 3 13 6 0 25
+- hand: all 0 0 8 3 14 6 0 25
+- hand: all 0 0 8 3 15 6 0 25
+- hand: all 0 0 8 3 16 6 0 25
+- hand: all 0 0 8 3 17 6 0 25
+- hand: all 0 0 8 3 18 6 0 25
+- hand: all 0 0 8 3 19 6 0 25
+- hand: all 0 0 8 3 20 6 0 25
+- hand: all 0 0 8 3 21 6 0 25
+- hand: all 0 0 8 4 -1 6 0 25
+- hand: all 0 0 8 4 0 6 0 25
+- hand: all 0 0 8 4 1 6 0 25
+- hand: all 0 0 8 4 2 6 0 25
+- hand: all 0 0 8 4 3 6 0 25
+- hand: all 0 0 8 4 4 6 0 25
+- hand: all 0 0 8 4 5 6 0 25
+- hand: all 0 0 8 4 6 6 0 25
+- hand: all 0 0 8 4 7 6 0 25
+- hand: all 0 0 8 4 8 6 0 25
+- hand: all 0 0 8 4 9 6 0 25
+- hand: all 0 0 8 4 10 6 0 25
+- hand: all 0 0 8 4 11 6 0 25
+- hand: all 0 0 8 4 12 6 0 25
+- hand: all 0 0 8 4 13 6 0 25
+- hand: all 0 0 8 4 14 6 0 25
+- hand: all 0 0 8 4 15 6 0 25
+- hand: all 0 0 8 4 16 6 0 25
+- hand: all 0 0 8 4 17 6 0 25
+- hand: all 0 0 8 4 18 6 0 25
+- hand: all 0 0 8 4 19 6 0 25
+- hand: all 0 0 8 4 20 6 0 25
+- hand: all 0 0 8 4 21 6 0 25
+- hand: all 0 0 8 1 3 6 0 25
+- hand: all 0 0 8 2 3 6 0 25
+- hand: all 0 0 8 3 3 6 0 25
+- hand: all 0 0 8 4 3 6 0 25
+- hand: all 0 0 8 1 3 6 1 25
+- hand: all 0 0 8 2 3 6 1 25
+- hand: all 0 0 8 3 3 6 1 25
+- hand: all 0 0 8 4 3 6 1 25
+- hand: all 0 0 8 1 3 6 28 25
+- hand: all 0 0 8 2 3 6 28 25
+- hand: all 0 0 8 3 3 6 28 25
+- hand: all 0 0 8 4 3 6 28 25
+- hand: all 0 0 8 1 3 6 29 25
+- hand: all 0 0 8 2 3 6 29 25
+- hand: all 0 0 8 3 3 6 29 25
+- hand: all 0 0 8 4 3 6 29 25
+- hand: all 0 0 8 1 3 6 30 25
+- hand: all 0 0 8 2 3 6 30 25
+- hand: all 0 0 8 3 3 6 30 25
+- hand: all 0 0 8 4 3 6 30 25
+- hand: all 0 0 8 1 3 6 31 25
+- hand: all 0 0 8 2 3 6 31 25
+- hand: all 0 0 8 3 3 6 31 25
+- hand: all 0 0 8 4 3 6 31 25
+- hand: all 0 0 8 0 3 0 0 25
+- hand: all 0 0 8 0 3 1 0 25
+- hand: all 0 0 8 0 3 6 0 25
+- hand: all 0 0 8 0 3 7 0 25
+- hand: all 0 0 9 1 -1 6 0 25
+- hand: all 0 0 9 1 0 6 0 25
+- hand: all 0 0 9 1 1 6 0 25
+- hand: all 0 0 9 1 2 6 0 25
+- hand: all 0 0 9 1 3 6 0 25
+- hand: all 0 0 9 1 4 6 0 25
+- hand: all 0 0 9 1 5 6 0 25
+- hand: all 0 0 9 1 6 6 0 25
+- hand: all 0 0 9 1 7 6 0 25
+- hand: all 0 0 9 1 8 6 0 25
+- hand: all 0 0 9 1 9 6 0 25
+- hand: all 0 0 9 1 10 6 0 25
+- hand: all 0 0 9 1 11 6 0 25
+- hand: all 0 0 9 1 12 6 0 25
+- hand: all 0 0 9 1 13 6 0 25
+- hand: all 0 0 9 1 14 6 0 25
+- hand: all 0 0 9 1 15 6 0 25
+- hand: all 0 0 9 1 16 6 0 25
+- hand: all 0 0 9 1 17 6 0 25
+- hand: all 0 0 9 1 18 6 0 25
+- hand: all 0 0 9 1 19 6 0 25
+- hand: all 0 0 9 1 20 6 0 25
+- hand: all 0 0 9 1 21 6 0 25
+- hand: all 0 0 9 2 -1 6 0 25
+- hand: all 0 0 9 2 0 6 0 25
+- hand: all 0 0 9 2 1 6 0 25
+- hand: all 0 0 9 2 2 6 0 25
+- hand: all 0 0 9 2 3 6 0 25
+- hand: all 0 0 9 2 4 6 0 25
+- hand: all 0 0 9 2 5 6 0 25
+- hand: all 0 0 9 2 6 6 0 25
+- hand: all 0 0 9 2 7 6 0 25
+- hand: all 0 0 9 2 8 6 0 25
+- hand: all 0 0 9 2 9 6 0 25
+- hand: all 0 0 9 2 10 6 0 25
+- hand: all 0 0 9 2 11 6 0 25
+- hand: all 0 0 9 2 12 6 0 25
+- hand: all 0 0 9 2 13 6 0 25
+- hand: all 0 0 9 2 14 6 0 25
+- hand: all 0 0 9 2 15 6 0 25
+- hand: all 0 0 9 2 16 6 0 25
+- hand: all 0 0 9 2 17 6 0 25
+- hand: all 0 0 9 2 18 6 0 25
+- hand: all 0 0 9 2 19 6 0 25
+- hand: all 0 0 9 2 20 6 0 25
+- hand: all 0 0 9 2 21 6 0 25
+- hand: all 0 0 9 3 -1 6 0 25
+- hand: all 0 0 9 3 0 6 0 25
+- hand: all 0 0 9 3 1 6 0 25
+- hand: all 0 0 9 3 2 6 0 25
+- hand: all 0 0 9 3 3 6 0 25
+- hand: all 0 0 9 3 4 6 0 25
+- hand: all 0 0 9 3 5 6 0 25
+- hand: all 0 0 9 3 6 6 0 25
+- hand: all 0 0 9 3 7 6 0 25
+- hand: all 0 0 9 3 8 6 0 25
+- hand: all 0 0 9 3 9 6 0 25
+- hand: all 0 0 9 3 10 6 0 25
+- hand: all 0 0 9 3 11 6 0 25
+- hand: all 0 0 9 3 12 6 0 25
+- hand: all 0 0 9 3 13 6 0 25
+- hand: all 0 0 9 3 14 6 0 25
+- hand: all 0 0 9 3 15 6 0 25
+- hand: all 0 0 9 3 16 6 0 25
+- hand: all 0 0 9 3 17 6 0 25
+- hand: all 0 0 9 3 18 6 0 25
+- hand: all 0 0 9 3 19 6 0 25
+- hand: all 0 0 9 3 20 6 0 25
+- hand: all 0 0 9 3 21 6 0 25
+- hand: all 0 0 9 4 -1 6 0 25
+- hand: all 0 0 9 4 0 6 0 25
+- hand: all 0 0 9 4 1 6 0 25
+- hand: all 0 0 9 4 2 6 0 25
+- hand: all 0 0 9 4 3 6 0 25
+- hand: all 0 0 9 4 4 6 0 25
+- hand: all 0 0 9 4 5 6 0 25
+- hand: all 0 0 9 4 6 6 0 25
+- hand: all 0 0 9 4 7 6 0 25
+- hand: all 0 0 9 4 8 6 0 25
+- hand: all 0 0 9 4 9 6 0 25
+- hand: all 0 0 9 4 10 6 0 25
+- hand: all 0 0 9 4 11 6 0 25
+- hand: all 0 0 9 4 12 6 0 25
+- hand: all 0 0 9 4 13 6 0 25
+- hand: all 0 0 9 4 14 6 0 25
+- hand: all 0 0 9 4 15 6 0 25
+- hand: all 0 0 9 4 16 6 0 25
+- hand: all 0 0 9 4 17 6 0 25
+- hand: all 0 0 9 4 18 6 0 25
+- hand: all 0 0 9 4 19 6 0 25
+- hand: all 0 0 9 4 20 6 0 25
+- hand: all 0 0 9 4 21 6 0 25
+- hand: all 0 0 9 1 3 6 0 25
+- hand: all 0 0 9 2 3 6 0 25
+- hand: all 0 0 9 3 3 6 0 25
+- hand: all 0 0 9 4 3 6 0 25
+- hand: all 0 0 9 1 3 6 1 25
+- hand: all 0 0 9 2 3 6 1 25
+- hand: all 0 0 9 3 3 6 1 25
+- hand: all 0 0 9 4 3 6 1 25
+- hand: all 0 0 9 1 3 6 28 25
+- hand: all 0 0 9 2 3 6 28 25
+- hand: all 0 0 9 3 3 6 28 25
+- hand: all 0 0 9 4 3 6 28 25
+- hand: all 0 0 9 1 3 6 29 25
+- hand: all 0 0 9 2 3 6 29 25
+- hand: all 0 0 9 3 3 6 29 25
+- hand: all 0 0 9 4 3 6 29 25
+- hand: all 0 0 9 1 3 6 30 25
+- hand: all 0 0 9 2 3 6 30 25
+- hand: all 0 0 9 3 3 6 30 25
+- hand: all 0 0 9 4 3 6 30 25
+- hand: all 0 0 9 1 3 6 31 25
+- hand: all 0 0 9 2 3 6 31 25
+- hand: all 0 0 9 3 3 6 31 25
+- hand: all 0 0 9 4 3 6 31 25
+- hand: all 0 0 9 0 3 0 0 25
+- hand: all 0 0 9 0 3 1 0 25
+- hand: all 0 0 9 0 3 6 0 25
+- hand: all 0 0 9 0 3 7 0 25
+- hand: all 0 0 10 1 -1 6 0 25
+- hand: all 0 0 10 1 0 6 0 25
+- hand: all 0 0 10 1 1 6 0 25
+- hand: all 0 0 10 1 2 6 0 25
+- hand: all 0 0 10 1 3 6 0 25
+- hand: all 0 0 10 1 4 6 0 25
+- hand: all 0 0 10 1 5 6 0 25
+- hand: all 0 0 10 1 6 6 0 25
+- hand: all 0 0 10 1 7 6 0 25
+- hand: all 0 0 10 1 8 6 0 25
+- hand: all 0 0 10 1 9 6 0 25
+- hand: all 0 0 10 1 10 6 0 25
+- hand: all 0 0 10 1 11 6 0 25
+- hand: all 0 0 10 1 12 6 0 25
+- hand: all 0 0 10 1 13 6 0 25
+- hand: all 0 0 10 1 14 6 0 25
+- hand: all 0 0 10 1 15 6 0 25
+- hand: all 0 0 10 1 16 6 0 25
+- hand: all 0 0 10 1 17 6 0 25
+- hand: all 0 0 10 1 18 6 0 25
+- hand: all 0 0 10 1 19 6 0 25
+- hand: all 0 0 10 1 20 6 0 25
+- hand: all 0 0 10 1 21 6 0 25
+- hand: all 0 0 10 2 -1 6 0 25
+- hand: all 0 0 10 2 0 6 0 25
+- hand: all 0 0 10 2 1 6 0 25
+- hand: all 0 0 10 2 2 6 0 25
+- hand: all 0 0 10 2 3 6 0 25
+- hand: all 0 0 10 2 4 6 0 25
+- hand: all 0 0 10 2 5 6 0 25
+- hand: all 0 0 10 2 6 6 0 25
+- hand: all 0 0 10 2 7 6 0 25
+- hand: all 0 0 10 2 8 6 0 25
+- hand: all 0 0 10 2 9 6 0 25
+- hand: all 0 0 10 2 10 6 0 25
+- hand: all 0 0 10 2 11 6 0 25
+- hand: all 0 0 10 2 12 6 0 25
+- hand: all 0 0 10 2 13 6 0 25
+- hand: all 0 0 10 2 14 6 0 25
+- hand: all 0 0 10 2 15 6 0 25
+- hand: all 0 0 10 2 16 6 0 25
+- hand: all 0 0 10 2 17 6 0 25
+- hand: all 0 0 10 2 18 6 0 25
+- hand: all 0 0 10 2 19 6 0 25
+- hand: all 0 0 10 2 20 6 0 25
+- hand: all 0 0 10 2 21 6 0 25
+- hand: all 0 0 10 3 -1 6 0 25
+- hand: all 0 0 10 3 0 6 0 25
+- hand: all 0 0 10 3 1 6 0 25
+- hand: all 0 0 10 3 2 6 0 25
+- hand: all 0 0 10 3 3 6 0 25
+- hand: all 0 0 10 3 4 6 0 25
+- hand: all 0 0 10 3 5 6 0 25
+- hand: all 0 0 10 3 6 6 0 25
+- hand: all 0 0 10 3 7 6 0 25
+- hand: all 0 0 10 3 8 6 0 25
+- hand: all 0 0 10 3 9 6 0 25
+- hand: all 0 0 10 3 10 6 0 25
+- hand: all 0 0 10 3 11 6 0 25
+- hand: all 0 0 10 3 12 6 0 25
+- hand: all 0 0 10 3 13 6 0 25
+- hand: all 0 0 10 3 14 6 0 25
+- hand: all 0 0 10 3 15 6 0 25
+- hand: all 0 0 10 3 16 6 0 25
+- hand: all 0 0 10 3 17 6 0 25
+- hand: all 0 0 10 3 18 6 0 25
+- hand: all 0 0 10 3 19 6 0 25
+- hand: all 0 0 10 3 20 6 0 25
+- hand: all 0 0 10 3 21 6 0 25
+- hand: all 0 0 10 4 -1 6 0 25
+- hand: all 0 0 10 4 0 6 0 25
+- hand: all 0 0 10 4 1 6 0 25
+- hand: all 0 0 10 4 2 6 0 25
+- hand: all 0 0 10 4 3 6 0 25
+- hand: all 0 0 10 4 4 6 0 25
+- hand: all 0 0 10 4 5 6 0 25
+- hand: all 0 0 10 4 6 6 0 25
+- hand: all 0 0 10 4 7 6 0 25
+- hand: all 0 0 10 4 8 6 0 25
+- hand: all 0 0 10 4 9 6 0 25
+- hand: all 0 0 10 4 10 6 0 25
+- hand: all 0 0 10 4 11 6 0 25
+- hand: all 0 0 10 4 12 6 0 25
+- hand: all 0 0 10 4 13 6 0 25
+- hand: all 0 0 10 4 14 6 0 25
+- hand: all 0 0 10 4 15 6 0 25
+- hand: all 0 0 10 4 16 6 0 25
+- hand: all 0 0 10 4 17 6 0 25
+- hand: all 0 0 10 4 18 6 0 25
+- hand: all 0 0 10 4 19 6 0 25
+- hand: all 0 0 10 4 20 6 0 25
+- hand: all 0 0 10 4 21 6 0 25
+- hand: all 0 0 10 1 3 6 0 25
+- hand: all 0 0 10 2 3 6 0 25
+- hand: all 0 0 10 3 3 6 0 25
+- hand: all 0 0 10 4 3 6 0 25
+- hand: all 0 0 10 1 3 6 1 25
+- hand: all 0 0 10 2 3 6 1 25
+- hand: all 0 0 10 3 3 6 1 25
+- hand: all 0 0 10 4 3 6 1 25
+- hand: all 0 0 10 1 3 6 28 25
+- hand: all 0 0 10 2 3 6 28 25
+- hand: all 0 0 10 3 3 6 28 25
+- hand: all 0 0 10 4 3 6 28 25
+- hand: all 0 0 10 1 3 6 29 25
+- hand: all 0 0 10 2 3 6 29 25
+- hand: all 0 0 10 3 3 6 29 25
+- hand: all 0 0 10 4 3 6 29 25
+- hand: all 0 0 10 1 3 6 30 25
+- hand: all 0 0 10 2 3 6 30 25
+- hand: all 0 0 10 3 3 6 30 25
+- hand: all 0 0 10 4 3 6 30 25
+- hand: all 0 0 10 1 3 6 31 25
+- hand: all 0 0 10 2 3 6 31 25
+- hand: all 0 0 10 3 3 6 31 25
+- hand: all 0 0 10 4 3 6 31 25
+- hand: all 0 0 10 0 3 0 0 25
+- hand: all 0 0 10 0 3 1 0 25
+- hand: all 0 0 10 0 3 6 0 25
+- hand: all 0 0 10 0 3 7 0 25
+- hand: all 0 1 -1 1 -1 6 0 25
+- hand: all 0 1 -1 1 0 6 0 25
+- hand: all 0 1 -1 1 1 6 0 25
+- hand: all 0 1 -1 1 2 6 0 25
+- hand: all 0 1 -1 1 3 6 0 25
+- hand: all 0 1 -1 1 4 6 0 25
+- hand: all 0 1 -1 1 5 6 0 25
+- hand: all 0 1 -1 1 6 6 0 25
+- hand: all 0 1 -1 1 7 6 0 25
+- hand: all 0 1 -1 1 8 6 0 25
+- hand: all 0 1 -1 1 9 6 0 25
+- hand: all 0 1 -1 1 10 6 0 25
+- hand: all 0 1 -1 1 11 6 0 25
+- hand: all 0 1 -1 1 12 6 0 25
+- hand: all 0 1 -1 1 13 6 0 25
+- hand: all 0 1 -1 1 14 6 0 25
+- hand: all 0 1 -1 1 15 6 0 25
+- hand: all 0 1 -1 1 16 6 0 25
+- hand: all 0 1 -1 1 17 6 0 25
+- hand: all 0 1 -1 1 18 6 0 25
+- hand: all 0 1 -1 1 19 6 0 25
+- hand: all 0 1 -1 1 20 6 0 25
+- hand: all 0 1 -1 1 21 6 0 25
+- hand: all 0 1 -1 2 -1 6 0 25
+- hand: all 0 1 -1 2 0 6 0 25
+- hand: all 0 1 -1 2 1 6 0 25
+- hand: all 0 1 -1 2 2 6 0 25
+- hand: all 0 1 -1 2 3 6 0 25
+- hand: all 0 1 -1 2 4 6 0 25
+- hand: all 0 1 -1 2 5 6 0 25
+- hand: all 0 1 -1 2 6 6 0 25
+- hand: all 0 1 -1 2 7 6 0 25
+- hand: all 0 1 -1 2 8 6 0 25
+- hand: all 0 1 -1 2 9 6 0 25
+- hand: all 0 1 -1 2 10 6 0 25
+- hand: all 0 1 -1 2 11 6 0 25
+- hand: all 0 1 -1 2 12 6 0 25
+- hand: all 0 1 -1 2 13 6 0 25
+- hand: all 0 1 -1 2 14 6 0 25
+- hand: all 0 1 -1 2 15 6 0 25
+- hand: all 0 1 -1 2 16 6 0 25
+- hand: all 0 1 -1 2 17 6 0 25
+- hand: all 0 1 -1 2 18 6 0 25
+- hand: all 0 1 -1 2 19 6 0 25
+- hand: all 0 1 -1 2 20 6 0 25
+- hand: all 0 1 -1 2 21 6 0 25
+- hand: all 0 1 -1 3 -1 6 0 25
+- hand: all 0 1 -1 3 0 6 0 25
+- hand: all 0 1 -1 3 1 6 0 25
+- hand: all 0 1 -1 3 2 6 0 25
+- hand: all 0 1 -1 3 3 6 0 25
+- hand: all 0 1 -1 3 4 6 0 25
+- hand: all 0 1 -1 3 5 6 0 25
+- hand: all 0 1 -1 3 6 6 0 25
+- hand: all 0 1 -1 3 7 6 0 25
+- hand: all 0 1 -1 3 8 6 0 25
+- hand: all 0 1 -1 3 9 6 0 25
+- hand: all 0 1 -1 3 10 6 0 25
+- hand: all 0 1 -1 3 11 6 0 25
+- hand: all 0 1 -1 3 12 6 0 25
+- hand: all 0 1 -1 3 13 6 0 25
+- hand: all 0 1 -1 3 14 6 0 25
+- hand: all 0 1 -1 3 15 6 0 25
+- hand: all 0 1 -1 3 16 6 0 25
+- hand: all 0 1 -1 3 17 6 0 25
+- hand: all 0 1 -1 3 18 6 0 25
+- hand: all 0 1 -1 3 19 6 0 25
+- hand: all 0 1 -1 3 20 6 0 25
+- hand: all 0 1 -1 3 21 6 0 25
+- hand: all 0 1 -1 4 -1 6 0 25
+- hand: all 0 1 -1 4 0 6 0 25
+- hand: all 0 1 -1 4 1 6 0 25
+- hand: all 0 1 -1 4 2 6 0 25
+- hand: all 0 1 -1 4 3 6 0 25
+- hand: all 0 1 -1 4 4 6 0 25
+- hand: all 0 1 -1 4 5 6 0 25
+- hand: all 0 1 -1 4 6 6 0 25
+- hand: all 0 1 -1 4 7 6 0 25
+- hand: all 0 1 -1 4 8 6 0 25
+- hand: all 0 1 -1 4 9 6 0 25
+- hand: all 0 1 -1 4 10 6 0 25
+- hand: all 0 1 -1 4 11 6 0 25
+- hand: all 0 1 -1 4 12 6 0 25
+- hand: all 0 1 -1 4 13 6 0 25
+- hand: all 0 1 -1 4 14 6 0 25
+- hand: all 0 1 -1 4 15 6 0 25
+- hand: all 0 1 -1 4 16 6 0 25
+- hand: all 0 1 -1 4 17 6 0 25
+- hand: all 0 1 -1 4 18 6 0 25
+- hand: all 0 1 -1 4 19 6 0 25
+- hand: all 0 1 -1 4 20 6 0 25
+- hand: all 0 1 -1 4 21 6 0 25
+- hand: all 0 1 -1 1 3 6 0 25
+- hand: all 0 1 -1 2 3 6 0 25
+- hand: all 0 1 -1 3 3 6 0 25
+- hand: all 0 1 -1 4 3 6 0 25
+- hand: all 0 1 -1 1 3 6 1 25
+- hand: all 0 1 -1 2 3 6 1 25
+- hand: all 0 1 -1 3 3 6 1 25
+- hand: all 0 1 -1 4 3 6 1 25
+- hand: all 0 1 -1 1 3 6 28 25
+- hand: all 0 1 -1 2 3 6 28 25
+- hand: all 0 1 -1 3 3 6 28 25
+- hand: all 0 1 -1 4 3 6 28 25
+- hand: all 0 1 -1 1 3 6 29 25
+- hand: all 0 1 -1 2 3 6 29 25
+- hand: all 0 1 -1 3 3 6 29 25
+- hand: all 0 1 -1 4 3 6 29 25
+- hand: all 0 1 -1 1 3 6 30 25
+- hand: all 0 1 -1 2 3 6 30 25
+- hand: all 0 1 -1 3 3 6 30 25
+- hand: all 0 1 -1 4 3 6 30 25
+- hand: all 0 1 -1 1 3 6 31 25
+- hand: all 0 1 -1 2 3 6 31 25
+- hand: all 0 1 -1 3 3 6 31 25
+- hand: all 0 1 -1 4 3 6 31 25
+- hand: all 0 1 -1 0 3 0 0 25
+- hand: all 0 1 -1 0 3 1 0 25
+- hand: all 0 1 -1 0 3 6 0 25
+- hand: all 0 1 -1 0 3 7 0 25
+- hand: all 0 1 0 1 -1 6 0 25
+- hand: all 0 1 0 1 0 6 0 25
+- hand: all 0 1 0 1 1 6 0 25
+- hand: all 0 1 0 1 2 6 0 25
+- hand: all 0 1 0 1 3 6 0 25
+- hand: all 0 1 0 1 4 6 0 25
+- hand: all 0 1 0 1 5 6 0 25
+- hand: all 0 1 0 1 6 6 0 25
+- hand: all 0 1 0 1 7 6 0 25
+- hand: all 0 1 0 1 8 6 0 25
+- hand: all 0 1 0 1 9 6 0 25
+- hand: all 0 1 0 1 10 6 0 25
+- hand: all 0 1 0 1 11 6 0 25
+- hand: all 0 1 0 1 12 6 0 25
+- hand: all 0 1 0 1 13 6 0 25
+- hand: all 0 1 0 1 14 6 0 25
+- hand: all 0 1 0 1 15 6 0 25
+- hand: all 0 1 0 1 16 6 0 25
+- hand: all 0 1 0 1 17 6 0 25
+- hand: all 0 1 0 1 18 6 0 25
+- hand: all 0 1 0 1 19 6 0 25
+- hand: all 0 1 0 1 20 6 0 25
+- hand: all 0 1 0 1 21 6 0 25
+- hand: all 0 1 0 2 -1 6 0 25
+- hand: all 0 1 0 2 0 6 0 25
+- hand: all 0 1 0 2 1 6 0 25
+- hand: all 0 1 0 2 2 6 0 25
+- hand: all 0 1 0 2 3 6 0 25
+- hand: all 0 1 0 2 4 6 0 25
+- hand: all 0 1 0 2 5 6 0 25
+- hand: all 0 1 0 2 6 6 0 25
+- hand: all 0 1 0 2 7 6 0 25
+- hand: all 0 1 0 2 8 6 0 25
+- hand: all 0 1 0 2 9 6 0 25
+- hand: all 0 1 0 2 10 6 0 25
+- hand: all 0 1 0 2 11 6 0 25
+- hand: all 0 1 0 2 12 6 0 25
+- hand: all 0 1 0 2 13 6 0 25
+- hand: all 0 1 0 2 14 6 0 25
+- hand: all 0 1 0 2 15 6 0 25
+- hand: all 0 1 0 2 16 6 0 25
+- hand: all 0 1 0 2 17 6 0 25
+- hand: all 0 1 0 2 18 6 0 25
+- hand: all 0 1 0 2 19 6 0 25
+- hand: all 0 1 0 2 20 6 0 25
+- hand: all 0 1 0 2 21 6 0 25
+- hand: all 0 1 0 3 -1 6 0 25
+- hand: all 0 1 0 3 0 6 0 25
+- hand: all 0 1 0 3 1 6 0 25
+- hand: all 0 1 0 3 2 6 0 25
+- hand: all 0 1 0 3 3 6 0 25
+- hand: all 0 1 0 3 4 6 0 25
+- hand: all 0 1 0 3 5 6 0 25
+- hand: all 0 1 0 3 6 6 0 25
+- hand: all 0 1 0 3 7 6 0 25
+- hand: all 0 1 0 3 8 6 0 25
+- hand: all 0 1 0 3 9 6 0 25
+- hand: all 0 1 0 3 10 6 0 25
+- hand: all 0 1 0 3 11 6 0 25
+- hand: all 0 1 0 3 12 6 0 25
+- hand: all 0 1 0 3 13 6 0 25
+- hand: all 0 1 0 3 14 6 0 25
+- hand: all 0 1 0 3 15 6 0 25
+- hand: all 0 1 0 3 16 6 0 25
+- hand: all 0 1 0 3 17 6 0 25
+- hand: all 0 1 0 3 18 6 0 25
+- hand: all 0 1 0 3 19 6 0 25
+- hand: all 0 1 0 3 20 6 0 25
+- hand: all 0 1 0 3 21 6 0 25
+- hand: all 0 1 0 4 -1 6 0 25
+- hand: all 0 1 0 4 0 6 0 25
+- hand: all 0 1 0 4 1 6 0 25
+- hand: all 0 1 0 4 2 6 0 25
+- hand: all 0 1 0 4 3 6 0 25
+- hand: all 0 1 0 4 4 6 0 25
+- hand: all 0 1 0 4 5 6 0 25
+- hand: all 0 1 0 4 6 6 0 25
+- hand: all 0 1 0 4 7 6 0 25
+- hand: all 0 1 0 4 8 6 0 25
+- hand: all 0 1 0 4 9 6 0 25
+- hand: all 0 1 0 4 10 6 0 25
+- hand: all 0 1 0 4 11 6 0 25
+- hand: all 0 1 0 4 12 6 0 25
+- hand: all 0 1 0 4 13 6 0 25
+- hand: all 0 1 0 4 14 6 0 25
+- hand: all 0 1 0 4 15 6 0 25
+- hand: all 0 1 0 4 16 6 0 25
+- hand: all 0 1 0 4 17 6 0 25
+- hand: all 0 1 0 4 18 6 0 25
+- hand: all 0 1 0 4 19 6 0 25
+- hand: all 0 1 0 4 20 6 0 25
+- hand: all 0 1 0 4 21 6 0 25
+- hand: all 0 1 0 1 3 6 0 25
+- hand: all 0 1 0 2 3 6 0 25
+- hand: all 0 1 0 3 3 6 0 25
+- hand: all 0 1 0 4 3 6 0 25
+- hand: all 0 1 0 1 3 6 1 25
+- hand: all 0 1 0 2 3 6 1 25
+- hand: all 0 1 0 3 3 6 1 25
+- hand: all 0 1 0 4 3 6 1 25
+- hand: all 0 1 0 1 3 6 28 25
+- hand: all 0 1 0 2 3 6 28 25
+- hand: all 0 1 0 3 3 6 28 25
+- hand: all 0 1 0 4 3 6 28 25
+- hand: all 0 1 0 1 3 6 29 25
+- hand: all 0 1 0 2 3 6 29 25
+- hand: all 0 1 0 3 3 6 29 25
+- hand: all 0 1 0 4 3 6 29 25
+- hand: all 0 1 0 1 3 6 30 25
+- hand: all 0 1 0 2 3 6 30 25
+- hand: all 0 1 0 3 3 6 30 25
+- hand: all 0 1 0 4 3 6 30 25
+- hand: all 0 1 0 1 3 6 31 25
+- hand: all 0 1 0 2 3 6 31 25
+- hand: all 0 1 0 3 3 6 31 25
+- hand: all 0 1 0 4 3 6 31 25
+- hand: all 0 1 0 0 3 0 0 25
+- hand: all 0 1 0 0 3 1 0 25
+- hand: all 0 1 0 0 3 6 0 25
+- hand: all 0 1 0 0 3 7 0 25
+- hand: all 0 1 1 1 -1 6 0 25
+- hand: all 0 1 1 1 0 6 0 25
+- hand: all 0 1 1 1 1 6 0 25
+- hand: all 0 1 1 1 2 6 0 25
+- hand: all 0 1 1 1 3 6 0 25
+- hand: all 0 1 1 1 4 6 0 25
+- hand: all 0 1 1 1 5 6 0 25
+- hand: all 0 1 1 1 6 6 0 25
+- hand: all 0 1 1 1 7 6 0 25
+- hand: all 0 1 1 1 8 6 0 25
+- hand: all 0 1 1 1 9 6 0 25
+- hand: all 0 1 1 1 10 6 0 25
+- hand: all 0 1 1 1 11 6 0 25
+- hand: all 0 1 1 1 12 6 0 25
+- hand: all 0 1 1 1 13 6 0 25
+- hand: all 0 1 1 1 14 6 0 25
+- hand: all 0 1 1 1 15 6 0 25
+- hand: all 0 1 1 1 16 6 0 25
+- hand: all 0 1 1 1 17 6 0 25
+- hand: all 0 1 1 1 18 6 0 25
+- hand: all 0 1 1 1 19 6 0 25
+- hand: all 0 1 1 1 20 6 0 25
+- hand: all 0 1 1 1 21 6 0 25
+- hand: all 0 1 1 2 -1 6 0 25
+- hand: all 0 1 1 2 0 6 0 25
+- hand: all 0 1 1 2 1 6 0 25
+- hand: all 0 1 1 2 2 6 0 25
+- hand: all 0 1 1 2 3 6 0 25
+- hand: all 0 1 1 2 4 6 0 25
+- hand: all 0 1 1 2 5 6 0 25
+- hand: all 0 1 1 2 6 6 0 25
+- hand: all 0 1 1 2 7 6 0 25
+- hand: all 0 1 1 2 8 6 0 25
+- hand: all 0 1 1 2 9 6 0 25
+- hand: all 0 1 1 2 10 6 0 25
+- hand: all 0 1 1 2 11 6 0 25
+- hand: all 0 1 1 2 12 6 0 25
+- hand: all 0 1 1 2 13 6 0 25
+- hand: all 0 1 1 2 14 6 0 25
+- hand: all 0 1 1 2 15 6 0 25
+- hand: all 0 1 1 2 16 6 0 25
+- hand: all 0 1 1 2 17 6 0 25
+- hand: all 0 1 1 2 18 6 0 25
+- hand: all 0 1 1 2 19 6 0 25
+- hand: all 0 1 1 2 20 6 0 25
+- hand: all 0 1 1 2 21 6 0 25
+- hand: all 0 1 1 3 -1 6 0 25
+- hand: all 0 1 1 3 0 6 0 25
+- hand: all 0 1 1 3 1 6 0 25
+- hand: all 0 1 1 3 2 6 0 25
+- hand: all 0 1 1 3 3 6 0 25
+- hand: all 0 1 1 3 4 6 0 25
+- hand: all 0 1 1 3 5 6 0 25
+- hand: all 0 1 1 3 6 6 0 25
+- hand: all 0 1 1 3 7 6 0 25
+- hand: all 0 1 1 3 8 6 0 25
+- hand: all 0 1 1 3 9 6 0 25
+- hand: all 0 1 1 3 10 6 0 25
+- hand: all 0 1 1 3 11 6 0 25
+- hand: all 0 1 1 3 12 6 0 25
+- hand: all 0 1 1 3 13 6 0 25
+- hand: all 0 1 1 3 14 6 0 25
+- hand: all 0 1 1 3 15 6 0 25
+- hand: all 0 1 1 3 16 6 0 25
+- hand: all 0 1 1 3 17 6 0 25
+- hand: all 0 1 1 3 18 6 0 25
+- hand: all 0 1 1 3 19 6 0 25
+- hand: all 0 1 1 3 20 6 0 25
+- hand: all 0 1 1 3 21 6 0 25
+- hand: all 0 1 1 4 -1 6 0 25
+- hand: all 0 1 1 4 0 6 0 25
+- hand: all 0 1 1 4 1 6 0 25
+- hand: all 0 1 1 4 2 6 0 25
+- hand: all 0 1 1 4 3 6 0 25
+- hand: all 0 1 1 4 4 6 0 25
+- hand: all 0 1 1 4 5 6 0 25
+- hand: all 0 1 1 4 6 6 0 25
+- hand: all 0 1 1 4 7 6 0 25
+- hand: all 0 1 1 4 8 6 0 25
+- hand: all 0 1 1 4 9 6 0 25
+- hand: all 0 1 1 4 10 6 0 25
+- hand: all 0 1 1 4 11 6 0 25
+- hand: all 0 1 1 4 12 6 0 25
+- hand: all 0 1 1 4 13 6 0 25
+- hand: all 0 1 1 4 14 6 0 25
+- hand: all 0 1 1 4 15 6 0 25
+- hand: all 0 1 1 4 16 6 0 25
+- hand: all 0 1 1 4 17 6 0 25
+- hand: all 0 1 1 4 18 6 0 25
+- hand: all 0 1 1 4 19 6 0 25
+- hand: all 0 1 1 4 20 6 0 25
+- hand: all 0 1 1 4 21 6 0 25
+- hand: all 0 1 1 1 3 6 0 25
+- hand: all 0 1 1 2 3 6 0 25
+- hand: all 0 1 1 3 3 6 0 25
+- hand: all 0 1 1 4 3 6 0 25
+- hand: all 0 1 1 1 3 6 1 25
+- hand: all 0 1 1 2 3 6 1 25
+- hand: all 0 1 1 3 3 6 1 25
+- hand: all 0 1 1 4 3 6 1 25
+- hand: all 0 1 1 1 3 6 28 25
+- hand: all 0 1 1 2 3 6 28 25
+- hand: all 0 1 1 3 3 6 28 25
+- hand: all 0 1 1 4 3 6 28 25
+- hand: all 0 1 1 1 3 6 29 25
+- hand: all 0 1 1 2 3 6 29 25
+- hand: all 0 1 1 3 3 6 29 25
+- hand: all 0 1 1 4 3 6 29 25
+- hand: all 0 1 1 1 3 6 30 25
+- hand: all 0 1 1 2 3 6 30 25
+- hand: all 0 1 1 3 3 6 30 25
+- hand: all 0 1 1 4 3 6 30 25
+- hand: all 0 1 1 1 3 6 31 25
+- hand: all 0 1 1 2 3 6 31 25
+- hand: all 0 1 1 3 3 6 31 25
+- hand: all 0 1 1 4 3 6 31 25
+- hand: all 0 1 1 0 3 0 0 25
+- hand: all 0 1 1 0 3 1 0 25
+- hand: all 0 1 1 0 3 6 0 25
+- hand: all 0 1 1 0 3 7 0 25
+- hand: all 0 1 2 1 -1 6 0 25
+- hand: all 0 1 2 1 0 6 0 25
+- hand: all 0 1 2 1 1 6 0 25
+- hand: all 0 1 2 1 2 6 0 25
+- hand: all 0 1 2 1 3 6 0 25
+- hand: all 0 1 2 1 4 6 0 25
+- hand: all 0 1 2 1 5 6 0 25
+- hand: all 0 1 2 1 6 6 0 25
+- hand: all 0 1 2 1 7 6 0 25
+- hand: all 0 1 2 1 8 6 0 25
+- hand: all 0 1 2 1 9 6 0 25
+- hand: all 0 1 2 1 10 6 0 25
+- hand: all 0 1 2 1 11 6 0 25
+- hand: all 0 1 2 1 12 6 0 25
+- hand: all 0 1 2 1 13 6 0 25
+- hand: all 0 1 2 1 14 6 0 25
+- hand: all 0 1 2 1 15 6 0 25
+- hand: all 0 1 2 1 16 6 0 25
+- hand: all 0 1 2 1 17 6 0 25
+- hand: all 0 1 2 1 18 6 0 25
+- hand: all 0 1 2 1 19 6 0 25
+- hand: all 0 1 2 1 20 6 0 25
+- hand: all 0 1 2 1 21 6 0 25
+- hand: all 0 1 2 2 -1 6 0 25
+- hand: all 0 1 2 2 0 6 0 25
+- hand: all 0 1 2 2 1 6 0 25
+- hand: all 0 1 2 2 2 6 0 25
+- hand: all 0 1 2 2 3 6 0 25
+- hand: all 0 1 2 2 4 6 0 25
+- hand: all 0 1 2 2 5 6 0 25
+- hand: all 0 1 2 2 6 6 0 25
+- hand: all 0 1 2 2 7 6 0 25
+- hand: all 0 1 2 2 8 6 0 25
+- hand: all 0 1 2 2 9 6 0 25
+- hand: all 0 1 2 2 10 6 0 25
+- hand: all 0 1 2 2 11 6 0 25
+- hand: all 0 1 2 2 12 6 0 25
+- hand: all 0 1 2 2 13 6 0 25
+- hand: all 0 1 2 2 14 6 0 25
+- hand: all 0 1 2 2 15 6 0 25
+- hand: all 0 1 2 2 16 6 0 25
+- hand: all 0 1 2 2 17 6 0 25
+- hand: all 0 1 2 2 18 6 0 25
+- hand: all 0 1 2 2 19 6 0 25
+- hand: all 0 1 2 2 20 6 0 25
+- hand: all 0 1 2 2 21 6 0 25
+- hand: all 0 1 2 3 -1 6 0 25
+- hand: all 0 1 2 3 0 6 0 25
+- hand: all 0 1 2 3 1 6 0 25
+- hand: all 0 1 2 3 2 6 0 25
+- hand: all 0 1 2 3 3 6 0 25
+- hand: all 0 1 2 3 4 6 0 25
+- hand: all 0 1 2 3 5 6 0 25
+- hand: all 0 1 2 3 6 6 0 25
+- hand: all 0 1 2 3 7 6 0 25
+- hand: all 0 1 2 3 8 6 0 25
+- hand: all 0 1 2 3 9 6 0 25
+- hand: all 0 1 2 3 10 6 0 25
+- hand: all 0 1 2 3 11 6 0 25
+- hand: all 0 1 2 3 12 6 0 25
+- hand: all 0 1 2 3 13 6 0 25
+- hand: all 0 1 2 3 14 6 0 25
+- hand: all 0 1 2 3 15 6 0 25
+- hand: all 0 1 2 3 16 6 0 25
+- hand: all 0 1 2 3 17 6 0 25
+- hand: all 0 1 2 3 18 6 0 25
+- hand: all 0 1 2 3 19 6 0 25
+- hand: all 0 1 2 3 20 6 0 25
+- hand: all 0 1 2 3 21 6 0 25
+- hand: all 0 1 2 4 -1 6 0 25
+- hand: all 0 1 2 4 0 6 0 25
+- hand: all 0 1 2 4 1 6 0 25
+- hand: all 0 1 2 4 2 6 0 25
+- hand: all 0 1 2 4 3 6 0 25
+- hand: all 0 1 2 4 4 6 0 25
+- hand: all 0 1 2 4 5 6 0 25
+- hand: all 0 1 2 4 6 6 0 25
+- hand: all 0 1 2 4 7 6 0 25
+- hand: all 0 1 2 4 8 6 0 25
+- hand: all 0 1 2 4 9 6 0 25
+- hand: all 0 1 2 4 10 6 0 25
+- hand: all 0 1 2 4 11 6 0 25
+- hand: all 0 1 2 4 12 6 0 25
+- hand: all 0 1 2 4 13 6 0 25
+- hand: all 0 1 2 4 14 6 0 25
+- hand: all 0 1 2 4 15 6 0 25
+- hand: all 0 1 2 4 16 6 0 25
+- hand: all 0 1 2 4 17 6 0 25
+- hand: all 0 1 2 4 18 6 0 25
+- hand: all 0 1 2 4 19 6 0 25
+- hand: all 0 1 2 4 20 6 0 25
+- hand: all 0 1 2 4 21 6 0 25
+- hand: all 0 1 2 1 3 6 0 25
+- hand: all 0 1 2 2 3 6 0 25
+- hand: all 0 1 2 3 3 6 0 25
+- hand: all 0 1 2 4 3 6 0 25
+- hand: all 0 1 2 1 3 6 1 25
+- hand: all 0 1 2 2 3 6 1 25
+- hand: all 0 1 2 3 3 6 1 25
+- hand: all 0 1 2 4 3 6 1 25
+- hand: all 0 1 2 1 3 6 28 25
+- hand: all 0 1 2 2 3 6 28 25
+- hand: all 0 1 2 3 3 6 28 25
+- hand: all 0 1 2 4 3 6 28 25
+- hand: all 0 1 2 1 3 6 29 25
+- hand: all 0 1 2 2 3 6 29 25
+- hand: all 0 1 2 3 3 6 29 25
+- hand: all 0 1 2 4 3 6 29 25
+- hand: all 0 1 2 1 3 6 30 25
+- hand: all 0 1 2 2 3 6 30 25
+- hand: all 0 1 2 3 3 6 30 25
+- hand: all 0 1 2 4 3 6 30 25
+- hand: all 0 1 2 1 3 6 31 25
+- hand: all 0 1 2 2 3 6 31 25
+- hand: all 0 1 2 3 3 6 31 25
+- hand: all 0 1 2 4 3 6 31 25
+- hand: all 0 1 2 0 3 0 0 25
+- hand: all 0 1 2 0 3 1 0 25
+- hand: all 0 1 2 0 3 6 0 25
+- hand: all 0 1 2 0 3 7 0 25
+- hand: all 0 1 3 1 -1 6 0 25
+- hand: all 0 1 3 1 0 6 0 25
+- hand: all 0 1 3 1 1 6 0 25
+- hand: all 0 1 3 1 2 6 0 25
+- hand: all 0 1 3 1 3 6 0 25
+- hand: all 0 1 3 1 4 6 0 25
+- hand: all 0 1 3 1 5 6 0 25
+- hand: all 0 1 3 1 6 6 0 25
+- hand: all 0 1 3 1 7 6 0 25
+- hand: all 0 1 3 1 8 6 0 25
+- hand: all 0 1 3 1 9 6 0 25
+- hand: all 0 1 3 1 10 6 0 25
+- hand: all 0 1 3 1 11 6 0 25
+- hand: all 0 1 3 1 12 6 0 25
+- hand: all 0 1 3 1 13 6 0 25
+- hand: all 0 1 3 1 14 6 0 25
+- hand: all 0 1 3 1 15 6 0 25
+- hand: all 0 1 3 1 16 6 0 25
+- hand: all 0 1 3 1 17 6 0 25
+- hand: all 0 1 3 1 18 6 0 25
+- hand: all 0 1 3 1 19 6 0 25
+- hand: all 0 1 3 1 20 6 0 25
+- hand: all 0 1 3 1 21 6 0 25
+- hand: all 0 1 3 2 -1 6 0 25
+- hand: all 0 1 3 2 0 6 0 25
+- hand: all 0 1 3 2 1 6 0 25
+- hand: all 0 1 3 2 2 6 0 25
+- hand: all 0 1 3 2 3 6 0 25
+- hand: all 0 1 3 2 4 6 0 25
+- hand: all 0 1 3 2 5 6 0 25
+- hand: all 0 1 3 2 6 6 0 25
+- hand: all 0 1 3 2 7 6 0 25
+- hand: all 0 1 3 2 8 6 0 25
+- hand: all 0 1 3 2 9 6 0 25
+- hand: all 0 1 3 2 10 6 0 25
+- hand: all 0 1 3 2 11 6 0 25
+- hand: all 0 1 3 2 12 6 0 25
+- hand: all 0 1 3 2 13 6 0 25
+- hand: all 0 1 3 2 14 6 0 25
+- hand: all 0 1 3 2 15 6 0 25
+- hand: all 0 1 3 2 16 6 0 25
+- hand: all 0 1 3 2 17 6 0 25
+- hand: all 0 1 3 2 18 6 0 25
+- hand: all 0 1 3 2 19 6 0 25
+- hand: all 0 1 3 2 20 6 0 25
+- hand: all 0 1 3 2 21 6 0 25
+- hand: all 0 1 3 3 -1 6 0 25
+- hand: all 0 1 3 3 0 6 0 25
+- hand: all 0 1 3 3 1 6 0 25
+- hand: all 0 1 3 3 2 6 0 25
+- hand: all 0 1 3 3 3 6 0 25
+- hand: all 0 1 3 3 4 6 0 25
+- hand: all 0 1 3 3 5 6 0 25
+- hand: all 0 1 3 3 6 6 0 25
+- hand: all 0 1 3 3 7 6 0 25
+- hand: all 0 1 3 3 8 6 0 25
+- hand: all 0 1 3 3 9 6 0 25
+- hand: all 0 1 3 3 10 6 0 25
+- hand: all 0 1 3 3 11 6 0 25
+- hand: all 0 1 3 3 12 6 0 25
+- hand: all 0 1 3 3 13 6 0 25
+- hand: all 0 1 3 3 14 6 0 25
+- hand: all 0 1 3 3 15 6 0 25
+- hand: all 0 1 3 3 16 6 0 25
+- hand: all 0 1 3 3 17 6 0 25
+- hand: all 0 1 3 3 18 6 0 25
+- hand: all 0 1 3 3 19 6 0 25
+- hand: all 0 1 3 3 20 6 0 25
+- hand: all 0 1 3 3 21 6 0 25
+- hand: all 0 1 3 4 -1 6 0 25
+- hand: all 0 1 3 4 0 6 0 25
+- hand: all 0 1 3 4 1 6 0 25
+- hand: all 0 1 3 4 2 6 0 25
+- hand: all 0 1 3 4 3 6 0 25
+- hand: all 0 1 3 4 4 6 0 25
+- hand: all 0 1 3 4 5 6 0 25
+- hand: all 0 1 3 4 6 6 0 25
+- hand: all 0 1 3 4 7 6 0 25
+- hand: all 0 1 3 4 8 6 0 25
+- hand: all 0 1 3 4 9 6 0 25
+- hand: all 0 1 3 4 10 6 0 25
+- hand: all 0 1 3 4 11 6 0 25
+- hand: all 0 1 3 4 12 6 0 25
+- hand: all 0 1 3 4 13 6 0 25
+- hand: all 0 1 3 4 14 6 0 25
+- hand: all 0 1 3 4 15 6 0 25
+- hand: all 0 1 3 4 16 6 0 25
+- hand: all 0 1 3 4 17 6 0 25
+- hand: all 0 1 3 4 18 6 0 25
+- hand: all 0 1 3 4 19 6 0 25
+- hand: all 0 1 3 4 20 6 0 25
+- hand: all 0 1 3 4 21 6 0 25
+- hand: all 0 1 3 1 3 6 0 25
+- hand: all 0 1 3 2 3 6 0 25
+- hand: all 0 1 3 3 3 6 0 25
+- hand: all 0 1 3 4 3 6 0 25
+- hand: all 0 1 3 1 3 6 1 25
+- hand: all 0 1 3 2 3 6 1 25
+- hand: all 0 1 3 3 3 6 1 25
+- hand: all 0 1 3 4 3 6 1 25
+- hand: all 0 1 3 1 3 6 28 25
+- hand: all 0 1 3 2 3 6 28 25
+- hand: all 0 1 3 3 3 6 28 25
+- hand: all 0 1 3 4 3 6 28 25
+- hand: all 0 1 3 1 3 6 29 25
+- hand: all 0 1 3 2 3 6 29 25
+- hand: all 0 1 3 3 3 6 29 25
+- hand: all 0 1 3 4 3 6 29 25
+- hand: all 0 1 3 1 3 6 30 25
+- hand: all 0 1 3 2 3 6 30 25
+- hand: all 0 1 3 3 3 6 30 25
+- hand: all 0 1 3 4 3 6 30 25
+- hand: all 0 1 3 1 3 6 31 25
+- hand: all 0 1 3 2 3 6 31 25
+- hand: all 0 1 3 3 3 6 31 25
+- hand: all 0 1 3 4 3 6 31 25
+- hand: all 0 1 3 0 3 0 0 25
+- hand: all 0 1 3 0 3 1 0 25
+- hand: all 0 1 3 0 3 6 0 25
+- hand: all 0 1 3 0 3 7 0 25
+- hand: all 0 1 4 1 -1 6 0 25
+- hand: all 0 1 4 1 0 6 0 25
+- hand: all 0 1 4 1 1 6 0 25
+- hand: all 0 1 4 1 2 6 0 25
+- hand: all 0 1 4 1 3 6 0 25
+- hand: all 0 1 4 1 4 6 0 25
+- hand: all 0 1 4 1 5 6 0 25
+- hand: all 0 1 4 1 6 6 0 25
+- hand: all 0 1 4 1 7 6 0 25
+- hand: all 0 1 4 1 8 6 0 25
+- hand: all 0 1 4 1 9 6 0 25
+- hand: all 0 1 4 1 10 6 0 25
+- hand: all 0 1 4 1 11 6 0 25
+- hand: all 0 1 4 1 12 6 0 25
+- hand: all 0 1 4 1 13 6 0 25
+- hand: all 0 1 4 1 14 6 0 25
+- hand: all 0 1 4 1 15 6 0 25
+- hand: all 0 1 4 1 16 6 0 25
+- hand: all 0 1 4 1 17 6 0 25
+- hand: all 0 1 4 1 18 6 0 25
+- hand: all 0 1 4 1 19 6 0 25
+- hand: all 0 1 4 1 20 6 0 25
+- hand: all 0 1 4 1 21 6 0 25
+- hand: all 0 1 4 2 -1 6 0 25
+- hand: all 0 1 4 2 0 6 0 25
+- hand: all 0 1 4 2 1 6 0 25
+- hand: all 0 1 4 2 2 6 0 25
+- hand: all 0 1 4 2 3 6 0 25
+- hand: all 0 1 4 2 4 6 0 25
+- hand: all 0 1 4 2 5 6 0 25
+- hand: all 0 1 4 2 6 6 0 25
+- hand: all 0 1 4 2 7 6 0 25
+- hand: all 0 1 4 2 8 6 0 25
+- hand: all 0 1 4 2 9 6 0 25
+- hand: all 0 1 4 2 10 6 0 25
+- hand: all 0 1 4 2 11 6 0 25
+- hand: all 0 1 4 2 12 6 0 25
+- hand: all 0 1 4 2 13 6 0 25
+- hand: all 0 1 4 2 14 6 0 25
+- hand: all 0 1 4 2 15 6 0 25
+- hand: all 0 1 4 2 16 6 0 25
+- hand: all 0 1 4 2 17 6 0 25
+- hand: all 0 1 4 2 18 6 0 25
+- hand: all 0 1 4 2 19 6 0 25
+- hand: all 0 1 4 2 20 6 0 25
+- hand: all 0 1 4 2 21 6 0 25
+- hand: all 0 1 4 3 -1 6 0 25
+- hand: all 0 1 4 3 0 6 0 25
+- hand: all 0 1 4 3 1 6 0 25
+- hand: all 0 1 4 3 2 6 0 25
+- hand: all 0 1 4 3 3 6 0 25
+- hand: all 0 1 4 3 4 6 0 25
+- hand: all 0 1 4 3 5 6 0 25
+- hand: all 0 1 4 3 6 6 0 25
+- hand: all 0 1 4 3 7 6 0 25
+- hand: all 0 1 4 3 8 6 0 25
+- hand: all 0 1 4 3 9 6 0 25
+- hand: all 0 1 4 3 10 6 0 25
+- hand: all 0 1 4 3 11 6 0 25
+- hand: all 0 1 4 3 12 6 0 25
+- hand: all 0 1 4 3 13 6 0 25
+- hand: all 0 1 4 3 14 6 0 25
+- hand: all 0 1 4 3 15 6 0 25
+- hand: all 0 1 4 3 16 6 0 25
+- hand: all 0 1 4 3 17 6 0 25
+- hand: all 0 1 4 3 18 6 0 25
+- hand: all 0 1 4 3 19 6 0 25
+- hand: all 0 1 4 3 20 6 0 25
+- hand: all 0 1 4 3 21 6 0 25
+- hand: all 0 1 4 4 -1 6 0 25
+- hand: all 0 1 4 4 0 6 0 25
+- hand: all 0 1 4 4 1 6 0 25
+- hand: all 0 1 4 4 2 6 0 25
+- hand: all 0 1 4 4 3 6 0 25
+- hand: all 0 1 4 4 4 6 0 25
+- hand: all 0 1 4 4 5 6 0 25
+- hand: all 0 1 4 4 6 6 0 25
+- hand: all 0 1 4 4 7 6 0 25
+- hand: all 0 1 4 4 8 6 0 25
+- hand: all 0 1 4 4 9 6 0 25
+- hand: all 0 1 4 4 10 6 0 25
+- hand: all 0 1 4 4 11 6 0 25
+- hand: all 0 1 4 4 12 6 0 25
+- hand: all 0 1 4 4 13 6 0 25
+- hand: all 0 1 4 4 14 6 0 25
+- hand: all 0 1 4 4 15 6 0 25
+- hand: all 0 1 4 4 16 6 0 25
+- hand: all 0 1 4 4 17 6 0 25
+- hand: all 0 1 4 4 18 6 0 25
+- hand: all 0 1 4 4 19 6 0 25
+- hand: all 0 1 4 4 20 6 0 25
+- hand: all 0 1 4 4 21 6 0 25
+- hand: all 0 1 4 1 3 6 0 25
+- hand: all 0 1 4 2 3 6 0 25
+- hand: all 0 1 4 3 3 6 0 25
+- hand: all 0 1 4 4 3 6 0 25
+- hand: all 0 1 4 1 3 6 1 25
+- hand: all 0 1 4 2 3 6 1 25
+- hand: all 0 1 4 3 3 6 1 25
+- hand: all 0 1 4 4 3 6 1 25
+- hand: all 0 1 4 1 3 6 28 25
+- hand: all 0 1 4 2 3 6 28 25
+- hand: all 0 1 4 3 3 6 28 25
+- hand: all 0 1 4 4 3 6 28 25
+- hand: all 0 1 4 1 3 6 29 25
+- hand: all 0 1 4 2 3 6 29 25
+- hand: all 0 1 4 3 3 6 29 25
+- hand: all 0 1 4 4 3 6 29 25
+- hand: all 0 1 4 1 3 6 30 25
+- hand: all 0 1 4 2 3 6 30 25
+- hand: all 0 1 4 3 3 6 30 25
+- hand: all 0 1 4 4 3 6 30 25
+- hand: all 0 1 4 1 3 6 31 25
+- hand: all 0 1 4 2 3 6 31 25
+- hand: all 0 1 4 3 3 6 31 25
+- hand: all 0 1 4 4 3 6 31 25
+- hand: all 0 1 4 0 3 0 0 25
+- hand: all 0 1 4 0 3 1 0 25
+- hand: all 0 1 4 0 3 6 0 25
+- hand: all 0 1 4 0 3 7 0 25
+- hand: all 0 1 5 1 -1 6 0 25
+- hand: all 0 1 5 1 0 6 0 25
+- hand: all 0 1 5 1 1 6 0 25
+- hand: all 0 1 5 1 2 6 0 25
+- hand: all 0 1 5 1 3 6 0 25
+- hand: all 0 1 5 1 4 6 0 25
+- hand: all 0 1 5 1 5 6 0 25
+- hand: all 0 1 5 1 6 6 0 25
+- hand: all 0 1 5 1 7 6 0 25
+- hand: all 0 1 5 1 8 6 0 25
+- hand: all 0 1 5 1 9 6 0 25
+- hand: all 0 1 5 1 10 6 0 25
+- hand: all 0 1 5 1 11 6 0 25
+- hand: all 0 1 5 1 12 6 0 25
+- hand: all 0 1 5 1 13 6 0 25
+- hand: all 0 1 5 1 14 6 0 25
+- hand: all 0 1 5 1 15 6 0 25
+- hand: all 0 1 5 1 16 6 0 25
+- hand: all 0 1 5 1 17 6 0 25
+- hand: all 0 1 5 1 18 6 0 25
+- hand: all 0 1 5 1 19 6 0 25
+- hand: all 0 1 5 1 20 6 0 25
+- hand: all 0 1 5 1 21 6 0 25
+- hand: all 0 1 5 2 -1 6 0 25
+- hand: all 0 1 5 2 0 6 0 25
+- hand: all 0 1 5 2 1 6 0 25
+- hand: all 0 1 5 2 2 6 0 25
+- hand: all 0 1 5 2 3 6 0 25
+- hand: all 0 1 5 2 4 6 0 25
+- hand: all 0 1 5 2 5 6 0 25
+- hand: all 0 1 5 2 6 6 0 25
+- hand: all 0 1 5 2 7 6 0 25
+- hand: all 0 1 5 2 8 6 0 25
+- hand: all 0 1 5 2 9 6 0 25
+- hand: all 0 1 5 2 10 6 0 25
+- hand: all 0 1 5 2 11 6 0 25
+- hand: all 0 1 5 2 12 6 0 25
+- hand: all 0 1 5 2 13 6 0 25
+- hand: all 0 1 5 2 14 6 0 25
+- hand: all 0 1 5 2 15 6 0 25
+- hand: all 0 1 5 2 16 6 0 25
+- hand: all 0 1 5 2 17 6 0 25
+- hand: all 0 1 5 2 18 6 0 25
+- hand: all 0 1 5 2 19 6 0 25
+- hand: all 0 1 5 2 20 6 0 25
+- hand: all 0 1 5 2 21 6 0 25
+- hand: all 0 1 5 3 -1 6 0 25
+- hand: all 0 1 5 3 0 6 0 25
+- hand: all 0 1 5 3 1 6 0 25
+- hand: all 0 1 5 3 2 6 0 25
+- hand: all 0 1 5 3 3 6 0 25
+- hand: all 0 1 5 3 4 6 0 25
+- hand: all 0 1 5 3 5 6 0 25
+- hand: all 0 1 5 3 6 6 0 25
+- hand: all 0 1 5 3 7 6 0 25
+- hand: all 0 1 5 3 8 6 0 25
+- hand: all 0 1 5 3 9 6 0 25
+- hand: all 0 1 5 3 10 6 0 25
+- hand: all 0 1 5 3 11 6 0 25
+- hand: all 0 1 5 3 12 6 0 25
+- hand: all 0 1 5 3 13 6 0 25
+- hand: all 0 1 5 3 14 6 0 25
+- hand: all 0 1 5 3 15 6 0 25
+- hand: all 0 1 5 3 16 6 0 25
+- hand: all 0 1 5 3 17 6 0 25
+- hand: all 0 1 5 3 18 6 0 25
+- hand: all 0 1 5 3 19 6 0 25
+- hand: all 0 1 5 3 20 6 0 25
+- hand: all 0 1 5 3 21 6 0 25
+- hand: all 0 1 5 4 -1 6 0 25
+- hand: all 0 1 5 4 0 6 0 25
+- hand: all 0 1 5 4 1 6 0 25
+- hand: all 0 1 5 4 2 6 0 25
+- hand: all 0 1 5 4 3 6 0 25
+- hand: all 0 1 5 4 4 6 0 25
+- hand: all 0 1 5 4 5 6 0 25
+- hand: all 0 1 5 4 6 6 0 25
+- hand: all 0 1 5 4 7 6 0 25
+- hand: all 0 1 5 4 8 6 0 25
+- hand: all 0 1 5 4 9 6 0 25
+- hand: all 0 1 5 4 10 6 0 25
+- hand: all 0 1 5 4 11 6 0 25
+- hand: all 0 1 5 4 12 6 0 25
+- hand: all 0 1 5 4 13 6 0 25
+- hand: all 0 1 5 4 14 6 0 25
+- hand: all 0 1 5 4 15 6 0 25
+- hand: all 0 1 5 4 16 6 0 25
+- hand: all 0 1 5 4 17 6 0 25
+- hand: all 0 1 5 4 18 6 0 25
+- hand: all 0 1 5 4 19 6 0 25
+- hand: all 0 1 5 4 20 6 0 25
+- hand: all 0 1 5 4 21 6 0 25
+- hand: all 0 1 5 1 3 6 0 25
+- hand: all 0 1 5 2 3 6 0 25
+- hand: all 0 1 5 3 3 6 0 25
+- hand: all 0 1 5 4 3 6 0 25
+- hand: all 0 1 5 1 3 6 1 25
+- hand: all 0 1 5 2 3 6 1 25
+- hand: all 0 1 5 3 3 6 1 25
+- hand: all 0 1 5 4 3 6 1 25
+- hand: all 0 1 5 1 3 6 28 25
+- hand: all 0 1 5 2 3 6 28 25
+- hand: all 0 1 5 3 3 6 28 25
+- hand: all 0 1 5 4 3 6 28 25
+- hand: all 0 1 5 1 3 6 29 25
+- hand: all 0 1 5 2 3 6 29 25
+- hand: all 0 1 5 3 3 6 29 25
+- hand: all 0 1 5 4 3 6 29 25
+- hand: all 0 1 5 1 3 6 30 25
+- hand: all 0 1 5 2 3 6 30 25
+- hand: all 0 1 5 3 3 6 30 25
+- hand: all 0 1 5 4 3 6 30 25
+- hand: all 0 1 5 1 3 6 31 25
+- hand: all 0 1 5 2 3 6 31 25
+- hand: all 0 1 5 3 3 6 31 25
+- hand: all 0 1 5 4 3 6 31 25
+- hand: all 0 1 5 0 3 0 0 25
+- hand: all 0 1 5 0 3 1 0 25
+- hand: all 0 1 5 0 3 6 0 25
+- hand: all 0 1 5 0 3 7 0 25
+- hand: all 0 1 6 1 -1 6 0 25
+- hand: all 0 1 6 1 0 6 0 25
+- hand: all 0 1 6 1 1 6 0 25
+- hand: all 0 1 6 1 2 6 0 25
+- hand: all 0 1 6 1 3 6 0 25
+- hand: all 0 1 6 1 4 6 0 25
+- hand: all 0 1 6 1 5 6 0 25
+- hand: all 0 1 6 1 6 6 0 25
+- hand: all 0 1 6 1 7 6 0 25
+- hand: all 0 1 6 1 8 6 0 25
+- hand: all 0 1 6 1 9 6 0 25
+- hand: all 0 1 6 1 10 6 0 25
+- hand: all 0 1 6 1 11 6 0 25
+- hand: all 0 1 6 1 12 6 0 25
+- hand: all 0 1 6 1 13 6 0 25
+- hand: all 0 1 6 1 14 6 0 25
+- hand: all 0 1 6 1 15 6 0 25
+- hand: all 0 1 6 1 16 6 0 25
+- hand: all 0 1 6 1 17 6 0 25
+- hand: all 0 1 6 1 18 6 0 25
+- hand: all 0 1 6 1 19 6 0 25
+- hand: all 0 1 6 1 20 6 0 25
+- hand: all 0 1 6 1 21 6 0 25
+- hand: all 0 1 6 2 -1 6 0 25
+- hand: all 0 1 6 2 0 6 0 25
+- hand: all 0 1 6 2 1 6 0 25
+- hand: all 0 1 6 2 2 6 0 25
+- hand: all 0 1 6 2 3 6 0 25
+- hand: all 0 1 6 2 4 6 0 25
+- hand: all 0 1 6 2 5 6 0 25
+- hand: all 0 1 6 2 6 6 0 25
+- hand: all 0 1 6 2 7 6 0 25
+- hand: all 0 1 6 2 8 6 0 25
+- hand: all 0 1 6 2 9 6 0 25
+- hand: all 0 1 6 2 10 6 0 25
+- hand: all 0 1 6 2 11 6 0 25
+- hand: all 0 1 6 2 12 6 0 25
+- hand: all 0 1 6 2 13 6 0 25
+- hand: all 0 1 6 2 14 6 0 25
+- hand: all 0 1 6 2 15 6 0 25
+- hand: all 0 1 6 2 16 6 0 25
+- hand: all 0 1 6 2 17 6 0 25
+- hand: all 0 1 6 2 18 6 0 25
+- hand: all 0 1 6 2 19 6 0 25
+- hand: all 0 1 6 2 20 6 0 25
+- hand: all 0 1 6 2 21 6 0 25
+- hand: all 0 1 6 3 -1 6 0 25
+- hand: all 0 1 6 3 0 6 0 25
+- hand: all 0 1 6 3 1 6 0 25
+- hand: all 0 1 6 3 2 6 0 25
+- hand: all 0 1 6 3 3 6 0 25
+- hand: all 0 1 6 3 4 6 0 25
+- hand: all 0 1 6 3 5 6 0 25
+- hand: all 0 1 6 3 6 6 0 25
+- hand: all 0 1 6 3 7 6 0 25
+- hand: all 0 1 6 3 8 6 0 25
+- hand: all 0 1 6 3 9 6 0 25
+- hand: all 0 1 6 3 10 6 0 25
+- hand: all 0 1 6 3 11 6 0 25
+- hand: all 0 1 6 3 12 6 0 25
+- hand: all 0 1 6 3 13 6 0 25
+- hand: all 0 1 6 3 14 6 0 25
+- hand: all 0 1 6 3 15 6 0 25
+- hand: all 0 1 6 3 16 6 0 25
+- hand: all 0 1 6 3 17 6 0 25
+- hand: all 0 1 6 3 18 6 0 25
+- hand: all 0 1 6 3 19 6 0 25
+- hand: all 0 1 6 3 20 6 0 25
+- hand: all 0 1 6 3 21 6 0 25
+- hand: all 0 1 6 4 -1 6 0 25
+- hand: all 0 1 6 4 0 6 0 25
+- hand: all 0 1 6 4 1 6 0 25
+- hand: all 0 1 6 4 2 6 0 25
+- hand: all 0 1 6 4 3 6 0 25
+- hand: all 0 1 6 4 4 6 0 25
+- hand: all 0 1 6 4 5 6 0 25
+- hand: all 0 1 6 4 6 6 0 25
+- hand: all 0 1 6 4 7 6 0 25
+- hand: all 0 1 6 4 8 6 0 25
+- hand: all 0 1 6 4 9 6 0 25
+- hand: all 0 1 6 4 10 6 0 25
+- hand: all 0 1 6 4 11 6 0 25
+- hand: all 0 1 6 4 12 6 0 25
+- hand: all 0 1 6 4 13 6 0 25
+- hand: all 0 1 6 4 14 6 0 25
+- hand: all 0 1 6 4 15 6 0 25
+- hand: all 0 1 6 4 16 6 0 25
+- hand: all 0 1 6 4 17 6 0 25
+- hand: all 0 1 6 4 18 6 0 25
+- hand: all 0 1 6 4 19 6 0 25
+- hand: all 0 1 6 4 20 6 0 25
+- hand: all 0 1 6 4 21 6 0 25
+- hand: all 0 1 6 1 3 6 0 25
+- hand: all 0 1 6 2 3 6 0 25
+- hand: all 0 1 6 3 3 6 0 25
+- hand: all 0 1 6 4 3 6 0 25
+- hand: all 0 1 6 1 3 6 1 25
+- hand: all 0 1 6 2 3 6 1 25
+- hand: all 0 1 6 3 3 6 1 25
+- hand: all 0 1 6 4 3 6 1 25
+- hand: all 0 1 6 1 3 6 28 25
+- hand: all 0 1 6 2 3 6 28 25
+- hand: all 0 1 6 3 3 6 28 25
+- hand: all 0 1 6 4 3 6 28 25
+- hand: all 0 1 6 1 3 6 29 25
+- hand: all 0 1 6 2 3 6 29 25
+- hand: all 0 1 6 3 3 6 29 25
+- hand: all 0 1 6 4 3 6 29 25
+- hand: all 0 1 6 1 3 6 30 25
+- hand: all 0 1 6 2 3 6 30 25
+- hand: all 0 1 6 3 3 6 30 25
+- hand: all 0 1 6 4 3 6 30 25
+- hand: all 0 1 6 1 3 6 31 25
+- hand: all 0 1 6 2 3 6 31 25
+- hand: all 0 1 6 3 3 6 31 25
+- hand: all 0 1 6 4 3 6 31 25
+- hand: all 0 1 6 0 3 0 0 25
+- hand: all 0 1 6 0 3 1 0 25
+- hand: all 0 1 6 0 3 6 0 25
+- hand: all 0 1 6 0 3 7 0 25
+- hand: all 0 1 7 1 -1 6 0 25
+- hand: all 0 1 7 1 0 6 0 25
+- hand: all 0 1 7 1 1 6 0 25
+- hand: all 0 1 7 1 2 6 0 25
+- hand: all 0 1 7 1 3 6 0 25
+- hand: all 0 1 7 1 4 6 0 25
+- hand: all 0 1 7 1 5 6 0 25
+- hand: all 0 1 7 1 6 6 0 25
+- hand: all 0 1 7 1 7 6 0 25
+- hand: all 0 1 7 1 8 6 0 25
+- hand: all 0 1 7 1 9 6 0 25
+- hand: all 0 1 7 1 10 6 0 25
+- hand: all 0 1 7 1 11 6 0 25
+- hand: all 0 1 7 1 12 6 0 25
+- hand: all 0 1 7 1 13 6 0 25
+- hand: all 0 1 7 1 14 6 0 25
+- hand: all 0 1 7 1 15 6 0 25
+- hand: all 0 1 7 1 16 6 0 25
+- hand: all 0 1 7 1 17 6 0 25
+- hand: all 0 1 7 1 18 6 0 25
+- hand: all 0 1 7 1 19 6 0 25
+- hand: all 0 1 7 1 20 6 0 25
+- hand: all 0 1 7 1 21 6 0 25
+- hand: all 0 1 7 2 -1 6 0 25
+- hand: all 0 1 7 2 0 6 0 25
+- hand: all 0 1 7 2 1 6 0 25
+- hand: all 0 1 7 2 2 6 0 25
+- hand: all 0 1 7 2 3 6 0 25
+- hand: all 0 1 7 2 4 6 0 25
+- hand: all 0 1 7 2 5 6 0 25
+- hand: all 0 1 7 2 6 6 0 25
+- hand: all 0 1 7 2 7 6 0 25
+- hand: all 0 1 7 2 8 6 0 25
+- hand: all 0 1 7 2 9 6 0 25
+- hand: all 0 1 7 2 10 6 0 25
+- hand: all 0 1 7 2 11 6 0 25
+- hand: all 0 1 7 2 12 6 0 25
+- hand: all 0 1 7 2 13 6 0 25
+- hand: all 0 1 7 2 14 6 0 25
+- hand: all 0 1 7 2 15 6 0 25
+- hand: all 0 1 7 2 16 6 0 25
+- hand: all 0 1 7 2 17 6 0 25
+- hand: all 0 1 7 2 18 6 0 25
+- hand: all 0 1 7 2 19 6 0 25
+- hand: all 0 1 7 2 20 6 0 25
+- hand: all 0 1 7 2 21 6 0 25
+- hand: all 0 1 7 3 -1 6 0 25
+- hand: all 0 1 7 3 0 6 0 25
+- hand: all 0 1 7 3 1 6 0 25
+- hand: all 0 1 7 3 2 6 0 25
+- hand: all 0 1 7 3 3 6 0 25
+- hand: all 0 1 7 3 4 6 0 25
+- hand: all 0 1 7 3 5 6 0 25
+- hand: all 0 1 7 3 6 6 0 25
+- hand: all 0 1 7 3 7 6 0 25
+- hand: all 0 1 7 3 8 6 0 25
+- hand: all 0 1 7 3 9 6 0 25
+- hand: all 0 1 7 3 10 6 0 25
+- hand: all 0 1 7 3 11 6 0 25
+- hand: all 0 1 7 3 12 6 0 25
+- hand: all 0 1 7 3 13 6 0 25
+- hand: all 0 1 7 3 14 6 0 25
+- hand: all 0 1 7 3 15 6 0 25
+- hand: all 0 1 7 3 16 6 0 25
+- hand: all 0 1 7 3 17 6 0 25
+- hand: all 0 1 7 3 18 6 0 25
+- hand: all 0 1 7 3 19 6 0 25
+- hand: all 0 1 7 3 20 6 0 25
+- hand: all 0 1 7 3 21 6 0 25
+- hand: all 0 1 7 4 -1 6 0 25
+- hand: all 0 1 7 4 0 6 0 25
+- hand: all 0 1 7 4 1 6 0 25
+- hand: all 0 1 7 4 2 6 0 25
+- hand: all 0 1 7 4 3 6 0 25
+- hand: all 0 1 7 4 4 6 0 25
+- hand: all 0 1 7 4 5 6 0 25
+- hand: all 0 1 7 4 6 6 0 25
+- hand: all 0 1 7 4 7 6 0 25
+- hand: all 0 1 7 4 8 6 0 25
+- hand: all 0 1 7 4 9 6 0 25
+- hand: all 0 1 7 4 10 6 0 25
+- hand: all 0 1 7 4 11 6 0 25
+- hand: all 0 1 7 4 12 6 0 25
+- hand: all 0 1 7 4 13 6 0 25
+- hand: all 0 1 7 4 14 6 0 25
+- hand: all 0 1 7 4 15 6 0 25
+- hand: all 0 1 7 4 16 6 0 25
+- hand: all 0 1 7 4 17 6 0 25
+- hand: all 0 1 7 4 18 6 0 25
+- hand: all 0 1 7 4 19 6 0 25
+- hand: all 0 1 7 4 20 6 0 25
+- hand: all 0 1 7 4 21 6 0 25
+- hand: all 0 1 7 1 3 6 0 25
+- hand: all 0 1 7 2 3 6 0 25
+- hand: all 0 1 7 3 3 6 0 25
+- hand: all 0 1 7 4 3 6 0 25
+- hand: all 0 1 7 1 3 6 1 25
+- hand: all 0 1 7 2 3 6 1 25
+- hand: all 0 1 7 3 3 6 1 25
+- hand: all 0 1 7 4 3 6 1 25
+- hand: all 0 1 7 1 3 6 28 25
+- hand: all 0 1 7 2 3 6 28 25
+- hand: all 0 1 7 3 3 6 28 25
+- hand: all 0 1 7 4 3 6 28 25
+- hand: all 0 1 7 1 3 6 29 25
+- hand: all 0 1 7 2 3 6 29 25
+- hand: all 0 1 7 3 3 6 29 25
+- hand: all 0 1 7 4 3 6 29 25
+- hand: all 0 1 7 1 3 6 30 25
+- hand: all 0 1 7 2 3 6 30 25
+- hand: all 0 1 7 3 3 6 30 25
+- hand: all 0 1 7 4 3 6 30 25
+- hand: all 0 1 7 1 3 6 31 25
+- hand: all 0 1 7 2 3 6 31 25
+- hand: all 0 1 7 3 3 6 31 25
+- hand: all 0 1 7 4 3 6 31 25
+- hand: all 0 1 7 0 3 0 0 25
+- hand: all 0 1 7 0 3 1 0 25
+- hand: all 0 1 7 0 3 6 0 25
+- hand: all 0 1 7 0 3 7 0 25
+- hand: all 0 1 8 1 -1 6 0 25
+- hand: all 0 1 8 1 0 6 0 25
+- hand: all 0 1 8 1 1 6 0 25
+- hand: all 0 1 8 1 2 6 0 25
+- hand: all 0 1 8 1 3 6 0 25
+- hand: all 0 1 8 1 4 6 0 25
+- hand: all 0 1 8 1 5 6 0 25
+- hand: all 0 1 8 1 6 6 0 25
+- hand: all 0 1 8 1 7 6 0 25
+- hand: all 0 1 8 1 8 6 0 25
+- hand: all 0 1 8 1 9 6 0 25
+- hand: all 0 1 8 1 10 6 0 25
+- hand: all 0 1 8 1 11 6 0 25
+- hand: all 0 1 8 1 12 6 0 25
+- hand: all 0 1 8 1 13 6 0 25
+- hand: all 0 1 8 1 14 6 0 25
+- hand: all 0 1 8 1 15 6 0 25
+- hand: all 0 1 8 1 16 6 0 25
+- hand: all 0 1 8 1 17 6 0 25
+- hand: all 0 1 8 1 18 6 0 25
+- hand: all 0 1 8 1 19 6 0 25
+- hand: all 0 1 8 1 20 6 0 25
+- hand: all 0 1 8 1 21 6 0 25
+- hand: all 0 1 8 2 -1 6 0 25
+- hand: all 0 1 8 2 0 6 0 25
+- hand: all 0 1 8 2 1 6 0 25
+- hand: all 0 1 8 2 2 6 0 25
+- hand: all 0 1 8 2 3 6 0 25
+- hand: all 0 1 8 2 4 6 0 25
+- hand: all 0 1 8 2 5 6 0 25
+- hand: all 0 1 8 2 6 6 0 25
+- hand: all 0 1 8 2 7 6 0 25
+- hand: all 0 1 8 2 8 6 0 25
+- hand: all 0 1 8 2 9 6 0 25
+- hand: all 0 1 8 2 10 6 0 25
+- hand: all 0 1 8 2 11 6 0 25
+- hand: all 0 1 8 2 12 6 0 25
+- hand: all 0 1 8 2 13 6 0 25
+- hand: all 0 1 8 2 14 6 0 25
+- hand: all 0 1 8 2 15 6 0 25
+- hand: all 0 1 8 2 16 6 0 25
+- hand: all 0 1 8 2 17 6 0 25
+- hand: all 0 1 8 2 18 6 0 25
+- hand: all 0 1 8 2 19 6 0 25
+- hand: all 0 1 8 2 20 6 0 25
+- hand: all 0 1 8 2 21 6 0 25
+- hand: all 0 1 8 3 -1 6 0 25
+- hand: all 0 1 8 3 0 6 0 25
+- hand: all 0 1 8 3 1 6 0 25
+- hand: all 0 1 8 3 2 6 0 25
+- hand: all 0 1 8 3 3 6 0 25
+- hand: all 0 1 8 3 4 6 0 25
+- hand: all 0 1 8 3 5 6 0 25
+- hand: all 0 1 8 3 6 6 0 25
+- hand: all 0 1 8 3 7 6 0 25
+- hand: all 0 1 8 3 8 6 0 25
+- hand: all 0 1 8 3 9 6 0 25
+- hand: all 0 1 8 3 10 6 0 25
+- hand: all 0 1 8 3 11 6 0 25
+- hand: all 0 1 8 3 12 6 0 25
+- hand: all 0 1 8 3 13 6 0 25
+- hand: all 0 1 8 3 14 6 0 25
+- hand: all 0 1 8 3 15 6 0 25
+- hand: all 0 1 8 3 16 6 0 25
+- hand: all 0 1 8 3 17 6 0 25
+- hand: all 0 1 8 3 18 6 0 25
+- hand: all 0 1 8 3 19 6 0 25
+- hand: all 0 1 8 3 20 6 0 25
+- hand: all 0 1 8 3 21 6 0 25
+- hand: all 0 1 8 4 -1 6 0 25
+- hand: all 0 1 8 4 0 6 0 25
+- hand: all 0 1 8 4 1 6 0 25
+- hand: all 0 1 8 4 2 6 0 25
+- hand: all 0 1 8 4 3 6 0 25
+- hand: all 0 1 8 4 4 6 0 25
+- hand: all 0 1 8 4 5 6 0 25
+- hand: all 0 1 8 4 6 6 0 25
+- hand: all 0 1 8 4 7 6 0 25
+- hand: all 0 1 8 4 8 6 0 25
+- hand: all 0 1 8 4 9 6 0 25
+- hand: all 0 1 8 4 10 6 0 25
+- hand: all 0 1 8 4 11 6 0 25
+- hand: all 0 1 8 4 12 6 0 25
+- hand: all 0 1 8 4 13 6 0 25
+- hand: all 0 1 8 4 14 6 0 25
+- hand: all 0 1 8 4 15 6 0 25
+- hand: all 0 1 8 4 16 6 0 25
+- hand: all 0 1 8 4 17 6 0 25
+- hand: all 0 1 8 4 18 6 0 25
+- hand: all 0 1 8 4 19 6 0 25
+- hand: all 0 1 8 4 20 6 0 25
+- hand: all 0 1 8 4 21 6 0 25
+- hand: all 0 1 8 1 3 6 0 25
+- hand: all 0 1 8 2 3 6 0 25
+- hand: all 0 1 8 3 3 6 0 25
+- hand: all 0 1 8 4 3 6 0 25
+- hand: all 0 1 8 1 3 6 1 25
+- hand: all 0 1 8 2 3 6 1 25
+- hand: all 0 1 8 3 3 6 1 25
+- hand: all 0 1 8 4 3 6 1 25
+- hand: all 0 1 8 1 3 6 28 25
+- hand: all 0 1 8 2 3 6 28 25
+- hand: all 0 1 8 3 3 6 28 25
+- hand: all 0 1 8 4 3 6 28 25
+- hand: all 0 1 8 1 3 6 29 25
+- hand: all 0 1 8 2 3 6 29 25
+- hand: all 0 1 8 3 3 6 29 25
+- hand: all 0 1 8 4 3 6 29 25
+- hand: all 0 1 8 1 3 6 30 25
+- hand: all 0 1 8 2 3 6 30 25
+- hand: all 0 1 8 3 3 6 30 25
+- hand: all 0 1 8 4 3 6 30 25
+- hand: all 0 1 8 1 3 6 31 25
+- hand: all 0 1 8 2 3 6 31 25
+- hand: all 0 1 8 3 3 6 31 25
+- hand: all 0 1 8 4 3 6 31 25
+- hand: all 0 1 8 0 3 0 0 25
+- hand: all 0 1 8 0 3 1 0 25
+- hand: all 0 1 8 0 3 6 0 25
+- hand: all 0 1 8 0 3 7 0 25
+- hand: all 0 1 9 1 -1 6 0 25
+- hand: all 0 1 9 1 0 6 0 25
+- hand: all 0 1 9 1 1 6 0 25
+- hand: all 0 1 9 1 2 6 0 25
+- hand: all 0 1 9 1 3 6 0 25
+- hand: all 0 1 9 1 4 6 0 25
+- hand: all 0 1 9 1 5 6 0 25
+- hand: all 0 1 9 1 6 6 0 25
+- hand: all 0 1 9 1 7 6 0 25
+- hand: all 0 1 9 1 8 6 0 25
+- hand: all 0 1 9 1 9 6 0 25
+- hand: all 0 1 9 1 10 6 0 25
+- hand: all 0 1 9 1 11 6 0 25
+- hand: all 0 1 9 1 12 6 0 25
+- hand: all 0 1 9 1 13 6 0 25
+- hand: all 0 1 9 1 14 6 0 25
+- hand: all 0 1 9 1 15 6 0 25
+- hand: all 0 1 9 1 16 6 0 25
+- hand: all 0 1 9 1 17 6 0 25
+- hand: all 0 1 9 1 18 6 0 25
+- hand: all 0 1 9 1 19 6 0 25
+- hand: all 0 1 9 1 20 6 0 25
+- hand: all 0 1 9 1 21 6 0 25
+- hand: all 0 1 9 2 -1 6 0 25
+- hand: all 0 1 9 2 0 6 0 25
+- hand: all 0 1 9 2 1 6 0 25
+- hand: all 0 1 9 2 2 6 0 25
+- hand: all 0 1 9 2 3 6 0 25
+- hand: all 0 1 9 2 4 6 0 25
+- hand: all 0 1 9 2 5 6 0 25
+- hand: all 0 1 9 2 6 6 0 25
+- hand: all 0 1 9 2 7 6 0 25
+- hand: all 0 1 9 2 8 6 0 25
+- hand: all 0 1 9 2 9 6 0 25
+- hand: all 0 1 9 2 10 6 0 25
+- hand: all 0 1 9 2 11 6 0 25
+- hand: all 0 1 9 2 12 6 0 25
+- hand: all 0 1 9 2 13 6 0 25
+- hand: all 0 1 9 2 14 6 0 25
+- hand: all 0 1 9 2 15 6 0 25
+- hand: all 0 1 9 2 16 6 0 25
+- hand: all 0 1 9 2 17 6 0 25
+- hand: all 0 1 9 2 18 6 0 25
+- hand: all 0 1 9 2 19 6 0 25
+- hand: all 0 1 9 2 20 6 0 25
+- hand: all 0 1 9 2 21 6 0 25
+- hand: all 0 1 9 3 -1 6 0 25
+- hand: all 0 1 9 3 0 6 0 25
+- hand: all 0 1 9 3 1 6 0 25
+- hand: all 0 1 9 3 2 6 0 25
+- hand: all 0 1 9 3 3 6 0 25
+- hand: all 0 1 9 3 4 6 0 25
+- hand: all 0 1 9 3 5 6 0 25
+- hand: all 0 1 9 3 6 6 0 25
+- hand: all 0 1 9 3 7 6 0 25
+- hand: all 0 1 9 3 8 6 0 25
+- hand: all 0 1 9 3 9 6 0 25
+- hand: all 0 1 9 3 10 6 0 25
+- hand: all 0 1 9 3 11 6 0 25
+- hand: all 0 1 9 3 12 6 0 25
+- hand: all 0 1 9 3 13 6 0 25
+- hand: all 0 1 9 3 14 6 0 25
+- hand: all 0 1 9 3 15 6 0 25
+- hand: all 0 1 9 3 16 6 0 25
+- hand: all 0 1 9 3 17 6 0 25
+- hand: all 0 1 9 3 18 6 0 25
+- hand: all 0 1 9 3 19 6 0 25
+- hand: all 0 1 9 3 20 6 0 25
+- hand: all 0 1 9 3 21 6 0 25
+- hand: all 0 1 9 4 -1 6 0 25
+- hand: all 0 1 9 4 0 6 0 25
+- hand: all 0 1 9 4 1 6 0 25
+- hand: all 0 1 9 4 2 6 0 25
+- hand: all 0 1 9 4 3 6 0 25
+- hand: all 0 1 9 4 4 6 0 25
+- hand: all 0 1 9 4 5 6 0 25
+- hand: all 0 1 9 4 6 6 0 25
+- hand: all 0 1 9 4 7 6 0 25
+- hand: all 0 1 9 4 8 6 0 25
+- hand: all 0 1 9 4 9 6 0 25
+- hand: all 0 1 9 4 10 6 0 25
+- hand: all 0 1 9 4 11 6 0 25
+- hand: all 0 1 9 4 12 6 0 25
+- hand: all 0 1 9 4 13 6 0 25
+- hand: all 0 1 9 4 14 6 0 25
+- hand: all 0 1 9 4 15 6 0 25
+- hand: all 0 1 9 4 16 6 0 25
+- hand: all 0 1 9 4 17 6 0 25
+- hand: all 0 1 9 4 18 6 0 25
+- hand: all 0 1 9 4 19 6 0 25
+- hand: all 0 1 9 4 20 6 0 25
+- hand: all 0 1 9 4 21 6 0 25
+- hand: all 0 1 9 1 3 6 0 25
+- hand: all 0 1 9 2 3 6 0 25
+- hand: all 0 1 9 3 3 6 0 25
+- hand: all 0 1 9 4 3 6 0 25
+- hand: all 0 1 9 1 3 6 1 25
+- hand: all 0 1 9 2 3 6 1 25
+- hand: all 0 1 9 3 3 6 1 25
+- hand: all 0 1 9 4 3 6 1 25
+- hand: all 0 1 9 1 3 6 28 25
+- hand: all 0 1 9 2 3 6 28 25
+- hand: all 0 1 9 3 3 6 28 25
+- hand: all 0 1 9 4 3 6 28 25
+- hand: all 0 1 9 1 3 6 29 25
+- hand: all 0 1 9 2 3 6 29 25
+- hand: all 0 1 9 3 3 6 29 25
+- hand: all 0 1 9 4 3 6 29 25
+- hand: all 0 1 9 1 3 6 30 25
+- hand: all 0 1 9 2 3 6 30 25
+- hand: all 0 1 9 3 3 6 30 25
+- hand: all 0 1 9 4 3 6 30 25
+- hand: all 0 1 9 1 3 6 31 25
+- hand: all 0 1 9 2 3 6 31 25
+- hand: all 0 1 9 3 3 6 31 25
+- hand: all 0 1 9 4 3 6 31 25
+- hand: all 0 1 9 0 3 0 0 25
+- hand: all 0 1 9 0 3 1 0 25
+- hand: all 0 1 9 0 3 6 0 25
+- hand: all 0 1 9 0 3 7 0 25
+- hand: all 0 1 10 1 -1 6 0 25
+- hand: all 0 1 10 1 0 6 0 25
+- hand: all 0 1 10 1 1 6 0 25
+- hand: all 0 1 10 1 2 6 0 25
+- hand: all 0 1 10 1 3 6 0 25
+- hand: all 0 1 10 1 4 6 0 25
+- hand: all 0 1 10 1 5 6 0 25
+- hand: all 0 1 10 1 6 6 0 25
+- hand: all 0 1 10 1 7 6 0 25
+- hand: all 0 1 10 1 8 6 0 25
+- hand: all 0 1 10 1 9 6 0 25
+- hand: all 0 1 10 1 10 6 0 25
+- hand: all 0 1 10 1 11 6 0 25
+- hand: all 0 1 10 1 12 6 0 25
+- hand: all 0 1 10 1 13 6 0 25
+- hand: all 0 1 10 1 14 6 0 25
+- hand: all 0 1 10 1 15 6 0 25
+- hand: all 0 1 10 1 16 6 0 25
+- hand: all 0 1 10 1 17 6 0 25
+- hand: all 0 1 10 1 18 6 0 25
+- hand: all 0 1 10 1 19 6 0 25
+- hand: all 0 1 10 1 20 6 0 25
+- hand: all 0 1 10 1 21 6 0 25
+- hand: all 0 1 10 2 -1 6 0 25
+- hand: all 0 1 10 2 0 6 0 25
+- hand: all 0 1 10 2 1 6 0 25
+- hand: all 0 1 10 2 2 6 0 25
+- hand: all 0 1 10 2 3 6 0 25
+- hand: all 0 1 10 2 4 6 0 25
+- hand: all 0 1 10 2 5 6 0 25
+- hand: all 0 1 10 2 6 6 0 25
+- hand: all 0 1 10 2 7 6 0 25
+- hand: all 0 1 10 2 8 6 0 25
+- hand: all 0 1 10 2 9 6 0 25
+- hand: all 0 1 10 2 10 6 0 25
+- hand: all 0 1 10 2 11 6 0 25
+- hand: all 0 1 10 2 12 6 0 25
+- hand: all 0 1 10 2 13 6 0 25
+- hand: all 0 1 10 2 14 6 0 25
+- hand: all 0 1 10 2 15 6 0 25
+- hand: all 0 1 10 2 16 6 0 25
+- hand: all 0 1 10 2 17 6 0 25
+- hand: all 0 1 10 2 18 6 0 25
+- hand: all 0 1 10 2 19 6 0 25
+- hand: all 0 1 10 2 20 6 0 25
+- hand: all 0 1 10 2 21 6 0 25
+- hand: all 0 1 10 3 -1 6 0 25
+- hand: all 0 1 10 3 0 6 0 25
+- hand: all 0 1 10 3 1 6 0 25
+- hand: all 0 1 10 3 2 6 0 25
+- hand: all 0 1 10 3 3 6 0 25
+- hand: all 0 1 10 3 4 6 0 25
+- hand: all 0 1 10 3 5 6 0 25
+- hand: all 0 1 10 3 6 6 0 25
+- hand: all 0 1 10 3 7 6 0 25
+- hand: all 0 1 10 3 8 6 0 25
+- hand: all 0 1 10 3 9 6 0 25
+- hand: all 0 1 10 3 10 6 0 25
+- hand: all 0 1 10 3 11 6 0 25
+- hand: all 0 1 10 3 12 6 0 25
+- hand: all 0 1 10 3 13 6 0 25
+- hand: all 0 1 10 3 14 6 0 25
+- hand: all 0 1 10 3 15 6 0 25
+- hand: all 0 1 10 3 16 6 0 25
+- hand: all 0 1 10 3 17 6 0 25
+- hand: all 0 1 10 3 18 6 0 25
+- hand: all 0 1 10 3 19 6 0 25
+- hand: all 0 1 10 3 20 6 0 25
+- hand: all 0 1 10 3 21 6 0 25
+- hand: all 0 1 10 4 -1 6 0 25
+- hand: all 0 1 10 4 0 6 0 25
+- hand: all 0 1 10 4 1 6 0 25
+- hand: all 0 1 10 4 2 6 0 25
+- hand: all 0 1 10 4 3 6 0 25
+- hand: all 0 1 10 4 4 6 0 25
+- hand: all 0 1 10 4 5 6 0 25
+- hand: all 0 1 10 4 6 6 0 25
+- hand: all 0 1 10 4 7 6 0 25
+- hand: all 0 1 10 4 8 6 0 25
+- hand: all 0 1 10 4 9 6 0 25
+- hand: all 0 1 10 4 10 6 0 25
+- hand: all 0 1 10 4 11 6 0 25
+- hand: all 0 1 10 4 12 6 0 25
+- hand: all 0 1 10 4 13 6 0 25
+- hand: all 0 1 10 4 14 6 0 25
+- hand: all 0 1 10 4 15 6 0 25
+- hand: all 0 1 10 4 16 6 0 25
+- hand: all 0 1 10 4 17 6 0 25
+- hand: all 0 1 10 4 18 6 0 25
+- hand: all 0 1 10 4 19 6 0 25
+- hand: all 0 1 10 4 20 6 0 25
+- hand: all 0 1 10 4 21 6 0 25
+- hand: all 0 1 10 1 3 6 0 25
+- hand: all 0 1 10 2 3 6 0 25
+- hand: all 0 1 10 3 3 6 0 25
+- hand: all 0 1 10 4 3 6 0 25
+- hand: all 0 1 10 1 3 6 1 25
+- hand: all 0 1 10 2 3 6 1 25
+- hand: all 0 1 10 3 3 6 1 25
+- hand: all 0 1 10 4 3 6 1 25
+- hand: all 0 1 10 1 3 6 28 25
+- hand: all 0 1 10 2 3 6 28 25
+- hand: all 0 1 10 3 3 6 28 25
+- hand: all 0 1 10 4 3 6 28 25
+- hand: all 0 1 10 1 3 6 29 25
+- hand: all 0 1 10 2 3 6 29 25
+- hand: all 0 1 10 3 3 6 29 25
+- hand: all 0 1 10 4 3 6 29 25
+- hand: all 0 1 10 1 3 6 30 25
+- hand: all 0 1 10 2 3 6 30 25
+- hand: all 0 1 10 3 3 6 30 25
+- hand: all 0 1 10 4 3 6 30 25
+- hand: all 0 1 10 1 3 6 31 25
+- hand: all 0 1 10 2 3 6 31 25
+- hand: all 0 1 10 3 3 6 31 25
+- hand: all 0 1 10 4 3 6 31 25
+- hand: all 0 1 10 0 3 0 0 25
+- hand: all 0 1 10 0 3 1 0 25
+- hand: all 0 1 10 0 3 6 0 25
+- hand: all 0 1 10 0 3 7 0 25
+- hand: all 0 2 -1 1 -1 6 0 25
+- hand: all 0 2 -1 1 0 6 0 25
+- hand: all 0 2 -1 1 1 6 0 25
+- hand: all 0 2 -1 1 2 6 0 25
+- hand: all 0 2 -1 1 3 6 0 25
+- hand: all 0 2 -1 1 4 6 0 25
+- hand: all 0 2 -1 1 5 6 0 25
+- hand: all 0 2 -1 1 6 6 0 25
+- hand: all 0 2 -1 1 7 6 0 25
+- hand: all 0 2 -1 1 8 6 0 25
+- hand: all 0 2 -1 1 9 6 0 25
+- hand: all 0 2 -1 1 10 6 0 25
+- hand: all 0 2 -1 1 11 6 0 25
+- hand: all 0 2 -1 1 12 6 0 25
+- hand: all 0 2 -1 1 13 6 0 25
+- hand: all 0 2 -1 1 14 6 0 25
+- hand: all 0 2 -1 1 15 6 0 25
+- hand: all 0 2 -1 1 16 6 0 25
+- hand: all 0 2 -1 1 17 6 0 25
+- hand: all 0 2 -1 1 18 6 0 25
+- hand: all 0 2 -1 1 19 6 0 25
+- hand: all 0 2 -1 1 20 6 0 25
+- hand: all 0 2 -1 1 21 6 0 25
+- hand: all 0 2 -1 2 -1 6 0 25
+- hand: all 0 2 -1 2 0 6 0 25
+- hand: all 0 2 -1 2 1 6 0 25
+- hand: all 0 2 -1 2 2 6 0 25
+- hand: all 0 2 -1 2 3 6 0 25
+- hand: all 0 2 -1 2 4 6 0 25
+- hand: all 0 2 -1 2 5 6 0 25
+- hand: all 0 2 -1 2 6 6 0 25
+- hand: all 0 2 -1 2 7 6 0 25
+- hand: all 0 2 -1 2 8 6 0 25
+- hand: all 0 2 -1 2 9 6 0 25
+- hand: all 0 2 -1 2 10 6 0 25
+- hand: all 0 2 -1 2 11 6 0 25
+- hand: all 0 2 -1 2 12 6 0 25
+- hand: all 0 2 -1 2 13 6 0 25
+- hand: all 0 2 -1 2 14 6 0 25
+- hand: all 0 2 -1 2 15 6 0 25
+- hand: all 0 2 -1 2 16 6 0 25
+- hand: all 0 2 -1 2 17 6 0 25
+- hand: all 0 2 -1 2 18 6 0 25
+- hand: all 0 2 -1 2 19 6 0 25
+- hand: all 0 2 -1 2 20 6 0 25
+- hand: all 0 2 -1 2 21 6 0 25
+- hand: all 0 2 -1 3 -1 6 0 25
+- hand: all 0 2 -1 3 0 6 0 25
+- hand: all 0 2 -1 3 1 6 0 25
+- hand: all 0 2 -1 3 2 6 0 25
+- hand: all 0 2 -1 3 3 6 0 25
+- hand: all 0 2 -1 3 4 6 0 25
+- hand: all 0 2 -1 3 5 6 0 25
+- hand: all 0 2 -1 3 6 6 0 25
+- hand: all 0 2 -1 3 7 6 0 25
+- hand: all 0 2 -1 3 8 6 0 25
+- hand: all 0 2 -1 3 9 6 0 25
+- hand: all 0 2 -1 3 10 6 0 25
+- hand: all 0 2 -1 3 11 6 0 25
+- hand: all 0 2 -1 3 12 6 0 25
+- hand: all 0 2 -1 3 13 6 0 25
+- hand: all 0 2 -1 3 14 6 0 25
+- hand: all 0 2 -1 3 15 6 0 25
+- hand: all 0 2 -1 3 16 6 0 25
+- hand: all 0 2 -1 3 17 6 0 25
+- hand: all 0 2 -1 3 18 6 0 25
+- hand: all 0 2 -1 3 19 6 0 25
+- hand: all 0 2 -1 3 20 6 0 25
+- hand: all 0 2 -1 3 21 6 0 25
+- hand: all 0 2 -1 4 -1 6 0 25
+- hand: all 0 2 -1 4 0 6 0 25
+- hand: all 0 2 -1 4 1 6 0 25
+- hand: all 0 2 -1 4 2 6 0 25
+- hand: all 0 2 -1 4 3 6 0 25
+- hand: all 0 2 -1 4 4 6 0 25
+- hand: all 0 2 -1 4 5 6 0 25
+- hand: all 0 2 -1 4 6 6 0 25
+- hand: all 0 2 -1 4 7 6 0 25
+- hand: all 0 2 -1 4 8 6 0 25
+- hand: all 0 2 -1 4 9 6 0 25
+- hand: all 0 2 -1 4 10 6 0 25
+- hand: all 0 2 -1 4 11 6 0 25
+- hand: all 0 2 -1 4 12 6 0 25
+- hand: all 0 2 -1 4 13 6 0 25
+- hand: all 0 2 -1 4 14 6 0 25
+- hand: all 0 2 -1 4 15 6 0 25
+- hand: all 0 2 -1 4 16 6 0 25
+- hand: all 0 2 -1 4 17 6 0 25
+- hand: all 0 2 -1 4 18 6 0 25
+- hand: all 0 2 -1 4 19 6 0 25
+- hand: all 0 2 -1 4 20 6 0 25
+- hand: all 0 2 -1 4 21 6 0 25
+- hand: all 0 2 -1 1 3 6 0 25
+- hand: all 0 2 -1 2 3 6 0 25
+- hand: all 0 2 -1 3 3 6 0 25
+- hand: all 0 2 -1 4 3 6 0 25
+- hand: all 0 2 -1 1 3 6 1 25
+- hand: all 0 2 -1 2 3 6 1 25
+- hand: all 0 2 -1 3 3 6 1 25
+- hand: all 0 2 -1 4 3 6 1 25
+- hand: all 0 2 -1 1 3 6 28 25
+- hand: all 0 2 -1 2 3 6 28 25
+- hand: all 0 2 -1 3 3 6 28 25
+- hand: all 0 2 -1 4 3 6 28 25
+- hand: all 0 2 -1 1 3 6 29 25
+- hand: all 0 2 -1 2 3 6 29 25
+- hand: all 0 2 -1 3 3 6 29 25
+- hand: all 0 2 -1 4 3 6 29 25
+- hand: all 0 2 -1 1 3 6 30 25
+- hand: all 0 2 -1 2 3 6 30 25
+- hand: all 0 2 -1 3 3 6 30 25
+- hand: all 0 2 -1 4 3 6 30 25
+- hand: all 0 2 -1 1 3 6 31 25
+- hand: all 0 2 -1 2 3 6 31 25
+- hand: all 0 2 -1 3 3 6 31 25
+- hand: all 0 2 -1 4 3 6 31 25
+- hand: all 0 2 -1 0 3 0 0 25
+- hand: all 0 2 -1 0 3 1 0 25
+- hand: all 0 2 -1 0 3 6 0 25
+- hand: all 0 2 -1 0 3 7 0 25
+- hand: all 0 2 0 1 -1 6 0 25
+- hand: all 0 2 0 1 0 6 0 25
+- hand: all 0 2 0 1 1 6 0 25
+- hand: all 0 2 0 1 2 6 0 25
+- hand: all 0 2 0 1 3 6 0 25
+- hand: all 0 2 0 1 4 6 0 25
+- hand: all 0 2 0 1 5 6 0 25
+- hand: all 0 2 0 1 6 6 0 25
+- hand: all 0 2 0 1 7 6 0 25
+- hand: all 0 2 0 1 8 6 0 25
+- hand: all 0 2 0 1 9 6 0 25
+- hand: all 0 2 0 1 10 6 0 25
+- hand: all 0 2 0 1 11 6 0 25
+- hand: all 0 2 0 1 12 6 0 25
+- hand: all 0 2 0 1 13 6 0 25
+- hand: all 0 2 0 1 14 6 0 25
+- hand: all 0 2 0 1 15 6 0 25
+- hand: all 0 2 0 1 16 6 0 25
+- hand: all 0 2 0 1 17 6 0 25
+- hand: all 0 2 0 1 18 6 0 25
+- hand: all 0 2 0 1 19 6 0 25
+- hand: all 0 2 0 1 20 6 0 25
+- hand: all 0 2 0 1 21 6 0 25
+- hand: all 0 2 0 2 -1 6 0 25
+- hand: all 0 2 0 2 0 6 0 25
+- hand: all 0 2 0 2 1 6 0 25
+- hand: all 0 2 0 2 2 6 0 25
+- hand: all 0 2 0 2 3 6 0 25
+- hand: all 0 2 0 2 4 6 0 25
+- hand: all 0 2 0 2 5 6 0 25
+- hand: all 0 2 0 2 6 6 0 25
+- hand: all 0 2 0 2 7 6 0 25
+- hand: all 0 2 0 2 8 6 0 25
+- hand: all 0 2 0 2 9 6 0 25
+- hand: all 0 2 0 2 10 6 0 25
+- hand: all 0 2 0 2 11 6 0 25
+- hand: all 0 2 0 2 12 6 0 25
+- hand: all 0 2 0 2 13 6 0 25
+- hand: all 0 2 0 2 14 6 0 25
+- hand: all 0 2 0 2 15 6 0 25
+- hand: all 0 2 0 2 16 6 0 25
+- hand: all 0 2 0 2 17 6 0 25
+- hand: all 0 2 0 2 18 6 0 25
+- hand: all 0 2 0 2 19 6 0 25
+- hand: all 0 2 0 2 20 6 0 25
+- hand: all 0 2 0 2 21 6 0 25
+- hand: all 0 2 0 3 -1 6 0 25
+- hand: all 0 2 0 3 0 6 0 25
+- hand: all 0 2 0 3 1 6 0 25
+- hand: all 0 2 0 3 2 6 0 25
+- hand: all 0 2 0 3 3 6 0 25
+- hand: all 0 2 0 3 4 6 0 25
+- hand: all 0 2 0 3 5 6 0 25
+- hand: all 0 2 0 3 6 6 0 25
+- hand: all 0 2 0 3 7 6 0 25
+- hand: all 0 2 0 3 8 6 0 25
+- hand: all 0 2 0 3 9 6 0 25
+- hand: all 0 2 0 3 10 6 0 25
+- hand: all 0 2 0 3 11 6 0 25
+- hand: all 0 2 0 3 12 6 0 25
+- hand: all 0 2 0 3 13 6 0 25
+- hand: all 0 2 0 3 14 6 0 25
+- hand: all 0 2 0 3 15 6 0 25
+- hand: all 0 2 0 3 16 6 0 25
+- hand: all 0 2 0 3 17 6 0 25
+- hand: all 0 2 0 3 18 6 0 25
+- hand: all 0 2 0 3 19 6 0 25
+- hand: all 0 2 0 3 20 6 0 25
+- hand: all 0 2 0 3 21 6 0 25
+- hand: all 0 2 0 4 -1 6 0 25
+- hand: all 0 2 0 4 0 6 0 25
+- hand: all 0 2 0 4 1 6 0 25
+- hand: all 0 2 0 4 2 6 0 25
+- hand: all 0 2 0 4 3 6 0 25
+- hand: all 0 2 0 4 4 6 0 25
+- hand: all 0 2 0 4 5 6 0 25
+- hand: all 0 2 0 4 6 6 0 25
+- hand: all 0 2 0 4 7 6 0 25
+- hand: all 0 2 0 4 8 6 0 25
+- hand: all 0 2 0 4 9 6 0 25
+- hand: all 0 2 0 4 10 6 0 25
+- hand: all 0 2 0 4 11 6 0 25
+- hand: all 0 2 0 4 12 6 0 25
+- hand: all 0 2 0 4 13 6 0 25
+- hand: all 0 2 0 4 14 6 0 25
+- hand: all 0 2 0 4 15 6 0 25
+- hand: all 0 2 0 4 16 6 0 25
+- hand: all 0 2 0 4 17 6 0 25
+- hand: all 0 2 0 4 18 6 0 25
+- hand: all 0 2 0 4 19 6 0 25
+- hand: all 0 2 0 4 20 6 0 25
+- hand: all 0 2 0 4 21 6 0 25
+- hand: all 0 2 0 1 3 6 0 25
+- hand: all 0 2 0 2 3 6 0 25
+- hand: all 0 2 0 3 3 6 0 25
+- hand: all 0 2 0 4 3 6 0 25
+- hand: all 0 2 0 1 3 6 1 25
+- hand: all 0 2 0 2 3 6 1 25
+- hand: all 0 2 0 3 3 6 1 25
+- hand: all 0 2 0 4 3 6 1 25
+- hand: all 0 2 0 1 3 6 28 25
+- hand: all 0 2 0 2 3 6 28 25
+- hand: all 0 2 0 3 3 6 28 25
+- hand: all 0 2 0 4 3 6 28 25
+- hand: all 0 2 0 1 3 6 29 25
+- hand: all 0 2 0 2 3 6 29 25
+- hand: all 0 2 0 3 3 6 29 25
+- hand: all 0 2 0 4 3 6 29 25
+- hand: all 0 2 0 1 3 6 30 25
+- hand: all 0 2 0 2 3 6 30 25
+- hand: all 0 2 0 3 3 6 30 25
+- hand: all 0 2 0 4 3 6 30 25
+- hand: all 0 2 0 1 3 6 31 25
+- hand: all 0 2 0 2 3 6 31 25
+- hand: all 0 2 0 3 3 6 31 25
+- hand: all 0 2 0 4 3 6 31 25
+- hand: all 0 2 0 0 3 0 0 25
+- hand: all 0 2 0 0 3 1 0 25
+- hand: all 0 2 0 0 3 6 0 25
+- hand: all 0 2 0 0 3 7 0 25
+- hand: all 0 2 1 1 -1 6 0 25
+- hand: all 0 2 1 1 0 6 0 25
+- hand: all 0 2 1 1 1 6 0 25
+- hand: all 0 2 1 1 2 6 0 25
+- hand: all 0 2 1 1 3 6 0 25
+- hand: all 0 2 1 1 4 6 0 25
+- hand: all 0 2 1 1 5 6 0 25
+- hand: all 0 2 1 1 6 6 0 25
+- hand: all 0 2 1 1 7 6 0 25
+- hand: all 0 2 1 1 8 6 0 25
+- hand: all 0 2 1 1 9 6 0 25
+- hand: all 0 2 1 1 10 6 0 25
+- hand: all 0 2 1 1 11 6 0 25
+- hand: all 0 2 1 1 12 6 0 25
+- hand: all 0 2 1 1 13 6 0 25
+- hand: all 0 2 1 1 14 6 0 25
+- hand: all 0 2 1 1 15 6 0 25
+- hand: all 0 2 1 1 16 6 0 25
+- hand: all 0 2 1 1 17 6 0 25
+- hand: all 0 2 1 1 18 6 0 25
+- hand: all 0 2 1 1 19 6 0 25
+- hand: all 0 2 1 1 20 6 0 25
+- hand: all 0 2 1 1 21 6 0 25
+- hand: all 0 2 1 2 -1 6 0 25
+- hand: all 0 2 1 2 0 6 0 25
+- hand: all 0 2 1 2 1 6 0 25
+- hand: all 0 2 1 2 2 6 0 25
+- hand: all 0 2 1 2 3 6 0 25
+- hand: all 0 2 1 2 4 6 0 25
+- hand: all 0 2 1 2 5 6 0 25
+- hand: all 0 2 1 2 6 6 0 25
+- hand: all 0 2 1 2 7 6 0 25
+- hand: all 0 2 1 2 8 6 0 25
+- hand: all 0 2 1 2 9 6 0 25
+- hand: all 0 2 1 2 10 6 0 25
+- hand: all 0 2 1 2 11 6 0 25
+- hand: all 0 2 1 2 12 6 0 25
+- hand: all 0 2 1 2 13 6 0 25
+- hand: all 0 2 1 2 14 6 0 25
+- hand: all 0 2 1 2 15 6 0 25
+- hand: all 0 2 1 2 16 6 0 25
+- hand: all 0 2 1 2 17 6 0 25
+- hand: all 0 2 1 2 18 6 0 25
+- hand: all 0 2 1 2 19 6 0 25
+- hand: all 0 2 1 2 20 6 0 25
+- hand: all 0 2 1 2 21 6 0 25
+- hand: all 0 2 1 3 -1 6 0 25
+- hand: all 0 2 1 3 0 6 0 25
+- hand: all 0 2 1 3 1 6 0 25
+- hand: all 0 2 1 3 2 6 0 25
+- hand: all 0 2 1 3 3 6 0 25
+- hand: all 0 2 1 3 4 6 0 25
+- hand: all 0 2 1 3 5 6 0 25
+- hand: all 0 2 1 3 6 6 0 25
+- hand: all 0 2 1 3 7 6 0 25
+- hand: all 0 2 1 3 8 6 0 25
+- hand: all 0 2 1 3 9 6 0 25
+- hand: all 0 2 1 3 10 6 0 25
+- hand: all 0 2 1 3 11 6 0 25
+- hand: all 0 2 1 3 12 6 0 25
+- hand: all 0 2 1 3 13 6 0 25
+- hand: all 0 2 1 3 14 6 0 25
+- hand: all 0 2 1 3 15 6 0 25
+- hand: all 0 2 1 3 16 6 0 25
+- hand: all 0 2 1 3 17 6 0 25
+- hand: all 0 2 1 3 18 6 0 25
+- hand: all 0 2 1 3 19 6 0 25
+- hand: all 0 2 1 3 20 6 0 25
+- hand: all 0 2 1 3 21 6 0 25
+- hand: all 0 2 1 4 -1 6 0 25
+- hand: all 0 2 1 4 0 6 0 25
+- hand: all 0 2 1 4 1 6 0 25
+- hand: all 0 2 1 4 2 6 0 25
+- hand: all 0 2 1 4 3 6 0 25
+- hand: all 0 2 1 4 4 6 0 25
+- hand: all 0 2 1 4 5 6 0 25
+- hand: all 0 2 1 4 6 6 0 25
+- hand: all 0 2 1 4 7 6 0 25
+- hand: all 0 2 1 4 8 6 0 25
+- hand: all 0 2 1 4 9 6 0 25
+- hand: all 0 2 1 4 10 6 0 25
+- hand: all 0 2 1 4 11 6 0 25
+- hand: all 0 2 1 4 12 6 0 25
+- hand: all 0 2 1 4 13 6 0 25
+- hand: all 0 2 1 4 14 6 0 25
+- hand: all 0 2 1 4 15 6 0 25
+- hand: all 0 2 1 4 16 6 0 25
+- hand: all 0 2 1 4 17 6 0 25
+- hand: all 0 2 1 4 18 6 0 25
+- hand: all 0 2 1 4 19 6 0 25
+- hand: all 0 2 1 4 20 6 0 25
+- hand: all 0 2 1 4 21 6 0 25
+- hand: all 0 2 1 1 3 6 0 25
+- hand: all 0 2 1 2 3 6 0 25
+- hand: all 0 2 1 3 3 6 0 25
+- hand: all 0 2 1 4 3 6 0 25
+- hand: all 0 2 1 1 3 6 1 25
+- hand: all 0 2 1 2 3 6 1 25
+- hand: all 0 2 1 3 3 6 1 25
+- hand: all 0 2 1 4 3 6 1 25
+- hand: all 0 2 1 1 3 6 28 25
+- hand: all 0 2 1 2 3 6 28 25
+- hand: all 0 2 1 3 3 6 28 25
+- hand: all 0 2 1 4 3 6 28 25
+- hand: all 0 2 1 1 3 6 29 25
+- hand: all 0 2 1 2 3 6 29 25
+- hand: all 0 2 1 3 3 6 29 25
+- hand: all 0 2 1 4 3 6 29 25
+- hand: all 0 2 1 1 3 6 30 25
+- hand: all 0 2 1 2 3 6 30 25
+- hand: all 0 2 1 3 3 6 30 25
+- hand: all 0 2 1 4 3 6 30 25
+- hand: all 0 2 1 1 3 6 31 25
+- hand: all 0 2 1 2 3 6 31 25
+- hand: all 0 2 1 3 3 6 31 25
+- hand: all 0 2 1 4 3 6 31 25
+- hand: all 0 2 1 0 3 0 0 25
+- hand: all 0 2 1 0 3 1 0 25
+- hand: all 0 2 1 0 3 6 0 25
+- hand: all 0 2 1 0 3 7 0 25
+- hand: all 0 2 2 1 -1 6 0 25
+- hand: all 0 2 2 1 0 6 0 25
+- hand: all 0 2 2 1 1 6 0 25
+- hand: all 0 2 2 1 2 6 0 25
+- hand: all 0 2 2 1 3 6 0 25
+- hand: all 0 2 2 1 4 6 0 25
+- hand: all 0 2 2 1 5 6 0 25
+- hand: all 0 2 2 1 6 6 0 25
+- hand: all 0 2 2 1 7 6 0 25
+- hand: all 0 2 2 1 8 6 0 25
+- hand: all 0 2 2 1 9 6 0 25
+- hand: all 0 2 2 1 10 6 0 25
+- hand: all 0 2 2 1 11 6 0 25
+- hand: all 0 2 2 1 12 6 0 25
+- hand: all 0 2 2 1 13 6 0 25
+- hand: all 0 2 2 1 14 6 0 25
+- hand: all 0 2 2 1 15 6 0 25
+- hand: all 0 2 2 1 16 6 0 25
+- hand: all 0 2 2 1 17 6 0 25
+- hand: all 0 2 2 1 18 6 0 25
+- hand: all 0 2 2 1 19 6 0 25
+- hand: all 0 2 2 1 20 6 0 25
+- hand: all 0 2 2 1 21 6 0 25
+- hand: all 0 2 2 2 -1 6 0 25
+- hand: all 0 2 2 2 0 6 0 25
+- hand: all 0 2 2 2 1 6 0 25
+- hand: all 0 2 2 2 2 6 0 25
+- hand: all 0 2 2 2 3 6 0 25
+- hand: all 0 2 2 2 4 6 0 25
+- hand: all 0 2 2 2 5 6 0 25
+- hand: all 0 2 2 2 6 6 0 25
+- hand: all 0 2 2 2 7 6 0 25
+- hand: all 0 2 2 2 8 6 0 25
+- hand: all 0 2 2 2 9 6 0 25
+- hand: all 0 2 2 2 10 6 0 25
+- hand: all 0 2 2 2 11 6 0 25
+- hand: all 0 2 2 2 12 6 0 25
+- hand: all 0 2 2 2 13 6 0 25
+- hand: all 0 2 2 2 14 6 0 25
+- hand: all 0 2 2 2 15 6 0 25
+- hand: all 0 2 2 2 16 6 0 25
+- hand: all 0 2 2 2 17 6 0 25
+- hand: all 0 2 2 2 18 6 0 25
+- hand: all 0 2 2 2 19 6 0 25
+- hand: all 0 2 2 2 20 6 0 25
+- hand: all 0 2 2 2 21 6 0 25
+- hand: all 0 2 2 3 -1 6 0 25
+- hand: all 0 2 2 3 0 6 0 25
+- hand: all 0 2 2 3 1 6 0 25
+- hand: all 0 2 2 3 2 6 0 25
+- hand: all 0 2 2 3 3 6 0 25
+- hand: all 0 2 2 3 4 6 0 25
+- hand: all 0 2 2 3 5 6 0 25
+- hand: all 0 2 2 3 6 6 0 25
+- hand: all 0 2 2 3 7 6 0 25
+- hand: all 0 2 2 3 8 6 0 25
+- hand: all 0 2 2 3 9 6 0 25
+- hand: all 0 2 2 3 10 6 0 25
+- hand: all 0 2 2 3 11 6 0 25
+- hand: all 0 2 2 3 12 6 0 25
+- hand: all 0 2 2 3 13 6 0 25
+- hand: all 0 2 2 3 14 6 0 25
+- hand: all 0 2 2 3 15 6 0 25
+- hand: all 0 2 2 3 16 6 0 25
+- hand: all 0 2 2 3 17 6 0 25
+- hand: all 0 2 2 3 18 6 0 25
+- hand: all 0 2 2 3 19 6 0 25
+- hand: all 0 2 2 3 20 6 0 25
+- hand: all 0 2 2 3 21 6 0 25
+- hand: all 0 2 2 4 -1 6 0 25
+- hand: all 0 2 2 4 0 6 0 25
+- hand: all 0 2 2 4 1 6 0 25
+- hand: all 0 2 2 4 2 6 0 25
+- hand: all 0 2 2 4 3 6 0 25
+- hand: all 0 2 2 4 4 6 0 25
+- hand: all 0 2 2 4 5 6 0 25
+- hand: all 0 2 2 4 6 6 0 25
+- hand: all 0 2 2 4 7 6 0 25
+- hand: all 0 2 2 4 8 6 0 25
+- hand: all 0 2 2 4 9 6 0 25
+- hand: all 0 2 2 4 10 6 0 25
+- hand: all 0 2 2 4 11 6 0 25
+- hand: all 0 2 2 4 12 6 0 25
+- hand: all 0 2 2 4 13 6 0 25
+- hand: all 0 2 2 4 14 6 0 25
+- hand: all 0 2 2 4 15 6 0 25
+- hand: all 0 2 2 4 16 6 0 25
+- hand: all 0 2 2 4 17 6 0 25
+- hand: all 0 2 2 4 18 6 0 25
+- hand: all 0 2 2 4 19 6 0 25
+- hand: all 0 2 2 4 20 6 0 25
+- hand: all 0 2 2 4 21 6 0 25
+- hand: all 0 2 2 1 3 6 0 25
+- hand: all 0 2 2 2 3 6 0 25
+- hand: all 0 2 2 3 3 6 0 25
+- hand: all 0 2 2 4 3 6 0 25
+- hand: all 0 2 2 1 3 6 1 25
+- hand: all 0 2 2 2 3 6 1 25
+- hand: all 0 2 2 3 3 6 1 25
+- hand: all 0 2 2 4 3 6 1 25
+- hand: all 0 2 2 1 3 6 28 25
+- hand: all 0 2 2 2 3 6 28 25
+- hand: all 0 2 2 3 3 6 28 25
+- hand: all 0 2 2 4 3 6 28 25
+- hand: all 0 2 2 1 3 6 29 25
+- hand: all 0 2 2 2 3 6 29 25
+- hand: all 0 2 2 3 3 6 29 25
+- hand: all 0 2 2 4 3 6 29 25
+- hand: all 0 2 2 1 3 6 30 25
+- hand: all 0 2 2 2 3 6 30 25
+- hand: all 0 2 2 3 3 6 30 25
+- hand: all 0 2 2 4 3 6 30 25
+- hand: all 0 2 2 1 3 6 31 25
+- hand: all 0 2 2 2 3 6 31 25
+- hand: all 0 2 2 3 3 6 31 25
+- hand: all 0 2 2 4 3 6 31 25
+- hand: all 0 2 2 0 3 0 0 25
+- hand: all 0 2 2 0 3 1 0 25
+- hand: all 0 2 2 0 3 6 0 25
+- hand: all 0 2 2 0 3 7 0 25
+- hand: all 0 2 3 1 -1 6 0 25
+- hand: all 0 2 3 1 0 6 0 25
+- hand: all 0 2 3 1 1 6 0 25
+- hand: all 0 2 3 1 2 6 0 25
+- hand: all 0 2 3 1 3 6 0 25
+- hand: all 0 2 3 1 4 6 0 25
+- hand: all 0 2 3 1 5 6 0 25
+- hand: all 0 2 3 1 6 6 0 25
+- hand: all 0 2 3 1 7 6 0 25
+- hand: all 0 2 3 1 8 6 0 25
+- hand: all 0 2 3 1 9 6 0 25
+- hand: all 0 2 3 1 10 6 0 25
+- hand: all 0 2 3 1 11 6 0 25
+- hand: all 0 2 3 1 12 6 0 25
+- hand: all 0 2 3 1 13 6 0 25
+- hand: all 0 2 3 1 14 6 0 25
+- hand: all 0 2 3 1 15 6 0 25
+- hand: all 0 2 3 1 16 6 0 25
+- hand: all 0 2 3 1 17 6 0 25
+- hand: all 0 2 3 1 18 6 0 25
+- hand: all 0 2 3 1 19 6 0 25
+- hand: all 0 2 3 1 20 6 0 25
+- hand: all 0 2 3 1 21 6 0 25
+- hand: all 0 2 3 2 -1 6 0 25
+- hand: all 0 2 3 2 0 6 0 25
+- hand: all 0 2 3 2 1 6 0 25
+- hand: all 0 2 3 2 2 6 0 25
+- hand: all 0 2 3 2 3 6 0 25
+- hand: all 0 2 3 2 4 6 0 25
+- hand: all 0 2 3 2 5 6 0 25
+- hand: all 0 2 3 2 6 6 0 25
+- hand: all 0 2 3 2 7 6 0 25
+- hand: all 0 2 3 2 8 6 0 25
+- hand: all 0 2 3 2 9 6 0 25
+- hand: all 0 2 3 2 10 6 0 25
+- hand: all 0 2 3 2 11 6 0 25
+- hand: all 0 2 3 2 12 6 0 25
+- hand: all 0 2 3 2 13 6 0 25
+- hand: all 0 2 3 2 14 6 0 25
+- hand: all 0 2 3 2 15 6 0 25
+- hand: all 0 2 3 2 16 6 0 25
+- hand: all 0 2 3 2 17 6 0 25
+- hand: all 0 2 3 2 18 6 0 25
+- hand: all 0 2 3 2 19 6 0 25
+- hand: all 0 2 3 2 20 6 0 25
+- hand: all 0 2 3 2 21 6 0 25
+- hand: all 0 2 3 3 -1 6 0 25
+- hand: all 0 2 3 3 0 6 0 25
+- hand: all 0 2 3 3 1 6 0 25
+- hand: all 0 2 3 3 2 6 0 25
+- hand: all 0 2 3 3 3 6 0 25
+- hand: all 0 2 3 3 4 6 0 25
+- hand: all 0 2 3 3 5 6 0 25
+- hand: all 0 2 3 3 6 6 0 25
+- hand: all 0 2 3 3 7 6 0 25
+- hand: all 0 2 3 3 8 6 0 25
+- hand: all 0 2 3 3 9 6 0 25
+- hand: all 0 2 3 3 10 6 0 25
+- hand: all 0 2 3 3 11 6 0 25
+- hand: all 0 2 3 3 12 6 0 25
+- hand: all 0 2 3 3 13 6 0 25
+- hand: all 0 2 3 3 14 6 0 25
+- hand: all 0 2 3 3 15 6 0 25
+- hand: all 0 2 3 3 16 6 0 25
+- hand: all 0 2 3 3 17 6 0 25
+- hand: all 0 2 3 3 18 6 0 25
+- hand: all 0 2 3 3 19 6 0 25
+- hand: all 0 2 3 3 20 6 0 25
+- hand: all 0 2 3 3 21 6 0 25
+- hand: all 0 2 3 4 -1 6 0 25
+- hand: all 0 2 3 4 0 6 0 25
+- hand: all 0 2 3 4 1 6 0 25
+- hand: all 0 2 3 4 2 6 0 25
+- hand: all 0 2 3 4 3 6 0 25
+- hand: all 0 2 3 4 4 6 0 25
+- hand: all 0 2 3 4 5 6 0 25
+- hand: all 0 2 3 4 6 6 0 25
+- hand: all 0 2 3 4 7 6 0 25
+- hand: all 0 2 3 4 8 6 0 25
+- hand: all 0 2 3 4 9 6 0 25
+- hand: all 0 2 3 4 10 6 0 25
+- hand: all 0 2 3 4 11 6 0 25
+- hand: all 0 2 3 4 12 6 0 25
+- hand: all 0 2 3 4 13 6 0 25
+- hand: all 0 2 3 4 14 6 0 25
+- hand: all 0 2 3 4 15 6 0 25
+- hand: all 0 2 3 4 16 6 0 25
+- hand: all 0 2 3 4 17 6 0 25
+- hand: all 0 2 3 4 18 6 0 25
+- hand: all 0 2 3 4 19 6 0 25
+- hand: all 0 2 3 4 20 6 0 25
+- hand: all 0 2 3 4 21 6 0 25
+- hand: all 0 2 3 1 3 6 0 25
+- hand: all 0 2 3 2 3 6 0 25
+- hand: all 0 2 3 3 3 6 0 25
+- hand: all 0 2 3 4 3 6 0 25
+- hand: all 0 2 3 1 3 6 1 25
+- hand: all 0 2 3 2 3 6 1 25
+- hand: all 0 2 3 3 3 6 1 25
+- hand: all 0 2 3 4 3 6 1 25
+- hand: all 0 2 3 1 3 6 28 25
+- hand: all 0 2 3 2 3 6 28 25
+- hand: all 0 2 3 3 3 6 28 25
+- hand: all 0 2 3 4 3 6 28 25
+- hand: all 0 2 3 1 3 6 29 25
+- hand: all 0 2 3 2 3 6 29 25
+- hand: all 0 2 3 3 3 6 29 25
+- hand: all 0 2 3 4 3 6 29 25
+- hand: all 0 2 3 1 3 6 30 25
+- hand: all 0 2 3 2 3 6 30 25
+- hand: all 0 2 3 3 3 6 30 25
+- hand: all 0 2 3 4 3 6 30 25
+- hand: all 0 2 3 1 3 6 31 25
+- hand: all 0 2 3 2 3 6 31 25
+- hand: all 0 2 3 3 3 6 31 25
+- hand: all 0 2 3 4 3 6 31 25
+- hand: all 0 2 3 0 3 0 0 25
+- hand: all 0 2 3 0 3 1 0 25
+- hand: all 0 2 3 0 3 6 0 25
+- hand: all 0 2 3 0 3 7 0 25
+- hand: all 0 2 4 1 -1 6 0 25
+- hand: all 0 2 4 1 0 6 0 25
+- hand: all 0 2 4 1 1 6 0 25
+- hand: all 0 2 4 1 2 6 0 25
+- hand: all 0 2 4 1 3 6 0 25
+- hand: all 0 2 4 1 4 6 0 25
+- hand: all 0 2 4 1 5 6 0 25
+- hand: all 0 2 4 1 6 6 0 25
+- hand: all 0 2 4 1 7 6 0 25
+- hand: all 0 2 4 1 8 6 0 25
+- hand: all 0 2 4 1 9 6 0 25
+- hand: all 0 2 4 1 10 6 0 25
+- hand: all 0 2 4 1 11 6 0 25
+- hand: all 0 2 4 1 12 6 0 25
+- hand: all 0 2 4 1 13 6 0 25
+- hand: all 0 2 4 1 14 6 0 25
+- hand: all 0 2 4 1 15 6 0 25
+- hand: all 0 2 4 1 16 6 0 25
+- hand: all 0 2 4 1 17 6 0 25
+- hand: all 0 2 4 1 18 6 0 25
+- hand: all 0 2 4 1 19 6 0 25
+- hand: all 0 2 4 1 20 6 0 25
+- hand: all 0 2 4 1 21 6 0 25
+- hand: all 0 2 4 2 -1 6 0 25
+- hand: all 0 2 4 2 0 6 0 25
+- hand: all 0 2 4 2 1 6 0 25
+- hand: all 0 2 4 2 2 6 0 25
+- hand: all 0 2 4 2 3 6 0 25
+- hand: all 0 2 4 2 4 6 0 25
+- hand: all 0 2 4 2 5 6 0 25
+- hand: all 0 2 4 2 6 6 0 25
+- hand: all 0 2 4 2 7 6 0 25
+- hand: all 0 2 4 2 8 6 0 25
+- hand: all 0 2 4 2 9 6 0 25
+- hand: all 0 2 4 2 10 6 0 25
+- hand: all 0 2 4 2 11 6 0 25
+- hand: all 0 2 4 2 12 6 0 25
+- hand: all 0 2 4 2 13 6 0 25
+- hand: all 0 2 4 2 14 6 0 25
+- hand: all 0 2 4 2 15 6 0 25
+- hand: all 0 2 4 2 16 6 0 25
+- hand: all 0 2 4 2 17 6 0 25
+- hand: all 0 2 4 2 18 6 0 25
+- hand: all 0 2 4 2 19 6 0 25
+- hand: all 0 2 4 2 20 6 0 25
+- hand: all 0 2 4 2 21 6 0 25
+- hand: all 0 2 4 3 -1 6 0 25
+- hand: all 0 2 4 3 0 6 0 25
+- hand: all 0 2 4 3 1 6 0 25
+- hand: all 0 2 4 3 2 6 0 25
+- hand: all 0 2 4 3 3 6 0 25
+- hand: all 0 2 4 3 4 6 0 25
+- hand: all 0 2 4 3 5 6 0 25
+- hand: all 0 2 4 3 6 6 0 25
+- hand: all 0 2 4 3 7 6 0 25
+- hand: all 0 2 4 3 8 6 0 25
+- hand: all 0 2 4 3 9 6 0 25
+- hand: all 0 2 4 3 10 6 0 25
+- hand: all 0 2 4 3 11 6 0 25
+- hand: all 0 2 4 3 12 6 0 25
+- hand: all 0 2 4 3 13 6 0 25
+- hand: all 0 2 4 3 14 6 0 25
+- hand: all 0 2 4 3 15 6 0 25
+- hand: all 0 2 4 3 16 6 0 25
+- hand: all 0 2 4 3 17 6 0 25
+- hand: all 0 2 4 3 18 6 0 25
+- hand: all 0 2 4 3 19 6 0 25
+- hand: all 0 2 4 3 20 6 0 25
+- hand: all 0 2 4 3 21 6 0 25
+- hand: all 0 2 4 4 -1 6 0 25
+- hand: all 0 2 4 4 0 6 0 25
+- hand: all 0 2 4 4 1 6 0 25
+- hand: all 0 2 4 4 2 6 0 25
+- hand: all 0 2 4 4 3 6 0 25
+- hand: all 0 2 4 4 4 6 0 25
+- hand: all 0 2 4 4 5 6 0 25
+- hand: all 0 2 4 4 6 6 0 25
+- hand: all 0 2 4 4 7 6 0 25
+- hand: all 0 2 4 4 8 6 0 25
+- hand: all 0 2 4 4 9 6 0 25
+- hand: all 0 2 4 4 10 6 0 25
+- hand: all 0 2 4 4 11 6 0 25
+- hand: all 0 2 4 4 12 6 0 25
+- hand: all 0 2 4 4 13 6 0 25
+- hand: all 0 2 4 4 14 6 0 25
+- hand: all 0 2 4 4 15 6 0 25
+- hand: all 0 2 4 4 16 6 0 25
+- hand: all 0 2 4 4 17 6 0 25
+- hand: all 0 2 4 4 18 6 0 25
+- hand: all 0 2 4 4 19 6 0 25
+- hand: all 0 2 4 4 20 6 0 25
+- hand: all 0 2 4 4 21 6 0 25
+- hand: all 0 2 4 1 3 6 0 25
+- hand: all 0 2 4 2 3 6 0 25
+- hand: all 0 2 4 3 3 6 0 25
+- hand: all 0 2 4 4 3 6 0 25
+- hand: all 0 2 4 1 3 6 1 25
+- hand: all 0 2 4 2 3 6 1 25
+- hand: all 0 2 4 3 3 6 1 25
+- hand: all 0 2 4 4 3 6 1 25
+- hand: all 0 2 4 1 3 6 28 25
+- hand: all 0 2 4 2 3 6 28 25
+- hand: all 0 2 4 3 3 6 28 25
+- hand: all 0 2 4 4 3 6 28 25
+- hand: all 0 2 4 1 3 6 29 25
+- hand: all 0 2 4 2 3 6 29 25
+- hand: all 0 2 4 3 3 6 29 25
+- hand: all 0 2 4 4 3 6 29 25
+- hand: all 0 2 4 1 3 6 30 25
+- hand: all 0 2 4 2 3 6 30 25
+- hand: all 0 2 4 3 3 6 30 25
+- hand: all 0 2 4 4 3 6 30 25
+- hand: all 0 2 4 1 3 6 31 25
+- hand: all 0 2 4 2 3 6 31 25
+- hand: all 0 2 4 3 3 6 31 25
+- hand: all 0 2 4 4 3 6 31 25
+- hand: all 0 2 4 0 3 0 0 25
+- hand: all 0 2 4 0 3 1 0 25
+- hand: all 0 2 4 0 3 6 0 25
+- hand: all 0 2 4 0 3 7 0 25
+- hand: all 0 2 5 1 -1 6 0 25
+- hand: all 0 2 5 1 0 6 0 25
+- hand: all 0 2 5 1 1 6 0 25
+- hand: all 0 2 5 1 2 6 0 25
+- hand: all 0 2 5 1 3 6 0 25
+- hand: all 0 2 5 1 4 6 0 25
+- hand: all 0 2 5 1 5 6 0 25
+- hand: all 0 2 5 1 6 6 0 25
+- hand: all 0 2 5 1 7 6 0 25
+- hand: all 0 2 5 1 8 6 0 25
+- hand: all 0 2 5 1 9 6 0 25
+- hand: all 0 2 5 1 10 6 0 25
+- hand: all 0 2 5 1 11 6 0 25
+- hand: all 0 2 5 1 12 6 0 25
+- hand: all 0 2 5 1 13 6 0 25
+- hand: all 0 2 5 1 14 6 0 25
+- hand: all 0 2 5 1 15 6 0 25
+- hand: all 0 2 5 1 16 6 0 25
+- hand: all 0 2 5 1 17 6 0 25
+- hand: all 0 2 5 1 18 6 0 25
+- hand: all 0 2 5 1 19 6 0 25
+- hand: all 0 2 5 1 20 6 0 25
+- hand: all 0 2 5 1 21 6 0 25
+- hand: all 0 2 5 2 -1 6 0 25
+- hand: all 0 2 5 2 0 6 0 25
+- hand: all 0 2 5 2 1 6 0 25
+- hand: all 0 2 5 2 2 6 0 25
+- hand: all 0 2 5 2 3 6 0 25
+- hand: all 0 2 5 2 4 6 0 25
+- hand: all 0 2 5 2 5 6 0 25
+- hand: all 0 2 5 2 6 6 0 25
+- hand: all 0 2 5 2 7 6 0 25
+- hand: all 0 2 5 2 8 6 0 25
+- hand: all 0 2 5 2 9 6 0 25
+- hand: all 0 2 5 2 10 6 0 25
+- hand: all 0 2 5 2 11 6 0 25
+- hand: all 0 2 5 2 12 6 0 25
+- hand: all 0 2 5 2 13 6 0 25
+- hand: all 0 2 5 2 14 6 0 25
+- hand: all 0 2 5 2 15 6 0 25
+- hand: all 0 2 5 2 16 6 0 25
+- hand: all 0 2 5 2 17 6 0 25
+- hand: all 0 2 5 2 18 6 0 25
+- hand: all 0 2 5 2 19 6 0 25
+- hand: all 0 2 5 2 20 6 0 25
+- hand: all 0 2 5 2 21 6 0 25
+- hand: all 0 2 5 3 -1 6 0 25
+- hand: all 0 2 5 3 0 6 0 25
+- hand: all 0 2 5 3 1 6 0 25
+- hand: all 0 2 5 3 2 6 0 25
+- hand: all 0 2 5 3 3 6 0 25
+- hand: all 0 2 5 3 4 6 0 25
+- hand: all 0 2 5 3 5 6 0 25
+- hand: all 0 2 5 3 6 6 0 25
+- hand: all 0 2 5 3 7 6 0 25
+- hand: all 0 2 5 3 8 6 0 25
+- hand: all 0 2 5 3 9 6 0 25
+- hand: all 0 2 5 3 10 6 0 25
+- hand: all 0 2 5 3 11 6 0 25
+- hand: all 0 2 5 3 12 6 0 25
+- hand: all 0 2 5 3 13 6 0 25
+- hand: all 0 2 5 3 14 6 0 25
+- hand: all 0 2 5 3 15 6 0 25
+- hand: all 0 2 5 3 16 6 0 25
+- hand: all 0 2 5 3 17 6 0 25
+- hand: all 0 2 5 3 18 6 0 25
+- hand: all 0 2 5 3 19 6 0 25
+- hand: all 0 2 5 3 20 6 0 25
+- hand: all 0 2 5 3 21 6 0 25
+- hand: all 0 2 5 4 -1 6 0 25
+- hand: all 0 2 5 4 0 6 0 25
+- hand: all 0 2 5 4 1 6 0 25
+- hand: all 0 2 5 4 2 6 0 25
+- hand: all 0 2 5 4 3 6 0 25
+- hand: all 0 2 5 4 4 6 0 25
+- hand: all 0 2 5 4 5 6 0 25
+- hand: all 0 2 5 4 6 6 0 25
+- hand: all 0 2 5 4 7 6 0 25
+- hand: all 0 2 5 4 8 6 0 25
+- hand: all 0 2 5 4 9 6 0 25
+- hand: all 0 2 5 4 10 6 0 25
+- hand: all 0 2 5 4 11 6 0 25
+- hand: all 0 2 5 4 12 6 0 25
+- hand: all 0 2 5 4 13 6 0 25
+- hand: all 0 2 5 4 14 6 0 25
+- hand: all 0 2 5 4 15 6 0 25
+- hand: all 0 2 5 4 16 6 0 25
+- hand: all 0 2 5 4 17 6 0 25
+- hand: all 0 2 5 4 18 6 0 25
+- hand: all 0 2 5 4 19 6 0 25
+- hand: all 0 2 5 4 20 6 0 25
+- hand: all 0 2 5 4 21 6 0 25
+- hand: all 0 2 5 1 3 6 0 25
+- hand: all 0 2 5 2 3 6 0 25
+- hand: all 0 2 5 3 3 6 0 25
+- hand: all 0 2 5 4 3 6 0 25
+- hand: all 0 2 5 1 3 6 1 25
+- hand: all 0 2 5 2 3 6 1 25
+- hand: all 0 2 5 3 3 6 1 25
+- hand: all 0 2 5 4 3 6 1 25
+- hand: all 0 2 5 1 3 6 28 25
+- hand: all 0 2 5 2 3 6 28 25
+- hand: all 0 2 5 3 3 6 28 25
+- hand: all 0 2 5 4 3 6 28 25
+- hand: all 0 2 5 1 3 6 29 25
+- hand: all 0 2 5 2 3 6 29 25
+- hand: all 0 2 5 3 3 6 29 25
+- hand: all 0 2 5 4 3 6 29 25
+- hand: all 0 2 5 1 3 6 30 25
+- hand: all 0 2 5 2 3 6 30 25
+- hand: all 0 2 5 3 3 6 30 25
+- hand: all 0 2 5 4 3 6 30 25
+- hand: all 0 2 5 1 3 6 31 25
+- hand: all 0 2 5 2 3 6 31 25
+- hand: all 0 2 5 3 3 6 31 25
+- hand: all 0 2 5 4 3 6 31 25
+- hand: all 0 2 5 0 3 0 0 25
+- hand: all 0 2 5 0 3 1 0 25
+- hand: all 0 2 5 0 3 6 0 25
+- hand: all 0 2 5 0 3 7 0 25
+- hand: all 0 2 6 1 -1 6 0 25
+- hand: all 0 2 6 1 0 6 0 25
+- hand: all 0 2 6 1 1 6 0 25
+- hand: all 0 2 6 1 2 6 0 25
+- hand: all 0 2 6 1 3 6 0 25
+- hand: all 0 2 6 1 4 6 0 25
+- hand: all 0 2 6 1 5 6 0 25
+- hand: all 0 2 6 1 6 6 0 25
+- hand: all 0 2 6 1 7 6 0 25
+- hand: all 0 2 6 1 8 6 0 25
+- hand: all 0 2 6 1 9 6 0 25
+- hand: all 0 2 6 1 10 6 0 25
+- hand: all 0 2 6 1 11 6 0 25
+- hand: all 0 2 6 1 12 6 0 25
+- hand: all 0 2 6 1 13 6 0 25
+- hand: all 0 2 6 1 14 6 0 25
+- hand: all 0 2 6 1 15 6 0 25
+- hand: all 0 2 6 1 16 6 0 25
+- hand: all 0 2 6 1 17 6 0 25
+- hand: all 0 2 6 1 18 6 0 25
+- hand: all 0 2 6 1 19 6 0 25
+- hand: all 0 2 6 1 20 6 0 25
+- hand: all 0 2 6 1 21 6 0 25
+- hand: all 0 2 6 2 -1 6 0 25
+- hand: all 0 2 6 2 0 6 0 25
+- hand: all 0 2 6 2 1 6 0 25
+- hand: all 0 2 6 2 2 6 0 25
+- hand: all 0 2 6 2 3 6 0 25
+- hand: all 0 2 6 2 4 6 0 25
+- hand: all 0 2 6 2 5 6 0 25
+- hand: all 0 2 6 2 6 6 0 25
+- hand: all 0 2 6 2 7 6 0 25
+- hand: all 0 2 6 2 8 6 0 25
+- hand: all 0 2 6 2 9 6 0 25
+- hand: all 0 2 6 2 10 6 0 25
+- hand: all 0 2 6 2 11 6 0 25
+- hand: all 0 2 6 2 12 6 0 25
+- hand: all 0 2 6 2 13 6 0 25
+- hand: all 0 2 6 2 14 6 0 25
+- hand: all 0 2 6 2 15 6 0 25
+- hand: all 0 2 6 2 16 6 0 25
+- hand: all 0 2 6 2 17 6 0 25
+- hand: all 0 2 6 2 18 6 0 25
+- hand: all 0 2 6 2 19 6 0 25
+- hand: all 0 2 6 2 20 6 0 25
+- hand: all 0 2 6 2 21 6 0 25
+- hand: all 0 2 6 3 -1 6 0 25
+- hand: all 0 2 6 3 0 6 0 25
+- hand: all 0 2 6 3 1 6 0 25
+- hand: all 0 2 6 3 2 6 0 25
+- hand: all 0 2 6 3 3 6 0 25
+- hand: all 0 2 6 3 4 6 0 25
+- hand: all 0 2 6 3 5 6 0 25
+- hand: all 0 2 6 3 6 6 0 25
+- hand: all 0 2 6 3 7 6 0 25
+- hand: all 0 2 6 3 8 6 0 25
+- hand: all 0 2 6 3 9 6 0 25
+- hand: all 0 2 6 3 10 6 0 25
+- hand: all 0 2 6 3 11 6 0 25
+- hand: all 0 2 6 3 12 6 0 25
+- hand: all 0 2 6 3 13 6 0 25
+- hand: all 0 2 6 3 14 6 0 25
+- hand: all 0 2 6 3 15 6 0 25
+- hand: all 0 2 6 3 16 6 0 25
+- hand: all 0 2 6 3 17 6 0 25
+- hand: all 0 2 6 3 18 6 0 25
+- hand: all 0 2 6 3 19 6 0 25
+- hand: all 0 2 6 3 20 6 0 25
+- hand: all 0 2 6 3 21 6 0 25
+- hand: all 0 2 6 4 -1 6 0 25
+- hand: all 0 2 6 4 0 6 0 25
+- hand: all 0 2 6 4 1 6 0 25
+- hand: all 0 2 6 4 2 6 0 25
+- hand: all 0 2 6 4 3 6 0 25
+- hand: all 0 2 6 4 4 6 0 25
+- hand: all 0 2 6 4 5 6 0 25
+- hand: all 0 2 6 4 6 6 0 25
+- hand: all 0 2 6 4 7 6 0 25
+- hand: all 0 2 6 4 8 6 0 25
+- hand: all 0 2 6 4 9 6 0 25
+- hand: all 0 2 6 4 10 6 0 25
+- hand: all 0 2 6 4 11 6 0 25
+- hand: all 0 2 6 4 12 6 0 25
+- hand: all 0 2 6 4 13 6 0 25
+- hand: all 0 2 6 4 14 6 0 25
+- hand: all 0 2 6 4 15 6 0 25
+- hand: all 0 2 6 4 16 6 0 25
+- hand: all 0 2 6 4 17 6 0 25
+- hand: all 0 2 6 4 18 6 0 25
+- hand: all 0 2 6 4 19 6 0 25
+- hand: all 0 2 6 4 20 6 0 25
+- hand: all 0 2 6 4 21 6 0 25
+- hand: all 0 2 6 1 3 6 0 25
+- hand: all 0 2 6 2 3 6 0 25
+- hand: all 0 2 6 3 3 6 0 25
+- hand: all 0 2 6 4 3 6 0 25
+- hand: all 0 2 6 1 3 6 1 25
+- hand: all 0 2 6 2 3 6 1 25
+- hand: all 0 2 6 3 3 6 1 25
+- hand: all 0 2 6 4 3 6 1 25
+- hand: all 0 2 6 1 3 6 28 25
+- hand: all 0 2 6 2 3 6 28 25
+- hand: all 0 2 6 3 3 6 28 25
+- hand: all 0 2 6 4 3 6 28 25
+- hand: all 0 2 6 1 3 6 29 25
+- hand: all 0 2 6 2 3 6 29 25
+- hand: all 0 2 6 3 3 6 29 25
+- hand: all 0 2 6 4 3 6 29 25
+- hand: all 0 2 6 1 3 6 30 25
+- hand: all 0 2 6 2 3 6 30 25
+- hand: all 0 2 6 3 3 6 30 25
+- hand: all 0 2 6 4 3 6 30 25
+- hand: all 0 2 6 1 3 6 31 25
+- hand: all 0 2 6 2 3 6 31 25
+- hand: all 0 2 6 3 3 6 31 25
+- hand: all 0 2 6 4 3 6 31 25
+- hand: all 0 2 6 0 3 0 0 25
+- hand: all 0 2 6 0 3 1 0 25
+- hand: all 0 2 6 0 3 6 0 25
+- hand: all 0 2 6 0 3 7 0 25
+- hand: all 0 2 7 1 -1 6 0 25
+- hand: all 0 2 7 1 0 6 0 25
+- hand: all 0 2 7 1 1 6 0 25
+- hand: all 0 2 7 1 2 6 0 25
+- hand: all 0 2 7 1 3 6 0 25
+- hand: all 0 2 7 1 4 6 0 25
+- hand: all 0 2 7 1 5 6 0 25
+- hand: all 0 2 7 1 6 6 0 25
+- hand: all 0 2 7 1 7 6 0 25
+- hand: all 0 2 7 1 8 6 0 25
+- hand: all 0 2 7 1 9 6 0 25
+- hand: all 0 2 7 1 10 6 0 25
+- hand: all 0 2 7 1 11 6 0 25
+- hand: all 0 2 7 1 12 6 0 25
+- hand: all 0 2 7 1 13 6 0 25
+- hand: all 0 2 7 1 14 6 0 25
+- hand: all 0 2 7 1 15 6 0 25
+- hand: all 0 2 7 1 16 6 0 25
+- hand: all 0 2 7 1 17 6 0 25
+- hand: all 0 2 7 1 18 6 0 25
+- hand: all 0 2 7 1 19 6 0 25
+- hand: all 0 2 7 1 20 6 0 25
+- hand: all 0 2 7 1 21 6 0 25
+- hand: all 0 2 7 2 -1 6 0 25
+- hand: all 0 2 7 2 0 6 0 25
+- hand: all 0 2 7 2 1 6 0 25
+- hand: all 0 2 7 2 2 6 0 25
+- hand: all 0 2 7 2 3 6 0 25
+- hand: all 0 2 7 2 4 6 0 25
+- hand: all 0 2 7 2 5 6 0 25
+- hand: all 0 2 7 2 6 6 0 25
+- hand: all 0 2 7 2 7 6 0 25
+- hand: all 0 2 7 2 8 6 0 25
+- hand: all 0 2 7 2 9 6 0 25
+- hand: all 0 2 7 2 10 6 0 25
+- hand: all 0 2 7 2 11 6 0 25
+- hand: all 0 2 7 2 12 6 0 25
+- hand: all 0 2 7 2 13 6 0 25
+- hand: all 0 2 7 2 14 6 0 25
+- hand: all 0 2 7 2 15 6 0 25
+- hand: all 0 2 7 2 16 6 0 25
+- hand: all 0 2 7 2 17 6 0 25
+- hand: all 0 2 7 2 18 6 0 25
+- hand: all 0 2 7 2 19 6 0 25
+- hand: all 0 2 7 2 20 6 0 25
+- hand: all 0 2 7 2 21 6 0 25
+- hand: all 0 2 7 3 -1 6 0 25
+- hand: all 0 2 7 3 0 6 0 25
+- hand: all 0 2 7 3 1 6 0 25
+- hand: all 0 2 7 3 2 6 0 25
+- hand: all 0 2 7 3 3 6 0 25
+- hand: all 0 2 7 3 4 6 0 25
+- hand: all 0 2 7 3 5 6 0 25
+- hand: all 0 2 7 3 6 6 0 25
+- hand: all 0 2 7 3 7 6 0 25
+- hand: all 0 2 7 3 8 6 0 25
+- hand: all 0 2 7 3 9 6 0 25
+- hand: all 0 2 7 3 10 6 0 25
+- hand: all 0 2 7 3 11 6 0 25
+- hand: all 0 2 7 3 12 6 0 25
+- hand: all 0 2 7 3 13 6 0 25
+- hand: all 0 2 7 3 14 6 0 25
+- hand: all 0 2 7 3 15 6 0 25
+- hand: all 0 2 7 3 16 6 0 25
+- hand: all 0 2 7 3 17 6 0 25
+- hand: all 0 2 7 3 18 6 0 25
+- hand: all 0 2 7 3 19 6 0 25
+- hand: all 0 2 7 3 20 6 0 25
+- hand: all 0 2 7 3 21 6 0 25
+- hand: all 0 2 7 4 -1 6 0 25
+- hand: all 0 2 7 4 0 6 0 25
+- hand: all 0 2 7 4 1 6 0 25
+- hand: all 0 2 7 4 2 6 0 25
+- hand: all 0 2 7 4 3 6 0 25
+- hand: all 0 2 7 4 4 6 0 25
+- hand: all 0 2 7 4 5 6 0 25
+- hand: all 0 2 7 4 6 6 0 25
+- hand: all 0 2 7 4 7 6 0 25
+- hand: all 0 2 7 4 8 6 0 25
+- hand: all 0 2 7 4 9 6 0 25
+- hand: all 0 2 7 4 10 6 0 25
+- hand: all 0 2 7 4 11 6 0 25
+- hand: all 0 2 7 4 12 6 0 25
+- hand: all 0 2 7 4 13 6 0 25
+- hand: all 0 2 7 4 14 6 0 25
+- hand: all 0 2 7 4 15 6 0 25
+- hand: all 0 2 7 4 16 6 0 25
+- hand: all 0 2 7 4 17 6 0 25
+- hand: all 0 2 7 4 18 6 0 25
+- hand: all 0 2 7 4 19 6 0 25
+- hand: all 0 2 7 4 20 6 0 25
+- hand: all 0 2 7 4 21 6 0 25
+- hand: all 0 2 7 1 3 6 0 25
+- hand: all 0 2 7 2 3 6 0 25
+- hand: all 0 2 7 3 3 6 0 25
+- hand: all 0 2 7 4 3 6 0 25
+- hand: all 0 2 7 1 3 6 1 25
+- hand: all 0 2 7 2 3 6 1 25
+- hand: all 0 2 7 3 3 6 1 25
+- hand: all 0 2 7 4 3 6 1 25
+- hand: all 0 2 7 1 3 6 28 25
+- hand: all 0 2 7 2 3 6 28 25
+- hand: all 0 2 7 3 3 6 28 25
+- hand: all 0 2 7 4 3 6 28 25
+- hand: all 0 2 7 1 3 6 29 25
+- hand: all 0 2 7 2 3 6 29 25
+- hand: all 0 2 7 3 3 6 29 25
+- hand: all 0 2 7 4 3 6 29 25
+- hand: all 0 2 7 1 3 6 30 25
+- hand: all 0 2 7 2 3 6 30 25
+- hand: all 0 2 7 3 3 6 30 25
+- hand: all 0 2 7 4 3 6 30 25
+- hand: all 0 2 7 1 3 6 31 25
+- hand: all 0 2 7 2 3 6 31 25
+- hand: all 0 2 7 3 3 6 31 25
+- hand: all 0 2 7 4 3 6 31 25
+- hand: all 0 2 7 0 3 0 0 25
+- hand: all 0 2 7 0 3 1 0 25
+- hand: all 0 2 7 0 3 6 0 25
+- hand: all 0 2 7 0 3 7 0 25
+- hand: all 0 2 8 1 -1 6 0 25
+- hand: all 0 2 8 1 0 6 0 25
+- hand: all 0 2 8 1 1 6 0 25
+- hand: all 0 2 8 1 2 6 0 25
+- hand: all 0 2 8 1 3 6 0 25
+- hand: all 0 2 8 1 4 6 0 25
+- hand: all 0 2 8 1 5 6 0 25
+- hand: all 0 2 8 1 6 6 0 25
+- hand: all 0 2 8 1 7 6 0 25
+- hand: all 0 2 8 1 8 6 0 25
+- hand: all 0 2 8 1 9 6 0 25
+- hand: all 0 2 8 1 10 6 0 25
+- hand: all 0 2 8 1 11 6 0 25
+- hand: all 0 2 8 1 12 6 0 25
+- hand: all 0 2 8 1 13 6 0 25
+- hand: all 0 2 8 1 14 6 0 25
+- hand: all 0 2 8 1 15 6 0 25
+- hand: all 0 2 8 1 16 6 0 25
+- hand: all 0 2 8 1 17 6 0 25
+- hand: all 0 2 8 1 18 6 0 25
+- hand: all 0 2 8 1 19 6 0 25
+- hand: all 0 2 8 1 20 6 0 25
+- hand: all 0 2 8 1 21 6 0 25
+- hand: all 0 2 8 2 -1 6 0 25
+- hand: all 0 2 8 2 0 6 0 25
+- hand: all 0 2 8 2 1 6 0 25
+- hand: all 0 2 8 2 2 6 0 25
+- hand: all 0 2 8 2 3 6 0 25
+- hand: all 0 2 8 2 4 6 0 25
+- hand: all 0 2 8 2 5 6 0 25
+- hand: all 0 2 8 2 6 6 0 25
+- hand: all 0 2 8 2 7 6 0 25
+- hand: all 0 2 8 2 8 6 0 25
+- hand: all 0 2 8 2 9 6 0 25
+- hand: all 0 2 8 2 10 6 0 25
+- hand: all 0 2 8 2 11 6 0 25
+- hand: all 0 2 8 2 12 6 0 25
+- hand: all 0 2 8 2 13 6 0 25
+- hand: all 0 2 8 2 14 6 0 25
+- hand: all 0 2 8 2 15 6 0 25
+- hand: all 0 2 8 2 16 6 0 25
+- hand: all 0 2 8 2 17 6 0 25
+- hand: all 0 2 8 2 18 6 0 25
+- hand: all 0 2 8 2 19 6 0 25
+- hand: all 0 2 8 2 20 6 0 25
+- hand: all 0 2 8 2 21 6 0 25
+- hand: all 0 2 8 3 -1 6 0 25
+- hand: all 0 2 8 3 0 6 0 25
+- hand: all 0 2 8 3 1 6 0 25
+- hand: all 0 2 8 3 2 6 0 25
+- hand: all 0 2 8 3 3 6 0 25
+- hand: all 0 2 8 3 4 6 0 25
+- hand: all 0 2 8 3 5 6 0 25
+- hand: all 0 2 8 3 6 6 0 25
+- hand: all 0 2 8 3 7 6 0 25
+- hand: all 0 2 8 3 8 6 0 25
+- hand: all 0 2 8 3 9 6 0 25
+- hand: all 0 2 8 3 10 6 0 25
+- hand: all 0 2 8 3 11 6 0 25
+- hand: all 0 2 8 3 12 6 0 25
+- hand: all 0 2 8 3 13 6 0 25
+- hand: all 0 2 8 3 14 6 0 25
+- hand: all 0 2 8 3 15 6 0 25
+- hand: all 0 2 8 3 16 6 0 25
+- hand: all 0 2 8 3 17 6 0 25
+- hand: all 0 2 8 3 18 6 0 25
+- hand: all 0 2 8 3 19 6 0 25
+- hand: all 0 2 8 3 20 6 0 25
+- hand: all 0 2 8 3 21 6 0 25
+- hand: all 0 2 8 4 -1 6 0 25
+- hand: all 0 2 8 4 0 6 0 25
+- hand: all 0 2 8 4 1 6 0 25
+- hand: all 0 2 8 4 2 6 0 25
+- hand: all 0 2 8 4 3 6 0 25
+- hand: all 0 2 8 4 4 6 0 25
+- hand: all 0 2 8 4 5 6 0 25
+- hand: all 0 2 8 4 6 6 0 25
+- hand: all 0 2 8 4 7 6 0 25
+- hand: all 0 2 8 4 8 6 0 25
+- hand: all 0 2 8 4 9 6 0 25
+- hand: all 0 2 8 4 10 6 0 25
+- hand: all 0 2 8 4 11 6 0 25
+- hand: all 0 2 8 4 12 6 0 25
+- hand: all 0 2 8 4 13 6 0 25
+- hand: all 0 2 8 4 14 6 0 25
+- hand: all 0 2 8 4 15 6 0 25
+- hand: all 0 2 8 4 16 6 0 25
+- hand: all 0 2 8 4 17 6 0 25
+- hand: all 0 2 8 4 18 6 0 25
+- hand: all 0 2 8 4 19 6 0 25
+- hand: all 0 2 8 4 20 6 0 25
+- hand: all 0 2 8 4 21 6 0 25
+- hand: all 0 2 8 1 3 6 0 25
+- hand: all 0 2 8 2 3 6 0 25
+- hand: all 0 2 8 3 3 6 0 25
+- hand: all 0 2 8 4 3 6 0 25
+- hand: all 0 2 8 1 3 6 1 25
+- hand: all 0 2 8 2 3 6 1 25
+- hand: all 0 2 8 3 3 6 1 25
+- hand: all 0 2 8 4 3 6 1 25
+- hand: all 0 2 8 1 3 6 28 25
+- hand: all 0 2 8 2 3 6 28 25
+- hand: all 0 2 8 3 3 6 28 25
+- hand: all 0 2 8 4 3 6 28 25
+- hand: all 0 2 8 1 3 6 29 25
+- hand: all 0 2 8 2 3 6 29 25
+- hand: all 0 2 8 3 3 6 29 25
+- hand: all 0 2 8 4 3 6 29 25
+- hand: all 0 2 8 1 3 6 30 25
+- hand: all 0 2 8 2 3 6 30 25
+- hand: all 0 2 8 3 3 6 30 25
+- hand: all 0 2 8 4 3 6 30 25
+- hand: all 0 2 8 1 3 6 31 25
+- hand: all 0 2 8 2 3 6 31 25
+- hand: all 0 2 8 3 3 6 31 25
+- hand: all 0 2 8 4 3 6 31 25
+- hand: all 0 2 8 0 3 0 0 25
+- hand: all 0 2 8 0 3 1 0 25
+- hand: all 0 2 8 0 3 6 0 25
+- hand: all 0 2 8 0 3 7 0 25
+- hand: all 0 2 9 1 -1 6 0 25
+- hand: all 0 2 9 1 0 6 0 25
+- hand: all 0 2 9 1 1 6 0 25
+- hand: all 0 2 9 1 2 6 0 25
+- hand: all 0 2 9 1 3 6 0 25
+- hand: all 0 2 9 1 4 6 0 25
+- hand: all 0 2 9 1 5 6 0 25
+- hand: all 0 2 9 1 6 6 0 25
+- hand: all 0 2 9 1 7 6 0 25
+- hand: all 0 2 9 1 8 6 0 25
+- hand: all 0 2 9 1 9 6 0 25
+- hand: all 0 2 9 1 10 6 0 25
+- hand: all 0 2 9 1 11 6 0 25
+- hand: all 0 2 9 1 12 6 0 25
+- hand: all 0 2 9 1 13 6 0 25
+- hand: all 0 2 9 1 14 6 0 25
+- hand: all 0 2 9 1 15 6 0 25
+- hand: all 0 2 9 1 16 6 0 25
+- hand: all 0 2 9 1 17 6 0 25
+- hand: all 0 2 9 1 18 6 0 25
+- hand: all 0 2 9 1 19 6 0 25
+- hand: all 0 2 9 1 20 6 0 25
+- hand: all 0 2 9 1 21 6 0 25
+- hand: all 0 2 9 2 -1 6 0 25
+- hand: all 0 2 9 2 0 6 0 25
+- hand: all 0 2 9 2 1 6 0 25
+- hand: all 0 2 9 2 2 6 0 25
+- hand: all 0 2 9 2 3 6 0 25
+- hand: all 0 2 9 2 4 6 0 25
+- hand: all 0 2 9 2 5 6 0 25
+- hand: all 0 2 9 2 6 6 0 25
+- hand: all 0 2 9 2 7 6 0 25
+- hand: all 0 2 9 2 8 6 0 25
+- hand: all 0 2 9 2 9 6 0 25
+- hand: all 0 2 9 2 10 6 0 25
+- hand: all 0 2 9 2 11 6 0 25
+- hand: all 0 2 9 2 12 6 0 25
+- hand: all 0 2 9 2 13 6 0 25
+- hand: all 0 2 9 2 14 6 0 25
+- hand: all 0 2 9 2 15 6 0 25
+- hand: all 0 2 9 2 16 6 0 25
+- hand: all 0 2 9 2 17 6 0 25
+- hand: all 0 2 9 2 18 6 0 25
+- hand: all 0 2 9 2 19 6 0 25
+- hand: all 0 2 9 2 20 6 0 25
+- hand: all 0 2 9 2 21 6 0 25
+- hand: all 0 2 9 3 -1 6 0 25
+- hand: all 0 2 9 3 0 6 0 25
+- hand: all 0 2 9 3 1 6 0 25
+- hand: all 0 2 9 3 2 6 0 25
+- hand: all 0 2 9 3 3 6 0 25
+- hand: all 0 2 9 3 4 6 0 25
+- hand: all 0 2 9 3 5 6 0 25
+- hand: all 0 2 9 3 6 6 0 25
+- hand: all 0 2 9 3 7 6 0 25
+- hand: all 0 2 9 3 8 6 0 25
+- hand: all 0 2 9 3 9 6 0 25
+- hand: all 0 2 9 3 10 6 0 25
+- hand: all 0 2 9 3 11 6 0 25
+- hand: all 0 2 9 3 12 6 0 25
+- hand: all 0 2 9 3 13 6 0 25
+- hand: all 0 2 9 3 14 6 0 25
+- hand: all 0 2 9 3 15 6 0 25
+- hand: all 0 2 9 3 16 6 0 25
+- hand: all 0 2 9 3 17 6 0 25
+- hand: all 0 2 9 3 18 6 0 25
+- hand: all 0 2 9 3 19 6 0 25
+- hand: all 0 2 9 3 20 6 0 25
+- hand: all 0 2 9 3 21 6 0 25
+- hand: all 0 2 9 4 -1 6 0 25
+- hand: all 0 2 9 4 0 6 0 25
+- hand: all 0 2 9 4 1 6 0 25
+- hand: all 0 2 9 4 2 6 0 25
+- hand: all 0 2 9 4 3 6 0 25
+- hand: all 0 2 9 4 4 6 0 25
+- hand: all 0 2 9 4 5 6 0 25
+- hand: all 0 2 9 4 6 6 0 25
+- hand: all 0 2 9 4 7 6 0 25
+- hand: all 0 2 9 4 8 6 0 25
+- hand: all 0 2 9 4 9 6 0 25
+- hand: all 0 2 9 4 10 6 0 25
+- hand: all 0 2 9 4 11 6 0 25
+- hand: all 0 2 9 4 12 6 0 25
+- hand: all 0 2 9 4 13 6 0 25
+- hand: all 0 2 9 4 14 6 0 25
+- hand: all 0 2 9 4 15 6 0 25
+- hand: all 0 2 9 4 16 6 0 25
+- hand: all 0 2 9 4 17 6 0 25
+- hand: all 0 2 9 4 18 6 0 25
+- hand: all 0 2 9 4 19 6 0 25
+- hand: all 0 2 9 4 20 6 0 25
+- hand: all 0 2 9 4 21 6 0 25
+- hand: all 0 2 9 1 3 6 0 25
+- hand: all 0 2 9 2 3 6 0 25
+- hand: all 0 2 9 3 3 6 0 25
+- hand: all 0 2 9 4 3 6 0 25
+- hand: all 0 2 9 1 3 6 1 25
+- hand: all 0 2 9 2 3 6 1 25
+- hand: all 0 2 9 3 3 6 1 25
+- hand: all 0 2 9 4 3 6 1 25
+- hand: all 0 2 9 1 3 6 28 25
+- hand: all 0 2 9 2 3 6 28 25
+- hand: all 0 2 9 3 3 6 28 25
+- hand: all 0 2 9 4 3 6 28 25
+- hand: all 0 2 9 1 3 6 29 25
+- hand: all 0 2 9 2 3 6 29 25
+- hand: all 0 2 9 3 3 6 29 25
+- hand: all 0 2 9 4 3 6 29 25
+- hand: all 0 2 9 1 3 6 30 25
+- hand: all 0 2 9 2 3 6 30 25
+- hand: all 0 2 9 3 3 6 30 25
+- hand: all 0 2 9 4 3 6 30 25
+- hand: all 0 2 9 1 3 6 31 25
+- hand: all 0 2 9 2 3 6 31 25
+- hand: all 0 2 9 3 3 6 31 25
+- hand: all 0 2 9 4 3 6 31 25
+- hand: all 0 2 9 0 3 0 0 25
+- hand: all 0 2 9 0 3 1 0 25
+- hand: all 0 2 9 0 3 6 0 25
+- hand: all 0 2 9 0 3 7 0 25
+- hand: all 0 2 10 1 -1 6 0 25
+- hand: all 0 2 10 1 0 6 0 25
+- hand: all 0 2 10 1 1 6 0 25
+- hand: all 0 2 10 1 2 6 0 25
+- hand: all 0 2 10 1 3 6 0 25
+- hand: all 0 2 10 1 4 6 0 25
+- hand: all 0 2 10 1 5 6 0 25
+- hand: all 0 2 10 1 6 6 0 25
+- hand: all 0 2 10 1 7 6 0 25
+- hand: all 0 2 10 1 8 6 0 25
+- hand: all 0 2 10 1 9 6 0 25
+- hand: all 0 2 10 1 10 6 0 25
+- hand: all 0 2 10 1 11 6 0 25
+- hand: all 0 2 10 1 12 6 0 25
+- hand: all 0 2 10 1 13 6 0 25
+- hand: all 0 2 10 1 14 6 0 25
+- hand: all 0 2 10 1 15 6 0 25
+- hand: all 0 2 10 1 16 6 0 25
+- hand: all 0 2 10 1 17 6 0 25
+- hand: all 0 2 10 1 18 6 0 25
+- hand: all 0 2 10 1 19 6 0 25
+- hand: all 0 2 10 1 20 6 0 25
+- hand: all 0 2 10 1 21 6 0 25
+- hand: all 0 2 10 2 -1 6 0 25
+- hand: all 0 2 10 2 0 6 0 25
+- hand: all 0 2 10 2 1 6 0 25
+- hand: all 0 2 10 2 2 6 0 25
+- hand: all 0 2 10 2 3 6 0 25
+- hand: all 0 2 10 2 4 6 0 25
+- hand: all 0 2 10 2 5 6 0 25
+- hand: all 0 2 10 2 6 6 0 25
+- hand: all 0 2 10 2 7 6 0 25
+- hand: all 0 2 10 2 8 6 0 25
+- hand: all 0 2 10 2 9 6 0 25
+- hand: all 0 2 10 2 10 6 0 25
+- hand: all 0 2 10 2 11 6 0 25
+- hand: all 0 2 10 2 12 6 0 25
+- hand: all 0 2 10 2 13 6 0 25
+- hand: all 0 2 10 2 14 6 0 25
+- hand: all 0 2 10 2 15 6 0 25
+- hand: all 0 2 10 2 16 6 0 25
+- hand: all 0 2 10 2 17 6 0 25
+- hand: all 0 2 10 2 18 6 0 25
+- hand: all 0 2 10 2 19 6 0 25
+- hand: all 0 2 10 2 20 6 0 25
+- hand: all 0 2 10 2 21 6 0 25
+- hand: all 0 2 10 3 -1 6 0 25
+- hand: all 0 2 10 3 0 6 0 25
+- hand: all 0 2 10 3 1 6 0 25
+- hand: all 0 2 10 3 2 6 0 25
+- hand: all 0 2 10 3 3 6 0 25
+- hand: all 0 2 10 3 4 6 0 25
+- hand: all 0 2 10 3 5 6 0 25
+- hand: all 0 2 10 3 6 6 0 25
+- hand: all 0 2 10 3 7 6 0 25
+- hand: all 0 2 10 3 8 6 0 25
+- hand: all 0 2 10 3 9 6 0 25
+- hand: all 0 2 10 3 10 6 0 25
+- hand: all 0 2 10 3 11 6 0 25
+- hand: all 0 2 10 3 12 6 0 25
+- hand: all 0 2 10 3 13 6 0 25
+- hand: all 0 2 10 3 14 6 0 25
+- hand: all 0 2 10 3 15 6 0 25
+- hand: all 0 2 10 3 16 6 0 25
+- hand: all 0 2 10 3 17 6 0 25
+- hand: all 0 2 10 3 18 6 0 25
+- hand: all 0 2 10 3 19 6 0 25
+- hand: all 0 2 10 3 20 6 0 25
+- hand: all 0 2 10 3 21 6 0 25
+- hand: all 0 2 10 4 -1 6 0 25
+- hand: all 0 2 10 4 0 6 0 25
+- hand: all 0 2 10 4 1 6 0 25
+- hand: all 0 2 10 4 2 6 0 25
+- hand: all 0 2 10 4 3 6 0 25
+- hand: all 0 2 10 4 4 6 0 25
+- hand: all 0 2 10 4 5 6 0 25
+- hand: all 0 2 10 4 6 6 0 25
+- hand: all 0 2 10 4 7 6 0 25
+- hand: all 0 2 10 4 8 6 0 25
+- hand: all 0 2 10 4 9 6 0 25
+- hand: all 0 2 10 4 10 6 0 25
+- hand: all 0 2 10 4 11 6 0 25
+- hand: all 0 2 10 4 12 6 0 25
+- hand: all 0 2 10 4 13 6 0 25
+- hand: all 0 2 10 4 14 6 0 25
+- hand: all 0 2 10 4 15 6 0 25
+- hand: all 0 2 10 4 16 6 0 25
+- hand: all 0 2 10 4 17 6 0 25
+- hand: all 0 2 10 4 18 6 0 25
+- hand: all 0 2 10 4 19 6 0 25
+- hand: all 0 2 10 4 20 6 0 25
+- hand: all 0 2 10 4 21 6 0 25
+- hand: all 0 2 10 1 3 6 0 25
+- hand: all 0 2 10 2 3 6 0 25
+- hand: all 0 2 10 3 3 6 0 25
+- hand: all 0 2 10 4 3 6 0 25
+- hand: all 0 2 10 1 3 6 1 25
+- hand: all 0 2 10 2 3 6 1 25
+- hand: all 0 2 10 3 3 6 1 25
+- hand: all 0 2 10 4 3 6 1 25
+- hand: all 0 2 10 1 3 6 28 25
+- hand: all 0 2 10 2 3 6 28 25
+- hand: all 0 2 10 3 3 6 28 25
+- hand: all 0 2 10 4 3 6 28 25
+- hand: all 0 2 10 1 3 6 29 25
+- hand: all 0 2 10 2 3 6 29 25
+- hand: all 0 2 10 3 3 6 29 25
+- hand: all 0 2 10 4 3 6 29 25
+- hand: all 0 2 10 1 3 6 30 25
+- hand: all 0 2 10 2 3 6 30 25
+- hand: all 0 2 10 3 3 6 30 25
+- hand: all 0 2 10 4 3 6 30 25
+- hand: all 0 2 10 1 3 6 31 25
+- hand: all 0 2 10 2 3 6 31 25
+- hand: all 0 2 10 3 3 6 31 25
+- hand: all 0 2 10 4 3 6 31 25
+- hand: all 0 2 10 0 3 0 0 25
+- hand: all 0 2 10 0 3 1 0 25
+- hand: all 0 2 10 0 3 6 0 25
+- hand: all 0 2 10 0 3 7 0 25
+- hand: all 0 3 -1 1 -1 6 0 25
+- hand: all 0 3 -1 1 0 6 0 25
+- hand: all 0 3 -1 1 1 6 0 25
+- hand: all 0 3 -1 1 2 6 0 25
+- hand: all 0 3 -1 1 3 6 0 25
+- hand: all 0 3 -1 1 4 6 0 25
+- hand: all 0 3 -1 1 5 6 0 25
+- hand: all 0 3 -1 1 6 6 0 25
+- hand: all 0 3 -1 1 7 6 0 25
+- hand: all 0 3 -1 1 8 6 0 25
+- hand: all 0 3 -1 1 9 6 0 25
+- hand: all 0 3 -1 1 10 6 0 25
+- hand: all 0 3 -1 1 11 6 0 25
+- hand: all 0 3 -1 1 12 6 0 25
+- hand: all 0 3 -1 1 13 6 0 25
+- hand: all 0 3 -1 1 14 6 0 25
+- hand: all 0 3 -1 1 15 6 0 25
+- hand: all 0 3 -1 1 16 6 0 25
+- hand: all 0 3 -1 1 17 6 0 25
+- hand: all 0 3 -1 1 18 6 0 25
+- hand: all 0 3 -1 1 19 6 0 25
+- hand: all 0 3 -1 1 20 6 0 25
+- hand: all 0 3 -1 1 21 6 0 25
+- hand: all 0 3 -1 2 -1 6 0 25
+- hand: all 0 3 -1 2 0 6 0 25
+- hand: all 0 3 -1 2 1 6 0 25
+- hand: all 0 3 -1 2 2 6 0 25
+- hand: all 0 3 -1 2 3 6 0 25
+- hand: all 0 3 -1 2 4 6 0 25
+- hand: all 0 3 -1 2 5 6 0 25
+- hand: all 0 3 -1 2 6 6 0 25
+- hand: all 0 3 -1 2 7 6 0 25
+- hand: all 0 3 -1 2 8 6 0 25
+- hand: all 0 3 -1 2 9 6 0 25
+- hand: all 0 3 -1 2 10 6 0 25
+- hand: all 0 3 -1 2 11 6 0 25
+- hand: all 0 3 -1 2 12 6 0 25
+- hand: all 0 3 -1 2 13 6 0 25
+- hand: all 0 3 -1 2 14 6 0 25
+- hand: all 0 3 -1 2 15 6 0 25
+- hand: all 0 3 -1 2 16 6 0 25
+- hand: all 0 3 -1 2 17 6 0 25
+- hand: all 0 3 -1 2 18 6 0 25
+- hand: all 0 3 -1 2 19 6 0 25
+- hand: all 0 3 -1 2 20 6 0 25
+- hand: all 0 3 -1 2 21 6 0 25
+- hand: all 0 3 -1 3 -1 6 0 25
+- hand: all 0 3 -1 3 0 6 0 25
+- hand: all 0 3 -1 3 1 6 0 25
+- hand: all 0 3 -1 3 2 6 0 25
+- hand: all 0 3 -1 3 3 6 0 25
+- hand: all 0 3 -1 3 4 6 0 25
+- hand: all 0 3 -1 3 5 6 0 25
+- hand: all 0 3 -1 3 6 6 0 25
+- hand: all 0 3 -1 3 7 6 0 25
+- hand: all 0 3 -1 3 8 6 0 25
+- hand: all 0 3 -1 3 9 6 0 25
+- hand: all 0 3 -1 3 10 6 0 25
+- hand: all 0 3 -1 3 11 6 0 25
+- hand: all 0 3 -1 3 12 6 0 25
+- hand: all 0 3 -1 3 13 6 0 25
+- hand: all 0 3 -1 3 14 6 0 25
+- hand: all 0 3 -1 3 15 6 0 25
+- hand: all 0 3 -1 3 16 6 0 25
+- hand: all 0 3 -1 3 17 6 0 25
+- hand: all 0 3 -1 3 18 6 0 25
+- hand: all 0 3 -1 3 19 6 0 25
+- hand: all 0 3 -1 3 20 6 0 25
+- hand: all 0 3 -1 3 21 6 0 25
+- hand: all 0 3 -1 4 -1 6 0 25
+- hand: all 0 3 -1 4 0 6 0 25
+- hand: all 0 3 -1 4 1 6 0 25
+- hand: all 0 3 -1 4 2 6 0 25
+- hand: all 0 3 -1 4 3 6 0 25
+- hand: all 0 3 -1 4 4 6 0 25
+- hand: all 0 3 -1 4 5 6 0 25
+- hand: all 0 3 -1 4 6 6 0 25
+- hand: all 0 3 -1 4 7 6 0 25
+- hand: all 0 3 -1 4 8 6 0 25
+- hand: all 0 3 -1 4 9 6 0 25
+- hand: all 0 3 -1 4 10 6 0 25
+- hand: all 0 3 -1 4 11 6 0 25
+- hand: all 0 3 -1 4 12 6 0 25
+- hand: all 0 3 -1 4 13 6 0 25
+- hand: all 0 3 -1 4 14 6 0 25
+- hand: all 0 3 -1 4 15 6 0 25
+- hand: all 0 3 -1 4 16 6 0 25
+- hand: all 0 3 -1 4 17 6 0 25
+- hand: all 0 3 -1 4 18 6 0 25
+- hand: all 0 3 -1 4 19 6 0 25
+- hand: all 0 3 -1 4 20 6 0 25
+- hand: all 0 3 -1 4 21 6 0 25
+- hand: all 0 3 -1 1 3 6 0 25
+- hand: all 0 3 -1 2 3 6 0 25
+- hand: all 0 3 -1 3 3 6 0 25
+- hand: all 0 3 -1 4 3 6 0 25
+- hand: all 0 3 -1 1 3 6 1 25
+- hand: all 0 3 -1 2 3 6 1 25
+- hand: all 0 3 -1 3 3 6 1 25
+- hand: all 0 3 -1 4 3 6 1 25
+- hand: all 0 3 -1 1 3 6 28 25
+- hand: all 0 3 -1 2 3 6 28 25
+- hand: all 0 3 -1 3 3 6 28 25
+- hand: all 0 3 -1 4 3 6 28 25
+- hand: all 0 3 -1 1 3 6 29 25
+- hand: all 0 3 -1 2 3 6 29 25
+- hand: all 0 3 -1 3 3 6 29 25
+- hand: all 0 3 -1 4 3 6 29 25
+- hand: all 0 3 -1 1 3 6 30 25
+- hand: all 0 3 -1 2 3 6 30 25
+- hand: all 0 3 -1 3 3 6 30 25
+- hand: all 0 3 -1 4 3 6 30 25
+- hand: all 0 3 -1 1 3 6 31 25
+- hand: all 0 3 -1 2 3 6 31 25
+- hand: all 0 3 -1 3 3 6 31 25
+- hand: all 0 3 -1 4 3 6 31 25
+- hand: all 0 3 -1 0 3 0 0 25
+- hand: all 0 3 -1 0 3 1 0 25
+- hand: all 0 3 -1 0 3 6 0 25
+- hand: all 0 3 -1 0 3 7 0 25
+- hand: all 0 3 0 1 -1 6 0 25
+- hand: all 0 3 0 1 0 6 0 25
+- hand: all 0 3 0 1 1 6 0 25
+- hand: all 0 3 0 1 2 6 0 25
+- hand: all 0 3 0 1 3 6 0 25
+- hand: all 0 3 0 1 4 6 0 25
+- hand: all 0 3 0 1 5 6 0 25
+- hand: all 0 3 0 1 6 6 0 25
+- hand: all 0 3 0 1 7 6 0 25
+- hand: all 0 3 0 1 8 6 0 25
+- hand: all 0 3 0 1 9 6 0 25
+- hand: all 0 3 0 1 10 6 0 25
+- hand: all 0 3 0 1 11 6 0 25
+- hand: all 0 3 0 1 12 6 0 25
+- hand: all 0 3 0 1 13 6 0 25
+- hand: all 0 3 0 1 14 6 0 25
+- hand: all 0 3 0 1 15 6 0 25
+- hand: all 0 3 0 1 16 6 0 25
+- hand: all 0 3 0 1 17 6 0 25
+- hand: all 0 3 0 1 18 6 0 25
+- hand: all 0 3 0 1 19 6 0 25
+- hand: all 0 3 0 1 20 6 0 25
+- hand: all 0 3 0 1 21 6 0 25
+- hand: all 0 3 0 2 -1 6 0 25
+- hand: all 0 3 0 2 0 6 0 25
+- hand: all 0 3 0 2 1 6 0 25
+- hand: all 0 3 0 2 2 6 0 25
+- hand: all 0 3 0 2 3 6 0 25
+- hand: all 0 3 0 2 4 6 0 25
+- hand: all 0 3 0 2 5 6 0 25
+- hand: all 0 3 0 2 6 6 0 25
+- hand: all 0 3 0 2 7 6 0 25
+- hand: all 0 3 0 2 8 6 0 25
+- hand: all 0 3 0 2 9 6 0 25
+- hand: all 0 3 0 2 10 6 0 25
+- hand: all 0 3 0 2 11 6 0 25
+- hand: all 0 3 0 2 12 6 0 25
+- hand: all 0 3 0 2 13 6 0 25
+- hand: all 0 3 0 2 14 6 0 25
+- hand: all 0 3 0 2 15 6 0 25
+- hand: all 0 3 0 2 16 6 0 25
+- hand: all 0 3 0 2 17 6 0 25
+- hand: all 0 3 0 2 18 6 0 25
+- hand: all 0 3 0 2 19 6 0 25
+- hand: all 0 3 0 2 20 6 0 25
+- hand: all 0 3 0 2 21 6 0 25
+- hand: all 0 3 0 3 -1 6 0 25
+- hand: all 0 3 0 3 0 6 0 25
+- hand: all 0 3 0 3 1 6 0 25
+- hand: all 0 3 0 3 2 6 0 25
+- hand: all 0 3 0 3 3 6 0 25
+- hand: all 0 3 0 3 4 6 0 25
+- hand: all 0 3 0 3 5 6 0 25
+- hand: all 0 3 0 3 6 6 0 25
+- hand: all 0 3 0 3 7 6 0 25
+- hand: all 0 3 0 3 8 6 0 25
+- hand: all 0 3 0 3 9 6 0 25
+- hand: all 0 3 0 3 10 6 0 25
+- hand: all 0 3 0 3 11 6 0 25
+- hand: all 0 3 0 3 12 6 0 25
+- hand: all 0 3 0 3 13 6 0 25
+- hand: all 0 3 0 3 14 6 0 25
+- hand: all 0 3 0 3 15 6 0 25
+- hand: all 0 3 0 3 16 6 0 25
+- hand: all 0 3 0 3 17 6 0 25
+- hand: all 0 3 0 3 18 6 0 25
+- hand: all 0 3 0 3 19 6 0 25
+- hand: all 0 3 0 3 20 6 0 25
+- hand: all 0 3 0 3 21 6 0 25
+- hand: all 0 3 0 4 -1 6 0 25
+- hand: all 0 3 0 4 0 6 0 25
+- hand: all 0 3 0 4 1 6 0 25
+- hand: all 0 3 0 4 2 6 0 25
+- hand: all 0 3 0 4 3 6 0 25
+- hand: all 0 3 0 4 4 6 0 25
+- hand: all 0 3 0 4 5 6 0 25
+- hand: all 0 3 0 4 6 6 0 25
+- hand: all 0 3 0 4 7 6 0 25
+- hand: all 0 3 0 4 8 6 0 25
+- hand: all 0 3 0 4 9 6 0 25
+- hand: all 0 3 0 4 10 6 0 25
+- hand: all 0 3 0 4 11 6 0 25
+- hand: all 0 3 0 4 12 6 0 25
+- hand: all 0 3 0 4 13 6 0 25
+- hand: all 0 3 0 4 14 6 0 25
+- hand: all 0 3 0 4 15 6 0 25
+- hand: all 0 3 0 4 16 6 0 25
+- hand: all 0 3 0 4 17 6 0 25
+- hand: all 0 3 0 4 18 6 0 25
+- hand: all 0 3 0 4 19 6 0 25
+- hand: all 0 3 0 4 20 6 0 25
+- hand: all 0 3 0 4 21 6 0 25
+- hand: all 0 3 0 1 3 6 0 25
+- hand: all 0 3 0 2 3 6 0 25
+- hand: all 0 3 0 3 3 6 0 25
+- hand: all 0 3 0 4 3 6 0 25
+- hand: all 0 3 0 1 3 6 1 25
+- hand: all 0 3 0 2 3 6 1 25
+- hand: all 0 3 0 3 3 6 1 25
+- hand: all 0 3 0 4 3 6 1 25
+- hand: all 0 3 0 1 3 6 28 25
+- hand: all 0 3 0 2 3 6 28 25
+- hand: all 0 3 0 3 3 6 28 25
+- hand: all 0 3 0 4 3 6 28 25
+- hand: all 0 3 0 1 3 6 29 25
+- hand: all 0 3 0 2 3 6 29 25
+- hand: all 0 3 0 3 3 6 29 25
+- hand: all 0 3 0 4 3 6 29 25
+- hand: all 0 3 0 1 3 6 30 25
+- hand: all 0 3 0 2 3 6 30 25
+- hand: all 0 3 0 3 3 6 30 25
+- hand: all 0 3 0 4 3 6 30 25
+- hand: all 0 3 0 1 3 6 31 25
+- hand: all 0 3 0 2 3 6 31 25
+- hand: all 0 3 0 3 3 6 31 25
+- hand: all 0 3 0 4 3 6 31 25
+- hand: all 0 3 0 0 3 0 0 25
+- hand: all 0 3 0 0 3 1 0 25
+- hand: all 0 3 0 0 3 6 0 25
+- hand: all 0 3 0 0 3 7 0 25
+- hand: all 0 3 1 1 -1 6 0 25
+- hand: all 0 3 1 1 0 6 0 25
+- hand: all 0 3 1 1 1 6 0 25
+- hand: all 0 3 1 1 2 6 0 25
+- hand: all 0 3 1 1 3 6 0 25
+- hand: all 0 3 1 1 4 6 0 25
+- hand: all 0 3 1 1 5 6 0 25
+- hand: all 0 3 1 1 6 6 0 25
+- hand: all 0 3 1 1 7 6 0 25
+- hand: all 0 3 1 1 8 6 0 25
+- hand: all 0 3 1 1 9 6 0 25
+- hand: all 0 3 1 1 10 6 0 25
+- hand: all 0 3 1 1 11 6 0 25
+- hand: all 0 3 1 1 12 6 0 25
+- hand: all 0 3 1 1 13 6 0 25
+- hand: all 0 3 1 1 14 6 0 25
+- hand: all 0 3 1 1 15 6 0 25
+- hand: all 0 3 1 1 16 6 0 25
+- hand: all 0 3 1 1 17 6 0 25
+- hand: all 0 3 1 1 18 6 0 25
+- hand: all 0 3 1 1 19 6 0 25
+- hand: all 0 3 1 1 20 6 0 25
+- hand: all 0 3 1 1 21 6 0 25
+- hand: all 0 3 1 2 -1 6 0 25
+- hand: all 0 3 1 2 0 6 0 25
+- hand: all 0 3 1 2 1 6 0 25
+- hand: all 0 3 1 2 2 6 0 25
+- hand: all 0 3 1 2 3 6 0 25
+- hand: all 0 3 1 2 4 6 0 25
+- hand: all 0 3 1 2 5 6 0 25
+- hand: all 0 3 1 2 6 6 0 25
+- hand: all 0 3 1 2 7 6 0 25
+- hand: all 0 3 1 2 8 6 0 25
+- hand: all 0 3 1 2 9 6 0 25
+- hand: all 0 3 1 2 10 6 0 25
+- hand: all 0 3 1 2 11 6 0 25
+- hand: all 0 3 1 2 12 6 0 25
+- hand: all 0 3 1 2 13 6 0 25
+- hand: all 0 3 1 2 14 6 0 25
+- hand: all 0 3 1 2 15 6 0 25
+- hand: all 0 3 1 2 16 6 0 25
+- hand: all 0 3 1 2 17 6 0 25
+- hand: all 0 3 1 2 18 6 0 25
+- hand: all 0 3 1 2 19 6 0 25
+- hand: all 0 3 1 2 20 6 0 25
+- hand: all 0 3 1 2 21 6 0 25
+- hand: all 0 3 1 3 -1 6 0 25
+- hand: all 0 3 1 3 0 6 0 25
+- hand: all 0 3 1 3 1 6 0 25
+- hand: all 0 3 1 3 2 6 0 25
+- hand: all 0 3 1 3 3 6 0 25
+- hand: all 0 3 1 3 4 6 0 25
+- hand: all 0 3 1 3 5 6 0 25
+- hand: all 0 3 1 3 6 6 0 25
+- hand: all 0 3 1 3 7 6 0 25
+- hand: all 0 3 1 3 8 6 0 25
+- hand: all 0 3 1 3 9 6 0 25
+- hand: all 0 3 1 3 10 6 0 25
+- hand: all 0 3 1 3 11 6 0 25
+- hand: all 0 3 1 3 12 6 0 25
+- hand: all 0 3 1 3 13 6 0 25
+- hand: all 0 3 1 3 14 6 0 25
+- hand: all 0 3 1 3 15 6 0 25
+- hand: all 0 3 1 3 16 6 0 25
+- hand: all 0 3 1 3 17 6 0 25
+- hand: all 0 3 1 3 18 6 0 25
+- hand: all 0 3 1 3 19 6 0 25
+- hand: all 0 3 1 3 20 6 0 25
+- hand: all 0 3 1 3 21 6 0 25
+- hand: all 0 3 1 4 -1 6 0 25
+- hand: all 0 3 1 4 0 6 0 25
+- hand: all 0 3 1 4 1 6 0 25
+- hand: all 0 3 1 4 2 6 0 25
+- hand: all 0 3 1 4 3 6 0 25
+- hand: all 0 3 1 4 4 6 0 25
+- hand: all 0 3 1 4 5 6 0 25
+- hand: all 0 3 1 4 6 6 0 25
+- hand: all 0 3 1 4 7 6 0 25
+- hand: all 0 3 1 4 8 6 0 25
+- hand: all 0 3 1 4 9 6 0 25
+- hand: all 0 3 1 4 10 6 0 25
+- hand: all 0 3 1 4 11 6 0 25
+- hand: all 0 3 1 4 12 6 0 25
+- hand: all 0 3 1 4 13 6 0 25
+- hand: all 0 3 1 4 14 6 0 25
+- hand: all 0 3 1 4 15 6 0 25
+- hand: all 0 3 1 4 16 6 0 25
+- hand: all 0 3 1 4 17 6 0 25
+- hand: all 0 3 1 4 18 6 0 25
+- hand: all 0 3 1 4 19 6 0 25
+- hand: all 0 3 1 4 20 6 0 25
+- hand: all 0 3 1 4 21 6 0 25
+- hand: all 0 3 1 1 3 6 0 25
+- hand: all 0 3 1 2 3 6 0 25
+- hand: all 0 3 1 3 3 6 0 25
+- hand: all 0 3 1 4 3 6 0 25
+- hand: all 0 3 1 1 3 6 1 25
+- hand: all 0 3 1 2 3 6 1 25
+- hand: all 0 3 1 3 3 6 1 25
+- hand: all 0 3 1 4 3 6 1 25
+- hand: all 0 3 1 1 3 6 28 25
+- hand: all 0 3 1 2 3 6 28 25
+- hand: all 0 3 1 3 3 6 28 25
+- hand: all 0 3 1 4 3 6 28 25
+- hand: all 0 3 1 1 3 6 29 25
+- hand: all 0 3 1 2 3 6 29 25
+- hand: all 0 3 1 3 3 6 29 25
+- hand: all 0 3 1 4 3 6 29 25
+- hand: all 0 3 1 1 3 6 30 25
+- hand: all 0 3 1 2 3 6 30 25
+- hand: all 0 3 1 3 3 6 30 25
+- hand: all 0 3 1 4 3 6 30 25
+- hand: all 0 3 1 1 3 6 31 25
+- hand: all 0 3 1 2 3 6 31 25
+- hand: all 0 3 1 3 3 6 31 25
+- hand: all 0 3 1 4 3 6 31 25
+- hand: all 0 3 1 0 3 0 0 25
+- hand: all 0 3 1 0 3 1 0 25
+- hand: all 0 3 1 0 3 6 0 25
+- hand: all 0 3 1 0 3 7 0 25
+- hand: all 0 3 2 1 -1 6 0 25
+- hand: all 0 3 2 1 0 6 0 25
+- hand: all 0 3 2 1 1 6 0 25
+- hand: all 0 3 2 1 2 6 0 25
+- hand: all 0 3 2 1 3 6 0 25
+- hand: all 0 3 2 1 4 6 0 25
+- hand: all 0 3 2 1 5 6 0 25
+- hand: all 0 3 2 1 6 6 0 25
+- hand: all 0 3 2 1 7 6 0 25
+- hand: all 0 3 2 1 8 6 0 25
+- hand: all 0 3 2 1 9 6 0 25
+- hand: all 0 3 2 1 10 6 0 25
+- hand: all 0 3 2 1 11 6 0 25
+- hand: all 0 3 2 1 12 6 0 25
+- hand: all 0 3 2 1 13 6 0 25
+- hand: all 0 3 2 1 14 6 0 25
+- hand: all 0 3 2 1 15 6 0 25
+- hand: all 0 3 2 1 16 6 0 25
+- hand: all 0 3 2 1 17 6 0 25
+- hand: all 0 3 2 1 18 6 0 25
+- hand: all 0 3 2 1 19 6 0 25
+- hand: all 0 3 2 1 20 6 0 25
+- hand: all 0 3 2 1 21 6 0 25
+- hand: all 0 3 2 2 -1 6 0 25
+- hand: all 0 3 2 2 0 6 0 25
+- hand: all 0 3 2 2 1 6 0 25
+- hand: all 0 3 2 2 2 6 0 25
+- hand: all 0 3 2 2 3 6 0 25
+- hand: all 0 3 2 2 4 6 0 25
+- hand: all 0 3 2 2 5 6 0 25
+- hand: all 0 3 2 2 6 6 0 25
+- hand: all 0 3 2 2 7 6 0 25
+- hand: all 0 3 2 2 8 6 0 25
+- hand: all 0 3 2 2 9 6 0 25
+- hand: all 0 3 2 2 10 6 0 25
+- hand: all 0 3 2 2 11 6 0 25
+- hand: all 0 3 2 2 12 6 0 25
+- hand: all 0 3 2 2 13 6 0 25
+- hand: all 0 3 2 2 14 6 0 25
+- hand: all 0 3 2 2 15 6 0 25
+- hand: all 0 3 2 2 16 6 0 25
+- hand: all 0 3 2 2 17 6 0 25
+- hand: all 0 3 2 2 18 6 0 25
+- hand: all 0 3 2 2 19 6 0 25
+- hand: all 0 3 2 2 20 6 0 25
+- hand: all 0 3 2 2 21 6 0 25
+- hand: all 0 3 2 3 -1 6 0 25
+- hand: all 0 3 2 3 0 6 0 25
+- hand: all 0 3 2 3 1 6 0 25
+- hand: all 0 3 2 3 2 6 0 25
+- hand: all 0 3 2 3 3 6 0 25
+- hand: all 0 3 2 3 4 6 0 25
+- hand: all 0 3 2 3 5 6 0 25
+- hand: all 0 3 2 3 6 6 0 25
+- hand: all 0 3 2 3 7 6 0 25
+- hand: all 0 3 2 3 8 6 0 25
+- hand: all 0 3 2 3 9 6 0 25
+- hand: all 0 3 2 3 10 6 0 25
+- hand: all 0 3 2 3 11 6 0 25
+- hand: all 0 3 2 3 12 6 0 25
+- hand: all 0 3 2 3 13 6 0 25
+- hand: all 0 3 2 3 14 6 0 25
+- hand: all 0 3 2 3 15 6 0 25
+- hand: all 0 3 2 3 16 6 0 25
+- hand: all 0 3 2 3 17 6 0 25
+- hand: all 0 3 2 3 18 6 0 25
+- hand: all 0 3 2 3 19 6 0 25
+- hand: all 0 3 2 3 20 6 0 25
+- hand: all 0 3 2 3 21 6 0 25
+- hand: all 0 3 2 4 -1 6 0 25
+- hand: all 0 3 2 4 0 6 0 25
+- hand: all 0 3 2 4 1 6 0 25
+- hand: all 0 3 2 4 2 6 0 25
+- hand: all 0 3 2 4 3 6 0 25
+- hand: all 0 3 2 4 4 6 0 25
+- hand: all 0 3 2 4 5 6 0 25
+- hand: all 0 3 2 4 6 6 0 25
+- hand: all 0 3 2 4 7 6 0 25
+- hand: all 0 3 2 4 8 6 0 25
+- hand: all 0 3 2 4 9 6 0 25
+- hand: all 0 3 2 4 10 6 0 25
+- hand: all 0 3 2 4 11 6 0 25
+- hand: all 0 3 2 4 12 6 0 25
+- hand: all 0 3 2 4 13 6 0 25
+- hand: all 0 3 2 4 14 6 0 25
+- hand: all 0 3 2 4 15 6 0 25
+- hand: all 0 3 2 4 16 6 0 25
+- hand: all 0 3 2 4 17 6 0 25
+- hand: all 0 3 2 4 18 6 0 25
+- hand: all 0 3 2 4 19 6 0 25
+- hand: all 0 3 2 4 20 6 0 25
+- hand: all 0 3 2 4 21 6 0 25
+- hand: all 0 3 2 1 3 6 0 25
+- hand: all 0 3 2 2 3 6 0 25
+- hand: all 0 3 2 3 3 6 0 25
+- hand: all 0 3 2 4 3 6 0 25
+- hand: all 0 3 2 1 3 6 1 25
+- hand: all 0 3 2 2 3 6 1 25
+- hand: all 0 3 2 3 3 6 1 25
+- hand: all 0 3 2 4 3 6 1 25
+- hand: all 0 3 2 1 3 6 28 25
+- hand: all 0 3 2 2 3 6 28 25
+- hand: all 0 3 2 3 3 6 28 25
+- hand: all 0 3 2 4 3 6 28 25
+- hand: all 0 3 2 1 3 6 29 25
+- hand: all 0 3 2 2 3 6 29 25
+- hand: all 0 3 2 3 3 6 29 25
+- hand: all 0 3 2 4 3 6 29 25
+- hand: all 0 3 2 1 3 6 30 25
+- hand: all 0 3 2 2 3 6 30 25
+- hand: all 0 3 2 3 3 6 30 25
+- hand: all 0 3 2 4 3 6 30 25
+- hand: all 0 3 2 1 3 6 31 25
+- hand: all 0 3 2 2 3 6 31 25
+- hand: all 0 3 2 3 3 6 31 25
+- hand: all 0 3 2 4 3 6 31 25
+- hand: all 0 3 2 0 3 0 0 25
+- hand: all 0 3 2 0 3 1 0 25
+- hand: all 0 3 2 0 3 6 0 25
+- hand: all 0 3 2 0 3 7 0 25
+- hand: all 0 3 3 1 -1 6 0 25
+- hand: all 0 3 3 1 0 6 0 25
+- hand: all 0 3 3 1 1 6 0 25
+- hand: all 0 3 3 1 2 6 0 25
+- hand: all 0 3 3 1 3 6 0 25
+- hand: all 0 3 3 1 4 6 0 25
+- hand: all 0 3 3 1 5 6 0 25
+- hand: all 0 3 3 1 6 6 0 25
+- hand: all 0 3 3 1 7 6 0 25
+- hand: all 0 3 3 1 8 6 0 25
+- hand: all 0 3 3 1 9 6 0 25
+- hand: all 0 3 3 1 10 6 0 25
+- hand: all 0 3 3 1 11 6 0 25
+- hand: all 0 3 3 1 12 6 0 25
+- hand: all 0 3 3 1 13 6 0 25
+- hand: all 0 3 3 1 14 6 0 25
+- hand: all 0 3 3 1 15 6 0 25
+- hand: all 0 3 3 1 16 6 0 25
+- hand: all 0 3 3 1 17 6 0 25
+- hand: all 0 3 3 1 18 6 0 25
+- hand: all 0 3 3 1 19 6 0 25
+- hand: all 0 3 3 1 20 6 0 25
+- hand: all 0 3 3 1 21 6 0 25
+- hand: all 0 3 3 2 -1 6 0 25
+- hand: all 0 3 3 2 0 6 0 25
+- hand: all 0 3 3 2 1 6 0 25
+- hand: all 0 3 3 2 2 6 0 25
+- hand: all 0 3 3 2 3 6 0 25
+- hand: all 0 3 3 2 4 6 0 25
+- hand: all 0 3 3 2 5 6 0 25
+- hand: all 0 3 3 2 6 6 0 25
+- hand: all 0 3 3 2 7 6 0 25
+- hand: all 0 3 3 2 8 6 0 25
+- hand: all 0 3 3 2 9 6 0 25
+- hand: all 0 3 3 2 10 6 0 25
+- hand: all 0 3 3 2 11 6 0 25
+- hand: all 0 3 3 2 12 6 0 25
+- hand: all 0 3 3 2 13 6 0 25
+- hand: all 0 3 3 2 14 6 0 25
+- hand: all 0 3 3 2 15 6 0 25
+- hand: all 0 3 3 2 16 6 0 25
+- hand: all 0 3 3 2 17 6 0 25
+- hand: all 0 3 3 2 18 6 0 25
+- hand: all 0 3 3 2 19 6 0 25
+- hand: all 0 3 3 2 20 6 0 25
+- hand: all 0 3 3 2 21 6 0 25
+- hand: all 0 3 3 3 -1 6 0 25
+- hand: all 0 3 3 3 0 6 0 25
+- hand: all 0 3 3 3 1 6 0 25
+- hand: all 0 3 3 3 2 6 0 25
+- hand: all 0 3 3 3 3 6 0 25
+- hand: all 0 3 3 3 4 6 0 25
+- hand: all 0 3 3 3 5 6 0 25
+- hand: all 0 3 3 3 6 6 0 25
+- hand: all 0 3 3 3 7 6 0 25
+- hand: all 0 3 3 3 8 6 0 25
+- hand: all 0 3 3 3 9 6 0 25
+- hand: all 0 3 3 3 10 6 0 25
+- hand: all 0 3 3 3 11 6 0 25
+- hand: all 0 3 3 3 12 6 0 25
+- hand: all 0 3 3 3 13 6 0 25
+- hand: all 0 3 3 3 14 6 0 25
+- hand: all 0 3 3 3 15 6 0 25
+- hand: all 0 3 3 3 16 6 0 25
+- hand: all 0 3 3 3 17 6 0 25
+- hand: all 0 3 3 3 18 6 0 25
+- hand: all 0 3 3 3 19 6 0 25
+- hand: all 0 3 3 3 20 6 0 25
+- hand: all 0 3 3 3 21 6 0 25
+- hand: all 0 3 3 4 -1 6 0 25
+- hand: all 0 3 3 4 0 6 0 25
+- hand: all 0 3 3 4 1 6 0 25
+- hand: all 0 3 3 4 2 6 0 25
+- hand: all 0 3 3 4 3 6 0 25
+- hand: all 0 3 3 4 4 6 0 25
+- hand: all 0 3 3 4 5 6 0 25
+- hand: all 0 3 3 4 6 6 0 25
+- hand: all 0 3 3 4 7 6 0 25
+- hand: all 0 3 3 4 8 6 0 25
+- hand: all 0 3 3 4 9 6 0 25
+- hand: all 0 3 3 4 10 6 0 25
+- hand: all 0 3 3 4 11 6 0 25
+- hand: all 0 3 3 4 12 6 0 25
+- hand: all 0 3 3 4 13 6 0 25
+- hand: all 0 3 3 4 14 6 0 25
+- hand: all 0 3 3 4 15 6 0 25
+- hand: all 0 3 3 4 16 6 0 25
+- hand: all 0 3 3 4 17 6 0 25
+- hand: all 0 3 3 4 18 6 0 25
+- hand: all 0 3 3 4 19 6 0 25
+- hand: all 0 3 3 4 20 6 0 25
+- hand: all 0 3 3 4 21 6 0 25
+- hand: all 0 3 3 1 3 6 0 25
+- hand: all 0 3 3 2 3 6 0 25
+- hand: all 0 3 3 3 3 6 0 25
+- hand: all 0 3 3 4 3 6 0 25
+- hand: all 0 3 3 1 3 6 1 25
+- hand: all 0 3 3 2 3 6 1 25
+- hand: all 0 3 3 3 3 6 1 25
+- hand: all 0 3 3 4 3 6 1 25
+- hand: all 0 3 3 1 3 6 28 25
+- hand: all 0 3 3 2 3 6 28 25
+- hand: all 0 3 3 3 3 6 28 25
+- hand: all 0 3 3 4 3 6 28 25
+- hand: all 0 3 3 1 3 6 29 25
+- hand: all 0 3 3 2 3 6 29 25
+- hand: all 0 3 3 3 3 6 29 25
+- hand: all 0 3 3 4 3 6 29 25
+- hand: all 0 3 3 1 3 6 30 25
+- hand: all 0 3 3 2 3 6 30 25
+- hand: all 0 3 3 3 3 6 30 25
+- hand: all 0 3 3 4 3 6 30 25
+- hand: all 0 3 3 1 3 6 31 25
+- hand: all 0 3 3 2 3 6 31 25
+- hand: all 0 3 3 3 3 6 31 25
+- hand: all 0 3 3 4 3 6 31 25
+- hand: all 0 3 3 0 3 0 0 25
+- hand: all 0 3 3 0 3 1 0 25
+- hand: all 0 3 3 0 3 6 0 25
+- hand: all 0 3 3 0 3 7 0 25
+- hand: all 0 3 4 1 -1 6 0 25
+- hand: all 0 3 4 1 0 6 0 25
+- hand: all 0 3 4 1 1 6 0 25
+- hand: all 0 3 4 1 2 6 0 25
+- hand: all 0 3 4 1 3 6 0 25
+- hand: all 0 3 4 1 4 6 0 25
+- hand: all 0 3 4 1 5 6 0 25
+- hand: all 0 3 4 1 6 6 0 25
+- hand: all 0 3 4 1 7 6 0 25
+- hand: all 0 3 4 1 8 6 0 25
+- hand: all 0 3 4 1 9 6 0 25
+- hand: all 0 3 4 1 10 6 0 25
+- hand: all 0 3 4 1 11 6 0 25
+- hand: all 0 3 4 1 12 6 0 25
+- hand: all 0 3 4 1 13 6 0 25
+- hand: all 0 3 4 1 14 6 0 25
+- hand: all 0 3 4 1 15 6 0 25
+- hand: all 0 3 4 1 16 6 0 25
+- hand: all 0 3 4 1 17 6 0 25
+- hand: all 0 3 4 1 18 6 0 25
+- hand: all 0 3 4 1 19 6 0 25
+- hand: all 0 3 4 1 20 6 0 25
+- hand: all 0 3 4 1 21 6 0 25
+- hand: all 0 3 4 2 -1 6 0 25
+- hand: all 0 3 4 2 0 6 0 25
+- hand: all 0 3 4 2 1 6 0 25
+- hand: all 0 3 4 2 2 6 0 25
+- hand: all 0 3 4 2 3 6 0 25
+- hand: all 0 3 4 2 4 6 0 25
+- hand: all 0 3 4 2 5 6 0 25
+- hand: all 0 3 4 2 6 6 0 25
+- hand: all 0 3 4 2 7 6 0 25
+- hand: all 0 3 4 2 8 6 0 25
+- hand: all 0 3 4 2 9 6 0 25
+- hand: all 0 3 4 2 10 6 0 25
+- hand: all 0 3 4 2 11 6 0 25
+- hand: all 0 3 4 2 12 6 0 25
+- hand: all 0 3 4 2 13 6 0 25
+- hand: all 0 3 4 2 14 6 0 25
+- hand: all 0 3 4 2 15 6 0 25
+- hand: all 0 3 4 2 16 6 0 25
+- hand: all 0 3 4 2 17 6 0 25
+- hand: all 0 3 4 2 18 6 0 25
+- hand: all 0 3 4 2 19 6 0 25
+- hand: all 0 3 4 2 20 6 0 25
+- hand: all 0 3 4 2 21 6 0 25
+- hand: all 0 3 4 3 -1 6 0 25
+- hand: all 0 3 4 3 0 6 0 25
+- hand: all 0 3 4 3 1 6 0 25
+- hand: all 0 3 4 3 2 6 0 25
+- hand: all 0 3 4 3 3 6 0 25
+- hand: all 0 3 4 3 4 6 0 25
+- hand: all 0 3 4 3 5 6 0 25
+- hand: all 0 3 4 3 6 6 0 25
+- hand: all 0 3 4 3 7 6 0 25
+- hand: all 0 3 4 3 8 6 0 25
+- hand: all 0 3 4 3 9 6 0 25
+- hand: all 0 3 4 3 10 6 0 25
+- hand: all 0 3 4 3 11 6 0 25
+- hand: all 0 3 4 3 12 6 0 25
+- hand: all 0 3 4 3 13 6 0 25
+- hand: all 0 3 4 3 14 6 0 25
+- hand: all 0 3 4 3 15 6 0 25
+- hand: all 0 3 4 3 16 6 0 25
+- hand: all 0 3 4 3 17 6 0 25
+- hand: all 0 3 4 3 18 6 0 25
+- hand: all 0 3 4 3 19 6 0 25
+- hand: all 0 3 4 3 20 6 0 25
+- hand: all 0 3 4 3 21 6 0 25
+- hand: all 0 3 4 4 -1 6 0 25
+- hand: all 0 3 4 4 0 6 0 25
+- hand: all 0 3 4 4 1 6 0 25
+- hand: all 0 3 4 4 2 6 0 25
+- hand: all 0 3 4 4 3 6 0 25
+- hand: all 0 3 4 4 4 6 0 25
+- hand: all 0 3 4 4 5 6 0 25
+- hand: all 0 3 4 4 6 6 0 25
+- hand: all 0 3 4 4 7 6 0 25
+- hand: all 0 3 4 4 8 6 0 25
+- hand: all 0 3 4 4 9 6 0 25
+- hand: all 0 3 4 4 10 6 0 25
+- hand: all 0 3 4 4 11 6 0 25
+- hand: all 0 3 4 4 12 6 0 25
+- hand: all 0 3 4 4 13 6 0 25
+- hand: all 0 3 4 4 14 6 0 25
+- hand: all 0 3 4 4 15 6 0 25
+- hand: all 0 3 4 4 16 6 0 25
+- hand: all 0 3 4 4 17 6 0 25
+- hand: all 0 3 4 4 18 6 0 25
+- hand: all 0 3 4 4 19 6 0 25
+- hand: all 0 3 4 4 20 6 0 25
+- hand: all 0 3 4 4 21 6 0 25
+- hand: all 0 3 4 1 3 6 0 25
+- hand: all 0 3 4 2 3 6 0 25
+- hand: all 0 3 4 3 3 6 0 25
+- hand: all 0 3 4 4 3 6 0 25
+- hand: all 0 3 4 1 3 6 1 25
+- hand: all 0 3 4 2 3 6 1 25
+- hand: all 0 3 4 3 3 6 1 25
+- hand: all 0 3 4 4 3 6 1 25
+- hand: all 0 3 4 1 3 6 28 25
+- hand: all 0 3 4 2 3 6 28 25
+- hand: all 0 3 4 3 3 6 28 25
+- hand: all 0 3 4 4 3 6 28 25
+- hand: all 0 3 4 1 3 6 29 25
+- hand: all 0 3 4 2 3 6 29 25
+- hand: all 0 3 4 3 3 6 29 25
+- hand: all 0 3 4 4 3 6 29 25
+- hand: all 0 3 4 1 3 6 30 25
+- hand: all 0 3 4 2 3 6 30 25
+- hand: all 0 3 4 3 3 6 30 25
+- hand: all 0 3 4 4 3 6 30 25
+- hand: all 0 3 4 1 3 6 31 25
+- hand: all 0 3 4 2 3 6 31 25
+- hand: all 0 3 4 3 3 6 31 25
+- hand: all 0 3 4 4 3 6 31 25
+- hand: all 0 3 4 0 3 0 0 25
+- hand: all 0 3 4 0 3 1 0 25
+- hand: all 0 3 4 0 3 6 0 25
+- hand: all 0 3 4 0 3 7 0 25
+- hand: all 0 3 5 1 -1 6 0 25
+- hand: all 0 3 5 1 0 6 0 25
+- hand: all 0 3 5 1 1 6 0 25
+- hand: all 0 3 5 1 2 6 0 25
+- hand: all 0 3 5 1 3 6 0 25
+- hand: all 0 3 5 1 4 6 0 25
+- hand: all 0 3 5 1 5 6 0 25
+- hand: all 0 3 5 1 6 6 0 25
+- hand: all 0 3 5 1 7 6 0 25
+- hand: all 0 3 5 1 8 6 0 25
+- hand: all 0 3 5 1 9 6 0 25
+- hand: all 0 3 5 1 10 6 0 25
+- hand: all 0 3 5 1 11 6 0 25
+- hand: all 0 3 5 1 12 6 0 25
+- hand: all 0 3 5 1 13 6 0 25
+- hand: all 0 3 5 1 14 6 0 25
+- hand: all 0 3 5 1 15 6 0 25
+- hand: all 0 3 5 1 16 6 0 25
+- hand: all 0 3 5 1 17 6 0 25
+- hand: all 0 3 5 1 18 6 0 25
+- hand: all 0 3 5 1 19 6 0 25
+- hand: all 0 3 5 1 20 6 0 25
+- hand: all 0 3 5 1 21 6 0 25
+- hand: all 0 3 5 2 -1 6 0 25
+- hand: all 0 3 5 2 0 6 0 25
+- hand: all 0 3 5 2 1 6 0 25
+- hand: all 0 3 5 2 2 6 0 25
+- hand: all 0 3 5 2 3 6 0 25
+- hand: all 0 3 5 2 4 6 0 25
+- hand: all 0 3 5 2 5 6 0 25
+- hand: all 0 3 5 2 6 6 0 25
+- hand: all 0 3 5 2 7 6 0 25
+- hand: all 0 3 5 2 8 6 0 25
+- hand: all 0 3 5 2 9 6 0 25
+- hand: all 0 3 5 2 10 6 0 25
+- hand: all 0 3 5 2 11 6 0 25
+- hand: all 0 3 5 2 12 6 0 25
+- hand: all 0 3 5 2 13 6 0 25
+- hand: all 0 3 5 2 14 6 0 25
+- hand: all 0 3 5 2 15 6 0 25
+- hand: all 0 3 5 2 16 6 0 25
+- hand: all 0 3 5 2 17 6 0 25
+- hand: all 0 3 5 2 18 6 0 25
+- hand: all 0 3 5 2 19 6 0 25
+- hand: all 0 3 5 2 20 6 0 25
+- hand: all 0 3 5 2 21 6 0 25
+- hand: all 0 3 5 3 -1 6 0 25
+- hand: all 0 3 5 3 0 6 0 25
+- hand: all 0 3 5 3 1 6 0 25
+- hand: all 0 3 5 3 2 6 0 25
+- hand: all 0 3 5 3 3 6 0 25
+- hand: all 0 3 5 3 4 6 0 25
+- hand: all 0 3 5 3 5 6 0 25
+- hand: all 0 3 5 3 6 6 0 25
+- hand: all 0 3 5 3 7 6 0 25
+- hand: all 0 3 5 3 8 6 0 25
+- hand: all 0 3 5 3 9 6 0 25
+- hand: all 0 3 5 3 10 6 0 25
+- hand: all 0 3 5 3 11 6 0 25
+- hand: all 0 3 5 3 12 6 0 25
+- hand: all 0 3 5 3 13 6 0 25
+- hand: all 0 3 5 3 14 6 0 25
+- hand: all 0 3 5 3 15 6 0 25
+- hand: all 0 3 5 3 16 6 0 25
+- hand: all 0 3 5 3 17 6 0 25
+- hand: all 0 3 5 3 18 6 0 25
+- hand: all 0 3 5 3 19 6 0 25
+- hand: all 0 3 5 3 20 6 0 25
+- hand: all 0 3 5 3 21 6 0 25
+- hand: all 0 3 5 4 -1 6 0 25
+- hand: all 0 3 5 4 0 6 0 25
+- hand: all 0 3 5 4 1 6 0 25
+- hand: all 0 3 5 4 2 6 0 25
+- hand: all 0 3 5 4 3 6 0 25
+- hand: all 0 3 5 4 4 6 0 25
+- hand: all 0 3 5 4 5 6 0 25
+- hand: all 0 3 5 4 6 6 0 25
+- hand: all 0 3 5 4 7 6 0 25
+- hand: all 0 3 5 4 8 6 0 25
+- hand: all 0 3 5 4 9 6 0 25
+- hand: all 0 3 5 4 10 6 0 25
+- hand: all 0 3 5 4 11 6 0 25
+- hand: all 0 3 5 4 12 6 0 25
+- hand: all 0 3 5 4 13 6 0 25
+- hand: all 0 3 5 4 14 6 0 25
+- hand: all 0 3 5 4 15 6 0 25
+- hand: all 0 3 5 4 16 6 0 25
+- hand: all 0 3 5 4 17 6 0 25
+- hand: all 0 3 5 4 18 6 0 25
+- hand: all 0 3 5 4 19 6 0 25
+- hand: all 0 3 5 4 20 6 0 25
+- hand: all 0 3 5 4 21 6 0 25
+- hand: all 0 3 5 1 3 6 0 25
+- hand: all 0 3 5 2 3 6 0 25
+- hand: all 0 3 5 3 3 6 0 25
+- hand: all 0 3 5 4 3 6 0 25
+- hand: all 0 3 5 1 3 6 1 25
+- hand: all 0 3 5 2 3 6 1 25
+- hand: all 0 3 5 3 3 6 1 25
+- hand: all 0 3 5 4 3 6 1 25
+- hand: all 0 3 5 1 3 6 28 25
+- hand: all 0 3 5 2 3 6 28 25
+- hand: all 0 3 5 3 3 6 28 25
+- hand: all 0 3 5 4 3 6 28 25
+- hand: all 0 3 5 1 3 6 29 25
+- hand: all 0 3 5 2 3 6 29 25
+- hand: all 0 3 5 3 3 6 29 25
+- hand: all 0 3 5 4 3 6 29 25
+- hand: all 0 3 5 1 3 6 30 25
+- hand: all 0 3 5 2 3 6 30 25
+- hand: all 0 3 5 3 3 6 30 25
+- hand: all 0 3 5 4 3 6 30 25
+- hand: all 0 3 5 1 3 6 31 25
+- hand: all 0 3 5 2 3 6 31 25
+- hand: all 0 3 5 3 3 6 31 25
+- hand: all 0 3 5 4 3 6 31 25
+- hand: all 0 3 5 0 3 0 0 25
+- hand: all 0 3 5 0 3 1 0 25
+- hand: all 0 3 5 0 3 6 0 25
+- hand: all 0 3 5 0 3 7 0 25
+- hand: all 0 3 6 1 -1 6 0 25
+- hand: all 0 3 6 1 0 6 0 25
+- hand: all 0 3 6 1 1 6 0 25
+- hand: all 0 3 6 1 2 6 0 25
+- hand: all 0 3 6 1 3 6 0 25
+- hand: all 0 3 6 1 4 6 0 25
+- hand: all 0 3 6 1 5 6 0 25
+- hand: all 0 3 6 1 6 6 0 25
+- hand: all 0 3 6 1 7 6 0 25
+- hand: all 0 3 6 1 8 6 0 25
+- hand: all 0 3 6 1 9 6 0 25
+- hand: all 0 3 6 1 10 6 0 25
+- hand: all 0 3 6 1 11 6 0 25
+- hand: all 0 3 6 1 12 6 0 25
+- hand: all 0 3 6 1 13 6 0 25
+- hand: all 0 3 6 1 14 6 0 25
+- hand: all 0 3 6 1 15 6 0 25
+- hand: all 0 3 6 1 16 6 0 25
+- hand: all 0 3 6 1 17 6 0 25
+- hand: all 0 3 6 1 18 6 0 25
+- hand: all 0 3 6 1 19 6 0 25
+- hand: all 0 3 6 1 20 6 0 25
+- hand: all 0 3 6 1 21 6 0 25
+- hand: all 0 3 6 2 -1 6 0 25
+- hand: all 0 3 6 2 0 6 0 25
+- hand: all 0 3 6 2 1 6 0 25
+- hand: all 0 3 6 2 2 6 0 25
+- hand: all 0 3 6 2 3 6 0 25
+- hand: all 0 3 6 2 4 6 0 25
+- hand: all 0 3 6 2 5 6 0 25
+- hand: all 0 3 6 2 6 6 0 25
+- hand: all 0 3 6 2 7 6 0 25
+- hand: all 0 3 6 2 8 6 0 25
+- hand: all 0 3 6 2 9 6 0 25
+- hand: all 0 3 6 2 10 6 0 25
+- hand: all 0 3 6 2 11 6 0 25
+- hand: all 0 3 6 2 12 6 0 25
+- hand: all 0 3 6 2 13 6 0 25
+- hand: all 0 3 6 2 14 6 0 25
+- hand: all 0 3 6 2 15 6 0 25
+- hand: all 0 3 6 2 16 6 0 25
+- hand: all 0 3 6 2 17 6 0 25
+- hand: all 0 3 6 2 18 6 0 25
+- hand: all 0 3 6 2 19 6 0 25
+- hand: all 0 3 6 2 20 6 0 25
+- hand: all 0 3 6 2 21 6 0 25
+- hand: all 0 3 6 3 -1 6 0 25
+- hand: all 0 3 6 3 0 6 0 25
+- hand: all 0 3 6 3 1 6 0 25
+- hand: all 0 3 6 3 2 6 0 25
+- hand: all 0 3 6 3 3 6 0 25
+- hand: all 0 3 6 3 4 6 0 25
+- hand: all 0 3 6 3 5 6 0 25
+- hand: all 0 3 6 3 6 6 0 25
+- hand: all 0 3 6 3 7 6 0 25
+- hand: all 0 3 6 3 8 6 0 25
+- hand: all 0 3 6 3 9 6 0 25
+- hand: all 0 3 6 3 10 6 0 25
+- hand: all 0 3 6 3 11 6 0 25
+- hand: all 0 3 6 3 12 6 0 25
+- hand: all 0 3 6 3 13 6 0 25
+- hand: all 0 3 6 3 14 6 0 25
+- hand: all 0 3 6 3 15 6 0 25
+- hand: all 0 3 6 3 16 6 0 25
+- hand: all 0 3 6 3 17 6 0 25
+- hand: all 0 3 6 3 18 6 0 25
+- hand: all 0 3 6 3 19 6 0 25
+- hand: all 0 3 6 3 20 6 0 25
+- hand: all 0 3 6 3 21 6 0 25
+- hand: all 0 3 6 4 -1 6 0 25
+- hand: all 0 3 6 4 0 6 0 25
+- hand: all 0 3 6 4 1 6 0 25
+- hand: all 0 3 6 4 2 6 0 25
+- hand: all 0 3 6 4 3 6 0 25
+- hand: all 0 3 6 4 4 6 0 25
+- hand: all 0 3 6 4 5 6 0 25
+- hand: all 0 3 6 4 6 6 0 25
+- hand: all 0 3 6 4 7 6 0 25
+- hand: all 0 3 6 4 8 6 0 25
+- hand: all 0 3 6 4 9 6 0 25
+- hand: all 0 3 6 4 10 6 0 25
+- hand: all 0 3 6 4 11 6 0 25
+- hand: all 0 3 6 4 12 6 0 25
+- hand: all 0 3 6 4 13 6 0 25
+- hand: all 0 3 6 4 14 6 0 25
+- hand: all 0 3 6 4 15 6 0 25
+- hand: all 0 3 6 4 16 6 0 25
+- hand: all 0 3 6 4 17 6 0 25
+- hand: all 0 3 6 4 18 6 0 25
+- hand: all 0 3 6 4 19 6 0 25
+- hand: all 0 3 6 4 20 6 0 25
+- hand: all 0 3 6 4 21 6 0 25
+- hand: all 0 3 6 1 3 6 0 25
+- hand: all 0 3 6 2 3 6 0 25
+- hand: all 0 3 6 3 3 6 0 25
+- hand: all 0 3 6 4 3 6 0 25
+- hand: all 0 3 6 1 3 6 1 25
+- hand: all 0 3 6 2 3 6 1 25
+- hand: all 0 3 6 3 3 6 1 25
+- hand: all 0 3 6 4 3 6 1 25
+- hand: all 0 3 6 1 3 6 28 25
+- hand: all 0 3 6 2 3 6 28 25
+- hand: all 0 3 6 3 3 6 28 25
+- hand: all 0 3 6 4 3 6 28 25
+- hand: all 0 3 6 1 3 6 29 25
+- hand: all 0 3 6 2 3 6 29 25
+- hand: all 0 3 6 3 3 6 29 25
+- hand: all 0 3 6 4 3 6 29 25
+- hand: all 0 3 6 1 3 6 30 25
+- hand: all 0 3 6 2 3 6 30 25
+- hand: all 0 3 6 3 3 6 30 25
+- hand: all 0 3 6 4 3 6 30 25
+- hand: all 0 3 6 1 3 6 31 25
+- hand: all 0 3 6 2 3 6 31 25
+- hand: all 0 3 6 3 3 6 31 25
+- hand: all 0 3 6 4 3 6 31 25
+- hand: all 0 3 6 0 3 0 0 25
+- hand: all 0 3 6 0 3 1 0 25
+- hand: all 0 3 6 0 3 6 0 25
+- hand: all 0 3 6 0 3 7 0 25
+- hand: all 0 3 7 1 -1 6 0 25
+- hand: all 0 3 7 1 0 6 0 25
+- hand: all 0 3 7 1 1 6 0 25
+- hand: all 0 3 7 1 2 6 0 25
+- hand: all 0 3 7 1 3 6 0 25
+- hand: all 0 3 7 1 4 6 0 25
+- hand: all 0 3 7 1 5 6 0 25
+- hand: all 0 3 7 1 6 6 0 25
+- hand: all 0 3 7 1 7 6 0 25
+- hand: all 0 3 7 1 8 6 0 25
+- hand: all 0 3 7 1 9 6 0 25
+- hand: all 0 3 7 1 10 6 0 25
+- hand: all 0 3 7 1 11 6 0 25
+- hand: all 0 3 7 1 12 6 0 25
+- hand: all 0 3 7 1 13 6 0 25
+- hand: all 0 3 7 1 14 6 0 25
+- hand: all 0 3 7 1 15 6 0 25
+- hand: all 0 3 7 1 16 6 0 25
+- hand: all 0 3 7 1 17 6 0 25
+- hand: all 0 3 7 1 18 6 0 25
+- hand: all 0 3 7 1 19 6 0 25
+- hand: all 0 3 7 1 20 6 0 25
+- hand: all 0 3 7 1 21 6 0 25
+- hand: all 0 3 7 2 -1 6 0 25
+- hand: all 0 3 7 2 0 6 0 25
+- hand: all 0 3 7 2 1 6 0 25
+- hand: all 0 3 7 2 2 6 0 25
+- hand: all 0 3 7 2 3 6 0 25
+- hand: all 0 3 7 2 4 6 0 25
+- hand: all 0 3 7 2 5 6 0 25
+- hand: all 0 3 7 2 6 6 0 25
+- hand: all 0 3 7 2 7 6 0 25
+- hand: all 0 3 7 2 8 6 0 25
+- hand: all 0 3 7 2 9 6 0 25
+- hand: all 0 3 7 2 10 6 0 25
+- hand: all 0 3 7 2 11 6 0 25
+- hand: all 0 3 7 2 12 6 0 25
+- hand: all 0 3 7 2 13 6 0 25
+- hand: all 0 3 7 2 14 6 0 25
+- hand: all 0 3 7 2 15 6 0 25
+- hand: all 0 3 7 2 16 6 0 25
+- hand: all 0 3 7 2 17 6 0 25
+- hand: all 0 3 7 2 18 6 0 25
+- hand: all 0 3 7 2 19 6 0 25
+- hand: all 0 3 7 2 20 6 0 25
+- hand: all 0 3 7 2 21 6 0 25
+- hand: all 0 3 7 3 -1 6 0 25
+- hand: all 0 3 7 3 0 6 0 25
+- hand: all 0 3 7 3 1 6 0 25
+- hand: all 0 3 7 3 2 6 0 25
+- hand: all 0 3 7 3 3 6 0 25
+- hand: all 0 3 7 3 4 6 0 25
+- hand: all 0 3 7 3 5 6 0 25
+- hand: all 0 3 7 3 6 6 0 25
+- hand: all 0 3 7 3 7 6 0 25
+- hand: all 0 3 7 3 8 6 0 25
+- hand: all 0 3 7 3 9 6 0 25
+- hand: all 0 3 7 3 10 6 0 25
+- hand: all 0 3 7 3 11 6 0 25
+- hand: all 0 3 7 3 12 6 0 25
+- hand: all 0 3 7 3 13 6 0 25
+- hand: all 0 3 7 3 14 6 0 25
+- hand: all 0 3 7 3 15 6 0 25
+- hand: all 0 3 7 3 16 6 0 25
+- hand: all 0 3 7 3 17 6 0 25
+- hand: all 0 3 7 3 18 6 0 25
+- hand: all 0 3 7 3 19 6 0 25
+- hand: all 0 3 7 3 20 6 0 25
+- hand: all 0 3 7 3 21 6 0 25
+- hand: all 0 3 7 4 -1 6 0 25
+- hand: all 0 3 7 4 0 6 0 25
+- hand: all 0 3 7 4 1 6 0 25
+- hand: all 0 3 7 4 2 6 0 25
+- hand: all 0 3 7 4 3 6 0 25
+- hand: all 0 3 7 4 4 6 0 25
+- hand: all 0 3 7 4 5 6 0 25
+- hand: all 0 3 7 4 6 6 0 25
+- hand: all 0 3 7 4 7 6 0 25
+- hand: all 0 3 7 4 8 6 0 25
+- hand: all 0 3 7 4 9 6 0 25
+- hand: all 0 3 7 4 10 6 0 25
+- hand: all 0 3 7 4 11 6 0 25
+- hand: all 0 3 7 4 12 6 0 25
+- hand: all 0 3 7 4 13 6 0 25
+- hand: all 0 3 7 4 14 6 0 25
+- hand: all 0 3 7 4 15 6 0 25
+- hand: all 0 3 7 4 16 6 0 25
+- hand: all 0 3 7 4 17 6 0 25
+- hand: all 0 3 7 4 18 6 0 25
+- hand: all 0 3 7 4 19 6 0 25
+- hand: all 0 3 7 4 20 6 0 25
+- hand: all 0 3 7 4 21 6 0 25
+- hand: all 0 3 7 1 3 6 0 25
+- hand: all 0 3 7 2 3 6 0 25
+- hand: all 0 3 7 3 3 6 0 25
+- hand: all 0 3 7 4 3 6 0 25
+- hand: all 0 3 7 1 3 6 1 25
+- hand: all 0 3 7 2 3 6 1 25
+- hand: all 0 3 7 3 3 6 1 25
+- hand: all 0 3 7 4 3 6 1 25
+- hand: all 0 3 7 1 3 6 28 25
+- hand: all 0 3 7 2 3 6 28 25
+- hand: all 0 3 7 3 3 6 28 25
+- hand: all 0 3 7 4 3 6 28 25
+- hand: all 0 3 7 1 3 6 29 25
+- hand: all 0 3 7 2 3 6 29 25
+- hand: all 0 3 7 3 3 6 29 25
+- hand: all 0 3 7 4 3 6 29 25
+- hand: all 0 3 7 1 3 6 30 25
+- hand: all 0 3 7 2 3 6 30 25
+- hand: all 0 3 7 3 3 6 30 25
+- hand: all 0 3 7 4 3 6 30 25
+- hand: all 0 3 7 1 3 6 31 25
+- hand: all 0 3 7 2 3 6 31 25
+- hand: all 0 3 7 3 3 6 31 25
+- hand: all 0 3 7 4 3 6 31 25
+- hand: all 0 3 7 0 3 0 0 25
+- hand: all 0 3 7 0 3 1 0 25
+- hand: all 0 3 7 0 3 6 0 25
+- hand: all 0 3 7 0 3 7 0 25
+- hand: all 0 3 8 1 -1 6 0 25
+- hand: all 0 3 8 1 0 6 0 25
+- hand: all 0 3 8 1 1 6 0 25
+- hand: all 0 3 8 1 2 6 0 25
+- hand: all 0 3 8 1 3 6 0 25
+- hand: all 0 3 8 1 4 6 0 25
+- hand: all 0 3 8 1 5 6 0 25
+- hand: all 0 3 8 1 6 6 0 25
+- hand: all 0 3 8 1 7 6 0 25
+- hand: all 0 3 8 1 8 6 0 25
+- hand: all 0 3 8 1 9 6 0 25
+- hand: all 0 3 8 1 10 6 0 25
+- hand: all 0 3 8 1 11 6 0 25
+- hand: all 0 3 8 1 12 6 0 25
+- hand: all 0 3 8 1 13 6 0 25
+- hand: all 0 3 8 1 14 6 0 25
+- hand: all 0 3 8 1 15 6 0 25
+- hand: all 0 3 8 1 16 6 0 25
+- hand: all 0 3 8 1 17 6 0 25
+- hand: all 0 3 8 1 18 6 0 25
+- hand: all 0 3 8 1 19 6 0 25
+- hand: all 0 3 8 1 20 6 0 25
+- hand: all 0 3 8 1 21 6 0 25
+- hand: all 0 3 8 2 -1 6 0 25
+- hand: all 0 3 8 2 0 6 0 25
+- hand: all 0 3 8 2 1 6 0 25
+- hand: all 0 3 8 2 2 6 0 25
+- hand: all 0 3 8 2 3 6 0 25
+- hand: all 0 3 8 2 4 6 0 25
+- hand: all 0 3 8 2 5 6 0 25
+- hand: all 0 3 8 2 6 6 0 25
+- hand: all 0 3 8 2 7 6 0 25
+- hand: all 0 3 8 2 8 6 0 25
+- hand: all 0 3 8 2 9 6 0 25
+- hand: all 0 3 8 2 10 6 0 25
+- hand: all 0 3 8 2 11 6 0 25
+- hand: all 0 3 8 2 12 6 0 25
+- hand: all 0 3 8 2 13 6 0 25
+- hand: all 0 3 8 2 14 6 0 25
+- hand: all 0 3 8 2 15 6 0 25
+- hand: all 0 3 8 2 16 6 0 25
+- hand: all 0 3 8 2 17 6 0 25
+- hand: all 0 3 8 2 18 6 0 25
+- hand: all 0 3 8 2 19 6 0 25
+- hand: all 0 3 8 2 20 6 0 25
+- hand: all 0 3 8 2 21 6 0 25
+- hand: all 0 3 8 3 -1 6 0 25
+- hand: all 0 3 8 3 0 6 0 25
+- hand: all 0 3 8 3 1 6 0 25
+- hand: all 0 3 8 3 2 6 0 25
+- hand: all 0 3 8 3 3 6 0 25
+- hand: all 0 3 8 3 4 6 0 25
+- hand: all 0 3 8 3 5 6 0 25
+- hand: all 0 3 8 3 6 6 0 25
+- hand: all 0 3 8 3 7 6 0 25
+- hand: all 0 3 8 3 8 6 0 25
+- hand: all 0 3 8 3 9 6 0 25
+- hand: all 0 3 8 3 10 6 0 25
+- hand: all 0 3 8 3 11 6 0 25
+- hand: all 0 3 8 3 12 6 0 25
+- hand: all 0 3 8 3 13 6 0 25
+- hand: all 0 3 8 3 14 6 0 25
+- hand: all 0 3 8 3 15 6 0 25
+- hand: all 0 3 8 3 16 6 0 25
+- hand: all 0 3 8 3 17 6 0 25
+- hand: all 0 3 8 3 18 6 0 25
+- hand: all 0 3 8 3 19 6 0 25
+- hand: all 0 3 8 3 20 6 0 25
+- hand: all 0 3 8 3 21 6 0 25
+- hand: all 0 3 8 4 -1 6 0 25
+- hand: all 0 3 8 4 0 6 0 25
+- hand: all 0 3 8 4 1 6 0 25
+- hand: all 0 3 8 4 2 6 0 25
+- hand: all 0 3 8 4 3 6 0 25
+- hand: all 0 3 8 4 4 6 0 25
+- hand: all 0 3 8 4 5 6 0 25
+- hand: all 0 3 8 4 6 6 0 25
+- hand: all 0 3 8 4 7 6 0 25
+- hand: all 0 3 8 4 8 6 0 25
+- hand: all 0 3 8 4 9 6 0 25
+- hand: all 0 3 8 4 10 6 0 25
+- hand: all 0 3 8 4 11 6 0 25
+- hand: all 0 3 8 4 12 6 0 25
+- hand: all 0 3 8 4 13 6 0 25
+- hand: all 0 3 8 4 14 6 0 25
+- hand: all 0 3 8 4 15 6 0 25
+- hand: all 0 3 8 4 16 6 0 25
+- hand: all 0 3 8 4 17 6 0 25
+- hand: all 0 3 8 4 18 6 0 25
+- hand: all 0 3 8 4 19 6 0 25
+- hand: all 0 3 8 4 20 6 0 25
+- hand: all 0 3 8 4 21 6 0 25
+- hand: all 0 3 8 1 3 6 0 25
+- hand: all 0 3 8 2 3 6 0 25
+- hand: all 0 3 8 3 3 6 0 25
+- hand: all 0 3 8 4 3 6 0 25
+- hand: all 0 3 8 1 3 6 1 25
+- hand: all 0 3 8 2 3 6 1 25
+- hand: all 0 3 8 3 3 6 1 25
+- hand: all 0 3 8 4 3 6 1 25
+- hand: all 0 3 8 1 3 6 28 25
+- hand: all 0 3 8 2 3 6 28 25
+- hand: all 0 3 8 3 3 6 28 25
+- hand: all 0 3 8 4 3 6 28 25
+- hand: all 0 3 8 1 3 6 29 25
+- hand: all 0 3 8 2 3 6 29 25
+- hand: all 0 3 8 3 3 6 29 25
+- hand: all 0 3 8 4 3 6 29 25
+- hand: all 0 3 8 1 3 6 30 25
+- hand: all 0 3 8 2 3 6 30 25
+- hand: all 0 3 8 3 3 6 30 25
+- hand: all 0 3 8 4 3 6 30 25
+- hand: all 0 3 8 1 3 6 31 25
+- hand: all 0 3 8 2 3 6 31 25
+- hand: all 0 3 8 3 3 6 31 25
+- hand: all 0 3 8 4 3 6 31 25
+- hand: all 0 3 8 0 3 0 0 25
+- hand: all 0 3 8 0 3 1 0 25
+- hand: all 0 3 8 0 3 6 0 25
+- hand: all 0 3 8 0 3 7 0 25
+- hand: all 0 3 9 1 -1 6 0 25
+- hand: all 0 3 9 1 0 6 0 25
+- hand: all 0 3 9 1 1 6 0 25
+- hand: all 0 3 9 1 2 6 0 25
+- hand: all 0 3 9 1 3 6 0 25
+- hand: all 0 3 9 1 4 6 0 25
+- hand: all 0 3 9 1 5 6 0 25
+- hand: all 0 3 9 1 6 6 0 25
+- hand: all 0 3 9 1 7 6 0 25
+- hand: all 0 3 9 1 8 6 0 25
+- hand: all 0 3 9 1 9 6 0 25
+- hand: all 0 3 9 1 10 6 0 25
+- hand: all 0 3 9 1 11 6 0 25
+- hand: all 0 3 9 1 12 6 0 25
+- hand: all 0 3 9 1 13 6 0 25
+- hand: all 0 3 9 1 14 6 0 25
+- hand: all 0 3 9 1 15 6 0 25
+- hand: all 0 3 9 1 16 6 0 25
+- hand: all 0 3 9 1 17 6 0 25
+- hand: all 0 3 9 1 18 6 0 25
+- hand: all 0 3 9 1 19 6 0 25
+- hand: all 0 3 9 1 20 6 0 25
+- hand: all 0 3 9 1 21 6 0 25
+- hand: all 0 3 9 2 -1 6 0 25
+- hand: all 0 3 9 2 0 6 0 25
+- hand: all 0 3 9 2 1 6 0 25
+- hand: all 0 3 9 2 2 6 0 25
+- hand: all 0 3 9 2 3 6 0 25
+- hand: all 0 3 9 2 4 6 0 25
+- hand: all 0 3 9 2 5 6 0 25
+- hand: all 0 3 9 2 6 6 0 25
+- hand: all 0 3 9 2 7 6 0 25
+- hand: all 0 3 9 2 8 6 0 25
+- hand: all 0 3 9 2 9 6 0 25
+- hand: all 0 3 9 2 10 6 0 25
+- hand: all 0 3 9 2 11 6 0 25
+- hand: all 0 3 9 2 12 6 0 25
+- hand: all 0 3 9 2 13 6 0 25
+- hand: all 0 3 9 2 14 6 0 25
+- hand: all 0 3 9 2 15 6 0 25
+- hand: all 0 3 9 2 16 6 0 25
+- hand: all 0 3 9 2 17 6 0 25
+- hand: all 0 3 9 2 18 6 0 25
+- hand: all 0 3 9 2 19 6 0 25
+- hand: all 0 3 9 2 20 6 0 25
+- hand: all 0 3 9 2 21 6 0 25
+- hand: all 0 3 9 3 -1 6 0 25
+- hand: all 0 3 9 3 0 6 0 25
+- hand: all 0 3 9 3 1 6 0 25
+- hand: all 0 3 9 3 2 6 0 25
+- hand: all 0 3 9 3 3 6 0 25
+- hand: all 0 3 9 3 4 6 0 25
+- hand: all 0 3 9 3 5 6 0 25
+- hand: all 0 3 9 3 6 6 0 25
+- hand: all 0 3 9 3 7 6 0 25
+- hand: all 0 3 9 3 8 6 0 25
+- hand: all 0 3 9 3 9 6 0 25
+- hand: all 0 3 9 3 10 6 0 25
+- hand: all 0 3 9 3 11 6 0 25
+- hand: all 0 3 9 3 12 6 0 25
+- hand: all 0 3 9 3 13 6 0 25
+- hand: all 0 3 9 3 14 6 0 25
+- hand: all 0 3 9 3 15 6 0 25
+- hand: all 0 3 9 3 16 6 0 25
+- hand: all 0 3 9 3 17 6 0 25
+- hand: all 0 3 9 3 18 6 0 25
+- hand: all 0 3 9 3 19 6 0 25
+- hand: all 0 3 9 3 20 6 0 25
+- hand: all 0 3 9 3 21 6 0 25
+- hand: all 0 3 9 4 -1 6 0 25
+- hand: all 0 3 9 4 0 6 0 25
+- hand: all 0 3 9 4 1 6 0 25
+- hand: all 0 3 9 4 2 6 0 25
+- hand: all 0 3 9 4 3 6 0 25
+- hand: all 0 3 9 4 4 6 0 25
+- hand: all 0 3 9 4 5 6 0 25
+- hand: all 0 3 9 4 6 6 0 25
+- hand: all 0 3 9 4 7 6 0 25
+- hand: all 0 3 9 4 8 6 0 25
+- hand: all 0 3 9 4 9 6 0 25
+- hand: all 0 3 9 4 10 6 0 25
+- hand: all 0 3 9 4 11 6 0 25
+- hand: all 0 3 9 4 12 6 0 25
+- hand: all 0 3 9 4 13 6 0 25
+- hand: all 0 3 9 4 14 6 0 25
+- hand: all 0 3 9 4 15 6 0 25
+- hand: all 0 3 9 4 16 6 0 25
+- hand: all 0 3 9 4 17 6 0 25
+- hand: all 0 3 9 4 18 6 0 25
+- hand: all 0 3 9 4 19 6 0 25
+- hand: all 0 3 9 4 20 6 0 25
+- hand: all 0 3 9 4 21 6 0 25
+- hand: all 0 3 9 1 3 6 0 25
+- hand: all 0 3 9 2 3 6 0 25
+- hand: all 0 3 9 3 3 6 0 25
+- hand: all 0 3 9 4 3 6 0 25
+- hand: all 0 3 9 1 3 6 1 25
+- hand: all 0 3 9 2 3 6 1 25
+- hand: all 0 3 9 3 3 6 1 25
+- hand: all 0 3 9 4 3 6 1 25
+- hand: all 0 3 9 1 3 6 28 25
+- hand: all 0 3 9 2 3 6 28 25
+- hand: all 0 3 9 3 3 6 28 25
+- hand: all 0 3 9 4 3 6 28 25
+- hand: all 0 3 9 1 3 6 29 25
+- hand: all 0 3 9 2 3 6 29 25
+- hand: all 0 3 9 3 3 6 29 25
+- hand: all 0 3 9 4 3 6 29 25
+- hand: all 0 3 9 1 3 6 30 25
+- hand: all 0 3 9 2 3 6 30 25
+- hand: all 0 3 9 3 3 6 30 25
+- hand: all 0 3 9 4 3 6 30 25
+- hand: all 0 3 9 1 3 6 31 25
+- hand: all 0 3 9 2 3 6 31 25
+- hand: all 0 3 9 3 3 6 31 25
+- hand: all 0 3 9 4 3 6 31 25
+- hand: all 0 3 9 0 3 0 0 25
+- hand: all 0 3 9 0 3 1 0 25
+- hand: all 0 3 9 0 3 6 0 25
+- hand: all 0 3 9 0 3 7 0 25
+- hand: all 0 3 10 1 -1 6 0 25
+- hand: all 0 3 10 1 0 6 0 25
+- hand: all 0 3 10 1 1 6 0 25
+- hand: all 0 3 10 1 2 6 0 25
+- hand: all 0 3 10 1 3 6 0 25
+- hand: all 0 3 10 1 4 6 0 25
+- hand: all 0 3 10 1 5 6 0 25
+- hand: all 0 3 10 1 6 6 0 25
+- hand: all 0 3 10 1 7 6 0 25
+- hand: all 0 3 10 1 8 6 0 25
+- hand: all 0 3 10 1 9 6 0 25
+- hand: all 0 3 10 1 10 6 0 25
+- hand: all 0 3 10 1 11 6 0 25
+- hand: all 0 3 10 1 12 6 0 25
+- hand: all 0 3 10 1 13 6 0 25
+- hand: all 0 3 10 1 14 6 0 25
+- hand: all 0 3 10 1 15 6 0 25
+- hand: all 0 3 10 1 16 6 0 25
+- hand: all 0 3 10 1 17 6 0 25
+- hand: all 0 3 10 1 18 6 0 25
+- hand: all 0 3 10 1 19 6 0 25
+- hand: all 0 3 10 1 20 6 0 25
+- hand: all 0 3 10 1 21 6 0 25
+- hand: all 0 3 10 2 -1 6 0 25
+- hand: all 0 3 10 2 0 6 0 25
+- hand: all 0 3 10 2 1 6 0 25
+- hand: all 0 3 10 2 2 6 0 25
+- hand: all 0 3 10 2 3 6 0 25
+- hand: all 0 3 10 2 4 6 0 25
+- hand: all 0 3 10 2 5 6 0 25
+- hand: all 0 3 10 2 6 6 0 25
+- hand: all 0 3 10 2 7 6 0 25
+- hand: all 0 3 10 2 8 6 0 25
+- hand: all 0 3 10 2 9 6 0 25
+- hand: all 0 3 10 2 10 6 0 25
+- hand: all 0 3 10 2 11 6 0 25
+- hand: all 0 3 10 2 12 6 0 25
+- hand: all 0 3 10 2 13 6 0 25
+- hand: all 0 3 10 2 14 6 0 25
+- hand: all 0 3 10 2 15 6 0 25
+- hand: all 0 3 10 2 16 6 0 25
+- hand: all 0 3 10 2 17 6 0 25
+- hand: all 0 3 10 2 18 6 0 25
+- hand: all 0 3 10 2 19 6 0 25
+- hand: all 0 3 10 2 20 6 0 25
+- hand: all 0 3 10 2 21 6 0 25
+- hand: all 0 3 10 3 -1 6 0 25
+- hand: all 0 3 10 3 0 6 0 25
+- hand: all 0 3 10 3 1 6 0 25
+- hand: all 0 3 10 3 2 6 0 25
+- hand: all 0 3 10 3 3 6 0 25
+- hand: all 0 3 10 3 4 6 0 25
+- hand: all 0 3 10 3 5 6 0 25
+- hand: all 0 3 10 3 6 6 0 25
+- hand: all 0 3 10 3 7 6 0 25
+- hand: all 0 3 10 3 8 6 0 25
+- hand: all 0 3 10 3 9 6 0 25
+- hand: all 0 3 10 3 10 6 0 25
+- hand: all 0 3 10 3 11 6 0 25
+- hand: all 0 3 10 3 12 6 0 25
+- hand: all 0 3 10 3 13 6 0 25
+- hand: all 0 3 10 3 14 6 0 25
+- hand: all 0 3 10 3 15 6 0 25
+- hand: all 0 3 10 3 16 6 0 25
+- hand: all 0 3 10 3 17 6 0 25
+- hand: all 0 3 10 3 18 6 0 25
+- hand: all 0 3 10 3 19 6 0 25
+- hand: all 0 3 10 3 20 6 0 25
+- hand: all 0 3 10 3 21 6 0 25
+- hand: all 0 3 10 4 -1 6 0 25
+- hand: all 0 3 10 4 0 6 0 25
+- hand: all 0 3 10 4 1 6 0 25
+- hand: all 0 3 10 4 2 6 0 25
+- hand: all 0 3 10 4 3 6 0 25
+- hand: all 0 3 10 4 4 6 0 25
+- hand: all 0 3 10 4 5 6 0 25
+- hand: all 0 3 10 4 6 6 0 25
+- hand: all 0 3 10 4 7 6 0 25
+- hand: all 0 3 10 4 8 6 0 25
+- hand: all 0 3 10 4 9 6 0 25
+- hand: all 0 3 10 4 10 6 0 25
+- hand: all 0 3 10 4 11 6 0 25
+- hand: all 0 3 10 4 12 6 0 25
+- hand: all 0 3 10 4 13 6 0 25
+- hand: all 0 3 10 4 14 6 0 25
+- hand: all 0 3 10 4 15 6 0 25
+- hand: all 0 3 10 4 16 6 0 25
+- hand: all 0 3 10 4 17 6 0 25
+- hand: all 0 3 10 4 18 6 0 25
+- hand: all 0 3 10 4 19 6 0 25
+- hand: all 0 3 10 4 20 6 0 25
+- hand: all 0 3 10 4 21 6 0 25
+- hand: all 0 3 10 1 3 6 0 25
+- hand: all 0 3 10 2 3 6 0 25
+- hand: all 0 3 10 3 3 6 0 25
+- hand: all 0 3 10 4 3 6 0 25
+- hand: all 0 3 10 1 3 6 1 25
+- hand: all 0 3 10 2 3 6 1 25
+- hand: all 0 3 10 3 3 6 1 25
+- hand: all 0 3 10 4 3 6 1 25
+- hand: all 0 3 10 1 3 6 28 25
+- hand: all 0 3 10 2 3 6 28 25
+- hand: all 0 3 10 3 3 6 28 25
+- hand: all 0 3 10 4 3 6 28 25
+- hand: all 0 3 10 1 3 6 29 25
+- hand: all 0 3 10 2 3 6 29 25
+- hand: all 0 3 10 3 3 6 29 25
+- hand: all 0 3 10 4 3 6 29 25
+- hand: all 0 3 10 1 3 6 30 25
+- hand: all 0 3 10 2 3 6 30 25
+- hand: all 0 3 10 3 3 6 30 25
+- hand: all 0 3 10 4 3 6 30 25
+- hand: all 0 3 10 1 3 6 31 25
+- hand: all 0 3 10 2 3 6 31 25
+- hand: all 0 3 10 3 3 6 31 25
+- hand: all 0 3 10 4 3 6 31 25
+- hand: all 0 3 10 0 3 0 0 25
+- hand: all 0 3 10 0 3 1 0 25
+- hand: all 0 3 10 0 3 6 0 25
+- hand: all 0 3 10 0 3 7 0 25
+- hand: all 0 4 -1 1 -1 6 0 25
+- hand: all 0 4 -1 1 0 6 0 25
+- hand: all 0 4 -1 1 1 6 0 25
+- hand: all 0 4 -1 1 2 6 0 25
+- hand: all 0 4 -1 1 3 6 0 25
+- hand: all 0 4 -1 1 4 6 0 25
+- hand: all 0 4 -1 1 5 6 0 25
+- hand: all 0 4 -1 1 6 6 0 25
+- hand: all 0 4 -1 1 7 6 0 25
+- hand: all 0 4 -1 1 8 6 0 25
+- hand: all 0 4 -1 1 9 6 0 25
+- hand: all 0 4 -1 1 10 6 0 25
+- hand: all 0 4 -1 1 11 6 0 25
+- hand: all 0 4 -1 1 12 6 0 25
+- hand: all 0 4 -1 1 13 6 0 25
+- hand: all 0 4 -1 1 14 6 0 25
+- hand: all 0 4 -1 1 15 6 0 25
+- hand: all 0 4 -1 1 16 6 0 25
+- hand: all 0 4 -1 1 17 6 0 25
+- hand: all 0 4 -1 1 18 6 0 25
+- hand: all 0 4 -1 1 19 6 0 25
+- hand: all 0 4 -1 1 20 6 0 25
+- hand: all 0 4 -1 1 21 6 0 25
+- hand: all 0 4 -1 2 -1 6 0 25
+- hand: all 0 4 -1 2 0 6 0 25
+- hand: all 0 4 -1 2 1 6 0 25
+- hand: all 0 4 -1 2 2 6 0 25
+- hand: all 0 4 -1 2 3 6 0 25
+- hand: all 0 4 -1 2 4 6 0 25
+- hand: all 0 4 -1 2 5 6 0 25
+- hand: all 0 4 -1 2 6 6 0 25
+- hand: all 0 4 -1 2 7 6 0 25
+- hand: all 0 4 -1 2 8 6 0 25
+- hand: all 0 4 -1 2 9 6 0 25
+- hand: all 0 4 -1 2 10 6 0 25
+- hand: all 0 4 -1 2 11 6 0 25
+- hand: all 0 4 -1 2 12 6 0 25
+- hand: all 0 4 -1 2 13 6 0 25
+- hand: all 0 4 -1 2 14 6 0 25
+- hand: all 0 4 -1 2 15 6 0 25
+- hand: all 0 4 -1 2 16 6 0 25
+- hand: all 0 4 -1 2 17 6 0 25
+- hand: all 0 4 -1 2 18 6 0 25
+- hand: all 0 4 -1 2 19 6 0 25
+- hand: all 0 4 -1 2 20 6 0 25
+- hand: all 0 4 -1 2 21 6 0 25
+- hand: all 0 4 -1 3 -1 6 0 25
+- hand: all 0 4 -1 3 0 6 0 25
+- hand: all 0 4 -1 3 1 6 0 25
+- hand: all 0 4 -1 3 2 6 0 25
+- hand: all 0 4 -1 3 3 6 0 25
+- hand: all 0 4 -1 3 4 6 0 25
+- hand: all 0 4 -1 3 5 6 0 25
+- hand: all 0 4 -1 3 6 6 0 25
+- hand: all 0 4 -1 3 7 6 0 25
+- hand: all 0 4 -1 3 8 6 0 25
+- hand: all 0 4 -1 3 9 6 0 25
+- hand: all 0 4 -1 3 10 6 0 25
+- hand: all 0 4 -1 3 11 6 0 25
+- hand: all 0 4 -1 3 12 6 0 25
+- hand: all 0 4 -1 3 13 6 0 25
+- hand: all 0 4 -1 3 14 6 0 25
+- hand: all 0 4 -1 3 15 6 0 25
+- hand: all 0 4 -1 3 16 6 0 25
+- hand: all 0 4 -1 3 17 6 0 25
+- hand: all 0 4 -1 3 18 6 0 25
+- hand: all 0 4 -1 3 19 6 0 25
+- hand: all 0 4 -1 3 20 6 0 25
+- hand: all 0 4 -1 3 21 6 0 25
+- hand: all 0 4 -1 4 -1 6 0 25
+- hand: all 0 4 -1 4 0 6 0 25
+- hand: all 0 4 -1 4 1 6 0 25
+- hand: all 0 4 -1 4 2 6 0 25
+- hand: all 0 4 -1 4 3 6 0 25
+- hand: all 0 4 -1 4 4 6 0 25
+- hand: all 0 4 -1 4 5 6 0 25
+- hand: all 0 4 -1 4 6 6 0 25
+- hand: all 0 4 -1 4 7 6 0 25
+- hand: all 0 4 -1 4 8 6 0 25
+- hand: all 0 4 -1 4 9 6 0 25
+- hand: all 0 4 -1 4 10 6 0 25
+- hand: all 0 4 -1 4 11 6 0 25
+- hand: all 0 4 -1 4 12 6 0 25
+- hand: all 0 4 -1 4 13 6 0 25
+- hand: all 0 4 -1 4 14 6 0 25
+- hand: all 0 4 -1 4 15 6 0 25
+- hand: all 0 4 -1 4 16 6 0 25
+- hand: all 0 4 -1 4 17 6 0 25
+- hand: all 0 4 -1 4 18 6 0 25
+- hand: all 0 4 -1 4 19 6 0 25
+- hand: all 0 4 -1 4 20 6 0 25
+- hand: all 0 4 -1 4 21 6 0 25
+- hand: all 0 4 -1 1 3 6 0 25
+- hand: all 0 4 -1 2 3 6 0 25
+- hand: all 0 4 -1 3 3 6 0 25
+- hand: all 0 4 -1 4 3 6 0 25
+- hand: all 0 4 -1 1 3 6 1 25
+- hand: all 0 4 -1 2 3 6 1 25
+- hand: all 0 4 -1 3 3 6 1 25
+- hand: all 0 4 -1 4 3 6 1 25
+- hand: all 0 4 -1 1 3 6 28 25
+- hand: all 0 4 -1 2 3 6 28 25
+- hand: all 0 4 -1 3 3 6 28 25
+- hand: all 0 4 -1 4 3 6 28 25
+- hand: all 0 4 -1 1 3 6 29 25
+- hand: all 0 4 -1 2 3 6 29 25
+- hand: all 0 4 -1 3 3 6 29 25
+- hand: all 0 4 -1 4 3 6 29 25
+- hand: all 0 4 -1 1 3 6 30 25
+- hand: all 0 4 -1 2 3 6 30 25
+- hand: all 0 4 -1 3 3 6 30 25
+- hand: all 0 4 -1 4 3 6 30 25
+- hand: all 0 4 -1 1 3 6 31 25
+- hand: all 0 4 -1 2 3 6 31 25
+- hand: all 0 4 -1 3 3 6 31 25
+- hand: all 0 4 -1 4 3 6 31 25
+- hand: all 0 4 -1 0 3 0 0 25
+- hand: all 0 4 -1 0 3 1 0 25
+- hand: all 0 4 -1 0 3 6 0 25
+- hand: all 0 4 -1 0 3 7 0 25
+- hand: all 0 4 0 1 -1 6 0 25
+- hand: all 0 4 0 1 0 6 0 25
+- hand: all 0 4 0 1 1 6 0 25
+- hand: all 0 4 0 1 2 6 0 25
+- hand: all 0 4 0 1 3 6 0 25
+- hand: all 0 4 0 1 4 6 0 25
+- hand: all 0 4 0 1 5 6 0 25
+- hand: all 0 4 0 1 6 6 0 25
+- hand: all 0 4 0 1 7 6 0 25
+- hand: all 0 4 0 1 8 6 0 25
+- hand: all 0 4 0 1 9 6 0 25
+- hand: all 0 4 0 1 10 6 0 25
+- hand: all 0 4 0 1 11 6 0 25
+- hand: all 0 4 0 1 12 6 0 25
+- hand: all 0 4 0 1 13 6 0 25
+- hand: all 0 4 0 1 14 6 0 25
+- hand: all 0 4 0 1 15 6 0 25
+- hand: all 0 4 0 1 16 6 0 25
+- hand: all 0 4 0 1 17 6 0 25
+- hand: all 0 4 0 1 18 6 0 25
+- hand: all 0 4 0 1 19 6 0 25
+- hand: all 0 4 0 1 20 6 0 25
+- hand: all 0 4 0 1 21 6 0 25
+- hand: all 0 4 0 2 -1 6 0 25
+- hand: all 0 4 0 2 0 6 0 25
+- hand: all 0 4 0 2 1 6 0 25
+- hand: all 0 4 0 2 2 6 0 25
+- hand: all 0 4 0 2 3 6 0 25
+- hand: all 0 4 0 2 4 6 0 25
+- hand: all 0 4 0 2 5 6 0 25
+- hand: all 0 4 0 2 6 6 0 25
+- hand: all 0 4 0 2 7 6 0 25
+- hand: all 0 4 0 2 8 6 0 25
+- hand: all 0 4 0 2 9 6 0 25
+- hand: all 0 4 0 2 10 6 0 25
+- hand: all 0 4 0 2 11 6 0 25
+- hand: all 0 4 0 2 12 6 0 25
+- hand: all 0 4 0 2 13 6 0 25
+- hand: all 0 4 0 2 14 6 0 25
+- hand: all 0 4 0 2 15 6 0 25
+- hand: all 0 4 0 2 16 6 0 25
+- hand: all 0 4 0 2 17 6 0 25
+- hand: all 0 4 0 2 18 6 0 25
+- hand: all 0 4 0 2 19 6 0 25
+- hand: all 0 4 0 2 20 6 0 25
+- hand: all 0 4 0 2 21 6 0 25
+- hand: all 0 4 0 3 -1 6 0 25
+- hand: all 0 4 0 3 0 6 0 25
+- hand: all 0 4 0 3 1 6 0 25
+- hand: all 0 4 0 3 2 6 0 25
+- hand: all 0 4 0 3 3 6 0 25
+- hand: all 0 4 0 3 4 6 0 25
+- hand: all 0 4 0 3 5 6 0 25
+- hand: all 0 4 0 3 6 6 0 25
+- hand: all 0 4 0 3 7 6 0 25
+- hand: all 0 4 0 3 8 6 0 25
+- hand: all 0 4 0 3 9 6 0 25
+- hand: all 0 4 0 3 10 6 0 25
+- hand: all 0 4 0 3 11 6 0 25
+- hand: all 0 4 0 3 12 6 0 25
+- hand: all 0 4 0 3 13 6 0 25
+- hand: all 0 4 0 3 14 6 0 25
+- hand: all 0 4 0 3 15 6 0 25
+- hand: all 0 4 0 3 16 6 0 25
+- hand: all 0 4 0 3 17 6 0 25
+- hand: all 0 4 0 3 18 6 0 25
+- hand: all 0 4 0 3 19 6 0 25
+- hand: all 0 4 0 3 20 6 0 25
+- hand: all 0 4 0 3 21 6 0 25
+- hand: all 0 4 0 4 -1 6 0 25
+- hand: all 0 4 0 4 0 6 0 25
+- hand: all 0 4 0 4 1 6 0 25
+- hand: all 0 4 0 4 2 6 0 25
+- hand: all 0 4 0 4 3 6 0 25
+- hand: all 0 4 0 4 4 6 0 25
+- hand: all 0 4 0 4 5 6 0 25
+- hand: all 0 4 0 4 6 6 0 25
+- hand: all 0 4 0 4 7 6 0 25
+- hand: all 0 4 0 4 8 6 0 25
+- hand: all 0 4 0 4 9 6 0 25
+- hand: all 0 4 0 4 10 6 0 25
+- hand: all 0 4 0 4 11 6 0 25
+- hand: all 0 4 0 4 12 6 0 25
+- hand: all 0 4 0 4 13 6 0 25
+- hand: all 0 4 0 4 14 6 0 25
+- hand: all 0 4 0 4 15 6 0 25
+- hand: all 0 4 0 4 16 6 0 25
+- hand: all 0 4 0 4 17 6 0 25
+- hand: all 0 4 0 4 18 6 0 25
+- hand: all 0 4 0 4 19 6 0 25
+- hand: all 0 4 0 4 20 6 0 25
+- hand: all 0 4 0 4 21 6 0 25
+- hand: all 0 4 0 1 3 6 0 25
+- hand: all 0 4 0 2 3 6 0 25
+- hand: all 0 4 0 3 3 6 0 25
+- hand: all 0 4 0 4 3 6 0 25
+- hand: all 0 4 0 1 3 6 1 25
+- hand: all 0 4 0 2 3 6 1 25
+- hand: all 0 4 0 3 3 6 1 25
+- hand: all 0 4 0 4 3 6 1 25
+- hand: all 0 4 0 1 3 6 28 25
+- hand: all 0 4 0 2 3 6 28 25
+- hand: all 0 4 0 3 3 6 28 25
+- hand: all 0 4 0 4 3 6 28 25
+- hand: all 0 4 0 1 3 6 29 25
+- hand: all 0 4 0 2 3 6 29 25
+- hand: all 0 4 0 3 3 6 29 25
+- hand: all 0 4 0 4 3 6 29 25
+- hand: all 0 4 0 1 3 6 30 25
+- hand: all 0 4 0 2 3 6 30 25
+- hand: all 0 4 0 3 3 6 30 25
+- hand: all 0 4 0 4 3 6 30 25
+- hand: all 0 4 0 1 3 6 31 25
+- hand: all 0 4 0 2 3 6 31 25
+- hand: all 0 4 0 3 3 6 31 25
+- hand: all 0 4 0 4 3 6 31 25
+- hand: all 0 4 0 0 3 0 0 25
+- hand: all 0 4 0 0 3 1 0 25
+- hand: all 0 4 0 0 3 6 0 25
+- hand: all 0 4 0 0 3 7 0 25
+- hand: all 0 4 1 1 -1 6 0 25
+- hand: all 0 4 1 1 0 6 0 25
+- hand: all 0 4 1 1 1 6 0 25
+- hand: all 0 4 1 1 2 6 0 25
+- hand: all 0 4 1 1 3 6 0 25
+- hand: all 0 4 1 1 4 6 0 25
+- hand: all 0 4 1 1 5 6 0 25
+- hand: all 0 4 1 1 6 6 0 25
+- hand: all 0 4 1 1 7 6 0 25
+- hand: all 0 4 1 1 8 6 0 25
+- hand: all 0 4 1 1 9 6 0 25
+- hand: all 0 4 1 1 10 6 0 25
+- hand: all 0 4 1 1 11 6 0 25
+- hand: all 0 4 1 1 12 6 0 25
+- hand: all 0 4 1 1 13 6 0 25
+- hand: all 0 4 1 1 14 6 0 25
+- hand: all 0 4 1 1 15 6 0 25
+- hand: all 0 4 1 1 16 6 0 25
+- hand: all 0 4 1 1 17 6 0 25
+- hand: all 0 4 1 1 18 6 0 25
+- hand: all 0 4 1 1 19 6 0 25
+- hand: all 0 4 1 1 20 6 0 25
+- hand: all 0 4 1 1 21 6 0 25
+- hand: all 0 4 1 2 -1 6 0 25
+- hand: all 0 4 1 2 0 6 0 25
+- hand: all 0 4 1 2 1 6 0 25
+- hand: all 0 4 1 2 2 6 0 25
+- hand: all 0 4 1 2 3 6 0 25
+- hand: all 0 4 1 2 4 6 0 25
+- hand: all 0 4 1 2 5 6 0 25
+- hand: all 0 4 1 2 6 6 0 25
+- hand: all 0 4 1 2 7 6 0 25
+- hand: all 0 4 1 2 8 6 0 25
+- hand: all 0 4 1 2 9 6 0 25
+- hand: all 0 4 1 2 10 6 0 25
+- hand: all 0 4 1 2 11 6 0 25
+- hand: all 0 4 1 2 12 6 0 25
+- hand: all 0 4 1 2 13 6 0 25
+- hand: all 0 4 1 2 14 6 0 25
+- hand: all 0 4 1 2 15 6 0 25
+- hand: all 0 4 1 2 16 6 0 25
+- hand: all 0 4 1 2 17 6 0 25
+- hand: all 0 4 1 2 18 6 0 25
+- hand: all 0 4 1 2 19 6 0 25
+- hand: all 0 4 1 2 20 6 0 25
+- hand: all 0 4 1 2 21 6 0 25
+- hand: all 0 4 1 3 -1 6 0 25
+- hand: all 0 4 1 3 0 6 0 25
+- hand: all 0 4 1 3 1 6 0 25
+- hand: all 0 4 1 3 2 6 0 25
+- hand: all 0 4 1 3 3 6 0 25
+- hand: all 0 4 1 3 4 6 0 25
+- hand: all 0 4 1 3 5 6 0 25
+- hand: all 0 4 1 3 6 6 0 25
+- hand: all 0 4 1 3 7 6 0 25
+- hand: all 0 4 1 3 8 6 0 25
+- hand: all 0 4 1 3 9 6 0 25
+- hand: all 0 4 1 3 10 6 0 25
+- hand: all 0 4 1 3 11 6 0 25
+- hand: all 0 4 1 3 12 6 0 25
+- hand: all 0 4 1 3 13 6 0 25
+- hand: all 0 4 1 3 14 6 0 25
+- hand: all 0 4 1 3 15 6 0 25
+- hand: all 0 4 1 3 16 6 0 25
+- hand: all 0 4 1 3 17 6 0 25
+- hand: all 0 4 1 3 18 6 0 25
+- hand: all 0 4 1 3 19 6 0 25
+- hand: all 0 4 1 3 20 6 0 25
+- hand: all 0 4 1 3 21 6 0 25
+- hand: all 0 4 1 4 -1 6 0 25
+- hand: all 0 4 1 4 0 6 0 25
+- hand: all 0 4 1 4 1 6 0 25
+- hand: all 0 4 1 4 2 6 0 25
+- hand: all 0 4 1 4 3 6 0 25
+- hand: all 0 4 1 4 4 6 0 25
+- hand: all 0 4 1 4 5 6 0 25
+- hand: all 0 4 1 4 6 6 0 25
+- hand: all 0 4 1 4 7 6 0 25
+- hand: all 0 4 1 4 8 6 0 25
+- hand: all 0 4 1 4 9 6 0 25
+- hand: all 0 4 1 4 10 6 0 25
+- hand: all 0 4 1 4 11 6 0 25
+- hand: all 0 4 1 4 12 6 0 25
+- hand: all 0 4 1 4 13 6 0 25
+- hand: all 0 4 1 4 14 6 0 25
+- hand: all 0 4 1 4 15 6 0 25
+- hand: all 0 4 1 4 16 6 0 25
+- hand: all 0 4 1 4 17 6 0 25
+- hand: all 0 4 1 4 18 6 0 25
+- hand: all 0 4 1 4 19 6 0 25
+- hand: all 0 4 1 4 20 6 0 25
+- hand: all 0 4 1 4 21 6 0 25
+- hand: all 0 4 1 1 3 6 0 25
+- hand: all 0 4 1 2 3 6 0 25
+- hand: all 0 4 1 3 3 6 0 25
+- hand: all 0 4 1 4 3 6 0 25
+- hand: all 0 4 1 1 3 6 1 25
+- hand: all 0 4 1 2 3 6 1 25
+- hand: all 0 4 1 3 3 6 1 25
+- hand: all 0 4 1 4 3 6 1 25
+- hand: all 0 4 1 1 3 6 28 25
+- hand: all 0 4 1 2 3 6 28 25
+- hand: all 0 4 1 3 3 6 28 25
+- hand: all 0 4 1 4 3 6 28 25
+- hand: all 0 4 1 1 3 6 29 25
+- hand: all 0 4 1 2 3 6 29 25
+- hand: all 0 4 1 3 3 6 29 25
+- hand: all 0 4 1 4 3 6 29 25
+- hand: all 0 4 1 1 3 6 30 25
+- hand: all 0 4 1 2 3 6 30 25
+- hand: all 0 4 1 3 3 6 30 25
+- hand: all 0 4 1 4 3 6 30 25
+- hand: all 0 4 1 1 3 6 31 25
+- hand: all 0 4 1 2 3 6 31 25
+- hand: all 0 4 1 3 3 6 31 25
+- hand: all 0 4 1 4 3 6 31 25
+- hand: all 0 4 1 0 3 0 0 25
+- hand: all 0 4 1 0 3 1 0 25
+- hand: all 0 4 1 0 3 6 0 25
+- hand: all 0 4 1 0 3 7 0 25
+- hand: all 0 4 2 1 -1 6 0 25
+- hand: all 0 4 2 1 0 6 0 25
+- hand: all 0 4 2 1 1 6 0 25
+- hand: all 0 4 2 1 2 6 0 25
+- hand: all 0 4 2 1 3 6 0 25
+- hand: all 0 4 2 1 4 6 0 25
+- hand: all 0 4 2 1 5 6 0 25
+- hand: all 0 4 2 1 6 6 0 25
+- hand: all 0 4 2 1 7 6 0 25
+- hand: all 0 4 2 1 8 6 0 25
+- hand: all 0 4 2 1 9 6 0 25
+- hand: all 0 4 2 1 10 6 0 25
+- hand: all 0 4 2 1 11 6 0 25
+- hand: all 0 4 2 1 12 6 0 25
+- hand: all 0 4 2 1 13 6 0 25
+- hand: all 0 4 2 1 14 6 0 25
+- hand: all 0 4 2 1 15 6 0 25
+- hand: all 0 4 2 1 16 6 0 25
+- hand: all 0 4 2 1 17 6 0 25
+- hand: all 0 4 2 1 18 6 0 25
+- hand: all 0 4 2 1 19 6 0 25
+- hand: all 0 4 2 1 20 6 0 25
+- hand: all 0 4 2 1 21 6 0 25
+- hand: all 0 4 2 2 -1 6 0 25
+- hand: all 0 4 2 2 0 6 0 25
+- hand: all 0 4 2 2 1 6 0 25
+- hand: all 0 4 2 2 2 6 0 25
+- hand: all 0 4 2 2 3 6 0 25
+- hand: all 0 4 2 2 4 6 0 25
+- hand: all 0 4 2 2 5 6 0 25
+- hand: all 0 4 2 2 6 6 0 25
+- hand: all 0 4 2 2 7 6 0 25
+- hand: all 0 4 2 2 8 6 0 25
+- hand: all 0 4 2 2 9 6 0 25
+- hand: all 0 4 2 2 10 6 0 25
+- hand: all 0 4 2 2 11 6 0 25
+- hand: all 0 4 2 2 12 6 0 25
+- hand: all 0 4 2 2 13 6 0 25
+- hand: all 0 4 2 2 14 6 0 25
+- hand: all 0 4 2 2 15 6 0 25
+- hand: all 0 4 2 2 16 6 0 25
+- hand: all 0 4 2 2 17 6 0 25
+- hand: all 0 4 2 2 18 6 0 25
+- hand: all 0 4 2 2 19 6 0 25
+- hand: all 0 4 2 2 20 6 0 25
+- hand: all 0 4 2 2 21 6 0 25
+- hand: all 0 4 2 3 -1 6 0 25
+- hand: all 0 4 2 3 0 6 0 25
+- hand: all 0 4 2 3 1 6 0 25
+- hand: all 0 4 2 3 2 6 0 25
+- hand: all 0 4 2 3 3 6 0 25
+- hand: all 0 4 2 3 4 6 0 25
+- hand: all 0 4 2 3 5 6 0 25
+- hand: all 0 4 2 3 6 6 0 25
+- hand: all 0 4 2 3 7 6 0 25
+- hand: all 0 4 2 3 8 6 0 25
+- hand: all 0 4 2 3 9 6 0 25
+- hand: all 0 4 2 3 10 6 0 25
+- hand: all 0 4 2 3 11 6 0 25
+- hand: all 0 4 2 3 12 6 0 25
+- hand: all 0 4 2 3 13 6 0 25
+- hand: all 0 4 2 3 14 6 0 25
+- hand: all 0 4 2 3 15 6 0 25
+- hand: all 0 4 2 3 16 6 0 25
+- hand: all 0 4 2 3 17 6 0 25
+- hand: all 0 4 2 3 18 6 0 25
+- hand: all 0 4 2 3 19 6 0 25
+- hand: all 0 4 2 3 20 6 0 25
+- hand: all 0 4 2 3 21 6 0 25
+- hand: all 0 4 2 4 -1 6 0 25
+- hand: all 0 4 2 4 0 6 0 25
+- hand: all 0 4 2 4 1 6 0 25
+- hand: all 0 4 2 4 2 6 0 25
+- hand: all 0 4 2 4 3 6 0 25
+- hand: all 0 4 2 4 4 6 0 25
+- hand: all 0 4 2 4 5 6 0 25
+- hand: all 0 4 2 4 6 6 0 25
+- hand: all 0 4 2 4 7 6 0 25
+- hand: all 0 4 2 4 8 6 0 25
+- hand: all 0 4 2 4 9 6 0 25
+- hand: all 0 4 2 4 10 6 0 25
+- hand: all 0 4 2 4 11 6 0 25
+- hand: all 0 4 2 4 12 6 0 25
+- hand: all 0 4 2 4 13 6 0 25
+- hand: all 0 4 2 4 14 6 0 25
+- hand: all 0 4 2 4 15 6 0 25
+- hand: all 0 4 2 4 16 6 0 25
+- hand: all 0 4 2 4 17 6 0 25
+- hand: all 0 4 2 4 18 6 0 25
+- hand: all 0 4 2 4 19 6 0 25
+- hand: all 0 4 2 4 20 6 0 25
+- hand: all 0 4 2 4 21 6 0 25
+- hand: all 0 4 2 1 3 6 0 25
+- hand: all 0 4 2 2 3 6 0 25
+- hand: all 0 4 2 3 3 6 0 25
+- hand: all 0 4 2 4 3 6 0 25
+- hand: all 0 4 2 1 3 6 1 25
+- hand: all 0 4 2 2 3 6 1 25
+- hand: all 0 4 2 3 3 6 1 25
+- hand: all 0 4 2 4 3 6 1 25
+- hand: all 0 4 2 1 3 6 28 25
+- hand: all 0 4 2 2 3 6 28 25
+- hand: all 0 4 2 3 3 6 28 25
+- hand: all 0 4 2 4 3 6 28 25
+- hand: all 0 4 2 1 3 6 29 25
+- hand: all 0 4 2 2 3 6 29 25
+- hand: all 0 4 2 3 3 6 29 25
+- hand: all 0 4 2 4 3 6 29 25
+- hand: all 0 4 2 1 3 6 30 25
+- hand: all 0 4 2 2 3 6 30 25
+- hand: all 0 4 2 3 3 6 30 25
+- hand: all 0 4 2 4 3 6 30 25
+- hand: all 0 4 2 1 3 6 31 25
+- hand: all 0 4 2 2 3 6 31 25
+- hand: all 0 4 2 3 3 6 31 25
+- hand: all 0 4 2 4 3 6 31 25
+- hand: all 0 4 2 0 3 0 0 25
+- hand: all 0 4 2 0 3 1 0 25
+- hand: all 0 4 2 0 3 6 0 25
+- hand: all 0 4 2 0 3 7 0 25
+- hand: all 0 4 3 1 -1 6 0 25
+- hand: all 0 4 3 1 0 6 0 25
+- hand: all 0 4 3 1 1 6 0 25
+- hand: all 0 4 3 1 2 6 0 25
+- hand: all 0 4 3 1 3 6 0 25
+- hand: all 0 4 3 1 4 6 0 25
+- hand: all 0 4 3 1 5 6 0 25
+- hand: all 0 4 3 1 6 6 0 25
+- hand: all 0 4 3 1 7 6 0 25
+- hand: all 0 4 3 1 8 6 0 25
+- hand: all 0 4 3 1 9 6 0 25
+- hand: all 0 4 3 1 10 6 0 25
+- hand: all 0 4 3 1 11 6 0 25
+- hand: all 0 4 3 1 12 6 0 25
+- hand: all 0 4 3 1 13 6 0 25
+- hand: all 0 4 3 1 14 6 0 25
+- hand: all 0 4 3 1 15 6 0 25
+- hand: all 0 4 3 1 16 6 0 25
+- hand: all 0 4 3 1 17 6 0 25
+- hand: all 0 4 3 1 18 6 0 25
+- hand: all 0 4 3 1 19 6 0 25
+- hand: all 0 4 3 1 20 6 0 25
+- hand: all 0 4 3 1 21 6 0 25
+- hand: all 0 4 3 2 -1 6 0 25
+- hand: all 0 4 3 2 0 6 0 25
+- hand: all 0 4 3 2 1 6 0 25
+- hand: all 0 4 3 2 2 6 0 25
+- hand: all 0 4 3 2 3 6 0 25
+- hand: all 0 4 3 2 4 6 0 25
+- hand: all 0 4 3 2 5 6 0 25
+- hand: all 0 4 3 2 6 6 0 25
+- hand: all 0 4 3 2 7 6 0 25
+- hand: all 0 4 3 2 8 6 0 25
+- hand: all 0 4 3 2 9 6 0 25
+- hand: all 0 4 3 2 10 6 0 25
+- hand: all 0 4 3 2 11 6 0 25
+- hand: all 0 4 3 2 12 6 0 25
+- hand: all 0 4 3 2 13 6 0 25
+- hand: all 0 4 3 2 14 6 0 25
+- hand: all 0 4 3 2 15 6 0 25
+- hand: all 0 4 3 2 16 6 0 25
+- hand: all 0 4 3 2 17 6 0 25
+- hand: all 0 4 3 2 18 6 0 25
+- hand: all 0 4 3 2 19 6 0 25
+- hand: all 0 4 3 2 20 6 0 25
+- hand: all 0 4 3 2 21 6 0 25
+- hand: all 0 4 3 3 -1 6 0 25
+- hand: all 0 4 3 3 0 6 0 25
+- hand: all 0 4 3 3 1 6 0 25
+- hand: all 0 4 3 3 2 6 0 25
+- hand: all 0 4 3 3 3 6 0 25
+- hand: all 0 4 3 3 4 6 0 25
+- hand: all 0 4 3 3 5 6 0 25
+- hand: all 0 4 3 3 6 6 0 25
+- hand: all 0 4 3 3 7 6 0 25
+- hand: all 0 4 3 3 8 6 0 25
+- hand: all 0 4 3 3 9 6 0 25
+- hand: all 0 4 3 3 10 6 0 25
+- hand: all 0 4 3 3 11 6 0 25
+- hand: all 0 4 3 3 12 6 0 25
+- hand: all 0 4 3 3 13 6 0 25
+- hand: all 0 4 3 3 14 6 0 25
+- hand: all 0 4 3 3 15 6 0 25
+- hand: all 0 4 3 3 16 6 0 25
+- hand: all 0 4 3 3 17 6 0 25
+- hand: all 0 4 3 3 18 6 0 25
+- hand: all 0 4 3 3 19 6 0 25
+- hand: all 0 4 3 3 20 6 0 25
+- hand: all 0 4 3 3 21 6 0 25
+- hand: all 0 4 3 4 -1 6 0 25
+- hand: all 0 4 3 4 0 6 0 25
+- hand: all 0 4 3 4 1 6 0 25
+- hand: all 0 4 3 4 2 6 0 25
+- hand: all 0 4 3 4 3 6 0 25
+- hand: all 0 4 3 4 4 6 0 25
+- hand: all 0 4 3 4 5 6 0 25
+- hand: all 0 4 3 4 6 6 0 25
+- hand: all 0 4 3 4 7 6 0 25
+- hand: all 0 4 3 4 8 6 0 25
+- hand: all 0 4 3 4 9 6 0 25
+- hand: all 0 4 3 4 10 6 0 25
+- hand: all 0 4 3 4 11 6 0 25
+- hand: all 0 4 3 4 12 6 0 25
+- hand: all 0 4 3 4 13 6 0 25
+- hand: all 0 4 3 4 14 6 0 25
+- hand: all 0 4 3 4 15 6 0 25
+- hand: all 0 4 3 4 16 6 0 25
+- hand: all 0 4 3 4 17 6 0 25
+- hand: all 0 4 3 4 18 6 0 25
+- hand: all 0 4 3 4 19 6 0 25
+- hand: all 0 4 3 4 20 6 0 25
+- hand: all 0 4 3 4 21 6 0 25
+- hand: all 0 4 3 1 3 6 0 25
+- hand: all 0 4 3 2 3 6 0 25
+- hand: all 0 4 3 3 3 6 0 25
+- hand: all 0 4 3 4 3 6 0 25
+- hand: all 0 4 3 1 3 6 1 25
+- hand: all 0 4 3 2 3 6 1 25
+- hand: all 0 4 3 3 3 6 1 25
+- hand: all 0 4 3 4 3 6 1 25
+- hand: all 0 4 3 1 3 6 28 25
+- hand: all 0 4 3 2 3 6 28 25
+- hand: all 0 4 3 3 3 6 28 25
+- hand: all 0 4 3 4 3 6 28 25
+- hand: all 0 4 3 1 3 6 29 25
+- hand: all 0 4 3 2 3 6 29 25
+- hand: all 0 4 3 3 3 6 29 25
+- hand: all 0 4 3 4 3 6 29 25
+- hand: all 0 4 3 1 3 6 30 25
+- hand: all 0 4 3 2 3 6 30 25
+- hand: all 0 4 3 3 3 6 30 25
+- hand: all 0 4 3 4 3 6 30 25
+- hand: all 0 4 3 1 3 6 31 25
+- hand: all 0 4 3 2 3 6 31 25
+- hand: all 0 4 3 3 3 6 31 25
+- hand: all 0 4 3 4 3 6 31 25
+- hand: all 0 4 3 0 3 0 0 25
+- hand: all 0 4 3 0 3 1 0 25
+- hand: all 0 4 3 0 3 6 0 25
+- hand: all 0 4 3 0 3 7 0 25
+- hand: all 0 4 4 1 -1 6 0 25
+- hand: all 0 4 4 1 0 6 0 25
+- hand: all 0 4 4 1 1 6 0 25
+- hand: all 0 4 4 1 2 6 0 25
+- hand: all 0 4 4 1 3 6 0 25
+- hand: all 0 4 4 1 4 6 0 25
+- hand: all 0 4 4 1 5 6 0 25
+- hand: all 0 4 4 1 6 6 0 25
+- hand: all 0 4 4 1 7 6 0 25
+- hand: all 0 4 4 1 8 6 0 25
+- hand: all 0 4 4 1 9 6 0 25
+- hand: all 0 4 4 1 10 6 0 25
+- hand: all 0 4 4 1 11 6 0 25
+- hand: all 0 4 4 1 12 6 0 25
+- hand: all 0 4 4 1 13 6 0 25
+- hand: all 0 4 4 1 14 6 0 25
+- hand: all 0 4 4 1 15 6 0 25
+- hand: all 0 4 4 1 16 6 0 25
+- hand: all 0 4 4 1 17 6 0 25
+- hand: all 0 4 4 1 18 6 0 25
+- hand: all 0 4 4 1 19 6 0 25
+- hand: all 0 4 4 1 20 6 0 25
+- hand: all 0 4 4 1 21 6 0 25
+- hand: all 0 4 4 2 -1 6 0 25
+- hand: all 0 4 4 2 0 6 0 25
+- hand: all 0 4 4 2 1 6 0 25
+- hand: all 0 4 4 2 2 6 0 25
+- hand: all 0 4 4 2 3 6 0 25
+- hand: all 0 4 4 2 4 6 0 25
+- hand: all 0 4 4 2 5 6 0 25
+- hand: all 0 4 4 2 6 6 0 25
+- hand: all 0 4 4 2 7 6 0 25
+- hand: all 0 4 4 2 8 6 0 25
+- hand: all 0 4 4 2 9 6 0 25
+- hand: all 0 4 4 2 10 6 0 25
+- hand: all 0 4 4 2 11 6 0 25
+- hand: all 0 4 4 2 12 6 0 25
+- hand: all 0 4 4 2 13 6 0 25
+- hand: all 0 4 4 2 14 6 0 25
+- hand: all 0 4 4 2 15 6 0 25
+- hand: all 0 4 4 2 16 6 0 25
+- hand: all 0 4 4 2 17 6 0 25
+- hand: all 0 4 4 2 18 6 0 25
+- hand: all 0 4 4 2 19 6 0 25
+- hand: all 0 4 4 2 20 6 0 25
+- hand: all 0 4 4 2 21 6 0 25
+- hand: all 0 4 4 3 -1 6 0 25
+- hand: all 0 4 4 3 0 6 0 25
+- hand: all 0 4 4 3 1 6 0 25
+- hand: all 0 4 4 3 2 6 0 25
+- hand: all 0 4 4 3 3 6 0 25
+- hand: all 0 4 4 3 4 6 0 25
+- hand: all 0 4 4 3 5 6 0 25
+- hand: all 0 4 4 3 6 6 0 25
+- hand: all 0 4 4 3 7 6 0 25
+- hand: all 0 4 4 3 8 6 0 25
+- hand: all 0 4 4 3 9 6 0 25
+- hand: all 0 4 4 3 10 6 0 25
+- hand: all 0 4 4 3 11 6 0 25
+- hand: all 0 4 4 3 12 6 0 25
+- hand: all 0 4 4 3 13 6 0 25
+- hand: all 0 4 4 3 14 6 0 25
+- hand: all 0 4 4 3 15 6 0 25
+- hand: all 0 4 4 3 16 6 0 25
+- hand: all 0 4 4 3 17 6 0 25
+- hand: all 0 4 4 3 18 6 0 25
+- hand: all 0 4 4 3 19 6 0 25
+- hand: all 0 4 4 3 20 6 0 25
+- hand: all 0 4 4 3 21 6 0 25
+- hand: all 0 4 4 4 -1 6 0 25
+- hand: all 0 4 4 4 0 6 0 25
+- hand: all 0 4 4 4 1 6 0 25
+- hand: all 0 4 4 4 2 6 0 25
+- hand: all 0 4 4 4 3 6 0 25
+- hand: all 0 4 4 4 4 6 0 25
+- hand: all 0 4 4 4 5 6 0 25
+- hand: all 0 4 4 4 6 6 0 25
+- hand: all 0 4 4 4 7 6 0 25
+- hand: all 0 4 4 4 8 6 0 25
+- hand: all 0 4 4 4 9 6 0 25
+- hand: all 0 4 4 4 10 6 0 25
+- hand: all 0 4 4 4 11 6 0 25
+- hand: all 0 4 4 4 12 6 0 25
+- hand: all 0 4 4 4 13 6 0 25
+- hand: all 0 4 4 4 14 6 0 25
+- hand: all 0 4 4 4 15 6 0 25
+- hand: all 0 4 4 4 16 6 0 25
+- hand: all 0 4 4 4 17 6 0 25
+- hand: all 0 4 4 4 18 6 0 25
+- hand: all 0 4 4 4 19 6 0 25
+- hand: all 0 4 4 4 20 6 0 25
+- hand: all 0 4 4 4 21 6 0 25
+- hand: all 0 4 4 1 3 6 0 25
+- hand: all 0 4 4 2 3 6 0 25
+- hand: all 0 4 4 3 3 6 0 25
+- hand: all 0 4 4 4 3 6 0 25
+- hand: all 0 4 4 1 3 6 1 25
+- hand: all 0 4 4 2 3 6 1 25
+- hand: all 0 4 4 3 3 6 1 25
+- hand: all 0 4 4 4 3 6 1 25
+- hand: all 0 4 4 1 3 6 28 25
+- hand: all 0 4 4 2 3 6 28 25
+- hand: all 0 4 4 3 3 6 28 25
+- hand: all 0 4 4 4 3 6 28 25
+- hand: all 0 4 4 1 3 6 29 25
+- hand: all 0 4 4 2 3 6 29 25
+- hand: all 0 4 4 3 3 6 29 25
+- hand: all 0 4 4 4 3 6 29 25
+- hand: all 0 4 4 1 3 6 30 25
+- hand: all 0 4 4 2 3 6 30 25
+- hand: all 0 4 4 3 3 6 30 25
+- hand: all 0 4 4 4 3 6 30 25
+- hand: all 0 4 4 1 3 6 31 25
+- hand: all 0 4 4 2 3 6 31 25
+- hand: all 0 4 4 3 3 6 31 25
+- hand: all 0 4 4 4 3 6 31 25
+- hand: all 0 4 4 0 3 0 0 25
+- hand: all 0 4 4 0 3 1 0 25
+- hand: all 0 4 4 0 3 6 0 25
+- hand: all 0 4 4 0 3 7 0 25
+- hand: all 0 4 5 1 -1 6 0 25
+- hand: all 0 4 5 1 0 6 0 25
+- hand: all 0 4 5 1 1 6 0 25
+- hand: all 0 4 5 1 2 6 0 25
+- hand: all 0 4 5 1 3 6 0 25
+- hand: all 0 4 5 1 4 6 0 25
+- hand: all 0 4 5 1 5 6 0 25
+- hand: all 0 4 5 1 6 6 0 25
+- hand: all 0 4 5 1 7 6 0 25
+- hand: all 0 4 5 1 8 6 0 25
+- hand: all 0 4 5 1 9 6 0 25
+- hand: all 0 4 5 1 10 6 0 25
+- hand: all 0 4 5 1 11 6 0 25
+- hand: all 0 4 5 1 12 6 0 25
+- hand: all 0 4 5 1 13 6 0 25
+- hand: all 0 4 5 1 14 6 0 25
+- hand: all 0 4 5 1 15 6 0 25
+- hand: all 0 4 5 1 16 6 0 25
+- hand: all 0 4 5 1 17 6 0 25
+- hand: all 0 4 5 1 18 6 0 25
+- hand: all 0 4 5 1 19 6 0 25
+- hand: all 0 4 5 1 20 6 0 25
+- hand: all 0 4 5 1 21 6 0 25
+- hand: all 0 4 5 2 -1 6 0 25
+- hand: all 0 4 5 2 0 6 0 25
+- hand: all 0 4 5 2 1 6 0 25
+- hand: all 0 4 5 2 2 6 0 25
+- hand: all 0 4 5 2 3 6 0 25
+- hand: all 0 4 5 2 4 6 0 25
+- hand: all 0 4 5 2 5 6 0 25
+- hand: all 0 4 5 2 6 6 0 25
+- hand: all 0 4 5 2 7 6 0 25
+- hand: all 0 4 5 2 8 6 0 25
+- hand: all 0 4 5 2 9 6 0 25
+- hand: all 0 4 5 2 10 6 0 25
+- hand: all 0 4 5 2 11 6 0 25
+- hand: all 0 4 5 2 12 6 0 25
+- hand: all 0 4 5 2 13 6 0 25
+- hand: all 0 4 5 2 14 6 0 25
+- hand: all 0 4 5 2 15 6 0 25
+- hand: all 0 4 5 2 16 6 0 25
+- hand: all 0 4 5 2 17 6 0 25
+- hand: all 0 4 5 2 18 6 0 25
+- hand: all 0 4 5 2 19 6 0 25
+- hand: all 0 4 5 2 20 6 0 25
+- hand: all 0 4 5 2 21 6 0 25
+- hand: all 0 4 5 3 -1 6 0 25
+- hand: all 0 4 5 3 0 6 0 25
+- hand: all 0 4 5 3 1 6 0 25
+- hand: all 0 4 5 3 2 6 0 25
+- hand: all 0 4 5 3 3 6 0 25
+- hand: all 0 4 5 3 4 6 0 25
+- hand: all 0 4 5 3 5 6 0 25
+- hand: all 0 4 5 3 6 6 0 25
+- hand: all 0 4 5 3 7 6 0 25
+- hand: all 0 4 5 3 8 6 0 25
+- hand: all 0 4 5 3 9 6 0 25
+- hand: all 0 4 5 3 10 6 0 25
+- hand: all 0 4 5 3 11 6 0 25
+- hand: all 0 4 5 3 12 6 0 25
+- hand: all 0 4 5 3 13 6 0 25
+- hand: all 0 4 5 3 14 6 0 25
+- hand: all 0 4 5 3 15 6 0 25
+- hand: all 0 4 5 3 16 6 0 25
+- hand: all 0 4 5 3 17 6 0 25
+- hand: all 0 4 5 3 18 6 0 25
+- hand: all 0 4 5 3 19 6 0 25
+- hand: all 0 4 5 3 20 6 0 25
+- hand: all 0 4 5 3 21 6 0 25
+- hand: all 0 4 5 4 -1 6 0 25
+- hand: all 0 4 5 4 0 6 0 25
+- hand: all 0 4 5 4 1 6 0 25
+- hand: all 0 4 5 4 2 6 0 25
+- hand: all 0 4 5 4 3 6 0 25
+- hand: all 0 4 5 4 4 6 0 25
+- hand: all 0 4 5 4 5 6 0 25
+- hand: all 0 4 5 4 6 6 0 25
+- hand: all 0 4 5 4 7 6 0 25
+- hand: all 0 4 5 4 8 6 0 25
+- hand: all 0 4 5 4 9 6 0 25
+- hand: all 0 4 5 4 10 6 0 25
+- hand: all 0 4 5 4 11 6 0 25
+- hand: all 0 4 5 4 12 6 0 25
+- hand: all 0 4 5 4 13 6 0 25
+- hand: all 0 4 5 4 14 6 0 25
+- hand: all 0 4 5 4 15 6 0 25
+- hand: all 0 4 5 4 16 6 0 25
+- hand: all 0 4 5 4 17 6 0 25
+- hand: all 0 4 5 4 18 6 0 25
+- hand: all 0 4 5 4 19 6 0 25
+- hand: all 0 4 5 4 20 6 0 25
+- hand: all 0 4 5 4 21 6 0 25
+- hand: all 0 4 5 1 3 6 0 25
+- hand: all 0 4 5 2 3 6 0 25
+- hand: all 0 4 5 3 3 6 0 25
+- hand: all 0 4 5 4 3 6 0 25
+- hand: all 0 4 5 1 3 6 1 25
+- hand: all 0 4 5 2 3 6 1 25
+- hand: all 0 4 5 3 3 6 1 25
+- hand: all 0 4 5 4 3 6 1 25
+- hand: all 0 4 5 1 3 6 28 25
+- hand: all 0 4 5 2 3 6 28 25
+- hand: all 0 4 5 3 3 6 28 25
+- hand: all 0 4 5 4 3 6 28 25
+- hand: all 0 4 5 1 3 6 29 25
+- hand: all 0 4 5 2 3 6 29 25
+- hand: all 0 4 5 3 3 6 29 25
+- hand: all 0 4 5 4 3 6 29 25
+- hand: all 0 4 5 1 3 6 30 25
+- hand: all 0 4 5 2 3 6 30 25
+- hand: all 0 4 5 3 3 6 30 25
+- hand: all 0 4 5 4 3 6 30 25
+- hand: all 0 4 5 1 3 6 31 25
+- hand: all 0 4 5 2 3 6 31 25
+- hand: all 0 4 5 3 3 6 31 25
+- hand: all 0 4 5 4 3 6 31 25
+- hand: all 0 4 5 0 3 0 0 25
+- hand: all 0 4 5 0 3 1 0 25
+- hand: all 0 4 5 0 3 6 0 25
+- hand: all 0 4 5 0 3 7 0 25
+- hand: all 0 4 6 1 -1 6 0 25
+- hand: all 0 4 6 1 0 6 0 25
+- hand: all 0 4 6 1 1 6 0 25
+- hand: all 0 4 6 1 2 6 0 25
+- hand: all 0 4 6 1 3 6 0 25
+- hand: all 0 4 6 1 4 6 0 25
+- hand: all 0 4 6 1 5 6 0 25
+- hand: all 0 4 6 1 6 6 0 25
+- hand: all 0 4 6 1 7 6 0 25
+- hand: all 0 4 6 1 8 6 0 25
+- hand: all 0 4 6 1 9 6 0 25
+- hand: all 0 4 6 1 10 6 0 25
+- hand: all 0 4 6 1 11 6 0 25
+- hand: all 0 4 6 1 12 6 0 25
+- hand: all 0 4 6 1 13 6 0 25
+- hand: all 0 4 6 1 14 6 0 25
+- hand: all 0 4 6 1 15 6 0 25
+- hand: all 0 4 6 1 16 6 0 25
+- hand: all 0 4 6 1 17 6 0 25
+- hand: all 0 4 6 1 18 6 0 25
+- hand: all 0 4 6 1 19 6 0 25
+- hand: all 0 4 6 1 20 6 0 25
+- hand: all 0 4 6 1 21 6 0 25
+- hand: all 0 4 6 2 -1 6 0 25
+- hand: all 0 4 6 2 0 6 0 25
+- hand: all 0 4 6 2 1 6 0 25
+- hand: all 0 4 6 2 2 6 0 25
+- hand: all 0 4 6 2 3 6 0 25
+- hand: all 0 4 6 2 4 6 0 25
+- hand: all 0 4 6 2 5 6 0 25
+- hand: all 0 4 6 2 6 6 0 25
+- hand: all 0 4 6 2 7 6 0 25
+- hand: all 0 4 6 2 8 6 0 25
+- hand: all 0 4 6 2 9 6 0 25
+- hand: all 0 4 6 2 10 6 0 25
+- hand: all 0 4 6 2 11 6 0 25
+- hand: all 0 4 6 2 12 6 0 25
+- hand: all 0 4 6 2 13 6 0 25
+- hand: all 0 4 6 2 14 6 0 25
+- hand: all 0 4 6 2 15 6 0 25
+- hand: all 0 4 6 2 16 6 0 25
+- hand: all 0 4 6 2 17 6 0 25
+- hand: all 0 4 6 2 18 6 0 25
+- hand: all 0 4 6 2 19 6 0 25
+- hand: all 0 4 6 2 20 6 0 25
+- hand: all 0 4 6 2 21 6 0 25
+- hand: all 0 4 6 3 -1 6 0 25
+- hand: all 0 4 6 3 0 6 0 25
+- hand: all 0 4 6 3 1 6 0 25
+- hand: all 0 4 6 3 2 6 0 25
+- hand: all 0 4 6 3 3 6 0 25
+- hand: all 0 4 6 3 4 6 0 25
+- hand: all 0 4 6 3 5 6 0 25
+- hand: all 0 4 6 3 6 6 0 25
+- hand: all 0 4 6 3 7 6 0 25
+- hand: all 0 4 6 3 8 6 0 25
+- hand: all 0 4 6 3 9 6 0 25
+- hand: all 0 4 6 3 10 6 0 25
+- hand: all 0 4 6 3 11 6 0 25
+- hand: all 0 4 6 3 12 6 0 25
+- hand: all 0 4 6 3 13 6 0 25
+- hand: all 0 4 6 3 14 6 0 25
+- hand: all 0 4 6 3 15 6 0 25
+- hand: all 0 4 6 3 16 6 0 25
+- hand: all 0 4 6 3 17 6 0 25
+- hand: all 0 4 6 3 18 6 0 25
+- hand: all 0 4 6 3 19 6 0 25
+- hand: all 0 4 6 3 20 6 0 25
+- hand: all 0 4 6 3 21 6 0 25
+- hand: all 0 4 6 4 -1 6 0 25
+- hand: all 0 4 6 4 0 6 0 25
+- hand: all 0 4 6 4 1 6 0 25
+- hand: all 0 4 6 4 2 6 0 25
+- hand: all 0 4 6 4 3 6 0 25
+- hand: all 0 4 6 4 4 6 0 25
+- hand: all 0 4 6 4 5 6 0 25
+- hand: all 0 4 6 4 6 6 0 25
+- hand: all 0 4 6 4 7 6 0 25
+- hand: all 0 4 6 4 8 6 0 25
+- hand: all 0 4 6 4 9 6 0 25
+- hand: all 0 4 6 4 10 6 0 25
+- hand: all 0 4 6 4 11 6 0 25
+- hand: all 0 4 6 4 12 6 0 25
+- hand: all 0 4 6 4 13 6 0 25
+- hand: all 0 4 6 4 14 6 0 25
+- hand: all 0 4 6 4 15 6 0 25
+- hand: all 0 4 6 4 16 6 0 25
+- hand: all 0 4 6 4 17 6 0 25
+- hand: all 0 4 6 4 18 6 0 25
+- hand: all 0 4 6 4 19 6 0 25
+- hand: all 0 4 6 4 20 6 0 25
+- hand: all 0 4 6 4 21 6 0 25
+- hand: all 0 4 6 1 3 6 0 25
+- hand: all 0 4 6 2 3 6 0 25
+- hand: all 0 4 6 3 3 6 0 25
+- hand: all 0 4 6 4 3 6 0 25
+- hand: all 0 4 6 1 3 6 1 25
+- hand: all 0 4 6 2 3 6 1 25
+- hand: all 0 4 6 3 3 6 1 25
+- hand: all 0 4 6 4 3 6 1 25
+- hand: all 0 4 6 1 3 6 28 25
+- hand: all 0 4 6 2 3 6 28 25
+- hand: all 0 4 6 3 3 6 28 25
+- hand: all 0 4 6 4 3 6 28 25
+- hand: all 0 4 6 1 3 6 29 25
+- hand: all 0 4 6 2 3 6 29 25
+- hand: all 0 4 6 3 3 6 29 25
+- hand: all 0 4 6 4 3 6 29 25
+- hand: all 0 4 6 1 3 6 30 25
+- hand: all 0 4 6 2 3 6 30 25
+- hand: all 0 4 6 3 3 6 30 25
+- hand: all 0 4 6 4 3 6 30 25
+- hand: all 0 4 6 1 3 6 31 25
+- hand: all 0 4 6 2 3 6 31 25
+- hand: all 0 4 6 3 3 6 31 25
+- hand: all 0 4 6 4 3 6 31 25
+- hand: all 0 4 6 0 3 0 0 25
+- hand: all 0 4 6 0 3 1 0 25
+- hand: all 0 4 6 0 3 6 0 25
+- hand: all 0 4 6 0 3 7 0 25
+- hand: all 0 4 7 1 -1 6 0 25
+- hand: all 0 4 7 1 0 6 0 25
+- hand: all 0 4 7 1 1 6 0 25
+- hand: all 0 4 7 1 2 6 0 25
+- hand: all 0 4 7 1 3 6 0 25
+- hand: all 0 4 7 1 4 6 0 25
+- hand: all 0 4 7 1 5 6 0 25
+- hand: all 0 4 7 1 6 6 0 25
+- hand: all 0 4 7 1 7 6 0 25
+- hand: all 0 4 7 1 8 6 0 25
+- hand: all 0 4 7 1 9 6 0 25
+- hand: all 0 4 7 1 10 6 0 25
+- hand: all 0 4 7 1 11 6 0 25
+- hand: all 0 4 7 1 12 6 0 25
+- hand: all 0 4 7 1 13 6 0 25
+- hand: all 0 4 7 1 14 6 0 25
+- hand: all 0 4 7 1 15 6 0 25
+- hand: all 0 4 7 1 16 6 0 25
+- hand: all 0 4 7 1 17 6 0 25
+- hand: all 0 4 7 1 18 6 0 25
+- hand: all 0 4 7 1 19 6 0 25
+- hand: all 0 4 7 1 20 6 0 25
+- hand: all 0 4 7 1 21 6 0 25
+- hand: all 0 4 7 2 -1 6 0 25
+- hand: all 0 4 7 2 0 6 0 25
+- hand: all 0 4 7 2 1 6 0 25
+- hand: all 0 4 7 2 2 6 0 25
+- hand: all 0 4 7 2 3 6 0 25
+- hand: all 0 4 7 2 4 6 0 25
+- hand: all 0 4 7 2 5 6 0 25
+- hand: all 0 4 7 2 6 6 0 25
+- hand: all 0 4 7 2 7 6 0 25
+- hand: all 0 4 7 2 8 6 0 25
+- hand: all 0 4 7 2 9 6 0 25
+- hand: all 0 4 7 2 10 6 0 25
+- hand: all 0 4 7 2 11 6 0 25
+- hand: all 0 4 7 2 12 6 0 25
+- hand: all 0 4 7 2 13 6 0 25
+- hand: all 0 4 7 2 14 6 0 25
+- hand: all 0 4 7 2 15 6 0 25
+- hand: all 0 4 7 2 16 6 0 25
+- hand: all 0 4 7 2 17 6 0 25
+- hand: all 0 4 7 2 18 6 0 25
+- hand: all 0 4 7 2 19 6 0 25
+- hand: all 0 4 7 2 20 6 0 25
+- hand: all 0 4 7 2 21 6 0 25
+- hand: all 0 4 7 3 -1 6 0 25
+- hand: all 0 4 7 3 0 6 0 25
+- hand: all 0 4 7 3 1 6 0 25
+- hand: all 0 4 7 3 2 6 0 25
+- hand: all 0 4 7 3 3 6 0 25
+- hand: all 0 4 7 3 4 6 0 25
+- hand: all 0 4 7 3 5 6 0 25
+- hand: all 0 4 7 3 6 6 0 25
+- hand: all 0 4 7 3 7 6 0 25
+- hand: all 0 4 7 3 8 6 0 25
+- hand: all 0 4 7 3 9 6 0 25
+- hand: all 0 4 7 3 10 6 0 25
+- hand: all 0 4 7 3 11 6 0 25
+- hand: all 0 4 7 3 12 6 0 25
+- hand: all 0 4 7 3 13 6 0 25
+- hand: all 0 4 7 3 14 6 0 25
+- hand: all 0 4 7 3 15 6 0 25
+- hand: all 0 4 7 3 16 6 0 25
+- hand: all 0 4 7 3 17 6 0 25
+- hand: all 0 4 7 3 18 6 0 25
+- hand: all 0 4 7 3 19 6 0 25
+- hand: all 0 4 7 3 20 6 0 25
+- hand: all 0 4 7 3 21 6 0 25
+- hand: all 0 4 7 4 -1 6 0 25
+- hand: all 0 4 7 4 0 6 0 25
+- hand: all 0 4 7 4 1 6 0 25
+- hand: all 0 4 7 4 2 6 0 25
+- hand: all 0 4 7 4 3 6 0 25
+- hand: all 0 4 7 4 4 6 0 25
+- hand: all 0 4 7 4 5 6 0 25
+- hand: all 0 4 7 4 6 6 0 25
+- hand: all 0 4 7 4 7 6 0 25
+- hand: all 0 4 7 4 8 6 0 25
+- hand: all 0 4 7 4 9 6 0 25
+- hand: all 0 4 7 4 10 6 0 25
+- hand: all 0 4 7 4 11 6 0 25
+- hand: all 0 4 7 4 12 6 0 25
+- hand: all 0 4 7 4 13 6 0 25
+- hand: all 0 4 7 4 14 6 0 25
+- hand: all 0 4 7 4 15 6 0 25
+- hand: all 0 4 7 4 16 6 0 25
+- hand: all 0 4 7 4 17 6 0 25
+- hand: all 0 4 7 4 18 6 0 25
+- hand: all 0 4 7 4 19 6 0 25
+- hand: all 0 4 7 4 20 6 0 25
+- hand: all 0 4 7 4 21 6 0 25
+- hand: all 0 4 7 1 3 6 0 25
+- hand: all 0 4 7 2 3 6 0 25
+- hand: all 0 4 7 3 3 6 0 25
+- hand: all 0 4 7 4 3 6 0 25
+- hand: all 0 4 7 1 3 6 1 25
+- hand: all 0 4 7 2 3 6 1 25
+- hand: all 0 4 7 3 3 6 1 25
+- hand: all 0 4 7 4 3 6 1 25
+- hand: all 0 4 7 1 3 6 28 25
+- hand: all 0 4 7 2 3 6 28 25
+- hand: all 0 4 7 3 3 6 28 25
+- hand: all 0 4 7 4 3 6 28 25
+- hand: all 0 4 7 1 3 6 29 25
+- hand: all 0 4 7 2 3 6 29 25
+- hand: all 0 4 7 3 3 6 29 25
+- hand: all 0 4 7 4 3 6 29 25
+- hand: all 0 4 7 1 3 6 30 25
+- hand: all 0 4 7 2 3 6 30 25
+- hand: all 0 4 7 3 3 6 30 25
+- hand: all 0 4 7 4 3 6 30 25
+- hand: all 0 4 7 1 3 6 31 25
+- hand: all 0 4 7 2 3 6 31 25
+- hand: all 0 4 7 3 3 6 31 25
+- hand: all 0 4 7 4 3 6 31 25
+- hand: all 0 4 7 0 3 0 0 25
+- hand: all 0 4 7 0 3 1 0 25
+- hand: all 0 4 7 0 3 6 0 25
+- hand: all 0 4 7 0 3 7 0 25
+- hand: all 0 4 8 1 -1 6 0 25
+- hand: all 0 4 8 1 0 6 0 25
+- hand: all 0 4 8 1 1 6 0 25
+- hand: all 0 4 8 1 2 6 0 25
+- hand: all 0 4 8 1 3 6 0 25
+- hand: all 0 4 8 1 4 6 0 25
+- hand: all 0 4 8 1 5 6 0 25
+- hand: all 0 4 8 1 6 6 0 25
+- hand: all 0 4 8 1 7 6 0 25
+- hand: all 0 4 8 1 8 6 0 25
+- hand: all 0 4 8 1 9 6 0 25
+- hand: all 0 4 8 1 10 6 0 25
+- hand: all 0 4 8 1 11 6 0 25
+- hand: all 0 4 8 1 12 6 0 25
+- hand: all 0 4 8 1 13 6 0 25
+- hand: all 0 4 8 1 14 6 0 25
+- hand: all 0 4 8 1 15 6 0 25
+- hand: all 0 4 8 1 16 6 0 25
+- hand: all 0 4 8 1 17 6 0 25
+- hand: all 0 4 8 1 18 6 0 25
+- hand: all 0 4 8 1 19 6 0 25
+- hand: all 0 4 8 1 20 6 0 25
+- hand: all 0 4 8 1 21 6 0 25
+- hand: all 0 4 8 2 -1 6 0 25
+- hand: all 0 4 8 2 0 6 0 25
+- hand: all 0 4 8 2 1 6 0 25
+- hand: all 0 4 8 2 2 6 0 25
+- hand: all 0 4 8 2 3 6 0 25
+- hand: all 0 4 8 2 4 6 0 25
+- hand: all 0 4 8 2 5 6 0 25
+- hand: all 0 4 8 2 6 6 0 25
+- hand: all 0 4 8 2 7 6 0 25
+- hand: all 0 4 8 2 8 6 0 25
+- hand: all 0 4 8 2 9 6 0 25
+- hand: all 0 4 8 2 10 6 0 25
+- hand: all 0 4 8 2 11 6 0 25
+- hand: all 0 4 8 2 12 6 0 25
+- hand: all 0 4 8 2 13 6 0 25
+- hand: all 0 4 8 2 14 6 0 25
+- hand: all 0 4 8 2 15 6 0 25
+- hand: all 0 4 8 2 16 6 0 25
+- hand: all 0 4 8 2 17 6 0 25
+- hand: all 0 4 8 2 18 6 0 25
+- hand: all 0 4 8 2 19 6 0 25
+- hand: all 0 4 8 2 20 6 0 25
+- hand: all 0 4 8 2 21 6 0 25
+- hand: all 0 4 8 3 -1 6 0 25
+- hand: all 0 4 8 3 0 6 0 25
+- hand: all 0 4 8 3 1 6 0 25
+- hand: all 0 4 8 3 2 6 0 25
+- hand: all 0 4 8 3 3 6 0 25
+- hand: all 0 4 8 3 4 6 0 25
+- hand: all 0 4 8 3 5 6 0 25
+- hand: all 0 4 8 3 6 6 0 25
+- hand: all 0 4 8 3 7 6 0 25
+- hand: all 0 4 8 3 8 6 0 25
+- hand: all 0 4 8 3 9 6 0 25
+- hand: all 0 4 8 3 10 6 0 25
+- hand: all 0 4 8 3 11 6 0 25
+- hand: all 0 4 8 3 12 6 0 25
+- hand: all 0 4 8 3 13 6 0 25
+- hand: all 0 4 8 3 14 6 0 25
+- hand: all 0 4 8 3 15 6 0 25
+- hand: all 0 4 8 3 16 6 0 25
+- hand: all 0 4 8 3 17 6 0 25
+- hand: all 0 4 8 3 18 6 0 25
+- hand: all 0 4 8 3 19 6 0 25
+- hand: all 0 4 8 3 20 6 0 25
+- hand: all 0 4 8 3 21 6 0 25
+- hand: all 0 4 8 4 -1 6 0 25
+- hand: all 0 4 8 4 0 6 0 25
+- hand: all 0 4 8 4 1 6 0 25
+- hand: all 0 4 8 4 2 6 0 25
+- hand: all 0 4 8 4 3 6 0 25
+- hand: all 0 4 8 4 4 6 0 25
+- hand: all 0 4 8 4 5 6 0 25
+- hand: all 0 4 8 4 6 6 0 25
+- hand: all 0 4 8 4 7 6 0 25
+- hand: all 0 4 8 4 8 6 0 25
+- hand: all 0 4 8 4 9 6 0 25
+- hand: all 0 4 8 4 10 6 0 25
+- hand: all 0 4 8 4 11 6 0 25
+- hand: all 0 4 8 4 12 6 0 25
+- hand: all 0 4 8 4 13 6 0 25
+- hand: all 0 4 8 4 14 6 0 25
+- hand: all 0 4 8 4 15 6 0 25
+- hand: all 0 4 8 4 16 6 0 25
+- hand: all 0 4 8 4 17 6 0 25
+- hand: all 0 4 8 4 18 6 0 25
+- hand: all 0 4 8 4 19 6 0 25
+- hand: all 0 4 8 4 20 6 0 25
+- hand: all 0 4 8 4 21 6 0 25
+- hand: all 0 4 8 1 3 6 0 25
+- hand: all 0 4 8 2 3 6 0 25
+- hand: all 0 4 8 3 3 6 0 25
+- hand: all 0 4 8 4 3 6 0 25
+- hand: all 0 4 8 1 3 6 1 25
+- hand: all 0 4 8 2 3 6 1 25
+- hand: all 0 4 8 3 3 6 1 25
+- hand: all 0 4 8 4 3 6 1 25
+- hand: all 0 4 8 1 3 6 28 25
+- hand: all 0 4 8 2 3 6 28 25
+- hand: all 0 4 8 3 3 6 28 25
+- hand: all 0 4 8 4 3 6 28 25
+- hand: all 0 4 8 1 3 6 29 25
+- hand: all 0 4 8 2 3 6 29 25
+- hand: all 0 4 8 3 3 6 29 25
+- hand: all 0 4 8 4 3 6 29 25
+- hand: all 0 4 8 1 3 6 30 25
+- hand: all 0 4 8 2 3 6 30 25
+- hand: all 0 4 8 3 3 6 30 25
+- hand: all 0 4 8 4 3 6 30 25
+- hand: all 0 4 8 1 3 6 31 25
+- hand: all 0 4 8 2 3 6 31 25
+- hand: all 0 4 8 3 3 6 31 25
+- hand: all 0 4 8 4 3 6 31 25
+- hand: all 0 4 8 0 3 0 0 25
+- hand: all 0 4 8 0 3 1 0 25
+- hand: all 0 4 8 0 3 6 0 25
+- hand: all 0 4 8 0 3 7 0 25
+- hand: all 0 4 9 1 -1 6 0 25
+- hand: all 0 4 9 1 0 6 0 25
+- hand: all 0 4 9 1 1 6 0 25
+- hand: all 0 4 9 1 2 6 0 25
+- hand: all 0 4 9 1 3 6 0 25
+- hand: all 0 4 9 1 4 6 0 25
+- hand: all 0 4 9 1 5 6 0 25
+- hand: all 0 4 9 1 6 6 0 25
+- hand: all 0 4 9 1 7 6 0 25
+- hand: all 0 4 9 1 8 6 0 25
+- hand: all 0 4 9 1 9 6 0 25
+- hand: all 0 4 9 1 10 6 0 25
+- hand: all 0 4 9 1 11 6 0 25
+- hand: all 0 4 9 1 12 6 0 25
+- hand: all 0 4 9 1 13 6 0 25
+- hand: all 0 4 9 1 14 6 0 25
+- hand: all 0 4 9 1 15 6 0 25
+- hand: all 0 4 9 1 16 6 0 25
+- hand: all 0 4 9 1 17 6 0 25
+- hand: all 0 4 9 1 18 6 0 25
+- hand: all 0 4 9 1 19 6 0 25
+- hand: all 0 4 9 1 20 6 0 25
+- hand: all 0 4 9 1 21 6 0 25
+- hand: all 0 4 9 2 -1 6 0 25
+- hand: all 0 4 9 2 0 6 0 25
+- hand: all 0 4 9 2 1 6 0 25
+- hand: all 0 4 9 2 2 6 0 25
+- hand: all 0 4 9 2 3 6 0 25
+- hand: all 0 4 9 2 4 6 0 25
+- hand: all 0 4 9 2 5 6 0 25
+- hand: all 0 4 9 2 6 6 0 25
+- hand: all 0 4 9 2 7 6 0 25
+- hand: all 0 4 9 2 8 6 0 25
+- hand: all 0 4 9 2 9 6 0 25
+- hand: all 0 4 9 2 10 6 0 25
+- hand: all 0 4 9 2 11 6 0 25
+- hand: all 0 4 9 2 12 6 0 25
+- hand: all 0 4 9 2 13 6 0 25
+- hand: all 0 4 9 2 14 6 0 25
+- hand: all 0 4 9 2 15 6 0 25
+- hand: all 0 4 9 2 16 6 0 25
+- hand: all 0 4 9 2 17 6 0 25
+- hand: all 0 4 9 2 18 6 0 25
+- hand: all 0 4 9 2 19 6 0 25
+- hand: all 0 4 9 2 20 6 0 25
+- hand: all 0 4 9 2 21 6 0 25
+- hand: all 0 4 9 3 -1 6 0 25
+- hand: all 0 4 9 3 0 6 0 25
+- hand: all 0 4 9 3 1 6 0 25
+- hand: all 0 4 9 3 2 6 0 25
+- hand: all 0 4 9 3 3 6 0 25
+- hand: all 0 4 9 3 4 6 0 25
+- hand: all 0 4 9 3 5 6 0 25
+- hand: all 0 4 9 3 6 6 0 25
+- hand: all 0 4 9 3 7 6 0 25
+- hand: all 0 4 9 3 8 6 0 25
+- hand: all 0 4 9 3 9 6 0 25
+- hand: all 0 4 9 3 10 6 0 25
+- hand: all 0 4 9 3 11 6 0 25
+- hand: all 0 4 9 3 12 6 0 25
+- hand: all 0 4 9 3 13 6 0 25
+- hand: all 0 4 9 3 14 6 0 25
+- hand: all 0 4 9 3 15 6 0 25
+- hand: all 0 4 9 3 16 6 0 25
+- hand: all 0 4 9 3 17 6 0 25
+- hand: all 0 4 9 3 18 6 0 25
+- hand: all 0 4 9 3 19 6 0 25
+- hand: all 0 4 9 3 20 6 0 25
+- hand: all 0 4 9 3 21 6 0 25
+- hand: all 0 4 9 4 -1 6 0 25
+- hand: all 0 4 9 4 0 6 0 25
+- hand: all 0 4 9 4 1 6 0 25
+- hand: all 0 4 9 4 2 6 0 25
+- hand: all 0 4 9 4 3 6 0 25
+- hand: all 0 4 9 4 4 6 0 25
+- hand: all 0 4 9 4 5 6 0 25
+- hand: all 0 4 9 4 6 6 0 25
+- hand: all 0 4 9 4 7 6 0 25
+- hand: all 0 4 9 4 8 6 0 25
+- hand: all 0 4 9 4 9 6 0 25
+- hand: all 0 4 9 4 10 6 0 25
+- hand: all 0 4 9 4 11 6 0 25
+- hand: all 0 4 9 4 12 6 0 25
+- hand: all 0 4 9 4 13 6 0 25
+- hand: all 0 4 9 4 14 6 0 25
+- hand: all 0 4 9 4 15 6 0 25
+- hand: all 0 4 9 4 16 6 0 25
+- hand: all 0 4 9 4 17 6 0 25
+- hand: all 0 4 9 4 18 6 0 25
+- hand: all 0 4 9 4 19 6 0 25
+- hand: all 0 4 9 4 20 6 0 25
+- hand: all 0 4 9 4 21 6 0 25
+- hand: all 0 4 9 1 3 6 0 25
+- hand: all 0 4 9 2 3 6 0 25
+- hand: all 0 4 9 3 3 6 0 25
+- hand: all 0 4 9 4 3 6 0 25
+- hand: all 0 4 9 1 3 6 1 25
+- hand: all 0 4 9 2 3 6 1 25
+- hand: all 0 4 9 3 3 6 1 25
+- hand: all 0 4 9 4 3 6 1 25
+- hand: all 0 4 9 1 3 6 28 25
+- hand: all 0 4 9 2 3 6 28 25
+- hand: all 0 4 9 3 3 6 28 25
+- hand: all 0 4 9 4 3 6 28 25
+- hand: all 0 4 9 1 3 6 29 25
+- hand: all 0 4 9 2 3 6 29 25
+- hand: all 0 4 9 3 3 6 29 25
+- hand: all 0 4 9 4 3 6 29 25
+- hand: all 0 4 9 1 3 6 30 25
+- hand: all 0 4 9 2 3 6 30 25
+- hand: all 0 4 9 3 3 6 30 25
+- hand: all 0 4 9 4 3 6 30 25
+- hand: all 0 4 9 1 3 6 31 25
+- hand: all 0 4 9 2 3 6 31 25
+- hand: all 0 4 9 3 3 6 31 25
+- hand: all 0 4 9 4 3 6 31 25
+- hand: all 0 4 9 0 3 0 0 25
+- hand: all 0 4 9 0 3 1 0 25
+- hand: all 0 4 9 0 3 6 0 25
+- hand: all 0 4 9 0 3 7 0 25
+- hand: all 0 4 10 1 -1 6 0 25
+- hand: all 0 4 10 1 0 6 0 25
+- hand: all 0 4 10 1 1 6 0 25
+- hand: all 0 4 10 1 2 6 0 25
+- hand: all 0 4 10 1 3 6 0 25
+- hand: all 0 4 10 1 4 6 0 25
+- hand: all 0 4 10 1 5 6 0 25
+- hand: all 0 4 10 1 6 6 0 25
+- hand: all 0 4 10 1 7 6 0 25
+- hand: all 0 4 10 1 8 6 0 25
+- hand: all 0 4 10 1 9 6 0 25
+- hand: all 0 4 10 1 10 6 0 25
+- hand: all 0 4 10 1 11 6 0 25
+- hand: all 0 4 10 1 12 6 0 25
+- hand: all 0 4 10 1 13 6 0 25
+- hand: all 0 4 10 1 14 6 0 25
+- hand: all 0 4 10 1 15 6 0 25
+- hand: all 0 4 10 1 16 6 0 25
+- hand: all 0 4 10 1 17 6 0 25
+- hand: all 0 4 10 1 18 6 0 25
+- hand: all 0 4 10 1 19 6 0 25
+- hand: all 0 4 10 1 20 6 0 25
+- hand: all 0 4 10 1 21 6 0 25
+- hand: all 0 4 10 2 -1 6 0 25
+- hand: all 0 4 10 2 0 6 0 25
+- hand: all 0 4 10 2 1 6 0 25
+- hand: all 0 4 10 2 2 6 0 25
+- hand: all 0 4 10 2 3 6 0 25
+- hand: all 0 4 10 2 4 6 0 25
+- hand: all 0 4 10 2 5 6 0 25
+- hand: all 0 4 10 2 6 6 0 25
+- hand: all 0 4 10 2 7 6 0 25
+- hand: all 0 4 10 2 8 6 0 25
+- hand: all 0 4 10 2 9 6 0 25
+- hand: all 0 4 10 2 10 6 0 25
+- hand: all 0 4 10 2 11 6 0 25
+- hand: all 0 4 10 2 12 6 0 25
+- hand: all 0 4 10 2 13 6 0 25
+- hand: all 0 4 10 2 14 6 0 25
+- hand: all 0 4 10 2 15 6 0 25
+- hand: all 0 4 10 2 16 6 0 25
+- hand: all 0 4 10 2 17 6 0 25
+- hand: all 0 4 10 2 18 6 0 25
+- hand: all 0 4 10 2 19 6 0 25
+- hand: all 0 4 10 2 20 6 0 25
+- hand: all 0 4 10 2 21 6 0 25
+- hand: all 0 4 10 3 -1 6 0 25
+- hand: all 0 4 10 3 0 6 0 25
+- hand: all 0 4 10 3 1 6 0 25
+- hand: all 0 4 10 3 2 6 0 25
+- hand: all 0 4 10 3 3 6 0 25
+- hand: all 0 4 10 3 4 6 0 25
+- hand: all 0 4 10 3 5 6 0 25
+- hand: all 0 4 10 3 6 6 0 25
+- hand: all 0 4 10 3 7 6 0 25
+- hand: all 0 4 10 3 8 6 0 25
+- hand: all 0 4 10 3 9 6 0 25
+- hand: all 0 4 10 3 10 6 0 25
+- hand: all 0 4 10 3 11 6 0 25
+- hand: all 0 4 10 3 12 6 0 25
+- hand: all 0 4 10 3 13 6 0 25
+- hand: all 0 4 10 3 14 6 0 25
+- hand: all 0 4 10 3 15 6 0 25
+- hand: all 0 4 10 3 16 6 0 25
+- hand: all 0 4 10 3 17 6 0 25
+- hand: all 0 4 10 3 18 6 0 25
+- hand: all 0 4 10 3 19 6 0 25
+- hand: all 0 4 10 3 20 6 0 25
+- hand: all 0 4 10 3 21 6 0 25
+- hand: all 0 4 10 4 -1 6 0 25
+- hand: all 0 4 10 4 0 6 0 25
+- hand: all 0 4 10 4 1 6 0 25
+- hand: all 0 4 10 4 2 6 0 25
+- hand: all 0 4 10 4 3 6 0 25
+- hand: all 0 4 10 4 4 6 0 25
+- hand: all 0 4 10 4 5 6 0 25
+- hand: all 0 4 10 4 6 6 0 25
+- hand: all 0 4 10 4 7 6 0 25
+- hand: all 0 4 10 4 8 6 0 25
+- hand: all 0 4 10 4 9 6 0 25
+- hand: all 0 4 10 4 10 6 0 25
+- hand: all 0 4 10 4 11 6 0 25
+- hand: all 0 4 10 4 12 6 0 25
+- hand: all 0 4 10 4 13 6 0 25
+- hand: all 0 4 10 4 14 6 0 25
+- hand: all 0 4 10 4 15 6 0 25
+- hand: all 0 4 10 4 16 6 0 25
+- hand: all 0 4 10 4 17 6 0 25
+- hand: all 0 4 10 4 18 6 0 25
+- hand: all 0 4 10 4 19 6 0 25
+- hand: all 0 4 10 4 20 6 0 25
+- hand: all 0 4 10 4 21 6 0 25
+- hand: all 0 4 10 1 3 6 0 25
+- hand: all 0 4 10 2 3 6 0 25
+- hand: all 0 4 10 3 3 6 0 25
+- hand: all 0 4 10 4 3 6 0 25
+- hand: all 0 4 10 1 3 6 1 25
+- hand: all 0 4 10 2 3 6 1 25
+- hand: all 0 4 10 3 3 6 1 25
+- hand: all 0 4 10 4 3 6 1 25
+- hand: all 0 4 10 1 3 6 28 25
+- hand: all 0 4 10 2 3 6 28 25
+- hand: all 0 4 10 3 3 6 28 25
+- hand: all 0 4 10 4 3 6 28 25
+- hand: all 0 4 10 1 3 6 29 25
+- hand: all 0 4 10 2 3 6 29 25
+- hand: all 0 4 10 3 3 6 29 25
+- hand: all 0 4 10 4 3 6 29 25
+- hand: all 0 4 10 1 3 6 30 25
+- hand: all 0 4 10 2 3 6 30 25
+- hand: all 0 4 10 3 3 6 30 25
+- hand: all 0 4 10 4 3 6 30 25
+- hand: all 0 4 10 1 3 6 31 25
+- hand: all 0 4 10 2 3 6 31 25
+- hand: all 0 4 10 3 3 6 31 25
+- hand: all 0 4 10 4 3 6 31 25
+- hand: all 0 4 10 0 3 0 0 25
+- hand: all 0 4 10 0 3 1 0 25
+- hand: all 0 4 10 0 3 6 0 25
+- hand: all 0 4 10 0 3 7 0 25
+- hand: all 0 5 -1 1 -1 6 0 25
+- hand: all 0 5 -1 1 0 6 0 25
+- hand: all 0 5 -1 1 1 6 0 25
+- hand: all 0 5 -1 1 2 6 0 25
+- hand: all 0 5 -1 1 3 6 0 25
+- hand: all 0 5 -1 1 4 6 0 25
+- hand: all 0 5 -1 1 5 6 0 25
+- hand: all 0 5 -1 1 6 6 0 25
+- hand: all 0 5 -1 1 7 6 0 25
+- hand: all 0 5 -1 1 8 6 0 25
+- hand: all 0 5 -1 1 9 6 0 25
+- hand: all 0 5 -1 1 10 6 0 25
+- hand: all 0 5 -1 1 11 6 0 25
+- hand: all 0 5 -1 1 12 6 0 25
+- hand: all 0 5 -1 1 13 6 0 25
+- hand: all 0 5 -1 1 14 6 0 25
+- hand: all 0 5 -1 1 15 6 0 25
+- hand: all 0 5 -1 1 16 6 0 25
+- hand: all 0 5 -1 1 17 6 0 25
+- hand: all 0 5 -1 1 18 6 0 25
+- hand: all 0 5 -1 1 19 6 0 25
+- hand: all 0 5 -1 1 20 6 0 25
+- hand: all 0 5 -1 1 21 6 0 25
+- hand: all 0 5 -1 2 -1 6 0 25
+- hand: all 0 5 -1 2 0 6 0 25
+- hand: all 0 5 -1 2 1 6 0 25
+- hand: all 0 5 -1 2 2 6 0 25
+- hand: all 0 5 -1 2 3 6 0 25
+- hand: all 0 5 -1 2 4 6 0 25
+- hand: all 0 5 -1 2 5 6 0 25
+- hand: all 0 5 -1 2 6 6 0 25
+- hand: all 0 5 -1 2 7 6 0 25
+- hand: all 0 5 -1 2 8 6 0 25
+- hand: all 0 5 -1 2 9 6 0 25
+- hand: all 0 5 -1 2 10 6 0 25
+- hand: all 0 5 -1 2 11 6 0 25
+- hand: all 0 5 -1 2 12 6 0 25
+- hand: all 0 5 -1 2 13 6 0 25
+- hand: all 0 5 -1 2 14 6 0 25
+- hand: all 0 5 -1 2 15 6 0 25
+- hand: all 0 5 -1 2 16 6 0 25
+- hand: all 0 5 -1 2 17 6 0 25
+- hand: all 0 5 -1 2 18 6 0 25
+- hand: all 0 5 -1 2 19 6 0 25
+- hand: all 0 5 -1 2 20 6 0 25
+- hand: all 0 5 -1 2 21 6 0 25
+- hand: all 0 5 -1 3 -1 6 0 25
+- hand: all 0 5 -1 3 0 6 0 25
+- hand: all 0 5 -1 3 1 6 0 25
+- hand: all 0 5 -1 3 2 6 0 25
+- hand: all 0 5 -1 3 3 6 0 25
+- hand: all 0 5 -1 3 4 6 0 25
+- hand: all 0 5 -1 3 5 6 0 25
+- hand: all 0 5 -1 3 6 6 0 25
+- hand: all 0 5 -1 3 7 6 0 25
+- hand: all 0 5 -1 3 8 6 0 25
+- hand: all 0 5 -1 3 9 6 0 25
+- hand: all 0 5 -1 3 10 6 0 25
+- hand: all 0 5 -1 3 11 6 0 25
+- hand: all 0 5 -1 3 12 6 0 25
+- hand: all 0 5 -1 3 13 6 0 25
+- hand: all 0 5 -1 3 14 6 0 25
+- hand: all 0 5 -1 3 15 6 0 25
+- hand: all 0 5 -1 3 16 6 0 25
+- hand: all 0 5 -1 3 17 6 0 25
+- hand: all 0 5 -1 3 18 6 0 25
+- hand: all 0 5 -1 3 19 6 0 25
+- hand: all 0 5 -1 3 20 6 0 25
+- hand: all 0 5 -1 3 21 6 0 25
+- hand: all 0 5 -1 4 -1 6 0 25
+- hand: all 0 5 -1 4 0 6 0 25
+- hand: all 0 5 -1 4 1 6 0 25
+- hand: all 0 5 -1 4 2 6 0 25
+- hand: all 0 5 -1 4 3 6 0 25
+- hand: all 0 5 -1 4 4 6 0 25
+- hand: all 0 5 -1 4 5 6 0 25
+- hand: all 0 5 -1 4 6 6 0 25
+- hand: all 0 5 -1 4 7 6 0 25
+- hand: all 0 5 -1 4 8 6 0 25
+- hand: all 0 5 -1 4 9 6 0 25
+- hand: all 0 5 -1 4 10 6 0 25
+- hand: all 0 5 -1 4 11 6 0 25
+- hand: all 0 5 -1 4 12 6 0 25
+- hand: all 0 5 -1 4 13 6 0 25
+- hand: all 0 5 -1 4 14 6 0 25
+- hand: all 0 5 -1 4 15 6 0 25
+- hand: all 0 5 -1 4 16 6 0 25
+- hand: all 0 5 -1 4 17 6 0 25
+- hand: all 0 5 -1 4 18 6 0 25
+- hand: all 0 5 -1 4 19 6 0 25
+- hand: all 0 5 -1 4 20 6 0 25
+- hand: all 0 5 -1 4 21 6 0 25
+- hand: all 0 5 -1 1 3 6 0 25
+- hand: all 0 5 -1 2 3 6 0 25
+- hand: all 0 5 -1 3 3 6 0 25
+- hand: all 0 5 -1 4 3 6 0 25
+- hand: all 0 5 -1 1 3 6 1 25
+- hand: all 0 5 -1 2 3 6 1 25
+- hand: all 0 5 -1 3 3 6 1 25
+- hand: all 0 5 -1 4 3 6 1 25
+- hand: all 0 5 -1 1 3 6 28 25
+- hand: all 0 5 -1 2 3 6 28 25
+- hand: all 0 5 -1 3 3 6 28 25
+- hand: all 0 5 -1 4 3 6 28 25
+- hand: all 0 5 -1 1 3 6 29 25
+- hand: all 0 5 -1 2 3 6 29 25
+- hand: all 0 5 -1 3 3 6 29 25
+- hand: all 0 5 -1 4 3 6 29 25
+- hand: all 0 5 -1 1 3 6 30 25
+- hand: all 0 5 -1 2 3 6 30 25
+- hand: all 0 5 -1 3 3 6 30 25
+- hand: all 0 5 -1 4 3 6 30 25
+- hand: all 0 5 -1 1 3 6 31 25
+- hand: all 0 5 -1 2 3 6 31 25
+- hand: all 0 5 -1 3 3 6 31 25
+- hand: all 0 5 -1 4 3 6 31 25
+- hand: all 0 5 -1 0 3 0 0 25
+- hand: all 0 5 -1 0 3 1 0 25
+- hand: all 0 5 -1 0 3 6 0 25
+- hand: all 0 5 -1 0 3 7 0 25
+- hand: all 0 5 0 1 -1 6 0 25
+- hand: all 0 5 0 1 0 6 0 25
+- hand: all 0 5 0 1 1 6 0 25
+- hand: all 0 5 0 1 2 6 0 25
+- hand: all 0 5 0 1 3 6 0 25
+- hand: all 0 5 0 1 4 6 0 25
+- hand: all 0 5 0 1 5 6 0 25
+- hand: all 0 5 0 1 6 6 0 25
+- hand: all 0 5 0 1 7 6 0 25
+- hand: all 0 5 0 1 8 6 0 25
+- hand: all 0 5 0 1 9 6 0 25
+- hand: all 0 5 0 1 10 6 0 25
+- hand: all 0 5 0 1 11 6 0 25
+- hand: all 0 5 0 1 12 6 0 25
+- hand: all 0 5 0 1 13 6 0 25
+- hand: all 0 5 0 1 14 6 0 25
+- hand: all 0 5 0 1 15 6 0 25
+- hand: all 0 5 0 1 16 6 0 25
+- hand: all 0 5 0 1 17 6 0 25
+- hand: all 0 5 0 1 18 6 0 25
+- hand: all 0 5 0 1 19 6 0 25
+- hand: all 0 5 0 1 20 6 0 25
+- hand: all 0 5 0 1 21 6 0 25
+- hand: all 0 5 0 2 -1 6 0 25
+- hand: all 0 5 0 2 0 6 0 25
+- hand: all 0 5 0 2 1 6 0 25
+- hand: all 0 5 0 2 2 6 0 25
+- hand: all 0 5 0 2 3 6 0 25
+- hand: all 0 5 0 2 4 6 0 25
+- hand: all 0 5 0 2 5 6 0 25
+- hand: all 0 5 0 2 6 6 0 25
+- hand: all 0 5 0 2 7 6 0 25
+- hand: all 0 5 0 2 8 6 0 25
+- hand: all 0 5 0 2 9 6 0 25
+- hand: all 0 5 0 2 10 6 0 25
+- hand: all 0 5 0 2 11 6 0 25
+- hand: all 0 5 0 2 12 6 0 25
+- hand: all 0 5 0 2 13 6 0 25
+- hand: all 0 5 0 2 14 6 0 25
+- hand: all 0 5 0 2 15 6 0 25
+- hand: all 0 5 0 2 16 6 0 25
+- hand: all 0 5 0 2 17 6 0 25
+- hand: all 0 5 0 2 18 6 0 25
+- hand: all 0 5 0 2 19 6 0 25
+- hand: all 0 5 0 2 20 6 0 25
+- hand: all 0 5 0 2 21 6 0 25
+- hand: all 0 5 0 3 -1 6 0 25
+- hand: all 0 5 0 3 0 6 0 25
+- hand: all 0 5 0 3 1 6 0 25
+- hand: all 0 5 0 3 2 6 0 25
+- hand: all 0 5 0 3 3 6 0 25
+- hand: all 0 5 0 3 4 6 0 25
+- hand: all 0 5 0 3 5 6 0 25
+- hand: all 0 5 0 3 6 6 0 25
+- hand: all 0 5 0 3 7 6 0 25
+- hand: all 0 5 0 3 8 6 0 25
+- hand: all 0 5 0 3 9 6 0 25
+- hand: all 0 5 0 3 10 6 0 25
+- hand: all 0 5 0 3 11 6 0 25
+- hand: all 0 5 0 3 12 6 0 25
+- hand: all 0 5 0 3 13 6 0 25
+- hand: all 0 5 0 3 14 6 0 25
+- hand: all 0 5 0 3 15 6 0 25
+- hand: all 0 5 0 3 16 6 0 25
+- hand: all 0 5 0 3 17 6 0 25
+- hand: all 0 5 0 3 18 6 0 25
+- hand: all 0 5 0 3 19 6 0 25
+- hand: all 0 5 0 3 20 6 0 25
+- hand: all 0 5 0 3 21 6 0 25
+- hand: all 0 5 0 4 -1 6 0 25
+- hand: all 0 5 0 4 0 6 0 25
+- hand: all 0 5 0 4 1 6 0 25
+- hand: all 0 5 0 4 2 6 0 25
+- hand: all 0 5 0 4 3 6 0 25
+- hand: all 0 5 0 4 4 6 0 25
+- hand: all 0 5 0 4 5 6 0 25
+- hand: all 0 5 0 4 6 6 0 25
+- hand: all 0 5 0 4 7 6 0 25
+- hand: all 0 5 0 4 8 6 0 25
+- hand: all 0 5 0 4 9 6 0 25
+- hand: all 0 5 0 4 10 6 0 25
+- hand: all 0 5 0 4 11 6 0 25
+- hand: all 0 5 0 4 12 6 0 25
+- hand: all 0 5 0 4 13 6 0 25
+- hand: all 0 5 0 4 14 6 0 25
+- hand: all 0 5 0 4 15 6 0 25
+- hand: all 0 5 0 4 16 6 0 25
+- hand: all 0 5 0 4 17 6 0 25
+- hand: all 0 5 0 4 18 6 0 25
+- hand: all 0 5 0 4 19 6 0 25
+- hand: all 0 5 0 4 20 6 0 25
+- hand: all 0 5 0 4 21 6 0 25
+- hand: all 0 5 0 1 3 6 0 25
+- hand: all 0 5 0 2 3 6 0 25
+- hand: all 0 5 0 3 3 6 0 25
+- hand: all 0 5 0 4 3 6 0 25
+- hand: all 0 5 0 1 3 6 1 25
+- hand: all 0 5 0 2 3 6 1 25
+- hand: all 0 5 0 3 3 6 1 25
+- hand: all 0 5 0 4 3 6 1 25
+- hand: all 0 5 0 1 3 6 28 25
+- hand: all 0 5 0 2 3 6 28 25
+- hand: all 0 5 0 3 3 6 28 25
+- hand: all 0 5 0 4 3 6 28 25
+- hand: all 0 5 0 1 3 6 29 25
+- hand: all 0 5 0 2 3 6 29 25
+- hand: all 0 5 0 3 3 6 29 25
+- hand: all 0 5 0 4 3 6 29 25
+- hand: all 0 5 0 1 3 6 30 25
+- hand: all 0 5 0 2 3 6 30 25
+- hand: all 0 5 0 3 3 6 30 25
+- hand: all 0 5 0 4 3 6 30 25
+- hand: all 0 5 0 1 3 6 31 25
+- hand: all 0 5 0 2 3 6 31 25
+- hand: all 0 5 0 3 3 6 31 25
+- hand: all 0 5 0 4 3 6 31 25
+- hand: all 0 5 0 0 3 0 0 25
+- hand: all 0 5 0 0 3 1 0 25
+- hand: all 0 5 0 0 3 6 0 25
+- hand: all 0 5 0 0 3 7 0 25
+- hand: all 0 5 1 1 -1 6 0 25
+- hand: all 0 5 1 1 0 6 0 25
+- hand: all 0 5 1 1 1 6 0 25
+- hand: all 0 5 1 1 2 6 0 25
+- hand: all 0 5 1 1 3 6 0 25
+- hand: all 0 5 1 1 4 6 0 25
+- hand: all 0 5 1 1 5 6 0 25
+- hand: all 0 5 1 1 6 6 0 25
+- hand: all 0 5 1 1 7 6 0 25
+- hand: all 0 5 1 1 8 6 0 25
+- hand: all 0 5 1 1 9 6 0 25
+- hand: all 0 5 1 1 10 6 0 25
+- hand: all 0 5 1 1 11 6 0 25
+- hand: all 0 5 1 1 12 6 0 25
+- hand: all 0 5 1 1 13 6 0 25
+- hand: all 0 5 1 1 14 6 0 25
+- hand: all 0 5 1 1 15 6 0 25
+- hand: all 0 5 1 1 16 6 0 25
+- hand: all 0 5 1 1 17 6 0 25
+- hand: all 0 5 1 1 18 6 0 25
+- hand: all 0 5 1 1 19 6 0 25
+- hand: all 0 5 1 1 20 6 0 25
+- hand: all 0 5 1 1 21 6 0 25
+- hand: all 0 5 1 2 -1 6 0 25
+- hand: all 0 5 1 2 0 6 0 25
+- hand: all 0 5 1 2 1 6 0 25
+- hand: all 0 5 1 2 2 6 0 25
+- hand: all 0 5 1 2 3 6 0 25
+- hand: all 0 5 1 2 4 6 0 25
+- hand: all 0 5 1 2 5 6 0 25
+- hand: all 0 5 1 2 6 6 0 25
+- hand: all 0 5 1 2 7 6 0 25
+- hand: all 0 5 1 2 8 6 0 25
+- hand: all 0 5 1 2 9 6 0 25
+- hand: all 0 5 1 2 10 6 0 25
+- hand: all 0 5 1 2 11 6 0 25
+- hand: all 0 5 1 2 12 6 0 25
+- hand: all 0 5 1 2 13 6 0 25
+- hand: all 0 5 1 2 14 6 0 25
+- hand: all 0 5 1 2 15 6 0 25
+- hand: all 0 5 1 2 16 6 0 25
+- hand: all 0 5 1 2 17 6 0 25
+- hand: all 0 5 1 2 18 6 0 25
+- hand: all 0 5 1 2 19 6 0 25
+- hand: all 0 5 1 2 20 6 0 25
+- hand: all 0 5 1 2 21 6 0 25
+- hand: all 0 5 1 3 -1 6 0 25
+- hand: all 0 5 1 3 0 6 0 25
+- hand: all 0 5 1 3 1 6 0 25
+- hand: all 0 5 1 3 2 6 0 25
+- hand: all 0 5 1 3 3 6 0 25
+- hand: all 0 5 1 3 4 6 0 25
+- hand: all 0 5 1 3 5 6 0 25
+- hand: all 0 5 1 3 6 6 0 25
+- hand: all 0 5 1 3 7 6 0 25
+- hand: all 0 5 1 3 8 6 0 25
+- hand: all 0 5 1 3 9 6 0 25
+- hand: all 0 5 1 3 10 6 0 25
+- hand: all 0 5 1 3 11 6 0 25
+- hand: all 0 5 1 3 12 6 0 25
+- hand: all 0 5 1 3 13 6 0 25
+- hand: all 0 5 1 3 14 6 0 25
+- hand: all 0 5 1 3 15 6 0 25
+- hand: all 0 5 1 3 16 6 0 25
+- hand: all 0 5 1 3 17 6 0 25
+- hand: all 0 5 1 3 18 6 0 25
+- hand: all 0 5 1 3 19 6 0 25
+- hand: all 0 5 1 3 20 6 0 25
+- hand: all 0 5 1 3 21 6 0 25
+- hand: all 0 5 1 4 -1 6 0 25
+- hand: all 0 5 1 4 0 6 0 25
+- hand: all 0 5 1 4 1 6 0 25
+- hand: all 0 5 1 4 2 6 0 25
+- hand: all 0 5 1 4 3 6 0 25
+- hand: all 0 5 1 4 4 6 0 25
+- hand: all 0 5 1 4 5 6 0 25
+- hand: all 0 5 1 4 6 6 0 25
+- hand: all 0 5 1 4 7 6 0 25
+- hand: all 0 5 1 4 8 6 0 25
+- hand: all 0 5 1 4 9 6 0 25
+- hand: all 0 5 1 4 10 6 0 25
+- hand: all 0 5 1 4 11 6 0 25
+- hand: all 0 5 1 4 12 6 0 25
+- hand: all 0 5 1 4 13 6 0 25
+- hand: all 0 5 1 4 14 6 0 25
+- hand: all 0 5 1 4 15 6 0 25
+- hand: all 0 5 1 4 16 6 0 25
+- hand: all 0 5 1 4 17 6 0 25
+- hand: all 0 5 1 4 18 6 0 25
+- hand: all 0 5 1 4 19 6 0 25
+- hand: all 0 5 1 4 20 6 0 25
+- hand: all 0 5 1 4 21 6 0 25
+- hand: all 0 5 1 1 3 6 0 25
+- hand: all 0 5 1 2 3 6 0 25
+- hand: all 0 5 1 3 3 6 0 25
+- hand: all 0 5 1 4 3 6 0 25
+- hand: all 0 5 1 1 3 6 1 25
+- hand: all 0 5 1 2 3 6 1 25
+- hand: all 0 5 1 3 3 6 1 25
+- hand: all 0 5 1 4 3 6 1 25
+- hand: all 0 5 1 1 3 6 28 25
+- hand: all 0 5 1 2 3 6 28 25
+- hand: all 0 5 1 3 3 6 28 25
+- hand: all 0 5 1 4 3 6 28 25
+- hand: all 0 5 1 1 3 6 29 25
+- hand: all 0 5 1 2 3 6 29 25
+- hand: all 0 5 1 3 3 6 29 25
+- hand: all 0 5 1 4 3 6 29 25
+- hand: all 0 5 1 1 3 6 30 25
+- hand: all 0 5 1 2 3 6 30 25
+- hand: all 0 5 1 3 3 6 30 25
+- hand: all 0 5 1 4 3 6 30 25
+- hand: all 0 5 1 1 3 6 31 25
+- hand: all 0 5 1 2 3 6 31 25
+- hand: all 0 5 1 3 3 6 31 25
+- hand: all 0 5 1 4 3 6 31 25
+- hand: all 0 5 1 0 3 0 0 25
+- hand: all 0 5 1 0 3 1 0 25
+- hand: all 0 5 1 0 3 6 0 25
+- hand: all 0 5 1 0 3 7 0 25
+- hand: all 0 5 2 1 -1 6 0 25
+- hand: all 0 5 2 1 0 6 0 25
+- hand: all 0 5 2 1 1 6 0 25
+- hand: all 0 5 2 1 2 6 0 25
+- hand: all 0 5 2 1 3 6 0 25
+- hand: all 0 5 2 1 4 6 0 25
+- hand: all 0 5 2 1 5 6 0 25
+- hand: all 0 5 2 1 6 6 0 25
+- hand: all 0 5 2 1 7 6 0 25
+- hand: all 0 5 2 1 8 6 0 25
+- hand: all 0 5 2 1 9 6 0 25
+- hand: all 0 5 2 1 10 6 0 25
+- hand: all 0 5 2 1 11 6 0 25
+- hand: all 0 5 2 1 12 6 0 25
+- hand: all 0 5 2 1 13 6 0 25
+- hand: all 0 5 2 1 14 6 0 25
+- hand: all 0 5 2 1 15 6 0 25
+- hand: all 0 5 2 1 16 6 0 25
+- hand: all 0 5 2 1 17 6 0 25
+- hand: all 0 5 2 1 18 6 0 25
+- hand: all 0 5 2 1 19 6 0 25
+- hand: all 0 5 2 1 20 6 0 25
+- hand: all 0 5 2 1 21 6 0 25
+- hand: all 0 5 2 2 -1 6 0 25
+- hand: all 0 5 2 2 0 6 0 25
+- hand: all 0 5 2 2 1 6 0 25
+- hand: all 0 5 2 2 2 6 0 25
+- hand: all 0 5 2 2 3 6 0 25
+- hand: all 0 5 2 2 4 6 0 25
+- hand: all 0 5 2 2 5 6 0 25
+- hand: all 0 5 2 2 6 6 0 25
+- hand: all 0 5 2 2 7 6 0 25
+- hand: all 0 5 2 2 8 6 0 25
+- hand: all 0 5 2 2 9 6 0 25
+- hand: all 0 5 2 2 10 6 0 25
+- hand: all 0 5 2 2 11 6 0 25
+- hand: all 0 5 2 2 12 6 0 25
+- hand: all 0 5 2 2 13 6 0 25
+- hand: all 0 5 2 2 14 6 0 25
+- hand: all 0 5 2 2 15 6 0 25
+- hand: all 0 5 2 2 16 6 0 25
+- hand: all 0 5 2 2 17 6 0 25
+- hand: all 0 5 2 2 18 6 0 25
+- hand: all 0 5 2 2 19 6 0 25
+- hand: all 0 5 2 2 20 6 0 25
+- hand: all 0 5 2 2 21 6 0 25
+- hand: all 0 5 2 3 -1 6 0 25
+- hand: all 0 5 2 3 0 6 0 25
+- hand: all 0 5 2 3 1 6 0 25
+- hand: all 0 5 2 3 2 6 0 25
+- hand: all 0 5 2 3 3 6 0 25
+- hand: all 0 5 2 3 4 6 0 25
+- hand: all 0 5 2 3 5 6 0 25
+- hand: all 0 5 2 3 6 6 0 25
+- hand: all 0 5 2 3 7 6 0 25
+- hand: all 0 5 2 3 8 6 0 25
+- hand: all 0 5 2 3 9 6 0 25
+- hand: all 0 5 2 3 10 6 0 25
+- hand: all 0 5 2 3 11 6 0 25
+- hand: all 0 5 2 3 12 6 0 25
+- hand: all 0 5 2 3 13 6 0 25
+- hand: all 0 5 2 3 14 6 0 25
+- hand: all 0 5 2 3 15 6 0 25
+- hand: all 0 5 2 3 16 6 0 25
+- hand: all 0 5 2 3 17 6 0 25
+- hand: all 0 5 2 3 18 6 0 25
+- hand: all 0 5 2 3 19 6 0 25
+- hand: all 0 5 2 3 20 6 0 25
+- hand: all 0 5 2 3 21 6 0 25
+- hand: all 0 5 2 4 -1 6 0 25
+- hand: all 0 5 2 4 0 6 0 25
+- hand: all 0 5 2 4 1 6 0 25
+- hand: all 0 5 2 4 2 6 0 25
+- hand: all 0 5 2 4 3 6 0 25
+- hand: all 0 5 2 4 4 6 0 25
+- hand: all 0 5 2 4 5 6 0 25
+- hand: all 0 5 2 4 6 6 0 25
+- hand: all 0 5 2 4 7 6 0 25
+- hand: all 0 5 2 4 8 6 0 25
+- hand: all 0 5 2 4 9 6 0 25
+- hand: all 0 5 2 4 10 6 0 25
+- hand: all 0 5 2 4 11 6 0 25
+- hand: all 0 5 2 4 12 6 0 25
+- hand: all 0 5 2 4 13 6 0 25
+- hand: all 0 5 2 4 14 6 0 25
+- hand: all 0 5 2 4 15 6 0 25
+- hand: all 0 5 2 4 16 6 0 25
+- hand: all 0 5 2 4 17 6 0 25
+- hand: all 0 5 2 4 18 6 0 25
+- hand: all 0 5 2 4 19 6 0 25
+- hand: all 0 5 2 4 20 6 0 25
+- hand: all 0 5 2 4 21 6 0 25
+- hand: all 0 5 2 1 3 6 0 25
+- hand: all 0 5 2 2 3 6 0 25
+- hand: all 0 5 2 3 3 6 0 25
+- hand: all 0 5 2 4 3 6 0 25
+- hand: all 0 5 2 1 3 6 1 25
+- hand: all 0 5 2 2 3 6 1 25
+- hand: all 0 5 2 3 3 6 1 25
+- hand: all 0 5 2 4 3 6 1 25
+- hand: all 0 5 2 1 3 6 28 25
+- hand: all 0 5 2 2 3 6 28 25
+- hand: all 0 5 2 3 3 6 28 25
+- hand: all 0 5 2 4 3 6 28 25
+- hand: all 0 5 2 1 3 6 29 25
+- hand: all 0 5 2 2 3 6 29 25
+- hand: all 0 5 2 3 3 6 29 25
+- hand: all 0 5 2 4 3 6 29 25
+- hand: all 0 5 2 1 3 6 30 25
+- hand: all 0 5 2 2 3 6 30 25
+- hand: all 0 5 2 3 3 6 30 25
+- hand: all 0 5 2 4 3 6 30 25
+- hand: all 0 5 2 1 3 6 31 25
+- hand: all 0 5 2 2 3 6 31 25
+- hand: all 0 5 2 3 3 6 31 25
+- hand: all 0 5 2 4 3 6 31 25
+- hand: all 0 5 2 0 3 0 0 25
+- hand: all 0 5 2 0 3 1 0 25
+- hand: all 0 5 2 0 3 6 0 25
+- hand: all 0 5 2 0 3 7 0 25
+- hand: all 0 5 3 1 -1 6 0 25
+- hand: all 0 5 3 1 0 6 0 25
+- hand: all 0 5 3 1 1 6 0 25
+- hand: all 0 5 3 1 2 6 0 25
+- hand: all 0 5 3 1 3 6 0 25
+- hand: all 0 5 3 1 4 6 0 25
+- hand: all 0 5 3 1 5 6 0 25
+- hand: all 0 5 3 1 6 6 0 25
+- hand: all 0 5 3 1 7 6 0 25
+- hand: all 0 5 3 1 8 6 0 25
+- hand: all 0 5 3 1 9 6 0 25
+- hand: all 0 5 3 1 10 6 0 25
+- hand: all 0 5 3 1 11 6 0 25
+- hand: all 0 5 3 1 12 6 0 25
+- hand: all 0 5 3 1 13 6 0 25
+- hand: all 0 5 3 1 14 6 0 25
+- hand: all 0 5 3 1 15 6 0 25
+- hand: all 0 5 3 1 16 6 0 25
+- hand: all 0 5 3 1 17 6 0 25
+- hand: all 0 5 3 1 18 6 0 25
+- hand: all 0 5 3 1 19 6 0 25
+- hand: all 0 5 3 1 20 6 0 25
+- hand: all 0 5 3 1 21 6 0 25
+- hand: all 0 5 3 2 -1 6 0 25
+- hand: all 0 5 3 2 0 6 0 25
+- hand: all 0 5 3 2 1 6 0 25
+- hand: all 0 5 3 2 2 6 0 25
+- hand: all 0 5 3 2 3 6 0 25
+- hand: all 0 5 3 2 4 6 0 25
+- hand: all 0 5 3 2 5 6 0 25
+- hand: all 0 5 3 2 6 6 0 25
+- hand: all 0 5 3 2 7 6 0 25
+- hand: all 0 5 3 2 8 6 0 25
+- hand: all 0 5 3 2 9 6 0 25
+- hand: all 0 5 3 2 10 6 0 25
+- hand: all 0 5 3 2 11 6 0 25
+- hand: all 0 5 3 2 12 6 0 25
+- hand: all 0 5 3 2 13 6 0 25
+- hand: all 0 5 3 2 14 6 0 25
+- hand: all 0 5 3 2 15 6 0 25
+- hand: all 0 5 3 2 16 6 0 25
+- hand: all 0 5 3 2 17 6 0 25
+- hand: all 0 5 3 2 18 6 0 25
+- hand: all 0 5 3 2 19 6 0 25
+- hand: all 0 5 3 2 20 6 0 25
+- hand: all 0 5 3 2 21 6 0 25
+- hand: all 0 5 3 3 -1 6 0 25
+- hand: all 0 5 3 3 0 6 0 25
+- hand: all 0 5 3 3 1 6 0 25
+- hand: all 0 5 3 3 2 6 0 25
+- hand: all 0 5 3 3 3 6 0 25
+- hand: all 0 5 3 3 4 6 0 25
+- hand: all 0 5 3 3 5 6 0 25
+- hand: all 0 5 3 3 6 6 0 25
+- hand: all 0 5 3 3 7 6 0 25
+- hand: all 0 5 3 3 8 6 0 25
+- hand: all 0 5 3 3 9 6 0 25
+- hand: all 0 5 3 3 10 6 0 25
+- hand: all 0 5 3 3 11 6 0 25
+- hand: all 0 5 3 3 12 6 0 25
+- hand: all 0 5 3 3 13 6 0 25
+- hand: all 0 5 3 3 14 6 0 25
+- hand: all 0 5 3 3 15 6 0 25
+- hand: all 0 5 3 3 16 6 0 25
+- hand: all 0 5 3 3 17 6 0 25
+- hand: all 0 5 3 3 18 6 0 25
+- hand: all 0 5 3 3 19 6 0 25
+- hand: all 0 5 3 3 20 6 0 25
+- hand: all 0 5 3 3 21 6 0 25
+- hand: all 0 5 3 4 -1 6 0 25
+- hand: all 0 5 3 4 0 6 0 25
+- hand: all 0 5 3 4 1 6 0 25
+- hand: all 0 5 3 4 2 6 0 25
+- hand: all 0 5 3 4 3 6 0 25
+- hand: all 0 5 3 4 4 6 0 25
+- hand: all 0 5 3 4 5 6 0 25
+- hand: all 0 5 3 4 6 6 0 25
+- hand: all 0 5 3 4 7 6 0 25
+- hand: all 0 5 3 4 8 6 0 25
+- hand: all 0 5 3 4 9 6 0 25
+- hand: all 0 5 3 4 10 6 0 25
+- hand: all 0 5 3 4 11 6 0 25
+- hand: all 0 5 3 4 12 6 0 25
+- hand: all 0 5 3 4 13 6 0 25
+- hand: all 0 5 3 4 14 6 0 25
+- hand: all 0 5 3 4 15 6 0 25
+- hand: all 0 5 3 4 16 6 0 25
+- hand: all 0 5 3 4 17 6 0 25
+- hand: all 0 5 3 4 18 6 0 25
+- hand: all 0 5 3 4 19 6 0 25
+- hand: all 0 5 3 4 20 6 0 25
+- hand: all 0 5 3 4 21 6 0 25
+- hand: all 0 5 3 1 3 6 0 25
+- hand: all 0 5 3 2 3 6 0 25
+- hand: all 0 5 3 3 3 6 0 25
+- hand: all 0 5 3 4 3 6 0 25
+- hand: all 0 5 3 1 3 6 1 25
+- hand: all 0 5 3 2 3 6 1 25
+- hand: all 0 5 3 3 3 6 1 25
+- hand: all 0 5 3 4 3 6 1 25
+- hand: all 0 5 3 1 3 6 28 25
+- hand: all 0 5 3 2 3 6 28 25
+- hand: all 0 5 3 3 3 6 28 25
+- hand: all 0 5 3 4 3 6 28 25
+- hand: all 0 5 3 1 3 6 29 25
+- hand: all 0 5 3 2 3 6 29 25
+- hand: all 0 5 3 3 3 6 29 25
+- hand: all 0 5 3 4 3 6 29 25
+- hand: all 0 5 3 1 3 6 30 25
+- hand: all 0 5 3 2 3 6 30 25
+- hand: all 0 5 3 3 3 6 30 25
+- hand: all 0 5 3 4 3 6 30 25
+- hand: all 0 5 3 1 3 6 31 25
+- hand: all 0 5 3 2 3 6 31 25
+- hand: all 0 5 3 3 3 6 31 25
+- hand: all 0 5 3 4 3 6 31 25
+- hand: all 0 5 3 0 3 0 0 25
+- hand: all 0 5 3 0 3 1 0 25
+- hand: all 0 5 3 0 3 6 0 25
+- hand: all 0 5 3 0 3 7 0 25
+- hand: all 0 5 4 1 -1 6 0 25
+- hand: all 0 5 4 1 0 6 0 25
+- hand: all 0 5 4 1 1 6 0 25
+- hand: all 0 5 4 1 2 6 0 25
+- hand: all 0 5 4 1 3 6 0 25
+- hand: all 0 5 4 1 4 6 0 25
+- hand: all 0 5 4 1 5 6 0 25
+- hand: all 0 5 4 1 6 6 0 25
+- hand: all 0 5 4 1 7 6 0 25
+- hand: all 0 5 4 1 8 6 0 25
+- hand: all 0 5 4 1 9 6 0 25
+- hand: all 0 5 4 1 10 6 0 25
+- hand: all 0 5 4 1 11 6 0 25
+- hand: all 0 5 4 1 12 6 0 25
+- hand: all 0 5 4 1 13 6 0 25
+- hand: all 0 5 4 1 14 6 0 25
+- hand: all 0 5 4 1 15 6 0 25
+- hand: all 0 5 4 1 16 6 0 25
+- hand: all 0 5 4 1 17 6 0 25
+- hand: all 0 5 4 1 18 6 0 25
+- hand: all 0 5 4 1 19 6 0 25
+- hand: all 0 5 4 1 20 6 0 25
+- hand: all 0 5 4 1 21 6 0 25
+- hand: all 0 5 4 2 -1 6 0 25
+- hand: all 0 5 4 2 0 6 0 25
+- hand: all 0 5 4 2 1 6 0 25
+- hand: all 0 5 4 2 2 6 0 25
+- hand: all 0 5 4 2 3 6 0 25
+- hand: all 0 5 4 2 4 6 0 25
+- hand: all 0 5 4 2 5 6 0 25
+- hand: all 0 5 4 2 6 6 0 25
+- hand: all 0 5 4 2 7 6 0 25
+- hand: all 0 5 4 2 8 6 0 25
+- hand: all 0 5 4 2 9 6 0 25
+- hand: all 0 5 4 2 10 6 0 25
+- hand: all 0 5 4 2 11 6 0 25
+- hand: all 0 5 4 2 12 6 0 25
+- hand: all 0 5 4 2 13 6 0 25
+- hand: all 0 5 4 2 14 6 0 25
+- hand: all 0 5 4 2 15 6 0 25
+- hand: all 0 5 4 2 16 6 0 25
+- hand: all 0 5 4 2 17 6 0 25
+- hand: all 0 5 4 2 18 6 0 25
+- hand: all 0 5 4 2 19 6 0 25
+- hand: all 0 5 4 2 20 6 0 25
+- hand: all 0 5 4 2 21 6 0 25
+- hand: all 0 5 4 3 -1 6 0 25
+- hand: all 0 5 4 3 0 6 0 25
+- hand: all 0 5 4 3 1 6 0 25
+- hand: all 0 5 4 3 2 6 0 25
+- hand: all 0 5 4 3 3 6 0 25
+- hand: all 0 5 4 3 4 6 0 25
+- hand: all 0 5 4 3 5 6 0 25
+- hand: all 0 5 4 3 6 6 0 25
+- hand: all 0 5 4 3 7 6 0 25
+- hand: all 0 5 4 3 8 6 0 25
+- hand: all 0 5 4 3 9 6 0 25
+- hand: all 0 5 4 3 10 6 0 25
+- hand: all 0 5 4 3 11 6 0 25
+- hand: all 0 5 4 3 12 6 0 25
+- hand: all 0 5 4 3 13 6 0 25
+- hand: all 0 5 4 3 14 6 0 25
+- hand: all 0 5 4 3 15 6 0 25
+- hand: all 0 5 4 3 16 6 0 25
+- hand: all 0 5 4 3 17 6 0 25
+- hand: all 0 5 4 3 18 6 0 25
+- hand: all 0 5 4 3 19 6 0 25
+- hand: all 0 5 4 3 20 6 0 25
+- hand: all 0 5 4 3 21 6 0 25
+- hand: all 0 5 4 4 -1 6 0 25
+- hand: all 0 5 4 4 0 6 0 25
+- hand: all 0 5 4 4 1 6 0 25
+- hand: all 0 5 4 4 2 6 0 25
+- hand: all 0 5 4 4 3 6 0 25
+- hand: all 0 5 4 4 4 6 0 25
+- hand: all 0 5 4 4 5 6 0 25
+- hand: all 0 5 4 4 6 6 0 25
+- hand: all 0 5 4 4 7 6 0 25
+- hand: all 0 5 4 4 8 6 0 25
+- hand: all 0 5 4 4 9 6 0 25
+- hand: all 0 5 4 4 10 6 0 25
+- hand: all 0 5 4 4 11 6 0 25
+- hand: all 0 5 4 4 12 6 0 25
+- hand: all 0 5 4 4 13 6 0 25
+- hand: all 0 5 4 4 14 6 0 25
+- hand: all 0 5 4 4 15 6 0 25
+- hand: all 0 5 4 4 16 6 0 25
+- hand: all 0 5 4 4 17 6 0 25
+- hand: all 0 5 4 4 18 6 0 25
+- hand: all 0 5 4 4 19 6 0 25
+- hand: all 0 5 4 4 20 6 0 25
+- hand: all 0 5 4 4 21 6 0 25
+- hand: all 0 5 4 1 3 6 0 25
+- hand: all 0 5 4 2 3 6 0 25
+- hand: all 0 5 4 3 3 6 0 25
+- hand: all 0 5 4 4 3 6 0 25
+- hand: all 0 5 4 1 3 6 1 25
+- hand: all 0 5 4 2 3 6 1 25
+- hand: all 0 5 4 3 3 6 1 25
+- hand: all 0 5 4 4 3 6 1 25
+- hand: all 0 5 4 1 3 6 28 25
+- hand: all 0 5 4 2 3 6 28 25
+- hand: all 0 5 4 3 3 6 28 25
+- hand: all 0 5 4 4 3 6 28 25
+- hand: all 0 5 4 1 3 6 29 25
+- hand: all 0 5 4 2 3 6 29 25
+- hand: all 0 5 4 3 3 6 29 25
+- hand: all 0 5 4 4 3 6 29 25
+- hand: all 0 5 4 1 3 6 30 25
+- hand: all 0 5 4 2 3 6 30 25
+- hand: all 0 5 4 3 3 6 30 25
+- hand: all 0 5 4 4 3 6 30 25
+- hand: all 0 5 4 1 3 6 31 25
+- hand: all 0 5 4 2 3 6 31 25
+- hand: all 0 5 4 3 3 6 31 25
+- hand: all 0 5 4 4 3 6 31 25
+- hand: all 0 5 4 0 3 0 0 25
+- hand: all 0 5 4 0 3 1 0 25
+- hand: all 0 5 4 0 3 6 0 25
+- hand: all 0 5 4 0 3 7 0 25
+- hand: all 0 5 5 1 -1 6 0 25
+- hand: all 0 5 5 1 0 6 0 25
+- hand: all 0 5 5 1 1 6 0 25
+- hand: all 0 5 5 1 2 6 0 25
+- hand: all 0 5 5 1 3 6 0 25
+- hand: all 0 5 5 1 4 6 0 25
+- hand: all 0 5 5 1 5 6 0 25
+- hand: all 0 5 5 1 6 6 0 25
+- hand: all 0 5 5 1 7 6 0 25
+- hand: all 0 5 5 1 8 6 0 25
+- hand: all 0 5 5 1 9 6 0 25
+- hand: all 0 5 5 1 10 6 0 25
+- hand: all 0 5 5 1 11 6 0 25
+- hand: all 0 5 5 1 12 6 0 25
+- hand: all 0 5 5 1 13 6 0 25
+- hand: all 0 5 5 1 14 6 0 25
+- hand: all 0 5 5 1 15 6 0 25
+- hand: all 0 5 5 1 16 6 0 25
+- hand: all 0 5 5 1 17 6 0 25
+- hand: all 0 5 5 1 18 6 0 25
+- hand: all 0 5 5 1 19 6 0 25
+- hand: all 0 5 5 1 20 6 0 25
+- hand: all 0 5 5 1 21 6 0 25
+- hand: all 0 5 5 2 -1 6 0 25
+- hand: all 0 5 5 2 0 6 0 25
+- hand: all 0 5 5 2 1 6 0 25
+- hand: all 0 5 5 2 2 6 0 25
+- hand: all 0 5 5 2 3 6 0 25
+- hand: all 0 5 5 2 4 6 0 25
+- hand: all 0 5 5 2 5 6 0 25
+- hand: all 0 5 5 2 6 6 0 25
+- hand: all 0 5 5 2 7 6 0 25
+- hand: all 0 5 5 2 8 6 0 25
+- hand: all 0 5 5 2 9 6 0 25
+- hand: all 0 5 5 2 10 6 0 25
+- hand: all 0 5 5 2 11 6 0 25
+- hand: all 0 5 5 2 12 6 0 25
+- hand: all 0 5 5 2 13 6 0 25
+- hand: all 0 5 5 2 14 6 0 25
+- hand: all 0 5 5 2 15 6 0 25
+- hand: all 0 5 5 2 16 6 0 25
+- hand: all 0 5 5 2 17 6 0 25
+- hand: all 0 5 5 2 18 6 0 25
+- hand: all 0 5 5 2 19 6 0 25
+- hand: all 0 5 5 2 20 6 0 25
+- hand: all 0 5 5 2 21 6 0 25
+- hand: all 0 5 5 3 -1 6 0 25
+- hand: all 0 5 5 3 0 6 0 25
+- hand: all 0 5 5 3 1 6 0 25
+- hand: all 0 5 5 3 2 6 0 25
+- hand: all 0 5 5 3 3 6 0 25
+- hand: all 0 5 5 3 4 6 0 25
+- hand: all 0 5 5 3 5 6 0 25
+- hand: all 0 5 5 3 6 6 0 25
+- hand: all 0 5 5 3 7 6 0 25
+- hand: all 0 5 5 3 8 6 0 25
+- hand: all 0 5 5 3 9 6 0 25
+- hand: all 0 5 5 3 10 6 0 25
+- hand: all 0 5 5 3 11 6 0 25
+- hand: all 0 5 5 3 12 6 0 25
+- hand: all 0 5 5 3 13 6 0 25
+- hand: all 0 5 5 3 14 6 0 25
+- hand: all 0 5 5 3 15 6 0 25
+- hand: all 0 5 5 3 16 6 0 25
+- hand: all 0 5 5 3 17 6 0 25
+- hand: all 0 5 5 3 18 6 0 25
+- hand: all 0 5 5 3 19 6 0 25
+- hand: all 0 5 5 3 20 6 0 25
+- hand: all 0 5 5 3 21 6 0 25
+- hand: all 0 5 5 4 -1 6 0 25
+- hand: all 0 5 5 4 0 6 0 25
+- hand: all 0 5 5 4 1 6 0 25
+- hand: all 0 5 5 4 2 6 0 25
+- hand: all 0 5 5 4 3 6 0 25
+- hand: all 0 5 5 4 4 6 0 25
+- hand: all 0 5 5 4 5 6 0 25
+- hand: all 0 5 5 4 6 6 0 25
+- hand: all 0 5 5 4 7 6 0 25
+- hand: all 0 5 5 4 8 6 0 25
+- hand: all 0 5 5 4 9 6 0 25
+- hand: all 0 5 5 4 10 6 0 25
+- hand: all 0 5 5 4 11 6 0 25
+- hand: all 0 5 5 4 12 6 0 25
+- hand: all 0 5 5 4 13 6 0 25
+- hand: all 0 5 5 4 14 6 0 25
+- hand: all 0 5 5 4 15 6 0 25
+- hand: all 0 5 5 4 16 6 0 25
+- hand: all 0 5 5 4 17 6 0 25
+- hand: all 0 5 5 4 18 6 0 25
+- hand: all 0 5 5 4 19 6 0 25
+- hand: all 0 5 5 4 20 6 0 25
+- hand: all 0 5 5 4 21 6 0 25
+- hand: all 0 5 5 1 3 6 0 25
+- hand: all 0 5 5 2 3 6 0 25
+- hand: all 0 5 5 3 3 6 0 25
+- hand: all 0 5 5 4 3 6 0 25
+- hand: all 0 5 5 1 3 6 1 25
+- hand: all 0 5 5 2 3 6 1 25
+- hand: all 0 5 5 3 3 6 1 25
+- hand: all 0 5 5 4 3 6 1 25
+- hand: all 0 5 5 1 3 6 28 25
+- hand: all 0 5 5 2 3 6 28 25
+- hand: all 0 5 5 3 3 6 28 25
+- hand: all 0 5 5 4 3 6 28 25
+- hand: all 0 5 5 1 3 6 29 25
+- hand: all 0 5 5 2 3 6 29 25
+- hand: all 0 5 5 3 3 6 29 25
+- hand: all 0 5 5 4 3 6 29 25
+- hand: all 0 5 5 1 3 6 30 25
+- hand: all 0 5 5 2 3 6 30 25
+- hand: all 0 5 5 3 3 6 30 25
+- hand: all 0 5 5 4 3 6 30 25
+- hand: all 0 5 5 1 3 6 31 25
+- hand: all 0 5 5 2 3 6 31 25
+- hand: all 0 5 5 3 3 6 31 25
+- hand: all 0 5 5 4 3 6 31 25
+- hand: all 0 5 5 0 3 0 0 25
+- hand: all 0 5 5 0 3 1 0 25
+- hand: all 0 5 5 0 3 6 0 25
+- hand: all 0 5 5 0 3 7 0 25
+- hand: all 0 5 6 1 -1 6 0 25
+- hand: all 0 5 6 1 0 6 0 25
+- hand: all 0 5 6 1 1 6 0 25
+- hand: all 0 5 6 1 2 6 0 25
+- hand: all 0 5 6 1 3 6 0 25
+- hand: all 0 5 6 1 4 6 0 25
+- hand: all 0 5 6 1 5 6 0 25
+- hand: all 0 5 6 1 6 6 0 25
+- hand: all 0 5 6 1 7 6 0 25
+- hand: all 0 5 6 1 8 6 0 25
+- hand: all 0 5 6 1 9 6 0 25
+- hand: all 0 5 6 1 10 6 0 25
+- hand: all 0 5 6 1 11 6 0 25
+- hand: all 0 5 6 1 12 6 0 25
+- hand: all 0 5 6 1 13 6 0 25
+- hand: all 0 5 6 1 14 6 0 25
+- hand: all 0 5 6 1 15 6 0 25
+- hand: all 0 5 6 1 16 6 0 25
+- hand: all 0 5 6 1 17 6 0 25
+- hand: all 0 5 6 1 18 6 0 25
+- hand: all 0 5 6 1 19 6 0 25
+- hand: all 0 5 6 1 20 6 0 25
+- hand: all 0 5 6 1 21 6 0 25
+- hand: all 0 5 6 2 -1 6 0 25
+- hand: all 0 5 6 2 0 6 0 25
+- hand: all 0 5 6 2 1 6 0 25
+- hand: all 0 5 6 2 2 6 0 25
+- hand: all 0 5 6 2 3 6 0 25
+- hand: all 0 5 6 2 4 6 0 25
+- hand: all 0 5 6 2 5 6 0 25
+- hand: all 0 5 6 2 6 6 0 25
+- hand: all 0 5 6 2 7 6 0 25
+- hand: all 0 5 6 2 8 6 0 25
+- hand: all 0 5 6 2 9 6 0 25
+- hand: all 0 5 6 2 10 6 0 25
+- hand: all 0 5 6 2 11 6 0 25
+- hand: all 0 5 6 2 12 6 0 25
+- hand: all 0 5 6 2 13 6 0 25
+- hand: all 0 5 6 2 14 6 0 25
+- hand: all 0 5 6 2 15 6 0 25
+- hand: all 0 5 6 2 16 6 0 25
+- hand: all 0 5 6 2 17 6 0 25
+- hand: all 0 5 6 2 18 6 0 25
+- hand: all 0 5 6 2 19 6 0 25
+- hand: all 0 5 6 2 20 6 0 25
+- hand: all 0 5 6 2 21 6 0 25
+- hand: all 0 5 6 3 -1 6 0 25
+- hand: all 0 5 6 3 0 6 0 25
+- hand: all 0 5 6 3 1 6 0 25
+- hand: all 0 5 6 3 2 6 0 25
+- hand: all 0 5 6 3 3 6 0 25
+- hand: all 0 5 6 3 4 6 0 25
+- hand: all 0 5 6 3 5 6 0 25
+- hand: all 0 5 6 3 6 6 0 25
+- hand: all 0 5 6 3 7 6 0 25
+- hand: all 0 5 6 3 8 6 0 25
+- hand: all 0 5 6 3 9 6 0 25
+- hand: all 0 5 6 3 10 6 0 25
+- hand: all 0 5 6 3 11 6 0 25
+- hand: all 0 5 6 3 12 6 0 25
+- hand: all 0 5 6 3 13 6 0 25
+- hand: all 0 5 6 3 14 6 0 25
+- hand: all 0 5 6 3 15 6 0 25
+- hand: all 0 5 6 3 16 6 0 25
+- hand: all 0 5 6 3 17 6 0 25
+- hand: all 0 5 6 3 18 6 0 25
+- hand: all 0 5 6 3 19 6 0 25
+- hand: all 0 5 6 3 20 6 0 25
+- hand: all 0 5 6 3 21 6 0 25
+- hand: all 0 5 6 4 -1 6 0 25
+- hand: all 0 5 6 4 0 6 0 25
+- hand: all 0 5 6 4 1 6 0 25
+- hand: all 0 5 6 4 2 6 0 25
+- hand: all 0 5 6 4 3 6 0 25
+- hand: all 0 5 6 4 4 6 0 25
+- hand: all 0 5 6 4 5 6 0 25
+- hand: all 0 5 6 4 6 6 0 25
+- hand: all 0 5 6 4 7 6 0 25
+- hand: all 0 5 6 4 8 6 0 25
+- hand: all 0 5 6 4 9 6 0 25
+- hand: all 0 5 6 4 10 6 0 25
+- hand: all 0 5 6 4 11 6 0 25
+- hand: all 0 5 6 4 12 6 0 25
+- hand: all 0 5 6 4 13 6 0 25
+- hand: all 0 5 6 4 14 6 0 25
+- hand: all 0 5 6 4 15 6 0 25
+- hand: all 0 5 6 4 16 6 0 25
+- hand: all 0 5 6 4 17 6 0 25
+- hand: all 0 5 6 4 18 6 0 25
+- hand: all 0 5 6 4 19 6 0 25
+- hand: all 0 5 6 4 20 6 0 25
+- hand: all 0 5 6 4 21 6 0 25
+- hand: all 0 5 6 1 3 6 0 25
+- hand: all 0 5 6 2 3 6 0 25
+- hand: all 0 5 6 3 3 6 0 25
+- hand: all 0 5 6 4 3 6 0 25
+- hand: all 0 5 6 1 3 6 1 25
+- hand: all 0 5 6 2 3 6 1 25
+- hand: all 0 5 6 3 3 6 1 25
+- hand: all 0 5 6 4 3 6 1 25
+- hand: all 0 5 6 1 3 6 28 25
+- hand: all 0 5 6 2 3 6 28 25
+- hand: all 0 5 6 3 3 6 28 25
+- hand: all 0 5 6 4 3 6 28 25
+- hand: all 0 5 6 1 3 6 29 25
+- hand: all 0 5 6 2 3 6 29 25
+- hand: all 0 5 6 3 3 6 29 25
+- hand: all 0 5 6 4 3 6 29 25
+- hand: all 0 5 6 1 3 6 30 25
+- hand: all 0 5 6 2 3 6 30 25
+- hand: all 0 5 6 3 3 6 30 25
+- hand: all 0 5 6 4 3 6 30 25
+- hand: all 0 5 6 1 3 6 31 25
+- hand: all 0 5 6 2 3 6 31 25
+- hand: all 0 5 6 3 3 6 31 25
+- hand: all 0 5 6 4 3 6 31 25
+- hand: all 0 5 6 0 3 0 0 25
+- hand: all 0 5 6 0 3 1 0 25
+- hand: all 0 5 6 0 3 6 0 25
+- hand: all 0 5 6 0 3 7 0 25
+- hand: all 0 5 7 1 -1 6 0 25
+- hand: all 0 5 7 1 0 6 0 25
+- hand: all 0 5 7 1 1 6 0 25
+- hand: all 0 5 7 1 2 6 0 25
+- hand: all 0 5 7 1 3 6 0 25
+- hand: all 0 5 7 1 4 6 0 25
+- hand: all 0 5 7 1 5 6 0 25
+- hand: all 0 5 7 1 6 6 0 25
+- hand: all 0 5 7 1 7 6 0 25
+- hand: all 0 5 7 1 8 6 0 25
+- hand: all 0 5 7 1 9 6 0 25
+- hand: all 0 5 7 1 10 6 0 25
+- hand: all 0 5 7 1 11 6 0 25
+- hand: all 0 5 7 1 12 6 0 25
+- hand: all 0 5 7 1 13 6 0 25
+- hand: all 0 5 7 1 14 6 0 25
+- hand: all 0 5 7 1 15 6 0 25
+- hand: all 0 5 7 1 16 6 0 25
+- hand: all 0 5 7 1 17 6 0 25
+- hand: all 0 5 7 1 18 6 0 25
+- hand: all 0 5 7 1 19 6 0 25
+- hand: all 0 5 7 1 20 6 0 25
+- hand: all 0 5 7 1 21 6 0 25
+- hand: all 0 5 7 2 -1 6 0 25
+- hand: all 0 5 7 2 0 6 0 25
+- hand: all 0 5 7 2 1 6 0 25
+- hand: all 0 5 7 2 2 6 0 25
+- hand: all 0 5 7 2 3 6 0 25
+- hand: all 0 5 7 2 4 6 0 25
+- hand: all 0 5 7 2 5 6 0 25
+- hand: all 0 5 7 2 6 6 0 25
+- hand: all 0 5 7 2 7 6 0 25
+- hand: all 0 5 7 2 8 6 0 25
+- hand: all 0 5 7 2 9 6 0 25
+- hand: all 0 5 7 2 10 6 0 25
+- hand: all 0 5 7 2 11 6 0 25
+- hand: all 0 5 7 2 12 6 0 25
+- hand: all 0 5 7 2 13 6 0 25
+- hand: all 0 5 7 2 14 6 0 25
+- hand: all 0 5 7 2 15 6 0 25
+- hand: all 0 5 7 2 16 6 0 25
+- hand: all 0 5 7 2 17 6 0 25
+- hand: all 0 5 7 2 18 6 0 25
+- hand: all 0 5 7 2 19 6 0 25
+- hand: all 0 5 7 2 20 6 0 25
+- hand: all 0 5 7 2 21 6 0 25
+- hand: all 0 5 7 3 -1 6 0 25
+- hand: all 0 5 7 3 0 6 0 25
+- hand: all 0 5 7 3 1 6 0 25
+- hand: all 0 5 7 3 2 6 0 25
+- hand: all 0 5 7 3 3 6 0 25
+- hand: all 0 5 7 3 4 6 0 25
+- hand: all 0 5 7 3 5 6 0 25
+- hand: all 0 5 7 3 6 6 0 25
+- hand: all 0 5 7 3 7 6 0 25
+- hand: all 0 5 7 3 8 6 0 25
+- hand: all 0 5 7 3 9 6 0 25
+- hand: all 0 5 7 3 10 6 0 25
+- hand: all 0 5 7 3 11 6 0 25
+- hand: all 0 5 7 3 12 6 0 25
+- hand: all 0 5 7 3 13 6 0 25
+- hand: all 0 5 7 3 14 6 0 25
+- hand: all 0 5 7 3 15 6 0 25
+- hand: all 0 5 7 3 16 6 0 25
+- hand: all 0 5 7 3 17 6 0 25
+- hand: all 0 5 7 3 18 6 0 25
+- hand: all 0 5 7 3 19 6 0 25
+- hand: all 0 5 7 3 20 6 0 25
+- hand: all 0 5 7 3 21 6 0 25
+- hand: all 0 5 7 4 -1 6 0 25
+- hand: all 0 5 7 4 0 6 0 25
+- hand: all 0 5 7 4 1 6 0 25
+- hand: all 0 5 7 4 2 6 0 25
+- hand: all 0 5 7 4 3 6 0 25
+- hand: all 0 5 7 4 4 6 0 25
+- hand: all 0 5 7 4 5 6 0 25
+- hand: all 0 5 7 4 6 6 0 25
+- hand: all 0 5 7 4 7 6 0 25
+- hand: all 0 5 7 4 8 6 0 25
+- hand: all 0 5 7 4 9 6 0 25
+- hand: all 0 5 7 4 10 6 0 25
+- hand: all 0 5 7 4 11 6 0 25
+- hand: all 0 5 7 4 12 6 0 25
+- hand: all 0 5 7 4 13 6 0 25
+- hand: all 0 5 7 4 14 6 0 25
+- hand: all 0 5 7 4 15 6 0 25
+- hand: all 0 5 7 4 16 6 0 25
+- hand: all 0 5 7 4 17 6 0 25
+- hand: all 0 5 7 4 18 6 0 25
+- hand: all 0 5 7 4 19 6 0 25
+- hand: all 0 5 7 4 20 6 0 25
+- hand: all 0 5 7 4 21 6 0 25
+- hand: all 0 5 7 1 3 6 0 25
+- hand: all 0 5 7 2 3 6 0 25
+- hand: all 0 5 7 3 3 6 0 25
+- hand: all 0 5 7 4 3 6 0 25
+- hand: all 0 5 7 1 3 6 1 25
+- hand: all 0 5 7 2 3 6 1 25
+- hand: all 0 5 7 3 3 6 1 25
+- hand: all 0 5 7 4 3 6 1 25
+- hand: all 0 5 7 1 3 6 28 25
+- hand: all 0 5 7 2 3 6 28 25
+- hand: all 0 5 7 3 3 6 28 25
+- hand: all 0 5 7 4 3 6 28 25
+- hand: all 0 5 7 1 3 6 29 25
+- hand: all 0 5 7 2 3 6 29 25
+- hand: all 0 5 7 3 3 6 29 25
+- hand: all 0 5 7 4 3 6 29 25
+- hand: all 0 5 7 1 3 6 30 25
+- hand: all 0 5 7 2 3 6 30 25
+- hand: all 0 5 7 3 3 6 30 25
+- hand: all 0 5 7 4 3 6 30 25
+- hand: all 0 5 7 1 3 6 31 25
+- hand: all 0 5 7 2 3 6 31 25
+- hand: all 0 5 7 3 3 6 31 25
+- hand: all 0 5 7 4 3 6 31 25
+- hand: all 0 5 7 0 3 0 0 25
+- hand: all 0 5 7 0 3 1 0 25
+- hand: all 0 5 7 0 3 6 0 25
+- hand: all 0 5 7 0 3 7 0 25
+- hand: all 0 5 8 1 -1 6 0 25
+- hand: all 0 5 8 1 0 6 0 25
+- hand: all 0 5 8 1 1 6 0 25
+- hand: all 0 5 8 1 2 6 0 25
+- hand: all 0 5 8 1 3 6 0 25
+- hand: all 0 5 8 1 4 6 0 25
+- hand: all 0 5 8 1 5 6 0 25
+- hand: all 0 5 8 1 6 6 0 25
+- hand: all 0 5 8 1 7 6 0 25
+- hand: all 0 5 8 1 8 6 0 25
+- hand: all 0 5 8 1 9 6 0 25
+- hand: all 0 5 8 1 10 6 0 25
+- hand: all 0 5 8 1 11 6 0 25
+- hand: all 0 5 8 1 12 6 0 25
+- hand: all 0 5 8 1 13 6 0 25
+- hand: all 0 5 8 1 14 6 0 25
+- hand: all 0 5 8 1 15 6 0 25
+- hand: all 0 5 8 1 16 6 0 25
+- hand: all 0 5 8 1 17 6 0 25
+- hand: all 0 5 8 1 18 6 0 25
+- hand: all 0 5 8 1 19 6 0 25
+- hand: all 0 5 8 1 20 6 0 25
+- hand: all 0 5 8 1 21 6 0 25
+- hand: all 0 5 8 2 -1 6 0 25
+- hand: all 0 5 8 2 0 6 0 25
+- hand: all 0 5 8 2 1 6 0 25
+- hand: all 0 5 8 2 2 6 0 25
+- hand: all 0 5 8 2 3 6 0 25
+- hand: all 0 5 8 2 4 6 0 25
+- hand: all 0 5 8 2 5 6 0 25
+- hand: all 0 5 8 2 6 6 0 25
+- hand: all 0 5 8 2 7 6 0 25
+- hand: all 0 5 8 2 8 6 0 25
+- hand: all 0 5 8 2 9 6 0 25
+- hand: all 0 5 8 2 10 6 0 25
+- hand: all 0 5 8 2 11 6 0 25
+- hand: all 0 5 8 2 12 6 0 25
+- hand: all 0 5 8 2 13 6 0 25
+- hand: all 0 5 8 2 14 6 0 25
+- hand: all 0 5 8 2 15 6 0 25
+- hand: all 0 5 8 2 16 6 0 25
+- hand: all 0 5 8 2 17 6 0 25
+- hand: all 0 5 8 2 18 6 0 25
+- hand: all 0 5 8 2 19 6 0 25
+- hand: all 0 5 8 2 20 6 0 25
+- hand: all 0 5 8 2 21 6 0 25
+- hand: all 0 5 8 3 -1 6 0 25
+- hand: all 0 5 8 3 0 6 0 25
+- hand: all 0 5 8 3 1 6 0 25
+- hand: all 0 5 8 3 2 6 0 25
+- hand: all 0 5 8 3 3 6 0 25
+- hand: all 0 5 8 3 4 6 0 25
+- hand: all 0 5 8 3 5 6 0 25
+- hand: all 0 5 8 3 6 6 0 25
+- hand: all 0 5 8 3 7 6 0 25
+- hand: all 0 5 8 3 8 6 0 25
+- hand: all 0 5 8 3 9 6 0 25
+- hand: all 0 5 8 3 10 6 0 25
+- hand: all 0 5 8 3 11 6 0 25
+- hand: all 0 5 8 3 12 6 0 25
+- hand: all 0 5 8 3 13 6 0 25
+- hand: all 0 5 8 3 14 6 0 25
+- hand: all 0 5 8 3 15 6 0 25
+- hand: all 0 5 8 3 16 6 0 25
+- hand: all 0 5 8 3 17 6 0 25
+- hand: all 0 5 8 3 18 6 0 25
+- hand: all 0 5 8 3 19 6 0 25
+- hand: all 0 5 8 3 20 6 0 25
+- hand: all 0 5 8 3 21 6 0 25
+- hand: all 0 5 8 4 -1 6 0 25
+- hand: all 0 5 8 4 0 6 0 25
+- hand: all 0 5 8 4 1 6 0 25
+- hand: all 0 5 8 4 2 6 0 25
+- hand: all 0 5 8 4 3 6 0 25
+- hand: all 0 5 8 4 4 6 0 25
+- hand: all 0 5 8 4 5 6 0 25
+- hand: all 0 5 8 4 6 6 0 25
+- hand: all 0 5 8 4 7 6 0 25
+- hand: all 0 5 8 4 8 6 0 25
+- hand: all 0 5 8 4 9 6 0 25
+- hand: all 0 5 8 4 10 6 0 25
+- hand: all 0 5 8 4 11 6 0 25
+- hand: all 0 5 8 4 12 6 0 25
+- hand: all 0 5 8 4 13 6 0 25
+- hand: all 0 5 8 4 14 6 0 25
+- hand: all 0 5 8 4 15 6 0 25
+- hand: all 0 5 8 4 16 6 0 25
+- hand: all 0 5 8 4 17 6 0 25
+- hand: all 0 5 8 4 18 6 0 25
+- hand: all 0 5 8 4 19 6 0 25
+- hand: all 0 5 8 4 20 6 0 25
+- hand: all 0 5 8 4 21 6 0 25
+- hand: all 0 5 8 1 3 6 0 25
+- hand: all 0 5 8 2 3 6 0 25
+- hand: all 0 5 8 3 3 6 0 25
+- hand: all 0 5 8 4 3 6 0 25
+- hand: all 0 5 8 1 3 6 1 25
+- hand: all 0 5 8 2 3 6 1 25
+- hand: all 0 5 8 3 3 6 1 25
+- hand: all 0 5 8 4 3 6 1 25
+- hand: all 0 5 8 1 3 6 28 25
+- hand: all 0 5 8 2 3 6 28 25
+- hand: all 0 5 8 3 3 6 28 25
+- hand: all 0 5 8 4 3 6 28 25
+- hand: all 0 5 8 1 3 6 29 25
+- hand: all 0 5 8 2 3 6 29 25
+- hand: all 0 5 8 3 3 6 29 25
+- hand: all 0 5 8 4 3 6 29 25
+- hand: all 0 5 8 1 3 6 30 25
+- hand: all 0 5 8 2 3 6 30 25
+- hand: all 0 5 8 3 3 6 30 25
+- hand: all 0 5 8 4 3 6 30 25
+- hand: all 0 5 8 1 3 6 31 25
+- hand: all 0 5 8 2 3 6 31 25
+- hand: all 0 5 8 3 3 6 31 25
+- hand: all 0 5 8 4 3 6 31 25
+- hand: all 0 5 8 0 3 0 0 25
+- hand: all 0 5 8 0 3 1 0 25
+- hand: all 0 5 8 0 3 6 0 25
+- hand: all 0 5 8 0 3 7 0 25
+- hand: all 0 5 9 1 -1 6 0 25
+- hand: all 0 5 9 1 0 6 0 25
+- hand: all 0 5 9 1 1 6 0 25
+- hand: all 0 5 9 1 2 6 0 25
+- hand: all 0 5 9 1 3 6 0 25
+- hand: all 0 5 9 1 4 6 0 25
+- hand: all 0 5 9 1 5 6 0 25
+- hand: all 0 5 9 1 6 6 0 25
+- hand: all 0 5 9 1 7 6 0 25
+- hand: all 0 5 9 1 8 6 0 25
+- hand: all 0 5 9 1 9 6 0 25
+- hand: all 0 5 9 1 10 6 0 25
+- hand: all 0 5 9 1 11 6 0 25
+- hand: all 0 5 9 1 12 6 0 25
+- hand: all 0 5 9 1 13 6 0 25
+- hand: all 0 5 9 1 14 6 0 25
+- hand: all 0 5 9 1 15 6 0 25
+- hand: all 0 5 9 1 16 6 0 25
+- hand: all 0 5 9 1 17 6 0 25
+- hand: all 0 5 9 1 18 6 0 25
+- hand: all 0 5 9 1 19 6 0 25
+- hand: all 0 5 9 1 20 6 0 25
+- hand: all 0 5 9 1 21 6 0 25
+- hand: all 0 5 9 2 -1 6 0 25
+- hand: all 0 5 9 2 0 6 0 25
+- hand: all 0 5 9 2 1 6 0 25
+- hand: all 0 5 9 2 2 6 0 25
+- hand: all 0 5 9 2 3 6 0 25
+- hand: all 0 5 9 2 4 6 0 25
+- hand: all 0 5 9 2 5 6 0 25
+- hand: all 0 5 9 2 6 6 0 25
+- hand: all 0 5 9 2 7 6 0 25
+- hand: all 0 5 9 2 8 6 0 25
+- hand: all 0 5 9 2 9 6 0 25
+- hand: all 0 5 9 2 10 6 0 25
+- hand: all 0 5 9 2 11 6 0 25
+- hand: all 0 5 9 2 12 6 0 25
+- hand: all 0 5 9 2 13 6 0 25
+- hand: all 0 5 9 2 14 6 0 25
+- hand: all 0 5 9 2 15 6 0 25
+- hand: all 0 5 9 2 16 6 0 25
+- hand: all 0 5 9 2 17 6 0 25
+- hand: all 0 5 9 2 18 6 0 25
+- hand: all 0 5 9 2 19 6 0 25
+- hand: all 0 5 9 2 20 6 0 25
+- hand: all 0 5 9 2 21 6 0 25
+- hand: all 0 5 9 3 -1 6 0 25
+- hand: all 0 5 9 3 0 6 0 25
+- hand: all 0 5 9 3 1 6 0 25
+- hand: all 0 5 9 3 2 6 0 25
+- hand: all 0 5 9 3 3 6 0 25
+- hand: all 0 5 9 3 4 6 0 25
+- hand: all 0 5 9 3 5 6 0 25
+- hand: all 0 5 9 3 6 6 0 25
+- hand: all 0 5 9 3 7 6 0 25
+- hand: all 0 5 9 3 8 6 0 25
+- hand: all 0 5 9 3 9 6 0 25
+- hand: all 0 5 9 3 10 6 0 25
+- hand: all 0 5 9 3 11 6 0 25
+- hand: all 0 5 9 3 12 6 0 25
+- hand: all 0 5 9 3 13 6 0 25
+- hand: all 0 5 9 3 14 6 0 25
+- hand: all 0 5 9 3 15 6 0 25
+- hand: all 0 5 9 3 16 6 0 25
+- hand: all 0 5 9 3 17 6 0 25
+- hand: all 0 5 9 3 18 6 0 25
+- hand: all 0 5 9 3 19 6 0 25
+- hand: all 0 5 9 3 20 6 0 25
+- hand: all 0 5 9 3 21 6 0 25
+- hand: all 0 5 9 4 -1 6 0 25
+- hand: all 0 5 9 4 0 6 0 25
+- hand: all 0 5 9 4 1 6 0 25
+- hand: all 0 5 9 4 2 6 0 25
+- hand: all 0 5 9 4 3 6 0 25
+- hand: all 0 5 9 4 4 6 0 25
+- hand: all 0 5 9 4 5 6 0 25
+- hand: all 0 5 9 4 6 6 0 25
+- hand: all 0 5 9 4 7 6 0 25
+- hand: all 0 5 9 4 8 6 0 25
+- hand: all 0 5 9 4 9 6 0 25
+- hand: all 0 5 9 4 10 6 0 25
+- hand: all 0 5 9 4 11 6 0 25
+- hand: all 0 5 9 4 12 6 0 25
+- hand: all 0 5 9 4 13 6 0 25
+- hand: all 0 5 9 4 14 6 0 25
+- hand: all 0 5 9 4 15 6 0 25
+- hand: all 0 5 9 4 16 6 0 25
+- hand: all 0 5 9 4 17 6 0 25
+- hand: all 0 5 9 4 18 6 0 25
+- hand: all 0 5 9 4 19 6 0 25
+- hand: all 0 5 9 4 20 6 0 25
+- hand: all 0 5 9 4 21 6 0 25
+- hand: all 0 5 9 1 3 6 0 25
+- hand: all 0 5 9 2 3 6 0 25
+- hand: all 0 5 9 3 3 6 0 25
+- hand: all 0 5 9 4 3 6 0 25
+- hand: all 0 5 9 1 3 6 1 25
+- hand: all 0 5 9 2 3 6 1 25
+- hand: all 0 5 9 3 3 6 1 25
+- hand: all 0 5 9 4 3 6 1 25
+- hand: all 0 5 9 1 3 6 28 25
+- hand: all 0 5 9 2 3 6 28 25
+- hand: all 0 5 9 3 3 6 28 25
+- hand: all 0 5 9 4 3 6 28 25
+- hand: all 0 5 9 1 3 6 29 25
+- hand: all 0 5 9 2 3 6 29 25
+- hand: all 0 5 9 3 3 6 29 25
+- hand: all 0 5 9 4 3 6 29 25
+- hand: all 0 5 9 1 3 6 30 25
+- hand: all 0 5 9 2 3 6 30 25
+- hand: all 0 5 9 3 3 6 30 25
+- hand: all 0 5 9 4 3 6 30 25
+- hand: all 0 5 9 1 3 6 31 25
+- hand: all 0 5 9 2 3 6 31 25
+- hand: all 0 5 9 3 3 6 31 25
+- hand: all 0 5 9 4 3 6 31 25
+- hand: all 0 5 9 0 3 0 0 25
+- hand: all 0 5 9 0 3 1 0 25
+- hand: all 0 5 9 0 3 6 0 25
+- hand: all 0 5 9 0 3 7 0 25
+- hand: all 0 5 10 1 -1 6 0 25
+- hand: all 0 5 10 1 0 6 0 25
+- hand: all 0 5 10 1 1 6 0 25
+- hand: all 0 5 10 1 2 6 0 25
+- hand: all 0 5 10 1 3 6 0 25
+- hand: all 0 5 10 1 4 6 0 25
+- hand: all 0 5 10 1 5 6 0 25
+- hand: all 0 5 10 1 6 6 0 25
+- hand: all 0 5 10 1 7 6 0 25
+- hand: all 0 5 10 1 8 6 0 25
+- hand: all 0 5 10 1 9 6 0 25
+- hand: all 0 5 10 1 10 6 0 25
+- hand: all 0 5 10 1 11 6 0 25
+- hand: all 0 5 10 1 12 6 0 25
+- hand: all 0 5 10 1 13 6 0 25
+- hand: all 0 5 10 1 14 6 0 25
+- hand: all 0 5 10 1 15 6 0 25
+- hand: all 0 5 10 1 16 6 0 25
+- hand: all 0 5 10 1 17 6 0 25
+- hand: all 0 5 10 1 18 6 0 25
+- hand: all 0 5 10 1 19 6 0 25
+- hand: all 0 5 10 1 20 6 0 25
+- hand: all 0 5 10 1 21 6 0 25
+- hand: all 0 5 10 2 -1 6 0 25
+- hand: all 0 5 10 2 0 6 0 25
+- hand: all 0 5 10 2 1 6 0 25
+- hand: all 0 5 10 2 2 6 0 25
+- hand: all 0 5 10 2 3 6 0 25
+- hand: all 0 5 10 2 4 6 0 25
+- hand: all 0 5 10 2 5 6 0 25
+- hand: all 0 5 10 2 6 6 0 25
+- hand: all 0 5 10 2 7 6 0 25
+- hand: all 0 5 10 2 8 6 0 25
+- hand: all 0 5 10 2 9 6 0 25
+- hand: all 0 5 10 2 10 6 0 25
+- hand: all 0 5 10 2 11 6 0 25
+- hand: all 0 5 10 2 12 6 0 25
+- hand: all 0 5 10 2 13 6 0 25
+- hand: all 0 5 10 2 14 6 0 25
+- hand: all 0 5 10 2 15 6 0 25
+- hand: all 0 5 10 2 16 6 0 25
+- hand: all 0 5 10 2 17 6 0 25
+- hand: all 0 5 10 2 18 6 0 25
+- hand: all 0 5 10 2 19 6 0 25
+- hand: all 0 5 10 2 20 6 0 25
+- hand: all 0 5 10 2 21 6 0 25
+- hand: all 0 5 10 3 -1 6 0 25
+- hand: all 0 5 10 3 0 6 0 25
+- hand: all 0 5 10 3 1 6 0 25
+- hand: all 0 5 10 3 2 6 0 25
+- hand: all 0 5 10 3 3 6 0 25
+- hand: all 0 5 10 3 4 6 0 25
+- hand: all 0 5 10 3 5 6 0 25
+- hand: all 0 5 10 3 6 6 0 25
+- hand: all 0 5 10 3 7 6 0 25
+- hand: all 0 5 10 3 8 6 0 25
+- hand: all 0 5 10 3 9 6 0 25
+- hand: all 0 5 10 3 10 6 0 25
+- hand: all 0 5 10 3 11 6 0 25
+- hand: all 0 5 10 3 12 6 0 25
+- hand: all 0 5 10 3 13 6 0 25
+- hand: all 0 5 10 3 14 6 0 25
+- hand: all 0 5 10 3 15 6 0 25
+- hand: all 0 5 10 3 16 6 0 25
+- hand: all 0 5 10 3 17 6 0 25
+- hand: all 0 5 10 3 18 6 0 25
+- hand: all 0 5 10 3 19 6 0 25
+- hand: all 0 5 10 3 20 6 0 25
+- hand: all 0 5 10 3 21 6 0 25
+- hand: all 0 5 10 4 -1 6 0 25
+- hand: all 0 5 10 4 0 6 0 25
+- hand: all 0 5 10 4 1 6 0 25
+- hand: all 0 5 10 4 2 6 0 25
+- hand: all 0 5 10 4 3 6 0 25
+- hand: all 0 5 10 4 4 6 0 25
+- hand: all 0 5 10 4 5 6 0 25
+- hand: all 0 5 10 4 6 6 0 25
+- hand: all 0 5 10 4 7 6 0 25
+- hand: all 0 5 10 4 8 6 0 25
+- hand: all 0 5 10 4 9 6 0 25
+- hand: all 0 5 10 4 10 6 0 25
+- hand: all 0 5 10 4 11 6 0 25
+- hand: all 0 5 10 4 12 6 0 25
+- hand: all 0 5 10 4 13 6 0 25
+- hand: all 0 5 10 4 14 6 0 25
+- hand: all 0 5 10 4 15 6 0 25
+- hand: all 0 5 10 4 16 6 0 25
+- hand: all 0 5 10 4 17 6 0 25
+- hand: all 0 5 10 4 18 6 0 25
+- hand: all 0 5 10 4 19 6 0 25
+- hand: all 0 5 10 4 20 6 0 25
+- hand: all 0 5 10 4 21 6 0 25
+- hand: all 0 5 10 1 3 6 0 25
+- hand: all 0 5 10 2 3 6 0 25
+- hand: all 0 5 10 3 3 6 0 25
+- hand: all 0 5 10 4 3 6 0 25
+- hand: all 0 5 10 1 3 6 1 25
+- hand: all 0 5 10 2 3 6 1 25
+- hand: all 0 5 10 3 3 6 1 25
+- hand: all 0 5 10 4 3 6 1 25
+- hand: all 0 5 10 1 3 6 28 25
+- hand: all 0 5 10 2 3 6 28 25
+- hand: all 0 5 10 3 3 6 28 25
+- hand: all 0 5 10 4 3 6 28 25
+- hand: all 0 5 10 1 3 6 29 25
+- hand: all 0 5 10 2 3 6 29 25
+- hand: all 0 5 10 3 3 6 29 25
+- hand: all 0 5 10 4 3 6 29 25
+- hand: all 0 5 10 1 3 6 30 25
+- hand: all 0 5 10 2 3 6 30 25
+- hand: all 0 5 10 3 3 6 30 25
+- hand: all 0 5 10 4 3 6 30 25
+- hand: all 0 5 10 1 3 6 31 25
+- hand: all 0 5 10 2 3 6 31 25
+- hand: all 0 5 10 3 3 6 31 25
+- hand: all 0 5 10 4 3 6 31 25
+- hand: all 0 5 10 0 3 0 0 25
+- hand: all 0 5 10 0 3 1 0 25
+- hand: all 0 5 10 0 3 6 0 25
+- hand: all 0 5 10 0 3 7 0 25
+- hand: all -2 0 0 1 0 6 0 0
+- hand: all -2 0 0 1 5 6 0 0
+- hand: all -2 0 0 1 0 6 0 24
+- hand: all -2 0 0 1 5 6 0 24
+- hand: all -2 0 0 1 0 6 0 25
+- hand: all -2 0 0 1 5 6 0 25
+- hand: all -2 0 0 1 0 6 0 26
+- hand: all -2 0 0 1 5 6 0 26
+- hand: all -1 0 0 1 0 6 0 0
+- hand: all -1 0 0 1 5 6 0 0
+- hand: all -1 0 0 1 0 6 0 24
+- hand: all -1 0 0 1 5 6 0 24
+- hand: all -1 0 0 1 0 6 0 25
+- hand: all -1 0 0 1 5 6 0 25
+- hand: all -1 0 0 1 0 6 0 26
+- hand: all -1 0 0 1 5 6 0 26
+- hand: all 0 0 0 1 0 6 0 0
+- hand: all 0 0 0 1 5 6 0 0
+- hand: all 0 0 0 1 0 6 0 24
+- hand: all 0 0 0 1 5 6 0 24
+- hand: all 0 0 0 1 0 6 0 25
+- hand: all 0 0 0 1 5 6 0 25
+- hand: all 0 0 0 1 0 6 0 26
+- hand: all 0 0 0 1 5 6 0 26
+- hand: all 1 0 0 1 0 6 0 0
+- hand: all 1 0 0 1 5 6 0 0
+- hand: all 1 0 0 1 0 6 0 24
+- hand: all 1 0 0 1 5 6 0 24
+- hand: all 1 0 0 1 0 6 0 25
+- hand: all 1 0 0 1 5 6 0 25
+- hand: all 1 0 0 1 0 6 0 26
+- hand: all 1 0 0 1 5 6 0 26
+- hand: all 2 0 0 1 0 6 0 0
+- hand: all 2 0 0 1 5 6 0 0
+- hand: all 2 0 0 1 0 6 0 24
+- hand: all 2 0 0 1 5 6 0 24
+- hand: all 2 0 0 1 0 6 0 25
+- hand: all 2 0 0 1 5 6 0 25
+- hand: all 2 0 0 1 0 6 0 26
+- hand: all 2 0 0 1 5 6 0 26
+- hand: all 3 0 0 1 0 6 0 0
+- hand: all 3 0 0 1 5 6 0 0
+- hand: all 3 0 0 1 0 6 0 24
+- hand: all 3 0 0 1 5 6 0 24
+- hand: all 3 0 0 1 0 6 0 25
+- hand: all 3 0 0 1 5 6 0 25
+- hand: all 3 0 0 1 0 6 0 26
+- hand: all 3 0 0 1 5 6 0 26
+- hand: all 4 0 0 1 0 6 0 0
+- hand: all 4 0 0 1 5 6 0 0
+- hand: all 4 0 0 1 0 6 0 24
+- hand: all 4 0 0 1 5 6 0 24
+- hand: all 4 0 0 1 0 6 0 25
+- hand: all 4 0 0 1 5 6 0 25
+- hand: all 4 0 0 1 0 6 0 26
+- hand: all 4 0 0 1 5 6 0 26
+- hand: all 5 0 0 1 0 6 0 0
+- hand: all 5 0 0 1 5 6 0 0
+- hand: all 5 0 0 1 0 6 0 24
+- hand: all 5 0 0 1 5 6 0 24
+- hand: all 5 0 0 1 0 6 0 25
+- hand: all 5 0 0 1 5 6 0 25
+- hand: all 5 0 0 1 0 6 0 26
+- hand: all 5 0 0 1 5 6 0 26
+- hand: all 6 0 0 1 0 6 0 0
+- hand: all 6 0 0 1 5 6 0 0
+- hand: all 6 0 0 1 0 6 0 24
+- hand: all 6 0 0 1 5 6 0 24
+- hand: all 6 0 0 1 0 6 0 25
+- hand: all 6 0 0 1 5 6 0 25
+- hand: all 6 0 0 1 0 6 0 26
+- hand: all 6 0 0 1 5 6 0 26
+- hand: all 7 0 0 1 0 6 0 0
+- hand: all 7 0 0 1 5 6 0 0
+- hand: all 7 0 0 1 0 6 0 24
+- hand: all 7 0 0 1 5 6 0 24
+- hand: all 7 0 0 1 0 6 0 25
+- hand: all 7 0 0 1 5 6 0 25
+- hand: all 7 0 0 1 0 6 0 26
+- hand: all 7 0 0 1 5 6 0 26
+- hand: all 8 0 0 1 0 6 0 0
+- hand: all 8 0 0 1 5 6 0 0
+- hand: all 8 0 0 1 0 6 0 24
+- hand: all 8 0 0 1 5 6 0 24
+- hand: all 8 0 0 1 0 6 0 25
+- hand: all 8 0 0 1 5 6 0 25
+- hand: all 8 0 0 1 0 6 0 26
+- hand: all 8 0 0 1 5 6 0 26
+- hand: all 9 0 0 1 0 6 0 0
+- hand: all 9 0 0 1 5 6 0 0
+- hand: all 9 0 0 1 0 6 0 24
+- hand: all 9 0 0 1 5 6 0 24
+- hand: all 9 0 0 1 0 6 0 25
+- hand: all 9 0 0 1 5 6 0 25
+- hand: all 9 0 0 1 0 6 0 26
+- hand: all 9 0 0 1 5 6 0 26
+- hand: all 10 0 0 1 0 6 0 0
+- hand: all 10 0 0 1 5 6 0 0
+- hand: all 10 0 0 1 0 6 0 24
+- hand: all 10 0 0 1 5 6 0 24
+- hand: all 10 0 0 1 0 6 0 25
+- hand: all 10 0 0 1 5 6 0 25
+- hand: all 10 0 0 1 0 6 0 26
+- hand: all 10 0 0 1 5 6 0 26
+- hand: all 11 0 0 1 0 6 0 0
+- hand: all 11 0 0 1 5 6 0 0
+- hand: all 11 0 0 1 0 6 0 24
+- hand: all 11 0 0 1 5 6 0 24
+- hand: all 11 0 0 1 0 6 0 25
+- hand: all 11 0 0 1 5 6 0 25
+- hand: all 11 0 0 1 0 6 0 26
+- hand: all 11 0 0 1 5 6 0 26
+- hand: all 12 0 0 1 0 6 0 0
+- hand: all 12 0 0 1 5 6 0 0
+- hand: all 12 0 0 1 0 6 0 24
+- hand: all 12 0 0 1 5 6 0 24
+- hand: all 12 0 0 1 0 6 0 25
+- hand: all 12 0 0 1 5 6 0 25
+- hand: all 12 0 0 1 0 6 0 26
+- hand: all 12 0 0 1 5 6 0 26
+- hand: all 13 0 0 1 0 6 0 0
+- hand: all 13 0 0 1 5 6 0 0
+- hand: all 13 0 0 1 0 6 0 24
+- hand: all 13 0 0 1 5 6 0 24
+- hand: all 13 0 0 1 0 6 0 25
+- hand: all 13 0 0 1 5 6 0 25
+- hand: all 13 0 0 1 0 6 0 26
+- hand: all 13 0 0 1 5 6 0 26
+- hand: all 14 0 0 1 0 6 0 0
+- hand: all 14 0 0 1 5 6 0 0
+- hand: all 14 0 0 1 0 6 0 24
+- hand: all 14 0 0 1 5 6 0 24
+- hand: all 14 0 0 1 0 6 0 25
+- hand: all 14 0 0 1 5 6 0 25
+- hand: all 14 0 0 1 0 6 0 26
+- hand: all 14 0 0 1 5 6 0 26
+- hand: all 15 0 0 1 0 6 0 0
+- hand: all 15 0 0 1 5 6 0 0
+- hand: all 15 0 0 1 0 6 0 24
+- hand: all 15 0 0 1 5 6 0 24
+- hand: all 15 0 0 1 0 6 0 25
+- hand: all 15 0 0 1 5 6 0 25
+- hand: all 15 0 0 1 0 6 0 26
+- hand: all 15 0 0 1 5 6 0 26
+- hand: all 16 0 0 1 0 6 0 0
+- hand: all 16 0 0 1 5 6 0 0
+- hand: all 16 0 0 1 0 6 0 24
+- hand: all 16 0 0 1 5 6 0 24
+- hand: all 16 0 0 1 0 6 0 25
+- hand: all 16 0 0 1 5 6 0 25
+- hand: all 16 0 0 1 0 6 0 26
+- hand: all 16 0 0 1 5 6 0 26
+- hand: all 17 0 0 1 0 6 0 0
+- hand: all 17 0 0 1 5 6 0 0
+- hand: all 17 0 0 1 0 6 0 24
+- hand: all 17 0 0 1 5 6 0 24
+- hand: all 17 0 0 1 0 6 0 25
+- hand: all 17 0 0 1 5 6 0 25
+- hand: all 17 0 0 1 0 6 0 26
+- hand: all 17 0 0 1 5 6 0 26
+- hand: all 18 0 0 1 0 6 0 0
+- hand: all 18 0 0 1 5 6 0 0
+- hand: all 18 0 0 1 0 6 0 24
+- hand: all 18 0 0 1 5 6 0 24
+- hand: all 18 0 0 1 0 6 0 25
+- hand: all 18 0 0 1 5 6 0 25
+- hand: all 18 0 0 1 0 6 0 26
+- hand: all 18 0 0 1 5 6 0 26
+- hand: all 19 0 0 1 0 6 0 0
+- hand: all 19 0 0 1 5 6 0 0
+- hand: all 19 0 0 1 0 6 0 24
+- hand: all 19 0 0 1 5 6 0 24
+- hand: all 19 0 0 1 0 6 0 25
+- hand: all 19 0 0 1 5 6 0 25
+- hand: all 19 0 0 1 0 6 0 26
+- hand: all 19 0 0 1 5 6 0 26
+- hand: all 20 0 0 1 0 6 0 0
+- hand: all 20 0 0 1 5 6 0 0
+- hand: all 20 0 0 1 0 6 0 24
+- hand: all 20 0 0 1 5 6 0 24
+- hand: all 20 0 0 1 0 6 0 25
+- hand: all 20 0 0 1 5 6 0 25
+- hand: all 20 0 0 1 0 6 0 26
+- hand: all 20 0 0 1 5 6 0 26
+- hand: all 21 0 0 1 0 6 0 0
+- hand: all 21 0 0 1 5 6 0 0
+- hand: all 21 0 0 1 0 6 0 24
+- hand: all 21 0 0 1 5 6 0 24
+- hand: all 21 0 0 1 0 6 0 25
+- hand: all 21 0 0 1 5 6 0 25
+- hand: all 21 0 0 1 0 6 0 26
+- hand: all 21 0 0 1 5 6 0 26
+- hand: all 22 0 0 1 0 6 0 0
+- hand: all 22 0 0 1 5 6 0 0
+- hand: all 22 0 0 1 0 6 0 24
+- hand: all 22 0 0 1 5 6 0 24
+- hand: all 22 0 0 1 0 6 0 25
+- hand: all 22 0 0 1 5 6 0 25
+- hand: all 22 0 0 1 0 6 0 26
+- hand: all 22 0 0 1 5 6 0 26
+- hand: all 23 0 0 1 0 6 0 0
+- hand: all 23 0 0 1 5 6 0 0
+- hand: all 23 0 0 1 0 6 0 24
+- hand: all 23 0 0 1 5 6 0 24
+- hand: all 23 0 0 1 0 6 0 25
+- hand: all 23 0 0 1 5 6 0 25
+- hand: all 23 0 0 1 0 6 0 26
+- hand: all 23 0 0 1 5 6 0 26
+- hand: all 24 0 0 1 0 6 0 0
+- hand: all 24 0 0 1 5 6 0 0
+- hand: all 24 0 0 1 0 6 0 24
+- hand: all 24 0 0 1 5 6 0 24
+- hand: all 24 0 0 1 0 6 0 25
+- hand: all 24 0 0 1 5 6 0 25
+- hand: all 24 0 0 1 0 6 0 26
+- hand: all 24 0 0 1 5 6 0 26
+- hand: all 25 0 0 1 0 6 0 0
+- hand: all 25 0 0 1 5 6 0 0
+- hand: all 25 0 0 1 0 6 0 24
+- hand: all 25 0 0 1 5 6 0 24
+- hand: all 25 0 0 1 0 6 0 25
+- hand: all 25 0 0 1 5 6 0 25
+- hand: all 25 0 0 1 0 6 0 26
+- hand: all 25 0 0 1 5 6 0 26
+- hand: all 26 0 0 1 0 6 0 0
+- hand: all 26 0 0 1 5 6 0 0
+- hand: all 26 0 0 1 0 6 0 24
+- hand: all 26 0 0 1 5 6 0 24
+- hand: all 26 0 0 1 0 6 0 25
+- hand: all 26 0 0 1 5 6 0 25
+- hand: all 26 0 0 1 0 6 0 26
+- hand: all 26 0 0 1 5 6 0 26
+- hand: all 27 0 0 1 0 6 0 0
+- hand: all 27 0 0 1 5 6 0 0
+- hand: all 27 0 0 1 0 6 0 24
+- hand: all 27 0 0 1 5 6 0 24
+- hand: all 27 0 0 1 0 6 0 25
+- hand: all 27 0 0 1 5 6 0 25
+- hand: all 27 0 0 1 0 6 0 26
+- hand: all 27 0 0 1 5 6 0 26
+- hand: all 28 0 0 1 0 6 0 0
+- hand: all 28 0 0 1 5 6 0 0
+- hand: all 28 0 0 1 0 6 0 24
+- hand: all 28 0 0 1 5 6 0 24
+- hand: all 28 0 0 1 0 6 0 25
+- hand: all 28 0 0 1 5 6 0 25
+- hand: all 28 0 0 1 0 6 0 26
+- hand: all 28 0 0 1 5 6 0 26
+- hand: all 29 0 0 1 0 6 0 0
+- hand: all 29 0 0 1 5 6 0 0
+- hand: all 29 0 0 1 0 6 0 24
+- hand: all 29 0 0 1 5 6 0 24
+- hand: all 29 0 0 1 0 6 0 25
+- hand: all 29 0 0 1 5 6 0 25
+- hand: all 29 0 0 1 0 6 0 26
+- hand: all 29 0 0 1 5 6 0 26
+- hand: all 30 0 0 1 0 6 0 0
+- hand: all 30 0 0 1 5 6 0 0
+- hand: all 30 0 0 1 0 6 0 24
+- hand: all 30 0 0 1 5 6 0 24
+- hand: all 30 0 0 1 0 6 0 25
+- hand: all 30 0 0 1 5 6 0 25
+- hand: all 30 0 0 1 0 6 0 26
+- hand: all 30 0 0 1 5 6 0 26
+- hand: all 31 0 0 1 0 6 0 0
+- hand: all 31 0 0 1 5 6 0 0
+- hand: all 31 0 0 1 0 6 0 24
+- hand: all 31 0 0 1 5 6 0 24
+- hand: all 31 0 0 1 0 6 0 25
+- hand: all 31 0 0 1 5 6 0 25
+- hand: all 31 0 0 1 0 6 0 26
+- hand: all 31 0 0 1 5 6 0 26
+- hand: all 32 0 0 1 0 6 0 0
+- hand: all 32 0 0 1 5 6 0 0
+- hand: all 32 0 0 1 0 6 0 24
+- hand: all 32 0 0 1 5 6 0 24
+- hand: all 32 0 0 1 0 6 0 25
+- hand: all 32 0 0 1 5 6 0 25
+- hand: all 32 0 0 1 0 6 0 26
+- hand: all 32 0 0 1 5 6 0 26
+- hand: all 33 0 0 1 0 6 0 0
+- hand: all 33 0 0 1 5 6 0 0
+- hand: all 33 0 0 1 0 6 0 24
+- hand: all 33 0 0 1 5 6 0 24
+- hand: all 33 0 0 1 0 6 0 25
+- hand: all 33 0 0 1 5 6 0 25
+- hand: all 33 0 0 1 0 6 0 26
+- hand: all 33 0 0 1 5 6 0 26
+- hand: all 34 0 0 1 0 6 0 0
+- hand: all 34 0 0 1 5 6 0 0
+- hand: all 34 0 0 1 0 6 0 24
+- hand: all 34 0 0 1 5 6 0 24
+- hand: all 34 0 0 1 0 6 0 25
+- hand: all 34 0 0 1 5 6 0 25
+- hand: all 34 0 0 1 0 6 0 26
+- hand: all 34 0 0 1 5 6 0 26
+- hand: all 35 0 0 1 0 6 0 0
+- hand: all 35 0 0 1 5 6 0 0
+- hand: all 35 0 0 1 0 6 0 24
+- hand: all 35 0 0 1 5 6 0 24
+- hand: all 35 0 0 1 0 6 0 25
+- hand: all 35 0 0 1 5 6 0 25
+- hand: all 35 0 0 1 0 6 0 26
+- hand: all 35 0 0 1 5 6 0 26
+- hand: all 36 0 0 1 0 6 0 0
+- hand: all 36 0 0 1 5 6 0 0
+- hand: all 36 0 0 1 0 6 0 24
+- hand: all 36 0 0 1 5 6 0 24
+- hand: all 36 0 0 1 0 6 0 25
+- hand: all 36 0 0 1 5 6 0 25
+- hand: all 36 0 0 1 0 6 0 26
+- hand: all 36 0 0 1 5 6 0 26
+- hand: all 37 0 0 1 0 6 0 0
+- hand: all 37 0 0 1 5 6 0 0
+- hand: all 37 0 0 1 0 6 0 24
+- hand: all 37 0 0 1 5 6 0 24
+- hand: all 37 0 0 1 0 6 0 25
+- hand: all 37 0 0 1 5 6 0 25
+- hand: all 37 0 0 1 0 6 0 26
+- hand: all 37 0 0 1 5 6 0 26
+- hand: all 38 0 0 1 0 6 0 0
+- hand: all 38 0 0 1 5 6 0 0
+- hand: all 38 0 0 1 0 6 0 24
+- hand: all 38 0 0 1 5 6 0 24
+- hand: all 38 0 0 1 0 6 0 25
+- hand: all 38 0 0 1 5 6 0 25
+- hand: all 38 0 0 1 0 6 0 26
+- hand: all 38 0 0 1 5 6 0 26
+- hand: all 39 0 0 1 0 6 0 0
+- hand: all 39 0 0 1 5 6 0 0
+- hand: all 39 0 0 1 0 6 0 24
+- hand: all 39 0 0 1 5 6 0 24
+- hand: all 39 0 0 1 0 6 0 25
+- hand: all 39 0 0 1 5 6 0 25
+- hand: all 39 0 0 1 0 6 0 26
+- hand: all 39 0 0 1 5 6 0 26
+- the cases run 119 of 123 instructions
+
 ### FUN_8c02e4a8 (`8C02E4A8`, 54 bytes, `src/gen_p.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_p/FUN_8c02e4a8.json`
 - case 0
@@ -12352,8 +26433,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 77
 - the cases run 34 of 34 instructions
 
-### FUN_8c02e580 (`8C02E580`, 1254 bytes, `src/gen_fo.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_fo/FUN_8c02e580.json`
+### FUN_8c02e580 (`8C02E580`, 1254 bytes, `src/gen_jb.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jb/FUN_8c02e580.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 40 of 42 instructions
@@ -13558,8 +27639,278 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 17 of 20 instructions
 
-### FUN_8c0309c0 (`8C0309C0`, 530 bytes, `src/gen_dn.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_dn/FUN_8c0309c0.json`
+### FUN_8c030454 (`8C030454`, 602 bytes, `src/FUN_8c030454.c`)
+- equivalent on 13 development and 13 holdout cases, in `tests/FUN_8c030454/FUN_8c030454.json`
+- hand: none, no parent
+- hand: all there
+- hand: one there 89f
+- hand: one there 8a1
+- hand: one there 8a4
+- hand: one there 8a5
+- hand: one there 8a6
+- hand: one there 8a9
+- hand: random 0
+- hand: random 2
+- hand: random 4
+- hand: random 6
+- hand: random 8
+- hand: all missing
+- hand: all there call
+- hand: one there 8a0
+- hand: one there 8a3
+- hand: one there 8a7
+- hand: one there 8a8
+- hand: one there 8a2
+- hand: one there 8aa
+- hand: random 1
+- hand: random 3
+- hand: random 5
+- hand: random 7
+- hand: random 9
+- the cases run 301 of 301 instructions
+
+### FUN_8c030750 (`8C030750`, 236 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c030750.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 57
+- case 89
+- case 66
+- case 48
+- case 158
+- case 75
+- case 124
+- case 61
+- case 140
+- case 54
+- case 81
+- case 47
+- case 122
+- case 91
+- case 77
+- case 86
+- case 99
+- case 37
+- the cases run 78 of 108 instructions
+
+### FUN_8c030870 (`8C030870`, 150 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c030870.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 105
+- case 110
+- case 140
+- case 115
+- case 56
+- case 111
+- case 158
+- case 34
+- case 125
+- case 153
+- case 139
+- case 60
+- case 155
+- case 0
+- case 83
+- case 40
+- case 57
+- case 76
+- the cases run 61 of 74 instructions
+
+### FUN_8c03092c (`8C03092C`, 38 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c03092c.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 89
+- case 96
+- case 64
+- case 142
+- case 121
+- case 92
+- case 97
+- case 73
+- case 107
+- case 95
+- case 72
+- case 146
+- case 43
+- case 119
+- case 58
+- case 126
+- case 129
+- case 125
+- the cases run 19 of 19 instructions
+
+### FUN_8c030958 (`8C030958`, 36 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c030958.json`
+- case 7
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 125
+- case 146
+- case 124
+- case 150
+- case 158
+- case 92
+- case 110
+- case 90
+- case 101
+- case 130
+- case 133
+- case 138
+- case 136
+- case 66
+- case 141
+- case 45
+- case 129
+- case 115
+- the cases run 18 of 18 instructions
+
+### FUN_8c030980 (`8C030980`, 28 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c030980.json`
+- case 6
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 119
+- case 90
+- case 98
+- case 88
+- case 157
+- case 56
+- case 134
+- case 58
+- case 124
+- case 55
+- case 103
+- case 153
+- case 92
+- case 151
+- case 158
+- case 129
+- case 60
+- case 64
+- the cases run 14 of 14 instructions
+
+### FUN_8c0309a0 (`8C0309A0`, 28 bytes, `src/gen_ie.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ie/FUN_8c0309a0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 45
+- case 125
+- case 154
+- case 109
+- case 137
+- case 78
+- case 46
+- case 150
+- case 90
+- case 131
+- case 49
+- case 86
+- case 133
+- case 146
+- case 67
+- case 97
+- case 140
+- case 48
+- the cases run 14 of 14 instructions
+
+### FUN_8c0309c0 (`8C0309C0`, 530 bytes, `src/gen_jc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jc/FUN_8c0309c0.json`
 - case 0
 - case 0
 - case 0
@@ -13848,8 +28199,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 37
 - the cases run 15 of 28 instructions
 
-### FUN_8c030e54 (`8C030E54`, 192 bytes, `src/gen_bj.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bj/FUN_8c030e54.json`
+### FUN_8c030e54 (`8C030E54`, 192 bytes, `src/gen_jh.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jh/FUN_8c030e54.json`
 - case 0
 - case 0
 - case 1
@@ -14304,8 +28655,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 126
 - the cases run 19 of 64 instructions
 
-### FUN_8c0315b8 (`8C0315B8`, 260 bytes, `src/gen_cq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cq/FUN_8c0315b8.json`
+### FUN_8c0315b8 (`8C0315B8`, 260 bytes, `src/gen_jf.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jf/FUN_8c0315b8.json`
 - case 0
 - case 1
 - case 2
@@ -14324,24 +28675,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 67
-- case 99
-- case 138
-- case 119
-- case 66
-- case 72
-- case 133
+- case 153
+- case 113
 - case 146
-- case 115
-- case 55
-- case 61
-- case 125
 - case 83
-- case 139
+- case 54
+- case 96
+- case 127
+- case 141
+- case 158
+- case 124
 - case 126
-- case 100
+- case 117
+- case 51
 - case 106
-- case 145
+- case 63
+- case 109
+- case 48
+- case 151
 - the cases run 20 of 101 instructions
 
 ### FUN_8c031710 (`8C031710`, 116 bytes, `src/gen_ah.c`)
@@ -15153,11 +29504,375 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 146
 - the cases run 25 of 92 instructions
 
-### FUN_8c0338bc (`8C0338BC`, 650 bytes, `src/gen_hb.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_hb/FUN_8c0338bc.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 114 of 161 instructions
+### FUN_8c0338bc (`8C0338BC`, 650 bytes, `src/gen_jf.c`)
+- equivalent on 16 development and 19 holdout cases, in `tests/gen_jf/FUN_8c0338bc.json`
+- answer 1
+- answer 2
+- answer 3
+- answer 5
+- answer 6
+- answer 7
+- answer 9
+- answer 10
+- answer 11
+- answer 15
+- answer 18
+- answer 20
+- answer 0, state 7, list 0
+- answer 4, state 8, list 2
+- answer 8, state 7, list 1
+- answer 12, state 8, list 3
+- answer 1 held
+- answer 2 held
+- answer 3 held
+- answer 5 held
+- answer 6 held
+- answer 7 held
+- answer 9 held
+- answer 10 held
+- answer 11 held
+- answer 15 held
+- answer 18 held
+- answer 20 held
+- answer 13, other state
+- answer 19
+- answer 21
+- answer -1
+- answer 14 16 17
+- answer 16
+- answer 17
+- the cases run 155 of 164 instructions
+
+### FUN_8c033ba4 (`8C033BA4`, 1824 bytes, `src/FUN_8c033ba4.c`)
+- equivalent on 309 development and 18 holdout cases, in `tests/FUN_8c033ba4/FUN_8c033ba4.json`
+- case 13
+- case 13
+- case 13
+- case 13
+- case 12
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- hand: state 0 count 3
+- hand: state 0 count 3, busy
+- hand: state 1 count 5
+- hand: state 1 count 5, busy
+- hand: state 1 count 40
+- hand: state 1 count 40, busy
+- hand: state 3 count 0
+- hand: state 3 count 0, busy
+- hand: state 4 count 0
+- hand: state 4 count 0, busy
+- hand: state 7 count 0
+- hand: state 7 count 0, busy
+- hand: state -1 count 0
+- hand: state -1 count 0, busy
+- hand: leave
+- hand: page change 0
+- hand: page change 1
+- hand: page change 2
+- hand: page change, no object
+- hand: stick 0
+- hand: stick 1
+- hand: stick 2
+- hand: stick 3
+- hand: stick 4
+- hand: stick 5
+- hand: stick 6
+- hand: stick 7
+- hand: stick 8
+- hand: stick 9
+- hand: stick 10
+- hand: stick 11
+- hand: stick 12
+- hand: stick 13
+- hand: stick 14
+- hand: stick 15
+- hand: stick 16
+- hand: stick 17
+- hand: stick 18
+- hand: stick 19
+- hand: stick 20
+- hand: stick 21
+- hand: stick 22
+- hand: stick 23
+- hand: stick 24
+- hand: stick 25
+- hand: stick 26
+- hand: stick 27
+- hand: stick 28
+- hand: stick 29
+- hand: stick 30
+- hand: stick 31
+- hand: stick 32
+- hand: stick 33
+- hand: stick 34
+- hand: stick 35
+- hand: stick 36
+- hand: stick 37
+- hand: stick 38
+- hand: stick 39
+- hand: stick 40
+- hand: stick 41
+- hand: stick 42
+- hand: stick 43
+- hand: stick 44
+- hand: stick 45
+- hand: stick 46
+- hand: stick 47
+- hand: stick 48
+- hand: stick 49
+- hand: stick 50
+- hand: stick 51
+- hand: stick 52
+- hand: stick 53
+- hand: stick 54
+- hand: stick 55
+- hand: stick 56
+- hand: stick 57
+- hand: stick 58
+- hand: stick 59
+- hand: stick 60
+- hand: stick 61
+- hand: stick 62
+- hand: stick 63
+- hand: stick 64
+- hand: stick 65
+- hand: stick 66
+- hand: stick 67
+- hand: stick 68
+- hand: stick 69
+- hand: stick 70
+- hand: stick 71
+- hand: stick 72
+- hand: stick 73
+- hand: stick 74
+- hand: stick 75
+- hand: stick 76
+- hand: stick 77
+- hand: stick 78
+- hand: stick 79
+- hand: stick 80
+- hand: stick 81
+- hand: stick 82
+- hand: stick 83
+- hand: stick 84
+- hand: stick 85
+- hand: stick 86
+- hand: stick 87
+- hand: stick 88
+- hand: stick 89
+- hand: stick 90
+- hand: stick 91
+- hand: stick 92
+- hand: stick 93
+- hand: stick 94
+- hand: stick 95
+- hand: stick 96
+- hand: stick 97
+- hand: stick 98
+- hand: stick 99
+- hand: counters 0
+- hand: counters 1
+- hand: counters 2
+- hand: counters 3
+- hand: counters 4
+- hand: counters 5
+- hand: counters 6
+- hand: counters 7
+- hand: counters 8
+- hand: counters 9
+- hand: counters 10
+- hand: counters 11
+- hand: toggle 0
+- hand: toggle 1
+- hand: toggle 2
+- hand: toggle 3
+- hand: toggle 4
+- hand: toggle 5
+- hand: toggle 6
+- hand: toggle 7
+- hand: toggle 8
+- hand: toggle 9
+- hand: toggle 10
+- hand: toggle 11
+- hand: toggle 12
+- hand: toggle 13
+- hand: toggle 14
+- hand: toggle 15
+- hand: toggle 16
+- hand: toggle 17
+- hand: toggle 18
+- hand: toggle 19
+- hand: toggle 20
+- hand: toggle 21
+- hand: toggle 22
+- hand: toggle 23
+- hand: toggle 24
+- hand: toggle 25
+- hand: toggle 26
+- hand: toggle 27
+- hand: toggle 28
+- hand: toggle 29
+- hand: toggle 30
+- hand: toggle 31
+- hand: toggle 32
+- hand: toggle 33
+- hand: toggle 34
+- hand: toggle 35
+- hand: toggle 36
+- hand: toggle 37
+- hand: toggle 38
+- hand: toggle 39
+- hand: toggle 40
+- hand: toggle 41
+- hand: toggle 42
+- hand: toggle 43
+- hand: toggle 44
+- hand: toggle 45
+- hand: toggle 46
+- hand: toggle 47
+- hand: toggle 48
+- hand: toggle 49
+- hand: toggle 50
+- hand: toggle 51
+- hand: toggle 52
+- hand: toggle 53
+- hand: toggle 54
+- hand: toggle 55
+- hand: toggle 56
+- hand: toggle 57
+- hand: toggle 58
+- hand: toggle 59
+- hand: toggle 60
+- hand: toggle 61
+- hand: toggle 62
+- hand: toggle 63
+- hand: toggle 64
+- hand: toggle 65
+- hand: toggle 66
+- hand: toggle 67
+- hand: toggle 68
+- hand: toggle 69
+- hand: toggle 70
+- hand: toggle 71
+- hand: toggle 72
+- hand: toggle 73
+- hand: toggle 74
+- hand: toggle 75
+- hand: toggle 76
+- hand: toggle 77
+- hand: toggle 78
+- hand: toggle 79
+- hand: toggle 80
+- hand: toggle 81
+- hand: toggle 82
+- hand: toggle 83
+- hand: toggle 84
+- hand: toggle 85
+- hand: toggle 86
+- hand: toggle 87
+- hand: toggle 88
+- hand: toggle 89
+- hand: toggle 90
+- hand: toggle 91
+- hand: toggle 92
+- hand: toggle 93
+- hand: toggle 94
+- hand: toggle 95
+- hand: toggle 96
+- hand: toggle 97
+- hand: toggle 98
+- hand: toggle 99
+- hand: toggle 100
+- hand: toggle 101
+- hand: toggle 102
+- hand: toggle 103
+- hand: toggle 104
+- hand: toggle 105
+- hand: toggle 106
+- hand: toggle 107
+- hand: toggle 108
+- hand: toggle 109
+- hand: toggle 110
+- hand: toggle 111
+- hand: toggle 112
+- hand: toggle 113
+- hand: toggle 114
+- hand: toggle 115
+- hand: toggle 116
+- hand: toggle 117
+- hand: toggle 118
+- hand: toggle 119
+- hand: toggle 120
+- hand: toggle 121
+- hand: toggle 122
+- hand: toggle 123
+- hand: toggle 124
+- hand: toggle 125
+- hand: toggle 126
+- hand: toggle 127
+- hand: toggle 128
+- hand: toggle 129
+- hand: toggle 130
+- hand: toggle 131
+- hand: toggle 132
+- hand: toggle 133
+- hand: toggle 134
+- hand: toggle 135
+- hand: toggle 136
+- hand: toggle 137
+- hand: toggle 138
+- hand: toggle 139
+- hand: toggle 140
+- hand: toggle 141
+- hand: toggle 142
+- hand: toggle 143
+- hand: toggle 144
+- hand: toggle 145
+- hand: toggle 146
+- hand: toggle 147
+- hand: toggle 148
+- hand: toggle 149
+- hand: toggle 150
+- hand: toggle 151
+- hand: toggle 152
+- hand: toggle 153
+- hand: toggle 154
+- hand: toggle 155
+- hand: toggle 156
+- hand: toggle 157
+- hand: toggle 158
+- hand: toggle 159
+- case 15
+- case 83
+- case 40
+- case 0
+- case 15
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- the cases run 69 of 69 instructions
 
 ### FUN_8c0342e4 (`8C0342E4`, 278 bytes, `src/gen_cl.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_cl/FUN_8c0342e4.json`
@@ -15198,6 +29913,90 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 107
 - case 140
 - the cases run 40 of 137 instructions
+
+### FUN_8c034434 (`8C034434`, 1584 bytes, `src/FUN_8c034434.c`)
+- equivalent on 60 development and 20 holdout cases, in `tests/FUN_8c034434/FUN_8c034434.json`
+- hand: map 0
+- hand: map 1
+- hand: map 2
+- hand: map 3
+- hand: map 4
+- hand: map 5
+- hand: map 6
+- hand: map 7
+- hand: map 8
+- hand: map 9
+- hand: map 10
+- hand: map 11
+- hand: map 12
+- hand: map 13
+- hand: map 14
+- hand: map 15
+- hand: map 16
+- hand: map 17
+- hand: map 18
+- hand: map 19
+- hand: map 20
+- hand: map 21
+- hand: map 22
+- hand: map 23
+- hand: map 24
+- hand: map 25
+- hand: map 26
+- hand: map 27
+- hand: map 28
+- hand: map 29
+- hand: map 30
+- hand: map 31
+- hand: map 32
+- hand: map 33
+- hand: map 34
+- hand: map 35
+- hand: map 36
+- hand: map 37
+- hand: map 38
+- hand: map 39
+- hand: map 40
+- hand: map 41
+- hand: map 42
+- hand: map 43
+- hand: map 44
+- hand: map 45
+- hand: map 46
+- hand: map 47
+- hand: map 48
+- hand: map 49
+- hand: map 50
+- hand: map 51
+- hand: map 52
+- hand: map 53
+- hand: map 54
+- hand: map 55
+- hand: map 56
+- hand: map 57
+- hand: map 58
+- hand: map 59
+- hand holdout: map 60
+- hand holdout: map 61
+- hand holdout: map 62
+- hand holdout: map 63
+- hand holdout: map 64
+- hand holdout: map 65
+- hand holdout: map 66
+- hand holdout: map 67
+- hand holdout: map 68
+- hand holdout: map 69
+- hand holdout: map 70
+- hand holdout: map 71
+- hand holdout: map 72
+- hand holdout: map 73
+- hand holdout: map 74
+- hand holdout: map 75
+- hand holdout: map 76
+- hand holdout: map 77
+- hand holdout: map 78
+- hand holdout: map 79
+- the cases run 618 of 618 instructions
 
 ### FUN_8c034ac0 (`8C034AC0`, 962 bytes, `src/gen_et.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_et/FUN_8c034ac0.json`
@@ -15325,8 +30124,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 75
 - the cases run 45 of 61 instructions
 
-### FUN_8c035000 (`8C035000`, 186 bytes, `src/gen_bo.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_bo/FUN_8c035000.json`
+### FUN_8c035000 (`8C035000`, 186 bytes, `src/gen_ix.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ix/FUN_8c035000.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 78 of 93 instructions
@@ -15531,6 +30330,165 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 117
 - the cases run 57 of 60 instructions
 
+### FUN_8c0354e8 (`8C0354E8`, 1448 bytes, `src/FUN_8c0354e8.c`)
+- equivalent on 137 development and 18 holdout cases, in `tests/FUN_8c0354e8/FUN_8c0354e8.json`
+- case 43
+- case 18
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 13
+- case 15
+- case 17
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- hand: state 0 count 3
+- hand: state 0 count 3, busy
+- hand: state 1 count 5
+- hand: state 1 count 5, busy
+- hand: state 1 count 40
+- hand: state 1 count 40, busy
+- hand: state 3 count 0
+- hand: state 3 count 0, busy
+- hand: state 4 count 0
+- hand: state 4 count 0, busy
+- hand: state 7 count 0
+- hand: state 7 count 0, busy
+- hand: state -1 count 0
+- hand: state -1 count 0, busy
+- hand: leave
+- hand: page change 0
+- hand: page change 1
+- hand: page change 2
+- hand: page change, no object
+- hand: stick 0
+- hand: stick 1
+- hand: stick 2
+- hand: stick 3
+- hand: stick 4
+- hand: stick 5
+- hand: stick 6
+- hand: stick 7
+- hand: stick 8
+- hand: stick 9
+- hand: stick 10
+- hand: stick 11
+- hand: stick 12
+- hand: stick 13
+- hand: stick 14
+- hand: stick 15
+- hand: stick 16
+- hand: stick 17
+- hand: stick 18
+- hand: stick 19
+- hand: stick 20
+- hand: stick 21
+- hand: stick 22
+- hand: stick 23
+- hand: stick 24
+- hand: stick 25
+- hand: stick 26
+- hand: stick 27
+- hand: stick 28
+- hand: stick 29
+- hand: stick 30
+- hand: stick 31
+- hand: stick 32
+- hand: stick 33
+- hand: stick 34
+- hand: stick 35
+- hand: stick 36
+- hand: stick 37
+- hand: stick 38
+- hand: stick 39
+- hand: stick 40
+- hand: stick 41
+- hand: stick 42
+- hand: stick 43
+- hand: stick 44
+- hand: stick 45
+- hand: stick 46
+- hand: stick 47
+- hand: stick 48
+- hand: stick 49
+- hand: stick 50
+- hand: stick 51
+- hand: stick 52
+- hand: stick 53
+- hand: stick 54
+- hand: stick 55
+- hand: stick 56
+- hand: stick 57
+- hand: stick 58
+- hand: stick 59
+- hand: stick 60
+- hand: stick 61
+- hand: stick 62
+- hand: stick 63
+- hand: stick 64
+- hand: stick 65
+- hand: stick 66
+- hand: stick 67
+- hand: stick 68
+- hand: stick 69
+- hand: stick 70
+- hand: stick 71
+- hand: stick 72
+- hand: stick 73
+- hand: stick 74
+- hand: stick 75
+- hand: stick 76
+- hand: stick 77
+- hand: stick 78
+- hand: stick 79
+- hand: stick 80
+- hand: stick 81
+- hand: stick 82
+- hand: stick 83
+- hand: stick 84
+- hand: stick 85
+- hand: stick 86
+- hand: stick 87
+- hand: stick 88
+- hand: stick 89
+- hand: stick 90
+- hand: stick 91
+- hand: stick 92
+- hand: stick 93
+- hand: stick 94
+- hand: stick 95
+- hand: stick 96
+- hand: stick 97
+- hand: stick 98
+- hand: stick 99
+- case 12
+- case 100
+- case 11
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 14
+- case 16
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- the cases run 51 of 51 instructions
+
 ### FUN_8c035ab4 (`8C035AB4`, 386 bytes, `src/gen_hg.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_hg/FUN_8c035ab4.json`
 - rescue: empty case
@@ -15709,8 +30667,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 119
 - the cases run 87 of 87 instructions
 
-### FUN_8c035f14 (`8C035F14`, 326 bytes, `src/gen_hh.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_hh/FUN_8c035f14.json`
+### FUN_8c035f14 (`8C035F14`, 326 bytes, `src/gen_jc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jc/FUN_8c035f14.json`
 - case 0
 - case 0
 - case 0
@@ -16207,15 +31165,158 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 87 of 87 instructions
 
-### FUN_8c036de8 (`8C036DE8`, 780 bytes, `src/gen_ha.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ha/FUN_8c036de8.json`
-- case 1
+### FUN_8c036458 (`8C036458`, 2436 bytes, `src/FUN_8c036458.c`)
+- equivalent on 18 development and 118 holdout cases, in `tests/FUN_8c036458/FUN_8c036458.json`
+- case 89
+- case 89
+- case 56
+- case 23
+- case 14
+- case 58
+- case 89
+- case 3
+- case 38
+- case 97
+- case 4
 - case 7
+- case 9
+- case 11
+- case 13
+- case 16
+- case 18
+- case 20
+- case 44
+- case 22
+- case 54
+- case 63
+- case 80
+- case 5
+- case 0
+- case 37
+- case 46
+- case 1
+- case 6
+- case 8
+- case 10
+- case 12
+- case 15
+- case 17
+- case 19
+- case 21
+- hand start 3
+- hand start 1
+- hand state 1
+- hand state 2
+- hand state 3
+- hand state 5
+- hand state 11
+- hand state 16
+- hand state 20
+- hand state 22
+- hand state 24
+- hand state 26
+- hand state 29
+- hand state 32
+- hand state -1
+- hand slide from 0
+- hand slide from 100
+- hand slide from 108
+- hand slide from 117
+- hand slide from 200
+- hand slide from 250
+- hand spare no row
+- hand spare no part stage 3
+- hand spare no part stage 4
+- hand spare stage 3
+- hand spare stage 4 flag 0
+- hand spare stage 4 flag 1
+- hand time no row
+- hand time no part
+- hand time part
+- hand time full
+- hand trick no part
+- hand trick stage 1 flag 0 row 0
+- hand trick stage 1 flag 0 row 1
+- hand trick stage 1 flag 1 row 0
+- hand trick stage 1 flag 1 row 1
+- hand trick stage 2 flag 0 row 0
+- hand trick stage 2 flag 0 row 1
+- hand trick stage 2 flag 1 row 0
+- hand trick stage 2 flag 1 row 1
+- hand trick stage 4 flag 0 row 0
+- hand trick stage 4 flag 0 row 1
+- hand trick stage 4 flag 1 row 0
+- hand trick stage 4 flag 1 row 1
+- hand trick stage 5 flag 0 row 0
+- hand trick stage 5 flag 0 row 1
+- hand trick stage 5 flag 1 row 0
+- hand trick stage 5 flag 1 row 1
+- hand 12 skip button
+- hand 12 skip button bare
+- hand 12 skip timeout
+- hand 12 late not counted
+- hand 12 beat
+- hand 12 beat truncated
+- hand 12 bare
+- hand 13 skip button
+- hand 13 skip button bare
+- hand 13 skip timeout
+- hand 13 late not counted
+- hand 13 beat
+- hand 13 bare
+- hand drain 30 40 50 100 mod 0 4
+- hand drain 30 40 50 100 mod 0 0
+- hand drain 30 40 50 100 mod 1 4
+- hand drain 30 40 50 100 mod 1 0
+- hand drain 200 300 400 500 mod 0 4
+- hand drain 200 300 400 500 mod 0 0
+- hand drain 200 300 400 500 mod 1 4
+- hand drain 200 300 400 500 mod 1 0
+- hand drain 60 90 100 125 mod 0 4
+- hand drain 60 90 100 125 mod 0 0
+- hand drain 60 90 100 125 mod 1 4
+- hand drain 60 90 100 125 mod 1 0
+- hand drain -1 -1 -1 126 mod 0 4
+- hand drain -1 -1 -1 126 mod 0 0
+- hand drain -1 -1 -1 126 mod 1 4
+- hand drain -1 -1 -1 126 mod 1 0
+- hand drain rows off
+- hand wait short
+- hand wait done
+- hand wait done new screen
+- hand out fading
+- hand out next 1
+- hand out next 2
+- hand out next 3
+- hand out next 4
+- hand out next 6
+- hand out mode 1 flag 0
+- hand out mode 1 flag 1
+- hand out mode 2 flag 0
+- hand out mode 2 flag 1
+- hand out mode 8 flag 0
+- hand out mode 8 flag 1
+- hand out mode 5 flag 0
+- hand out mode 5 flag 1
+- hand movie 0
+- hand movie 1
+- hand end 5 0
+- hand end 3 14
+- hand end 3 3
+- the cases run 411 of 411 instructions
+
+### FUN_8c036de8 (`8C036DE8`, 780 bytes, `src/gen_jo.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jo/FUN_8c036de8.json`
+- case 0
+- case 26
+- case 1
+- case 1
 - case 2
 - case 3
 - case 4
 - case 5
 - case 6
+- case 7
 - case 8
 - case 9
 - case 10
@@ -16224,28 +31325,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 13
 - case 14
 - case 15
-- case 16
-- case 17
-- case 18
-- case 50
-- case 95
-- case 43
-- case 60
+- case 154
+- case 48
+- case 114
+- case 49
+- case 35
+- case 140
+- case 102
+- case 44
+- case 124
+- case 98
 - case 92
-- case 152
-- case 91
-- case 67
-- case 115
-- case 74
-- case 119
-- case 72
-- case 129
+- case 116
+- case 64
+- case 106
+- case 146
 - case 151
-- case 143
-- case 79
-- case 147
-- case 85
-- the cases run 52 of 58 instructions
+- case 135
+- case 38
+- the cases run 54 of 349 instructions
 
 ### FUN_8c037174 (`8C037174`, 2944 bytes, `src/gen_hn.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_hn/FUN_8c037174.json`
@@ -16789,8 +31887,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 41
 - the cases run 15 of 28 instructions
 
-### FUN_8c03919c (`8C03919C`, 136 bytes, `src/gen_ax.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ax/FUN_8c03919c.json`
+### FUN_8c03919c (`8C03919C`, 136 bytes, `src/gen_jh.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jh/FUN_8c03919c.json`
 - case 0
 - case 0
 - case 1
@@ -16809,25 +31907,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 81
-- case 94
-- case 108
-- case 55
-- case 136
-- case 88
-- case 59
-- case 141
-- case 133
-- case 62
-- case 159
-- case 90
-- case 35
+- case 123
+- case 154
+- case 89
+- case 46
+- case 152
+- case 104
+- case 83
 - case 98
-- case 129
-- case 39
-- case 121
-- case 144
-- the cases run 22 of 67 instructions
+- case 91
+- case 68
+- case 134
+- case 70
+- case 127
+- case 110
+- case 147
+- case 119
+- case 73
+- case 69
+- the cases run 68 of 68 instructions
 
 ### FUN_8c039244 (`8C039244`, 76 bytes, `src/gen_y.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_y/FUN_8c039244.json`
@@ -18707,8 +33805,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 152
 - the cases run 15 of 35 instructions
 
-### FUN_8c03c670 (`8C03C670`, 372 bytes, `src/gen_hg.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_hg/FUN_8c03c670.json`
+### FUN_8c03c670 (`8C03C670`, 372 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c03c670.json`
 - case 7
 - case 21
 - case 39
@@ -19211,6 +34309,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 86 of 91 instructions
 
+### FUN_8c03d090 (`8C03D090`, 4 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c03d090.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 74
+- case 95
+- case 63
+- case 72
+- case 38
+- case 98
+- case 79
+- case 67
+- case 89
+- case 108
+- case 97
+- case 82
+- case 64
+- case 55
+- case 78
+- case 48
+- case 100
+- case 109
+- the cases run 2 of 2 instructions
+
 ### FUN_8c03d5a4 (`8C03D5A4`, 114 bytes, `src/gen_ai.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ai/FUN_8c03d5a4.json`
 - rescue: empty case
@@ -19342,6 +34480,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 95
 - case 68
 - the cases run 105 of 105 instructions
+
+### FUN_8c03dc90 (`8C03DC90`, 24 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c03dc90.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 70
+- case 117
+- case 72
+- case 91
+- case 78
+- case 101
+- case 92
+- case 118
+- case 69
+- case 37
+- case 67
+- case 45
+- case 103
+- case 79
+- case 65
+- case 77
+- case 109
+- case 86
+- the cases run 12 of 12 instructions
+
+### FUN_8c03dcb0 (`8C03DCB0`, 22 bytes, `src/gen_id.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_id/FUN_8c03dcb0.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 48
+- case 105
+- case 69
+- case 87
+- case 57
+- case 79
+- case 41
+- case 61
+- case 115
+- case 58
+- case 118
+- case 73
+- case 91
+- case 45
+- case 104
+- case 47
+- case 49
+- case 75
+- the cases run 11 of 11 instructions
 
 ### FUN_8c03dcd0 (`8C03DCD0`, 10 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c03dcd0.json`
@@ -20373,6 +35591,126 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 27 of 182 instructions
 
+### FUN_8c03ed54 (`8C03ED54`, 80 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c03ed54.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 100
+- case 146
+- case 80
+- case 93
+- case 129
+- case 51
+- case 139
+- case 48
+- case 154
+- case 59
+- case 121
+- case 46
+- case 151
+- case 71
+- case 140
+- case 147
+- case 64
+- case 65
+- the cases run 40 of 40 instructions
+
+### FUN_8c03edb4 (`8C03EDB4`, 4 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c03edb4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 96
+- case 113
+- case 63
+- case 84
+- case 62
+- case 108
+- case 67
+- case 82
+- case 75
+- case 77
+- case 44
+- case 114
+- case 100
+- case 68
+- case 91
+- case 76
+- case 105
+- case 38
+- the cases run 2 of 2 instructions
+
+### FUN_8c03edb8 (`8C03EDB8`, 134 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c03edb8.json`
+- case 13
+- case 0
+- case 4
+- case 6
+- case 7
+- case 9
+- case 12
+- case 13
+- case 15
+- case 16
+- case 17
+- case 18
+- case 19
+- case 20
+- case 22
+- case 24
+- case 25
+- case 26
+- case 142
+- case 94
+- case 92
+- case 81
+- case 68
+- case 66
+- case 155
+- case 129
+- case 74
+- case 121
+- case 102
+- case 135
+- case 150
+- case 138
+- case 63
+- case 137
+- case 107
+- case 112
+- the cases run 67 of 67 instructions
+
 ### FUN_8c03ee6c (`8C03EE6C`, 302 bytes, `src/gen_cz.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cz/FUN_8c03ee6c.json`
 - rescue: empty case
@@ -21077,8 +36415,49 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 60
 - the cases run 23 of 23 instructions
 
-### FUN_8c041628 (`8C041628`, 856 bytes, `src/gen_ha.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ha/FUN_8c041628.json`
+### FUN_8c0413b8 (`8C0413B8`, 534 bytes, `src/gen_hv.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hv/FUN_8c0413b8.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 263 of 265 instructions
+
+### FUN_8c041628 (`8C041628`, 856 bytes, `src/gen_iu.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iu/FUN_8c041628.json`
+- case 4
 - case 4
 - case 0
 - case 4
@@ -21096,26 +36475,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 11
 - case 12
 - case 13
-- case 14
-- case 149
-- case 4
-- case 108
-- case 147
-- case 45
-- case 144
-- case 47
-- case 96
-- case 48
-- case 95
-- case 81
-- case 53
-- case 138
+- case 131
+- case 67
+- case 73
+- case 101
+- case 54
+- case 152
+- case 114
+- case 151
+- case 125
+- case 97
+- case 58
 - case 121
-- case 132
-- case 60
-- case 92
-- case 70
-- the cases run 209 of 326 instructions
+- case 59
+- case 87
+- case 107
+- case 37
+- case 158
+- case 134
+- the cases run 228 of 326 instructions
 
 ### FUN_8c041984 (`8C041984`, 444 bytes, `src/gen_hf.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_hf/FUN_8c041984.json`
@@ -23390,6 +38768,18 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 40 of 53 instructions
 
+### FUN_8c042fe4 (`8C042FE4`, 348 bytes, `src/gen_hx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hx/FUN_8c042fe4.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 69 of 173 instructions
+
+### FUN_8c04319c (`8C04319C`, 76 bytes, `src/gen_ic.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ic/FUN_8c04319c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 24 of 38 instructions
+
 ### FUN_8c043484 (`8C043484`, 96 bytes, `src/gen_s.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_s/FUN_8c043484.json`
 - case 0
@@ -23872,6 +39262,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 14 of 28 instructions
 
+### FUN_8c043d34 (`8C043D34`, 30 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c043d34.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 53
+- case 63
+- case 65
+- case 59
+- case 49
+- case 110
+- case 44
+- case 60
+- case 41
+- case 97
+- case 104
+- case 117
+- case 36
+- case 66
+- case 115
+- case 90
+- case 119
+- case 92
+- the cases run 15 of 15 instructions
+
+### FUN_8c043d54 (`8C043D54`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c043d54.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
+
 ### FUN_8c043da0 (`8C043DA0`, 64 bytes, `src/gen_gw.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c043da0.json`
 - case 0
@@ -23954,6 +39390,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 
 ### FUN_8c043eac (`8C043EAC`, 74 bytes, `src/gen_gw.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_gw/FUN_8c043eac.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 35 instructions
+
+### FUN_8c043f18 (`8C043F18`, 30 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c043f18.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 63
+- case 79
+- case 89
+- case 108
+- case 67
+- case 86
+- case 48
+- case 105
+- case 73
+- case 110
+- case 39
+- case 55
+- case 95
+- case 53
+- case 104
+- case 80
+- case 70
+- case 41
+- the cases run 15 of 15 instructions
+
+### FUN_8c043f38 (`8C043F38`, 74 bytes, `src/gen_ia.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ia/FUN_8c043f38.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 14 of 35 instructions
@@ -24044,6 +39526,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 14 of 42 instructions
 
+### FUN_8c044244 (`8C044244`, 32 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c044244.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 78
+- case 59
+- case 110
+- case 100
+- case 118
+- case 101
+- case 91
+- case 76
+- case 92
+- case 106
+- case 73
+- case 109
+- case 56
+- case 55
+- case 38
+- case 98
+- case 58
+- case 102
+- the cases run 16 of 16 instructions
+
+### FUN_8c04426c (`8C04426C`, 94 bytes, `src/gen_ia.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ia/FUN_8c04426c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 43 instructions
+
 ### FUN_8c0442fc (`8C0442FC`, 44 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0442fc.json`
 - case 0
@@ -24123,6 +39651,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 132
 - case 49
 - the cases run 76 of 96 instructions
+
+### FUN_8c04441c (`8C04441C`, 100 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c04441c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 74
+- case 87
+- case 121
+- case 63
+- case 139
+- case 131
+- case 147
+- case 52
+- case 107
+- case 157
+- case 51
+- case 113
+- case 40
+- case 119
+- case 100
+- case 85
+- case 123
+- case 105
+- the cases run 50 of 50 instructions
+
+### FUN_8c044498 (`8C044498`, 274 bytes, `src/gen_ia.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ia/FUN_8c044498.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 121
+- case 101
+- case 91
+- case 100
+- case 126
+- case 57
+- case 149
+- case 90
+- case 68
+- case 144
+- case 43
+- case 62
+- case 147
+- case 80
+- case 85
+- case 40
+- case 113
+- case 67
+- the cases run 20 of 134 instructions
+
+### FUN_8c0445f8 (`8C0445F8`, 132 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0445f8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 65 instructions
+
+### FUN_8c0446a8 (`8C0446A8`, 42 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0446a8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 112
+- case 61
+- case 36
+- case 41
+- case 57
+- case 83
+- case 68
+- case 82
+- case 59
+- case 79
+- case 69
+- case 92
+- case 101
+- case 97
+- case 52
+- case 75
+- case 46
+- case 47
+- the cases run 21 of 21 instructions
+
+### FUN_8c0446d4 (`8C0446D4`, 132 bytes, `src/gen_ic.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ic/FUN_8c0446d4.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 65 instructions
 
 ### FUN_8c044784 (`8C044784`, 68 bytes, `src/gen_gw.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c044784.json`
@@ -24243,6 +39903,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 120
 - case 71
 - the cases run 19 of 33 instructions
+
+### FUN_8c0449f4 (`8C0449F4`, 30 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0449f4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 54
+- case 70
+- case 99
+- case 38
+- case 43
+- case 118
+- case 79
+- case 84
+- case 55
+- case 80
+- case 64
+- case 94
+- case 60
+- case 108
+- case 88
+- case 66
+- case 101
+- case 102
+- the cases run 15 of 15 instructions
+
+### FUN_8c044a14 (`8C044A14`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c044a14.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
 
 ### FUN_8c044a60 (`8C044A60`, 150 bytes, `src/gen_gs.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gs/FUN_8c044a60.json`
@@ -24484,6 +40190,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 46
 - the cases run 19 of 33 instructions
 
+### FUN_8c045180 (`8C045180`, 30 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c045180.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 96
+- case 59
+- case 37
+- case 95
+- case 56
+- case 73
+- case 97
+- case 61
+- case 39
+- case 63
+- case 53
+- case 57
+- case 76
+- case 74
+- case 94
+- case 111
+- case 101
+- case 80
+- the cases run 15 of 15 instructions
+
+### FUN_8c0451ac (`8C0451AC`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c0451ac.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
+
 ### FUN_8c0451f8 (`8C0451F8`, 162 bytes, `src/gen_gq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gq/FUN_8c0451f8.json`
 - case 1
@@ -24604,6 +40356,150 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 51
 - the cases run 19 of 33 instructions
 
+### FUN_8c045720 (`8C045720`, 30 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c045720.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 50
+- case 52
+- case 95
+- case 63
+- case 110
+- case 114
+- case 56
+- case 70
+- case 107
+- case 41
+- case 73
+- case 101
+- case 58
+- case 109
+- case 38
+- case 65
+- case 75
+- case 60
+- the cases run 15 of 15 instructions
+
+### FUN_8c04574c (`8C04574C`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c04574c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
+
+### FUN_8c045798 (`8C045798`, 142 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c045798.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 51
+- case 54
+- case 87
+- case 129
+- case 140
+- case 40
+- case 57
+- case 67
+- case 133
+- case 97
+- case 68
+- case 105
+- case 123
+- case 130
+- case 86
+- case 89
+- case 56
+- case 65
+- the cases run 71 of 71 instructions
+
+### FUN_8c045864 (`8C045864`, 152 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c045864.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 67 of 76 instructions
+
+### FUN_8c045948 (`8C045948`, 112 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c045948.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 56 instructions
+
+### FUN_8c0459ec (`8C0459EC`, 42 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0459ec.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 101
+- case 115
+- case 89
+- case 93
+- case 60
+- case 78
+- case 63
+- case 118
+- case 62
+- case 119
+- case 48
+- case 81
+- case 46
+- case 98
+- case 106
+- case 52
+- case 41
+- case 92
+- the cases run 21 of 21 instructions
+
+### FUN_8c045a24 (`8C045A24`, 112 bytes, `src/gen_ic.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ic/FUN_8c045a24.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 56 instructions
+
 ### FUN_8c045abc (`8C045ABC`, 6 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c045abc.json`
 - case 0
@@ -24684,6 +40580,104 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 1
 - the cases run 137 of 161 instructions
 
+### FUN_8c045c74 (`8C045C74`, 156 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c045c74.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 96
+- case 101
+- case 61
+- case 44
+- case 140
+- case 126
+- case 55
+- case 150
+- case 84
+- case 83
+- case 45
+- case 105
+- case 148
+- case 136
+- case 36
+- case 127
+- case 60
+- case 137
+- the cases run 78 of 78 instructions
+
+### FUN_8c045d3c (`8C045D3C`, 166 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c045d3c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 78 of 82 instructions
+
+### FUN_8c045e34 (`8C045E34`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c045e34.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
+
+### FUN_8c045e8c (`8C045E8C`, 30 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c045e8c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 62
+- case 106
+- case 118
+- case 70
+- case 100
+- case 41
+- case 58
+- case 104
+- case 102
+- case 71
+- case 84
+- case 115
+- case 38
+- case 113
+- case 117
+- case 77
+- case 112
+- case 97
+- the cases run 15 of 15 instructions
+
+### FUN_8c045eb8 (`8C045EB8`, 56 bytes, `src/gen_ic.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ic/FUN_8c045eb8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
+
 ### FUN_8c045f04 (`8C045F04`, 254 bytes, `src/FUN_8c045f04.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c045f04/FUN_8c045f04.json`
 - case 1
@@ -24723,6 +40717,61 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 34
 - case 36
 - the cases run 127 of 127 instructions
+
+### FUN_8c046024 (`8C046024`, 1490 bytes, `src/FUN_8c046024.c`)
+- equivalent on 33 development and 18 holdout cases, in `tests/FUN_8c046024/FUN_8c046024.json`
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- hand: length 0 bits 40 on 1 #0
+- hand: length 1 bits 40 on 1 #1
+- hand: length 2 bits 40 on 1 #2
+- hand: length 3 bits 40 on 1 #3
+- hand: length 5 bits 40 on 1 #4
+- hand: length 10 bits 40 on 1 #5
+- hand: length 11 bits 40 on 1 #6
+- hand: length 0 bits 0 on 1 #7
+- hand: length 0 bits 40 on 0 #8
+- hand: length 1 bits 0 on 1 #9
+- hand: length 1 bits 40 on 0 #10
+- hand: length 3 bits 0 on 1 #11
+- hand: length 3 bits 40 on 0 #12
+- hand: length 3 bits 40 on 1 #13
+- hand: length 3 bits 40 on 1 #14
+- case 2
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 691 of 691 instructions
 
 ### FUN_8c0465f8 (`8C0465F8`, 152 bytes, `src/FUN_8c0465f8.c`)
 - equivalent on 18 development and 17 holdout cases, in `tests/FUN_8c0465f8/FUN_8c0465f8.json`
@@ -24917,14 +40966,134 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 50
 - the cases run 16 of 16 instructions
 
+### FUN_8c046910 (`8C046910`, 92 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c046910.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 156
+- case 97
+- case 125
+- case 140
+- case 121
+- case 52
+- case 142
+- case 92
+- case 87
+- case 120
+- case 151
+- case 68
+- case 107
+- case 86
+- case 115
+- case 57
+- case 103
+- case 60
+- the cases run 46 of 46 instructions
+
+### FUN_8c046970 (`8C046970`, 42 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c046970.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 125
+- case 130
+- case 64
+- case 100
+- case 58
+- case 46
+- case 49
+- case 157
+- case 131
+- case 67
+- case 154
+- case 105
+- case 84
+- case 148
+- case 70
+- case 124
+- case 115
+- the cases run 21 of 21 instructions
+
+### FUN_8c0469a0 (`8C0469A0`, 8 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0469a0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 46
+- case 78
+- case 54
+- case 72
+- case 43
+- case 104
+- case 40
+- case 39
+- case 102
+- case 91
+- case 64
+- case 37
+- case 93
+- case 98
+- case 53
+- case 60
+- case 77
+- case 92
+- the cases run 4 of 4 instructions
+
 ### FUN_8c0469ac (`8C0469AC`, 106 bytes, `src/gen_gu.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_gu/FUN_8c0469ac.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 45 of 52 instructions
 
-### FUN_8c046a38 (`8C046A38`, 32 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c046a38.json`
+### FUN_8c046a38 (`8C046A38`, 32 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c046a38.json`
 - case 0
 - case 1
 - case 2
@@ -25049,6 +41218,92 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 85
 - the cases run 38 of 38 instructions
 
+### FUN_8c046cb4 (`8C046CB4`, 86 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c046cb4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 64
+- case 85
+- case 92
+- case 77
+- case 107
+- case 62
+- case 57
+- case 119
+- case 109
+- case 78
+- case 116
+- case 87
+- case 69
+- case 52
+- case 58
+- case 66
+- case 106
+- case 53
+- the cases run 43 of 43 instructions
+
+### FUN_8c046d14 (`8C046D14`, 8 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c046d14.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 117
+- case 97
+- case 42
+- case 67
+- case 61
+- case 96
+- case 118
+- case 113
+- case 72
+- case 110
+- case 65
+- case 43
+- case 38
+- case 64
+- case 104
+- case 73
+- case 108
+- case 105
+- the cases run 4 of 4 instructions
+
+### FUN_8c046d20 (`8C046D20`, 66 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c046d20.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 31 instructions
+
 ### FUN_8c046d80 (`8C046D80`, 210 bytes, `src/gen_hl.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_hl/FUN_8c046d80.json`
 - case 1
@@ -25088,6 +41343,104 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 74
 - case 49
 - the cases run 54 of 104 instructions
+
+### FUN_8c046ea0 (`8C046EA0`, 124 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c046ea0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 157
+- case 142
+- case 78
+- case 86
+- case 60
+- case 55
+- case 153
+- case 41
+- case 149
+- case 152
+- case 110
+- case 130
+- case 132
+- case 154
+- case 106
+- case 73
+- case 105
+- case 42
+- the cases run 55 of 60 instructions
+
+### FUN_8c046f40 (`8C046F40`, 120 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c046f40.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 55 of 59 instructions
+
+### FUN_8c046ff4 (`8C046FF4`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c046ff4.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
+
+### FUN_8c04704c (`8C04704C`, 30 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c04704c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 105
+- case 38
+- case 106
+- case 88
+- case 89
+- case 92
+- case 115
+- case 44
+- case 101
+- case 97
+- case 79
+- case 51
+- case 64
+- case 50
+- case 36
+- case 48
+- case 110
+- case 67
+- the cases run 15 of 15 instructions
+
+### FUN_8c047078 (`8C047078`, 56 bytes, `src/gen_ic.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ic/FUN_8c047078.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
 
 ### FUN_8c0470c4 (`8C0470C4`, 188 bytes, `src/gen_gq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gq/FUN_8c0470c4.json`
@@ -25171,6 +41524,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 
 ### FUN_8c0472c4 (`8C0472C4`, 56 bytes, `src/gen_gw.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_gw/FUN_8c0472c4.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 28 instructions
+
+### FUN_8c04731c (`8C04731C`, 30 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c04731c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 60
+- case 42
+- case 114
+- case 100
+- case 40
+- case 86
+- case 115
+- case 82
+- case 85
+- case 104
+- case 70
+- case 80
+- case 84
+- case 95
+- case 118
+- case 79
+- case 103
+- case 52
+- the cases run 15 of 15 instructions
+
+### FUN_8c047348 (`8C047348`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c047348.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 14 of 28 instructions
@@ -25295,6 +41694,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 121
 - the cases run 19 of 38 instructions
 
+### FUN_8c0476a4 (`8C0476A4`, 40 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0476a4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 111
+- case 88
+- case 37
+- case 39
+- case 93
+- case 80
+- case 54
+- case 102
+- case 77
+- case 70
+- case 47
+- case 79
+- case 73
+- case 116
+- case 78
+- case 52
+- case 86
+- case 72
+- the cases run 20 of 20 instructions
+
+### FUN_8c0476cc (`8C0476CC`, 68 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0476cc.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 14 of 33 instructions
+
 ### FUN_8c047728 (`8C047728`, 1270 bytes, `src/gen_ho.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ho/FUN_8c047728.json`
 - case 0
@@ -25374,6 +41819,106 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 123
 - case 75
 - the cases run 66 of 143 instructions
+
+### FUN_8c047da0 (`8C047DA0`, 172 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c047da0.json`
+- case 12
+- case 0
+- case 4
+- case 7
+- case 10
+- case 12
+- case 13
+- case 14
+- case 19
+- case 20
+- case 21
+- case 26
+- case 27
+- case 28
+- case 30
+- case 31
+- case 32
+- case 34
+- case 69
+- case 138
+- case 84
+- case 105
+- case 151
+- case 122
+- case 87
+- case 148
+- case 73
+- case 79
+- case 106
+- case 110
+- case 103
+- case 93
+- case 91
+- case 124
+- case 136
+- case 100
+- the cases run 86 of 86 instructions
+
+### FUN_8c047e64 (`8C047E64`, 194 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c047e64.json`
+- case 0
+- case 12
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 15
+- case 16
+- case 53
+- case 145
+- case 59
+- case 156
+- case 90
+- case 54
+- case 130
+- case 57
+- case 87
+- case 159
+- case 152
+- case 93
+- case 123
+- case 73
+- case 124
+- case 106
+- case 78
+- case 120
+- the cases run 77 of 97 instructions
+
+### FUN_8c047f58 (`8C047F58`, 142 bytes, `src/FUN_8c047f58.c`)
+- equivalent on 8 development and 8 holdout cases, in `tests/FUN_8c047f58/FUN_8c047f58.json`
+- hand: n 0
+- hand: n 2
+- hand: n 8
+- hand: n 0
+- hand: n 2
+- hand: n 8
+- hand: n 0
+- hand: n 2
+- hand: n 1
+- hand: n 3
+- hand: n 39
+- hand: n 1
+- hand: n 3
+- hand: n 39
+- hand: n 1
+- hand: n 3
+- the cases run 71 of 71 instructions
 
 ### FUN_8c048014 (`8C048014`, 58 bytes, `src/gen_gw.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c048014.json`
@@ -25873,9 +42418,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 149
 - the cases run 15 of 28 instructions
 
-### FUN_8c048cb0 (`8C048CB0`, 194 bytes, `src/gen_bj.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bj/FUN_8c048cb0.json`
-- case 0
+### FUN_8c048cb0 (`8C048CB0`, 194 bytes, `src/gen_jh.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jh/FUN_8c048cb0.json`
+- case 3
 - case 0
 - case 1
 - case 2
@@ -25893,25 +42438,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
+- case 3
+- case 38
+- case 63
+- case 51
+- case 148
+- case 54
+- case 42
+- case 149
+- case 43
+- case 71
+- case 117
 - case 99
-- case 153
-- case 113
-- case 134
-- case 114
-- case 131
-- case 122
-- case 37
-- case 155
+- case 125
 - case 116
-- case 82
-- case 66
-- case 65
-- case 93
-- case 145
-- case 107
-- case 126
-- case 70
-- the cases run 22 of 96 instructions
+- case 150
+- case 142
+- case 84
+- case 95
+- the cases run 97 of 97 instructions
 
 ### FUN_8c048dc4 (`8C048DC4`, 76 bytes, `src/gen_y.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_y/FUN_8c048dc4.json`
@@ -26938,6 +43483,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 74
 - the cases run 21 of 21 instructions
 
+### FUN_8c04a30c (`8C04A30C`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c04a30c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 42 instructions
+
+### FUN_8c04a388 (`8C04A388`, 254 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c04a388.json`
+- case 0
+- case 4
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 15
+- case 16
+- case 17
+- case 18
+- case 21
+- case 122
+- case 157
+- case 84
+- case 113
+- case 132
+- case 148
+- case 93
+- case 98
+- case 158
+- case 106
+- case 71
+- case 135
+- case 64
+- case 99
+- case 146
+- case 72
+- case 133
+- case 80
+- the cases run 127 of 127 instructions
+
+### FUN_8c04a4ec (`8C04A4EC`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c04a4ec.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 157
+- case 123
+- case 119
+- case 115
+- case 122
+- case 52
+- case 80
+- case 60
+- case 51
+- case 85
+- case 44
+- case 59
+- case 90
+- case 76
+- case 101
+- case 50
+- case 48
+- case 74
+- the cases run 20 of 20 instructions
+
+### FUN_8c04a520 (`8C04A520`, 402 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c04a520.json`
+- case 1
+- case 64
+- case 2
+- case 3
+- case 0
+- case 1
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 36
+- case 138
+- case 109
+- case 141
+- case 58
+- case 133
+- case 52
+- case 86
+- case 151
+- case 108
+- case 73
+- case 71
+- case 125
+- case 119
+- case 47
+- case 69
+- case 144
+- case 114
+- the cases run 128 of 201 instructions
+
+### FUN_8c04a714 (`8C04A714`, 80 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c04a714.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 37 instructions
+
 ### FUN_8c04a78c (`8C04A78C`, 228 bytes, `src/gen_cb.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cb/FUN_8c04a78c.json`
 - rescue: empty case
@@ -27707,6 +44384,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 36
 - the cases run 10 of 10 instructions
 
+### FUN_8c04b650 (`8C04B650`, 200 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c04b650.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 52
+- case 92
+- case 57
+- case 80
+- case 102
+- case 61
+- case 59
+- case 82
+- case 104
+- case 45
+- case 96
+- case 91
+- case 48
+- case 117
+- case 103
+- case 72
+- case 107
+- case 106
+- the cases run 100 of 100 instructions
+
+### FUN_8c04b750 (`8C04B750`, 446 bytes, `src/gen_hx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hx/FUN_8c04b750.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 223 of 223 instructions
+
 ### FUN_8c04b9ac (`8C04B9AC`, 8 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c04b9ac.json`
 - case 0
@@ -27863,8 +44586,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 29
 - the cases run 49 of 84 instructions
 
-### FUN_8c04c188 (`8C04C188`, 1486 bytes, `src/gen_ho.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ho/FUN_8c04c188.json`
+### FUN_8c04c188 (`8C04C188`, 1486 bytes, `src/gen_it.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_it/FUN_8c04c188.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 249 of 539 instructions
@@ -28475,6 +45198,172 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 64
 - the cases run 23 of 23 instructions
 
+### FUN_8c04ce7c (`8C04CE7C`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c04ce7c.json`
+- case 6
+- case 2
+- case 9
+- case 13
+- case 14
+- case 15
+- case 16
+- case 18
+- case 19
+- case 21
+- case 22
+- case 25
+- case 27
+- case 29
+- case 30
+- case 35
+- case 38
+- case 40
+- case 114
+- case 94
+- case 76
+- case 136
+- case 99
+- case 82
+- case 88
+- case 140
+- case 113
+- case 135
+- case 105
+- case 102
+- case 84
+- case 139
+- case 77
+- case 122
+- case 83
+- case 128
+- the cases run 42 of 42 instructions
+
+### FUN_8c04cef8 (`8C04CEF8`, 202 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c04cef8.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 14
+- case 17
+- case 21
+- case 22
+- case 75
+- case 142
+- case 91
+- case 103
+- case 96
+- case 134
+- case 113
+- case 59
+- case 131
+- case 64
+- case 61
+- case 90
+- case 101
+- case 76
+- case 111
+- case 157
+- case 77
+- case 93
+- the cases run 101 of 101 instructions
+
+### FUN_8c04d018 (`8C04D018`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c04d018.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 79
+- case 43
+- case 101
+- case 83
+- case 87
+- case 124
+- case 158
+- case 53
+- case 48
+- case 103
+- case 112
+- case 78
+- case 90
+- case 89
+- case 66
+- case 149
+- case 81
+- case 116
+- the cases run 20 of 20 instructions
+
+### FUN_8c04d04c (`8C04D04C`, 330 bytes, `src/gen_je.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_je/FUN_8c04d04c.json`
+- case 1
+- case 5
+- case 5
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 131
+- case 39
+- case 82
+- case 45
+- case 140
+- case 125
+- case 145
+- case 154
+- case 122
+- case 77
+- case 123
+- case 141
+- case 49
+- case 137
+- case 70
+- case 62
+- case 84
+- case 151
+- the cases run 86 of 162 instructions
+
+### FUN_8c04d1fc (`8C04D1FC`, 80 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c04d1fc.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 37 instructions
+
 ### FUN_8c04d274 (`8C04D274`, 224 bytes, `src/gen_cc.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cc/FUN_8c04d274.json`
 - rescue: empty case
@@ -28600,6 +45489,128 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 39
 - case 38
 - the cases run 23 of 23 instructions
+
+### FUN_8c04d420 (`8C04D420`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c04d420.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 42 instructions
+
+### FUN_8c04d49c (`8C04D49C`, 294 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 8 holdout cases, in `tests/gen_he/FUN_8c04d49c.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 17
+- case 22
+- case 23
+- case 24
+- case 29
+- case 119
+- case 149
+- case 156
+- case 132
+- case 124
+- case 122
+- case 154
+- case 133
+- the cases run 147 of 147 instructions
+
+### FUN_8c04d638 (`8C04D638`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c04d638.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 110
+- case 77
+- case 65
+- case 92
+- case 86
+- case 156
+- case 128
+- case 146
+- case 82
+- case 41
+- case 125
+- case 43
+- case 98
+- case 91
+- case 116
+- case 113
+- case 140
+- case 155
+- the cases run 20 of 20 instructions
+
+### FUN_8c04d66c (`8C04D66C`, 354 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c04d66c.json`
+- case 1
+- case 2
+- case 3
+- case 4
+- case 0
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 82
+- case 76
+- case 101
+- case 63
+- case 79
+- case 124
+- case 108
+- case 43
+- case 73
+- case 104
+- case 89
+- case 66
+- case 95
+- case 135
+- case 121
+- case 86
+- case 42
+- case 93
+- the cases run 92 of 175 instructions
+
+### FUN_8c04d824 (`8C04D824`, 116 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c04d824.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 54 instructions
 
 ### FUN_8c04d8cc (`8C04D8CC`, 244 bytes, `src/gen_cu.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cu/FUN_8c04d8cc.json`
@@ -29339,8 +46350,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 136 of 169 instructions
 
-### FUN_8c04e04c (`8C04E04C`, 32 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c04e04c.json`
+### FUN_8c04e04c (`8C04E04C`, 32 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c04e04c.json`
 - case 1
 - case 0
 - case 2
@@ -29585,45 +46596,40 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 68
 - the cases run 165 of 165 instructions
 
-### FUN_8c04e580 (`8C04E580`, 966 bytes, `src/gen_ha.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ha/FUN_8c04e580.json`
+### FUN_8c04e580 (`8C04E580`, 966 bytes, `src/gen_iu.c`)
+- equivalent on 13 development and 18 holdout cases, in `tests/gen_iu/FUN_8c04e580.json`
 - case 2
-- case 23
-- case 4
-- case 5
-- case 7
-- case 8
-- case 14
+- case 6
+- case 9
 - case 17
-- case 19
-- case 20
+- case 18
 - case 21
+- case 23
 - case 24
 - case 25
-- case 27
+- case 26
 - case 28
 - case 29
-- case 30
-- case 33
-- case 101
-- case 121
-- case 58
-- case 146
-- case 88
-- case 109
-- case 147
-- case 103
-- case 127
-- case 68
+- case 32
+- case 92
 - case 116
-- case 93
-- case 48
-- case 137
-- case 73
-- case 43
-- case 114
+- case 35
+- case 65
+- case 120
+- case 104
+- case 50
+- case 97
+- case 142
+- case 100
+- case 121
 - case 62
-- the cases run 234 of 359 instructions
+- case 56
+- case 91
+- case 45
+- case 131
+- case 153
+- case 49
+- the cases run 113 of 358 instructions
 
 ### FUN_8c04e968 (`8C04E968`, 58 bytes, `src/gen_p.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_p/FUN_8c04e968.json`
@@ -30048,6 +47054,124 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 61
 - case 115
 - the cases run 36 of 36 instructions
+
+### FUN_8c04f2f0 (`8C04F2F0`, 1654 bytes, `src/FUN_8c04f2f0.c`)
+- equivalent on 18 development and 96 holdout cases, in `tests/FUN_8c04f2f0/FUN_8c04f2f0.json`
+- case 1
+- case 91
+- case 13
+- case 68
+- case 10
+- case 26
+- case 8
+- case 95
+- case 2
+- case 7
+- case 1
+- case 5
+- case 11
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 70
+- case 6
+- case 24
+- case 27
+- case 49
+- case 0
+- case 29
+- case 71
+- case 3
+- case 1
+- case 4
+- case 9
+- case 12
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- hand kill early
+- hand state 0
+- hand menu pad 2 pick 50
+- hand menu pad 4 pick 50
+- hand menu pad 80 pick 0
+- hand menu pad 80 pick 50
+- hand menu pad 80 pick 111
+- hand menu pad 80 pick 108
+- hand menu pad 80 pick 3
+- hand menu pad 40 pick 0
+- hand menu pad 40 pick 50
+- hand menu pad 40 pick 111
+- hand menu pad 40 pick 108
+- hand menu pad 40 pick 3
+- hand menu pad 10 pick 0
+- hand menu pad 10 pick 50
+- hand menu pad 10 pick 111
+- hand menu pad 10 pick 108
+- hand menu pad 10 pick 3
+- hand menu pad 20 pick 0
+- hand menu pad 20 pick 50
+- hand menu pad 20 pick 111
+- hand menu pad 20 pick 108
+- hand menu pad 20 pick 3
+- hand menu pad 0 pick 50
+- hand menu pad 1000 pick 50
+- hand state 8 busy 0
+- hand state 8 busy 1
+- hand state 9 busy 0
+- hand state 9 busy 1
+- hand state 13 busy 0
+- hand state 13 busy 1
+- hand state 14 busy 0
+- hand state 14 busy 1
+- hand state 4
+- hand state 5 fade 0
+- hand state 5 fade 1
+- hand state 7 fade 0
+- hand state 7 fade 1
+- hand state 6
+- hand state 10
+- hand state 11 script 1 flags 0
+- hand state 11 script 100 flags 0
+- hand state 11 bad script hangs
+- hand state 18 script 1 flags 0
+- hand state 18 script 2 flags 0
+- hand state 18 script 100 flags 0
+- hand state 18 bad script hangs
+- hand state 19 script 1 flags 0
+- hand state 19 script 100 flags 0
+- hand state 19 script 100 flags 3
+- hand state 19 bad script hangs
+- hand state 12 done 0 sub 0
+- hand state 12 done 0 sub 1
+- hand state 12 done 1 sub 0
+- hand state 12 done 1 sub 1
+- hand state 15 no record
+- hand state 15 obj flag
+- hand state 15 event, no bit
+- hand state 15 event, bit
+- hand state 15 other busy
+- hand state 15 other busy bit1
+- hand state 15 other busy bit2
+- hand state 15 other idle
+- hand state 16 not ready
+- hand state 16 ready
+- hand state 16 locked
+- hand state 17 done
+- hand state 17 going
+- hand state 20 flags 0
+- hand state 20 flags 1
+- hand state 20 none
+- hand state 21
+- hand state -1
+- hand skip taken
+- hand skip refused
+- hand skip no bit
+- hand skip no record
+- the cases run 91 of 91 instructions
 
 ### FUN_8c04f984 (`8C04F984`, 4 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c04f984.json`
@@ -31045,6 +48169,132 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 81 of 83 instructions
 
+### FUN_8c0507b4 (`8C0507B4`, 200 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0507b4.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 14
+- case 18
+- case 19
+- case 20
+- case 23
+- case 24
+- case 125
+- case 151
+- case 131
+- case 90
+- case 64
+- case 74
+- case 155
+- case 148
+- case 152
+- case 128
+- case 92
+- case 158
+- case 86
+- case 84
+- case 156
+- case 118
+- case 115
+- case 107
+- the cases run 100 of 100 instructions
+
+### FUN_8c0508c4 (`8C0508C4`, 6 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0508c4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 76
+- case 71
+- case 67
+- case 55
+- case 85
+- case 61
+- case 110
+- case 86
+- case 57
+- case 97
+- case 40
+- case 107
+- case 102
+- case 83
+- case 91
+- case 93
+- case 106
+- case 77
+- the cases run 3 of 3 instructions
+
+### FUN_8c0508d0 (`8C0508D0`, 160 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0508d0.json`
+- case 0
+- case 2
+- case 3
+- case 1
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 84
+- case 69
+- case 111
+- case 99
+- case 112
+- case 78
+- case 109
+- case 73
+- case 100
+- case 76
+- case 87
+- case 104
+- case 107
+- case 106
+- case 47
+- case 45
+- case 59
+- case 83
+- the cases run 80 of 80 instructions
+
+### FUN_8c0509a0 (`8C0509A0`, 156 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0509a0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 20 of 76 instructions
+
 ### FUN_8c050a7c (`8C050A7C`, 184 bytes, `src/gen_bo.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_bo/FUN_8c050a7c.json`
 - rescue: empty case
@@ -31136,6 +48386,197 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 55 of 55 instructions
+
+### FUN_8c050c48 (`8C050C48`, 70 bytes, `src/gen_jd.c`)
+- equivalent on 14 development and 13 holdout cases, in `tests/gen_jd/FUN_8c050c48.json`
+- case 4
+- case 17
+- case 32
+- case 37
+- case 51
+- case 57
+- case 63
+- case 66
+- case 73
+- case 85
+- case 88
+- case 90
+- case 112
+- case 119
+- case 5
+- case 23
+- case 33
+- case 39
+- case 55
+- case 59
+- case 65
+- case 70
+- case 75
+- case 86
+- case 89
+- case 106
+- case 113
+- the cases run 19 of 35 instructions
+
+### FUN_8c050cb4 (`8C050CB4`, 28 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c050cb4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 109
+- case 92
+- case 48
+- case 53
+- case 37
+- case 111
+- case 99
+- case 85
+- case 46
+- case 96
+- case 95
+- case 45
+- case 88
+- case 59
+- case 66
+- case 94
+- case 60
+- the cases run 14 of 14 instructions
+
+### FUN_8c050cd0 (`8C050CD0`, 26 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c050cd0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 96
+- case 144
+- case 119
+- case 157
+- case 81
+- case 134
+- case 75
+- case 106
+- case 121
+- case 138
+- case 55
+- case 127
+- case 44
+- case 46
+- case 94
+- case 143
+- case 110
+- case 122
+- the cases run 13 of 13 instructions
+
+### FUN_8c050cf0 (`8C050CF0`, 158 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c050cf0.json`
+- case 85
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 77
+- case 98
+- case 35
+- case 103
+- case 73
+- case 88
+- case 47
+- case 57
+- case 54
+- case 113
+- case 62
+- case 51
+- case 59
+- case 64
+- case 49
+- case 117
+- case 110
+- case 86
+- the cases run 61 of 79 instructions
+
+### FUN_8c050de4 (`8C050DE4`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c050de4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 70
+- case 117
+- case 49
+- case 105
+- case 93
+- case 82
+- case 110
+- case 81
+- case 84
+- case 103
+- case 104
+- case 88
+- case 92
+- case 57
+- case 76
+- case 96
+- case 63
+- case 85
+- the cases run 2 of 2 instructions
 
 ### FUN_8c050de8 (`8C050DE8`, 680 bytes, `src/gen_dn.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_dn/FUN_8c050de8.json`
@@ -31502,6 +48943,166 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 88
 - case 41
 - the cases run 54 of 54 instructions
+
+### FUN_8c051344 (`8C051344`, 56 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c051344.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 48
+- case 97
+- case 107
+- case 71
+- case 74
+- case 92
+- case 91
+- case 99
+- case 89
+- case 113
+- case 37
+- case 111
+- case 54
+- case 76
+- case 52
+- case 67
+- case 115
+- case 105
+- the cases run 28 of 28 instructions
+
+### FUN_8c051398 (`8C051398`, 96 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c051398.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 84
+- case 104
+- case 114
+- case 112
+- case 91
+- case 105
+- case 106
+- case 75
+- case 82
+- case 110
+- case 102
+- case 87
+- case 80
+- case 69
+- case 64
+- case 99
+- case 71
+- case 101
+- the cases run 45 of 48 instructions
+
+### FUN_8c05140c (`8C05140C`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c05140c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 45
+- case 113
+- case 66
+- case 86
+- case 95
+- case 65
+- case 79
+- case 103
+- case 119
+- case 117
+- case 78
+- case 104
+- case 48
+- case 51
+- case 54
+- case 85
+- case 108
+- case 75
+- the cases run 2 of 2 instructions
+
+### FUN_8c051410 (`8C051410`, 102 bytes, `src/gen_ic.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ic/FUN_8c051410.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 138
+- case 59
+- case 77
+- case 87
+- case 113
+- case 41
+- case 80
+- case 118
+- case 97
+- case 102
+- case 56
+- case 61
+- case 151
+- case 131
+- case 42
+- case 111
+- case 48
+- case 38
+- the cases run 51 of 51 instructions
 
 ### FUN_8c05148c (`8C05148C`, 38 bytes, `src/gen_j.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_j/FUN_8c05148c.json`
@@ -32300,8 +49901,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 155 of 162 instructions
 
-### FUN_8c052388 (`8C052388`, 1424 bytes, `src/gen_fn.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_fn/FUN_8c052388.json`
+### FUN_8c052388 (`8C052388`, 1424 bytes, `src/gen_jb.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jb/FUN_8c052388.json`
 - case 1
 - case 0
 - case 1
@@ -33342,20 +50943,21 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 96 of 133 instructions
 
 ### FUN_8c0569d8 (`8C0569D8`, 778 bytes, `src/gen_ex.c`)
-- equivalent on 6 development and 6 holdout cases, in `tests/gen_ex/FUN_8c0569d8.json`
+- equivalent on 7 development and 6 holdout cases, in `tests/gen_ex/FUN_8c0569d8.json`
 - endless (steady) 1
 - endless (steady) 7
 - endless (steady) 11
 - endless (steady) 16
 - endless (steady) 19
 - endless (steady) 21
+- steep corners: the longest edge is not the last one looked at
 - endless (steady) 4
 - endless (steady) 10
 - endless (steady) 14
 - endless (steady) 18
 - endless (steady) 20
 - endless (steady) 28
-- the cases run 157 of 388 instructions
+- the cases run 373 of 389 instructions
 
 ### FUN_8c056d20 (`8C056D20`, 138 bytes, `src/gen_ax.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ax/FUN_8c056d20.json`
@@ -33867,8 +51469,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 166 of 171 instructions
 
-### FUN_8c05791c (`8C05791C`, 76 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c05791c.json`
+### FUN_8c05791c (`8C05791C`, 76 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c05791c.json`
 - case 1
 - case 1
 - case 2
@@ -34085,6 +51687,132 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 40 of 42 instructions
 
+### FUN_8c0580c8 (`8C0580C8`, 208 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0580c8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 16
+- case 17
+- case 19
+- case 21
+- case 23
+- case 105
+- case 89
+- case 106
+- case 111
+- case 94
+- case 90
+- case 149
+- case 77
+- case 56
+- case 97
+- case 99
+- case 102
+- case 70
+- case 122
+- case 81
+- case 130
+- case 151
+- case 68
+- the cases run 104 of 104 instructions
+
+### FUN_8c0581e4 (`8C0581E4`, 40 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0581e4.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 66
+- case 82
+- case 51
+- case 147
+- case 145
+- case 86
+- case 157
+- case 57
+- case 156
+- case 128
+- case 59
+- case 125
+- case 98
+- case 138
+- case 36
+- case 38
+- case 114
+- case 120
+- the cases run 20 of 20 instructions
+
+### FUN_8c058218 (`8C058218`, 352 bytes, `src/gen_hy.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hy/FUN_8c058218.json`
+- case 1
+- case 20
+- case 2
+- case 0
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 88
+- case 44
+- case 40
+- case 142
+- case 95
+- case 59
+- case 112
+- case 91
+- case 156
+- case 105
+- case 75
+- case 111
+- case 153
+- case 136
+- case 106
+- case 127
+- case 104
+- case 116
+- the cases run 81 of 173 instructions
+
+### FUN_8c0583dc (`8C0583DC`, 116 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0583dc.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 54 instructions
+
 ### FUN_8c058484 (`8C058484`, 150 bytes, `src/gen_ar.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ar/FUN_8c058484.json`
 - rescue: empty case
@@ -34176,6 +51904,129 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 27 of 27 instructions
+
+### FUN_8c0585ec (`8C0585EC`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0585ec.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 42 instructions
+
+### FUN_8c058668 (`8C058668`, 280 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 9 holdout cases, in `tests/gen_he/FUN_8c058668.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 14
+- case 15
+- case 23
+- case 25
+- case 136
+- case 150
+- case 140
+- case 120
+- case 148
+- case 121
+- case 128
+- case 118
+- case 135
+- the cases run 140 of 140 instructions
+
+### FUN_8c0587f0 (`8C0587F0`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0587f0.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 90
+- case 151
+- case 140
+- case 130
+- case 152
+- case 74
+- case 72
+- case 89
+- case 66
+- case 76
+- case 93
+- case 84
+- case 122
+- case 153
+- case 141
+- case 67
+- case 126
+- case 81
+- the cases run 20 of 20 instructions
+
+### FUN_8c058824 (`8C058824`, 174 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c058824.json`
+- case 147
+- case 54
+- case 2
+- case 3
+- case 0
+- case 1
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 103
+- case 142
+- case 59
+- case 83
+- case 99
+- case 108
+- case 153
+- case 80
+- case 122
+- case 35
+- case 155
+- case 148
+- case 145
+- case 159
+- case 137
+- case 64
+- case 55
+- case 72
+- the cases run 79 of 87 instructions
+
+### FUN_8c0588f8 (`8C0588F8`, 114 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0588f8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 54 instructions
 
 ### FUN_8c05899c (`8C05899C`, 228 bytes, `src/gen_cb.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cb/FUN_8c05899c.json`
@@ -34281,8 +52132,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 111 of 127 instructions
 
-### FUN_8c058cf8 (`8C058CF8`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c058cf8.json`
+### FUN_8c058cf8 (`8C058CF8`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c058cf8.json`
 - case 0
 - case 1
 - case 2
@@ -34385,8 +52236,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 74
 - the cases run 133 of 133 instructions
 
-### FUN_8c059314 (`8C059314`, 62 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c059314.json`
+### FUN_8c059314 (`8C059314`, 62 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c059314.json`
 - case 6
 - case 1
 - case 2
@@ -34597,8 +52448,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 93
 - the cases run 20 of 20 instructions
 
-### FUN_8c059758 (`8C059758`, 298 bytes, `src/gen_cz.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cz/FUN_8c059758.json`
+### FUN_8c059758 (`8C059758`, 298 bytes, `src/gen_iu.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iu/FUN_8c059758.json`
 - case 0
 - case 1
 - case 2
@@ -35590,8 +53441,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 64
 - the cases run 18 of 18 instructions
 
-### FUN_8c05a6ec (`8C05A6EC`, 200 bytes, `src/gen_bj.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bj/FUN_8c05a6ec.json`
+### FUN_8c05a6ec (`8C05A6EC`, 200 bytes, `src/gen_iu.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iu/FUN_8c05a6ec.json`
 - case 1
 - case 0
 - case 1
@@ -35629,6 +53480,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 113
 - case 52
 - the cases run 81 of 100 instructions
+
+### FUN_8c05a7d8 (`8C05A7D8`, 102 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c05a7d8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 51 instructions
+
+### FUN_8c05a870 (`8C05A870`, 280 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c05a870.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 16
+- case 18
+- case 19
+- case 20
+- case 127
+- case 156
+- case 110
+- case 116
+- case 152
+- case 81
+- case 91
+- case 65
+- case 131
+- case 111
+- case 64
+- case 145
+- case 90
+- case 134
+- case 130
+- case 144
+- case 96
+- case 88
+- the cases run 140 of 140 instructions
+
+### FUN_8c05a9f8 (`8C05A9F8`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c05a9f8.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 99
+- case 81
+- case 110
+- case 102
+- case 88
+- case 78
+- case 130
+- case 147
+- case 57
+- case 45
+- case 43
+- case 108
+- case 56
+- case 150
+- case 52
+- case 75
+- case 96
+- case 119
+- the cases run 20 of 20 instructions
+
+### FUN_8c05aa2c (`8C05AA2C`, 398 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c05aa2c.json`
+- case 3
+- case 1
+- case 2
+- case 0
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 105
+- case 46
+- case 57
+- case 158
+- case 115
+- case 93
+- case 82
+- case 137
+- case 36
+- case 64
+- case 65
+- case 141
+- case 118
+- case 66
+- case 123
+- case 95
+- case 52
+- case 44
+- the cases run 109 of 197 instructions
+
+### FUN_8c05ac18 (`8C05AC18`, 116 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c05ac18.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 54 instructions
 
 ### FUN_8c05acc0 (`8C05ACC0`, 244 bytes, `src/gen_cu.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cu/FUN_8c05acc0.json`
@@ -35768,8 +53751,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 94 of 94 instructions
 
-### FUN_8c05afd4 (`8C05AFD4`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c05afd4.json`
+### FUN_8c05afd4 (`8C05AFD4`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c05afd4.json`
 - case 0
 - case 1
 - case 2
@@ -36238,8 +54221,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 77
 - the cases run 29 of 29 instructions
 
-### FUN_8c05b8e0 (`8C05B8E0`, 190 bytes, `src/gen_gq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gq/FUN_8c05b8e0.json`
+### FUN_8c05b8e0 (`8C05B8E0`, 190 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c05b8e0.json`
 - case 0
 - case 14
 - case 2
@@ -36398,8 +54381,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 83
 - the cases run 42 of 43 instructions
 
-### FUN_8c05bbec (`8C05BBEC`, 188 bytes, `src/gen_gq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gq/FUN_8c05bbec.json`
+### FUN_8c05bbec (`8C05BBEC`, 188 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c05bbec.json`
 - case 0
 - case 0
 - case 2
@@ -36518,8 +54501,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 92
 - the cases run 38 of 38 instructions
 
-### FUN_8c05bd7c (`8C05BD7C`, 196 bytes, `src/gen_gq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gq/FUN_8c05bd7c.json`
+### FUN_8c05bd7c (`8C05BD7C`, 196 bytes, `src/gen_iu.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iu/FUN_8c05bd7c.json`
 - case 0
 - case 39
 - case 2
@@ -36598,6 +54581,126 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 102
 - the cases run 20 of 20 instructions
 
+### FUN_8c05bea8 (`8C05BEA8`, 104 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c05bea8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 52
+- case 45
+- case 53
+- case 57
+- case 107
+- case 88
+- case 106
+- case 119
+- case 76
+- case 102
+- case 70
+- case 63
+- case 100
+- case 105
+- case 59
+- case 66
+- case 79
+- case 58
+- the cases run 52 of 52 instructions
+
+### FUN_8c05bf3c (`8C05BF3C`, 158 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c05bf3c.json`
+- case 5
+- case 78
+- case 10
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 55
+- case 110
+- case 58
+- case 111
+- case 93
+- case 56
+- case 106
+- case 52
+- case 91
+- case 75
+- case 112
+- case 97
+- case 115
+- case 44
+- case 42
+- case 84
+- case 100
+- case 80
+- the cases run 79 of 79 instructions
+
+### FUN_8c05c004 (`8C05C004`, 106 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c05c004.json`
+- case 0
+- case 21
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 115
+- case 72
+- case 68
+- case 90
+- case 65
+- case 95
+- case 39
+- case 36
+- case 109
+- case 102
+- case 112
+- case 97
+- case 82
+- case 113
+- case 79
+- case 54
+- case 59
+- case 107
+- the cases run 53 of 53 instructions
+
 ### FUN_8c05c090 (`8C05C090`, 82 bytes, `src/gen_x.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_x/FUN_8c05c090.json`
 - case 0
@@ -36637,6 +54740,486 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 138
 - case 35
 - the cases run 41 of 41 instructions
+
+### FUN_8c05c0f0 (`8C05C0F0`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c05c0f0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 51
+- case 78
+- case 58
+- case 114
+- case 45
+- case 96
+- case 40
+- case 50
+- case 55
+- case 76
+- case 92
+- case 70
+- case 71
+- case 84
+- case 74
+- case 47
+- case 66
+- case 36
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c0f4 (`8C05C0F4`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c0f4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 89
+- case 112
+- case 107
+- case 106
+- case 49
+- case 70
+- case 46
+- case 53
+- case 85
+- case 47
+- case 81
+- case 101
+- case 72
+- case 36
+- case 44
+- case 77
+- case 74
+- case 65
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c0f8 (`8C05C0F8`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c0f8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 110
+- case 118
+- case 72
+- case 73
+- case 95
+- case 102
+- case 71
+- case 61
+- case 75
+- case 56
+- case 65
+- case 106
+- case 59
+- case 77
+- case 108
+- case 98
+- case 68
+- case 107
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c0fc (`8C05C0FC`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c0fc.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 78
+- case 67
+- case 100
+- case 98
+- case 108
+- case 51
+- case 96
+- case 101
+- case 52
+- case 79
+- case 57
+- case 118
+- case 60
+- case 40
+- case 49
+- case 83
+- case 97
+- case 66
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c100 (`8C05C100`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c100.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 67
+- case 92
+- case 75
+- case 77
+- case 76
+- case 43
+- case 113
+- case 107
+- case 54
+- case 105
+- case 110
+- case 112
+- case 117
+- case 94
+- case 71
+- case 108
+- case 91
+- case 51
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c104 (`8C05C104`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c104.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 111
+- case 82
+- case 42
+- case 51
+- case 78
+- case 57
+- case 67
+- case 77
+- case 114
+- case 65
+- case 72
+- case 105
+- case 40
+- case 99
+- case 79
+- case 53
+- case 60
+- case 100
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c108 (`8C05C108`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c108.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 46
+- case 68
+- case 93
+- case 108
+- case 89
+- case 103
+- case 53
+- case 64
+- case 76
+- case 104
+- case 72
+- case 45
+- case 111
+- case 50
+- case 101
+- case 90
+- case 118
+- case 49
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c10c (`8C05C10C`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c10c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 44
+- case 75
+- case 65
+- case 115
+- case 38
+- case 100
+- case 57
+- case 59
+- case 101
+- case 74
+- case 112
+- case 69
+- case 102
+- case 77
+- case 42
+- case 111
+- case 78
+- case 55
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c110 (`8C05C110`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c110.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 105
+- case 39
+- case 91
+- case 115
+- case 77
+- case 117
+- case 84
+- case 116
+- case 58
+- case 86
+- case 93
+- case 48
+- case 65
+- case 70
+- case 54
+- case 110
+- case 63
+- case 50
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c114 (`8C05C114`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c114.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 74
+- case 99
+- case 93
+- case 46
+- case 49
+- case 73
+- case 66
+- case 69
+- case 39
+- case 45
+- case 83
+- case 119
+- case 54
+- case 81
+- case 61
+- case 115
+- case 105
+- case 92
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c118 (`8C05C118`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c118.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 101
+- case 84
+- case 77
+- case 102
+- case 86
+- case 69
+- case 61
+- case 83
+- case 47
+- case 70
+- case 53
+- case 104
+- case 79
+- case 80
+- case 96
+- case 88
+- case 51
+- case 78
+- the cases run 2 of 2 instructions
+
+### FUN_8c05c11c (`8C05C11C`, 4 bytes, `src/gen_ih.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ih/FUN_8c05c11c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 88
+- case 61
+- case 44
+- case 70
+- case 79
+- case 58
+- case 65
+- case 106
+- case 116
+- case 107
+- case 41
+- case 80
+- case 81
+- case 38
+- case 48
+- case 117
+- case 118
+- case 91
+- the cases run 2 of 2 instructions
 
 ### FUN_8c05c120 (`8C05C120`, 806 bytes, `src/gen_dn.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_dn/FUN_8c05c120.json`
@@ -36683,6 +55266,166 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 40 of 42 instructions
+
+### FUN_8c05c504 (`8C05C504`, 250 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c05c504.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 14
+- case 17
+- case 18
+- case 21
+- case 23
+- case 121
+- case 81
+- case 136
+- case 145
+- case 122
+- case 116
+- case 99
+- case 152
+- case 153
+- case 113
+- case 134
+- case 77
+- case 155
+- case 66
+- case 74
+- case 138
+- case 64
+- case 84
+- the cases run 125 of 125 instructions
+
+### FUN_8c05c658 (`8C05C658`, 40 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c05c658.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 71
+- case 99
+- case 123
+- case 100
+- case 68
+- case 152
+- case 58
+- case 97
+- case 80
+- case 93
+- case 153
+- case 91
+- case 145
+- case 149
+- case 60
+- case 66
+- case 141
+- case 44
+- the cases run 20 of 20 instructions
+
+### FUN_8c05c68c (`8C05C68C`, 62 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c05c68c.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 101
+- case 73
+- case 150
+- case 88
+- case 55
+- case 138
+- case 155
+- case 122
+- case 126
+- case 144
+- case 128
+- case 139
+- case 103
+- case 141
+- case 44
+- case 112
+- case 83
+- case 133
+- the cases run 31 of 31 instructions
+
+### FUN_8c05c6e0 (`8C05C6E0`, 98 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c05c6e0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 97
+- case 90
+- case 72
+- case 109
+- case 108
+- case 77
+- case 115
+- case 49
+- case 74
+- case 106
+- case 37
+- case 53
+- case 107
+- case 110
+- case 51
+- case 36
+- case 40
+- case 57
+- the cases run 27 of 46 instructions
 
 ### FUN_8c05c774 (`8C05C774`, 182 bytes, `src/gen_cg.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cg/FUN_8c05c774.json`
@@ -36809,6 +55552,218 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 92
 - case 86
 - the cases run 11 of 31 instructions
+
+### FUN_8c05c918 (`8C05C918`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c05c918.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 42 instructions
+
+### FUN_8c05c994 (`8C05C994`, 336 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c05c994.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 20
+- case 26
+- case 27
+- case 29
+- case 38
+- case 108
+- case 103
+- case 154
+- case 142
+- case 91
+- case 119
+- case 72
+- case 82
+- case 100
+- case 109
+- case 126
+- case 81
+- case 86
+- case 106
+- case 149
+- case 145
+- case 129
+- case 111
+- the cases run 168 of 168 instructions
+
+### FUN_8c05cb68 (`8C05CB68`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c05cb68.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 53
+- case 55
+- case 138
+- case 59
+- case 153
+- case 88
+- case 157
+- case 154
+- case 99
+- case 150
+- case 95
+- case 73
+- case 76
+- case 85
+- case 64
+- case 124
+- case 37
+- the cases run 20 of 20 instructions
+
+### FUN_8c05cb9c (`8C05CB9C`, 292 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c05cb9c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 17
+- case 22
+- case 26
+- case 27
+- case 28
+- case 122
+- case 103
+- case 151
+- case 77
+- case 105
+- case 110
+- case 119
+- case 82
+- case 123
+- case 109
+- case 111
+- case 141
+- case 144
+- case 152
+- case 99
+- case 135
+- case 134
+- case 125
+- the cases run 146 of 146 instructions
+
+### FUN_8c05cd24 (`8C05CD24`, 40 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c05cd24.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 135
+- case 125
+- case 132
+- case 36
+- case 144
+- case 94
+- case 46
+- case 141
+- case 80
+- case 156
+- case 59
+- case 152
+- case 86
+- case 53
+- case 115
+- case 145
+- case 57
+- case 88
+- the cases run 20 of 20 instructions
+
+### FUN_8c05cd58 (`8C05CD58`, 216 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c05cd58.json`
+- case 1
+- case 101
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 84
+- case 113
+- case 68
+- case 70
+- case 133
+- case 124
+- case 131
+- case 72
+- case 155
+- case 121
+- case 59
+- case 48
+- case 50
+- case 39
+- case 42
+- case 156
+- case 49
+- case 145
+- the cases run 72 of 108 instructions
+
+### FUN_8c05ce64 (`8C05CE64`, 118 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c05ce64.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 55 instructions
 
 ### FUN_8c05cf14 (`8C05CF14`, 258 bytes, `src/gen_cq.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cq/FUN_8c05cf14.json`
@@ -39028,8 +57983,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 73
 - the cases run 18 of 18 instructions
 
-### FUN_8c05daac (`8C05DAAC`, 130 bytes, `src/gen_ch.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ch/FUN_8c05daac.json`
+### FUN_8c05daac (`8C05DAAC`, 130 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c05daac.json`
 - case 1
 - case 1
 - case 0
@@ -39188,11 +58143,33 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 111
 - the cases run 9 of 17 instructions
 
-### FUN_8c05dbcc (`8C05DBCC`, 238 bytes, `src/gen_ct.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ct/FUN_8c05dbcc.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 16 of 72 instructions
+### FUN_8c05dbcc (`8C05DBCC`, 238 bytes, `src/gen_jf.c`)
+- equivalent on 18 development and 6 holdout cases, in `tests/gen_jf/FUN_8c05dbcc.json`
+- case 40
+- case 0
+- case 12
+- case 17
+- case 20
+- case 23
+- case 24
+- case 31
+- case 32
+- case 34
+- case 43
+- case 46
+- case 48
+- case 50
+- case 53
+- case 56
+- case 58
+- case 64
+- case 123
+- case 122
+- case 126
+- case 124
+- case 127
+- case 120
+- the cases run 75 of 75 instructions
 
 ### FUN_8c05dcec (`8C05DCEC`, 12 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c05dcec.json`
@@ -39314,11 +58291,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 40
 - the cases run 9 of 17 instructions
 
-### FUN_8c05dd58 (`8C05DD58`, 76 bytes, `src/gen_ad.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ad/FUN_8c05dd58.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 12 of 38 instructions
+### FUN_8c05dd58 (`8C05DD58`, 76 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c05dd58.json`
+- case 16
+- case 0
+- case 14
+- case 15
+- case 18
+- case 22
+- case 25
+- case 27
+- case 28
+- case 29
+- case 31
+- case 33
+- case 34
+- case 37
+- case 38
+- case 39
+- case 41
+- case 42
+- case 153
+- case 138
+- case 82
+- case 129
+- case 147
+- case 118
+- case 148
+- case 119
+- case 114
+- case 79
+- case 124
+- case 146
+- case 133
+- case 144
+- case 158
+- case 101
+- case 115
+- case 137
+- the cases run 38 of 38 instructions
 
 ### FUN_8c05ddc4 (`8C05DDC4`, 10 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c05ddc4.json`
@@ -40332,8 +59343,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 101
 - the cases run 7 of 7 instructions
 
-### FUN_8c05eabc (`8C05EABC`, 140 bytes, `src/gen_ax.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ax/FUN_8c05eabc.json`
+### FUN_8c05eabc (`8C05EABC`, 140 bytes, `src/gen_jf.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jf/FUN_8c05eabc.json`
 - case 0
 - case 1
 - case 2
@@ -40343,33 +59354,33 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 10
 - case 11
 - case 12
+- case 13
+- case 14
 - case 15
+- case 16
 - case 17
 - case 18
 - case 19
 - case 20
 - case 21
-- case 22
-- case 23
-- case 24
-- case 67
-- case 140
-- case 107
-- case 64
-- case 135
 - case 78
-- case 48
-- case 50
-- case 115
-- case 80
-- case 124
-- case 75
+- case 92
 - case 137
-- case 113
+- case 126
 - case 102
-- case 119
-- case 93
-- case 65
+- case 91
+- case 47
+- case 62
+- case 82
+- case 51
+- case 155
+- case 118
+- case 44
+- case 71
+- case 49
+- case 104
+- case 59
+- case 110
 - the cases run 15 of 20 instructions
 
 ### FUN_8c05eb50 (`8C05EB50`, 46 bytes, `src/gen_h.c`)
@@ -40692,66 +59703,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 111
 - the cases run 104 of 153 instructions
 
-### FUN_8c05ef04 (`8C05EF04`, 2914 bytes, `src/gen_ga.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ga/FUN_8c05ef04.json`
-- case 1
-- case 1
-- case 1
-- case 1
+### FUN_8c05ef04 (`8C05EF04`, 2914 bytes, `src/gen_bi.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_bi/FUN_8c05ef04.json`
 - case 1
 - case 1
 - case 1
 - case 1
 - case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 125
 - case 1
-- case 135
-- case 110
-- case 71
-- case 157
-- case 1
-- case 69
-- case 136
-- case 73
-- case 146
-- case 36
-- case 100
-- case 74
-- case 83
-- case 128
-- case 95
-- case 119
-- the cases run 400 of 1040 instructions
-
-### FUN_8c05fa8c (`8C05FA8C`, 2124 bytes, `src/gen_ge.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ge/FUN_8c05fa8c.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 141 of 675 instructions
-
-### FUN_8c0602e8 (`8C0602E8`, 804 bytes, `src/gen_ew.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ew/FUN_8c0602e8.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 46 of 304 instructions
-
-### FUN_8c060614 (`8C060614`, 520 bytes, `src/gen_eh.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_eh/FUN_8c060614.json`
-- case 17
-- case 17
-- case 98
-- case 13
-- case 22
-- case 0
 - case 1
 - case 2
 - case 3
@@ -40764,28 +59723,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 10
 - case 11
 - case 12
-- case 126
-- case 74
-- case 131
-- case 150
-- case 62
-- case 105
-- case 108
-- case 45
-- case 106
-- case 61
-- case 123
-- case 92
-- case 152
-- case 38
-- case 42
-- case 127
-- case 94
+- case 69
+- case 157
+- case 128
+- case 147
+- case 67
+- case 55
+- case 93
+- case 141
+- case 39
+- case 139
+- case 146
+- case 119
+- case 85
 - case 71
-- the cases run 230 of 260 instructions
+- case 115
+- case 50
+- case 148
+- case 158
+- the cases run 385 of 1039 instructions
 
-### FUN_8c06086c (`8C06086C`, 464 bytes, `src/gen_ek.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ek/FUN_8c06086c.json`
+### FUN_8c05fa8c (`8C05FA8C`, 2124 bytes, `src/gen_ja.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ja/FUN_8c05fa8c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 141 of 675 instructions
+
+### FUN_8c0602e8 (`8C0602E8`, 804 bytes, `src/gen_iu.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_iu/FUN_8c0602e8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 46 of 304 instructions
+
+### FUN_8c060614 (`8C060614`, 520 bytes, `src/gen_iv.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_iv/FUN_8c060614.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 259 instructions
+
+### FUN_8c06086c (`8C06086C`, 464 bytes, `src/gen_iw.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iw/FUN_8c06086c.json`
 - case 23
 - case 23
 - case 1
@@ -40904,8 +59881,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 104
 - the cases run 44 of 44 instructions
 
-### FUN_8c060b3c (`8C060B3C`, 2204 bytes, `src/gen_gd.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gd/FUN_8c060b3c.json`
+### FUN_8c060b3c (`8C060B3C`, 2204 bytes, `src/gen_bi.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_bi/FUN_8c060b3c.json`
 - case 86
 - case 2
 - case 4
@@ -41144,8 +60121,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 100
 - the cases run 23 of 23 instructions
 
-### FUN_8c0621d4 (`8C0621D4`, 1352 bytes, `src/gen_fo.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_fo/FUN_8c0621d4.json`
+### FUN_8c0621d4 (`8C0621D4`, 1352 bytes, `src/gen_it.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_it/FUN_8c0621d4.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 420 of 527 instructions
@@ -41842,8 +60819,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 146
 - the cases run 697 of 1530 instructions
 
-### FUN_8c068124 (`8C068124`, 3002 bytes, `src/gen_ga.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ga/FUN_8c068124.json`
+### FUN_8c068124 (`8C068124`, 3002 bytes, `src/gen_is.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_is/FUN_8c068124.json`
+- case 3
+- case 4
+- case 2
 - case 77
 - case 1
 - case 45
@@ -41859,28 +60839,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 17
-- case 18
-- case 19
-- case 20
-- case 46
-- case 42
-- case 95
-- case 139
-- case 133
-- case 125
-- case 60
-- case 99
-- case 37
-- case 38
+- case 144
 - case 130
-- case 59
-- case 30
-- case 28
-- case 107
-- case 158
-- case 155
-- case 92
-- the cases run 281 of 818 instructions
+- case 103
+- case 104
+- case 34
+- case 114
+- case 88
+- case 64
+- case 119
+- case 27
+- case 47
+- case 105
+- case 85
+- case 127
+- case 43
+- case 54
+- case 42
+- case 106
+- the cases run 413 of 826 instructions
 
 ### FUN_8c068cf4 (`8C068CF4`, 1654 bytes, `src/gen_fk.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_fk/FUN_8c068cf4.json`
@@ -42180,8 +61157,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 108
 - the cases run 12 of 12 instructions
 
-### FUN_8c0697f0 (`8C0697F0`, 144 bytes, `src/gen_au.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_au/FUN_8c0697f0.json`
+### FUN_8c0697f0 (`8C0697F0`, 144 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0697f0.json`
 - case 1
 - case 0
 - case 1
@@ -42380,8 +61357,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 99
 - the cases run 12 of 12 instructions
 
-### FUN_8c069928 (`8C069928`, 144 bytes, `src/gen_au.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_au/FUN_8c069928.json`
+### FUN_8c069928 (`8C069928`, 144 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c069928.json`
 - case 3
 - case 0
 - case 1
@@ -42540,8 +61517,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 129
 - the cases run 18 of 18 instructions
 
-### FUN_8c069a48 (`8C069A48`, 78 bytes, `src/gen_y.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_y/FUN_8c069a48.json`
+### FUN_8c069a48 (`8C069A48`, 78 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c069a48.json`
 - case 1
 - case 0
 - case 1
@@ -43426,6 +62403,159 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 41
 - the cases run 3 of 3 instructions
 
+### FUN_8c069d9c (`8C069D9C`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 12 development and 11 holdout cases, in `tests/gen_jd/FUN_8c069d9c.json`
+- case 0
+- case 21
+- case 24
+- case 31
+- case 34
+- case 37
+- case 41
+- case 49
+- case 52
+- case 55
+- case 64
+- case 71
+- case 131
+- case 119
+- case 118
+- case 115
+- case 138
+- case 129
+- case 134
+- case 85
+- case 152
+- case 121
+- case 151
+- the cases run 22 of 42 instructions
+
+### FUN_8c069e18 (`8C069E18`, 330 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c069e18.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 112
+- case 69
+- case 95
+- case 139
+- case 135
+- case 158
+- case 96
+- case 64
+- case 141
+- case 68
+- case 89
+- case 103
+- case 113
+- case 75
+- case 97
+- case 130
+- case 122
+- case 133
+- the cases run 165 of 165 instructions
+
+### FUN_8c069fe4 (`8C069FE4`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c069fe4.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 76
+- case 155
+- case 88
+- case 66
+- case 145
+- case 55
+- case 75
+- case 92
+- case 122
+- case 64
+- case 154
+- case 102
+- case 83
+- case 72
+- case 61
+- case 137
+- case 73
+- case 67
+- the cases run 20 of 20 instructions
+
+### FUN_8c06a018 (`8C06A018`, 312 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c06a018.json`
+- case 1
+- case 88
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 82
+- case 100
+- case 116
+- case 43
+- case 143
+- case 114
+- case 144
+- case 129
+- case 138
+- case 113
+- case 137
+- case 133
+- case 71
+- case 72
+- case 75
+- case 39
+- case 61
+- case 142
+- the cases run 85 of 154 instructions
+
+### FUN_8c06a1a0 (`8C06A1A0`, 118 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c06a1a0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 55 instructions
+
 ### FUN_8c06a250 (`8C06A250`, 258 bytes, `src/gen_cq.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cq/FUN_8c06a250.json`
 - rescue: empty case
@@ -43524,6 +62654,130 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 40 of 42 instructions
 
+### FUN_8c06a4d0 (`8C06A4D0`, 336 bytes, `src/gen_hy.c`)
+- equivalent on 18 development and 16 holdout cases, in `tests/gen_hy/FUN_8c06a4d0.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 16
+- case 19
+- case 100
+- case 139
+- case 86
+- case 98
+- case 96
+- case 119
+- case 137
+- case 130
+- case 152
+- case 109
+- case 112
+- case 92
+- case 140
+- case 127
+- case 159
+- case 146
+- the cases run 168 of 168 instructions
+
+### FUN_8c06a6a4 (`8C06A6A4`, 40 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c06a6a4.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 138
+- case 48
+- case 43
+- case 136
+- case 112
+- case 157
+- case 117
+- case 122
+- case 152
+- case 50
+- case 71
+- case 91
+- case 149
+- case 130
+- case 45
+- case 68
+- case 37
+- case 107
+- the cases run 20 of 20 instructions
+
+### FUN_8c06a6d8 (`8C06A6D8`, 332 bytes, `src/gen_hy.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hy/FUN_8c06a6d8.json`
+- case 1
+- case 114
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 139
+- case 37
+- case 159
+- case 44
+- case 112
+- case 96
+- case 99
+- case 67
+- case 78
+- case 111
+- case 128
+- case 157
+- case 80
+- case 110
+- case 104
+- case 65
+- case 42
+- case 90
+- the cases run 85 of 164 instructions
+
+### FUN_8c06a880 (`8C06A880`, 118 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c06a880.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 55 instructions
+
 ### FUN_8c06a930 (`8C06A930`, 294 bytes, `src/gen_dc.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_dc/FUN_8c06a930.json`
 - rescue: empty case
@@ -43615,6 +62869,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 27 of 27 instructions
+
+### FUN_8c06ab60 (`8C06AB60`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c06ab60.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 42 instructions
+
+### FUN_8c06abdc (`8C06ABDC`, 324 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c06abdc.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 14
+- case 16
+- case 17
+- case 18
+- case 19
+- case 91
+- case 63
+- case 129
+- case 123
+- case 119
+- case 62
+- case 76
+- case 97
+- case 104
+- case 110
+- case 153
+- case 100
+- case 93
+- case 79
+- case 94
+- case 64
+- case 96
+- case 135
+- the cases run 162 of 162 instructions
+
+### FUN_8c06ada0 (`8C06ADA0`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c06ada0.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 94
+- case 116
+- case 69
+- case 57
+- case 96
+- case 78
+- case 152
+- case 55
+- case 67
+- case 41
+- case 66
+- case 127
+- case 140
+- case 102
+- case 68
+- case 154
+- case 52
+- case 60
+- the cases run 20 of 20 instructions
+
+### FUN_8c06add4 (`8C06ADD4`, 312 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c06add4.json`
+- case 1
+- case 12
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 15
+- case 16
+- case 158
+- case 64
+- case 99
+- case 108
+- case 91
+- case 81
+- case 157
+- case 76
+- case 111
+- case 144
+- case 136
+- case 75
+- case 89
+- case 133
+- case 61
+- case 74
+- case 78
+- case 66
+- the cases run 85 of 154 instructions
+
+### FUN_8c06af5c (`8C06AF5C`, 118 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c06af5c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 55 instructions
 
 ### FUN_8c06b00c (`8C06B00C`, 248 bytes, `src/gen_cs.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cs/FUN_8c06b00c.json`
@@ -43988,8 +63374,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 69
 - the cases run 17 of 17 instructions
 
-### FUN_8c06b564 (`8C06B564`, 60 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c06b564.json`
+### FUN_8c06b564 (`8C06B564`, 60 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c06b564.json`
 - case 1
 - case 0
 - case 2
@@ -44338,14 +63724,15 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 119
 - the cases run 31 of 31 instructions
 
-### FUN_8c06c248 (`8C06C248`, 2198 bytes, `src/gen_bi.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bi/FUN_8c06c248.json`
-- case 49
-- case 8
-- case 30
-- case 6
-- case 49
-- case 81
+### FUN_8c06c248 (`8C06C248`, 2198 bytes, `src/gen_is.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_is/FUN_8c06c248.json`
+- case 115
+- case 20
+- case 82
+- case 19
+- case 136
+- case 130
+- case 89
 - case 0
 - case 1
 - case 2
@@ -44354,29 +63741,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 5
 - case 6
 - case 7
+- case 8
 - case 9
 - case 10
-- case 11
-- case 12
-- case 122
-- case 143
-- case 147
-- case 56
-- case 48
+- case 81
+- case 152
+- case 45
+- case 74
+- case 156
+- case 83
+- case 66
+- case 123
+- case 39
+- case 53
+- case 41
+- case 50
 - case 138
-- case 34
-- case 134
-- case 135
-- case 108
-- case 62
-- case 61
-- case 117
-- case 77
-- case 115
-- case 121
-- case 105
-- case 65
-- the cases run 397 of 789 instructions
+- case 109
+- case 155
+- case 144
+- case 80
+- case 56
+- the cases run 400 of 790 instructions
 
 ### FUN_8c06caf0 (`8C06CAF0`, 744 bytes, `src/gen_ey.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ey/FUN_8c06caf0.json`
@@ -44749,6 +64135,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 39
 - case 91
 - the cases run 19 of 19 instructions
+
+### FUN_8c06dacc (`8C06DACC`, 14 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c06dacc.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 102
+- case 55
+- case 98
+- case 112
+- case 105
+- case 82
+- case 48
+- case 41
+- case 94
+- case 71
+- case 103
+- case 75
+- case 66
+- case 115
+- case 108
+- case 54
+- case 89
+- case 46
+- the cases run 7 of 7 instructions
 
 ### FUN_8c06dae4 (`8C06DAE4`, 34 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c06dae4.json`
@@ -45504,45 +64930,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 126
 - the cases run 48 of 48 instructions
 
-### FUN_8c06e680 (`8C06E680`, 134 bytes, `src/gen_ba.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ba/FUN_8c06e680.json`
+### FUN_8c06e680 (`8C06E680`, 134 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c06e680.json`
+- case 20
 - case 0
 - case 4
 - case 7
 - case 10
 - case 12
+- case 13
 - case 14
 - case 15
-- case 20
-- case 22
+- case 17
+- case 18
+- case 21
 - case 23
 - case 24
 - case 25
-- case 26
-- case 27
+- case 29
 - case 30
 - case 31
-- case 33
-- case 36
-- case 157
-- case 108
-- case 91
-- case 158
-- case 88
-- case 116
-- case 121
-- case 107
-- case 129
+- case 153
+- case 84
+- case 152
 - case 149
-- case 100
-- case 83
-- case 146
-- case 131
-- case 89
-- case 156
-- case 98
-- case 74
-- the cases run 37 of 67 instructions
+- case 126
+- case 159
+- case 115
+- case 127
+- case 128
+- case 86
+- case 116
+- case 103
+- case 91
+- case 129
+- case 81
+- case 140
+- case 99
+- case 118
+- the cases run 67 of 67 instructions
 
 ### FUN_8c06e720 (`8C06E720`, 700 bytes, `src/gen_fb.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_fb/FUN_8c06e720.json`
@@ -46088,17 +65514,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 67
 - the cases run 32 of 56 instructions
 
-### FUN_8c06fe18 (`8C06FE18`, 218 bytes, `src/gen_cc.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cc/FUN_8c06fe18.json`
-- case 0
-- case 0
+### FUN_8c06fe18 (`8C06FE18`, 218 bytes, `src/gen_jf.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jf/FUN_8c06fe18.json`
 - case 1
-- case 2
+- case 7
 - case 3
+- case 6
+- case 0
+- case 2
 - case 4
 - case 5
-- case 6
-- case 7
 - case 8
 - case 9
 - case 10
@@ -46108,25 +65533,26 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 37
-- case 74
-- case 80
-- case 103
-- case 73
-- case 41
-- case 84
-- case 99
-- case 97
+- case 17
+- case 114
+- case 101
+- case 36
+- case 102
 - case 61
-- case 83
-- case 66
-- case 115
-- case 69
-- case 79
-- case 109
-- case 107
-- case 112
-- the cases run 20 of 33 instructions
+- case 80
+- case 88
+- case 85
+- case 82
+- case 65
+- case 46
+- case 116
+- case 108
+- case 47
+- case 38
+- case 104
+- case 99
+- case 93
+- the cases run 34 of 34 instructions
 
 ### FUN_8c06fef8 (`8C06FEF8`, 652 bytes, `src/gen_dn.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_dn/FUN_8c06fef8.json`
@@ -46574,45 +66000,91 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 117
 - the cases run 17 of 17 instructions
 
-### FUN_8c070654 (`8C070654`, 1198 bytes, `src/gen_hp.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_hp/FUN_8c070654.json`
-- case 13
-- case 56
-- case 17
+### FUN_8c070654 (`8C070654`, 1198 bytes, `src/gen_jm.c`)
+- equivalent on 15 development and 15 holdout cases, in `tests/gen_jm/FUN_8c070654.json`
+- case 18
 - case 21
-- case 26
-- case 35
-- case 40
-- case 53
-- case 64
-- case 84
-- case 89
-- case 94
-- case 98
-- case 103
-- case 111
-- case 118
-- case 127
-- case 139
-- case 13
-- case 14
-- case 20
-- case 23
+- case 25
 - case 31
+- case 43
+- case 54
+- case 62
+- case 75
+- case 77
+- case 83
+- case 97
+- case 106
+- case 113
+- case 118
+- case 124
+- case 98
+- case 23
+- case 29
 - case 39
 - case 50
-- case 58
-- case 72
-- case 85
+- case 57
+- case 67
+- case 76
+- case 81
 - case 93
-- case 97
-- case 99
-- case 107
+- case 102
+- case 111
+- case 116
+- case 122
+- case 132
+- the cases run 64 of 490 instructions
+
+### FUN_8c070b18 (`8C070B18`, 402 bytes, `src/gen_hx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hx/FUN_8c070b18.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 95 of 113 instructions
+
+### FUN_8c070d08 (`8C070D08`, 132 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c070d08.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 28 of 64 instructions
+
+### FUN_8c070da4 (`8C070DA4`, 24 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c070da4.json`
+- case 9
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 57
+- case 86
+- case 66
+- case 49
 - case 113
-- case 126
-- case 130
-- case 140
-- the cases run 82 of 137 instructions
+- case 37
+- case 111
+- case 62
+- case 95
+- case 46
+- case 80
+- case 56
+- case 105
+- case 43
+- case 68
+- case 115
+- case 104
+- case 41
+- the cases run 12 of 12 instructions
 
 ### FUN_8c070dc4 (`8C070DC4`, 154 bytes, `src/gen_ap.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ap/FUN_8c070dc4.json`
@@ -47037,6 +66509,58 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 175 of 181 instructions
+
+### FUN_8c0722dc (`8C0722DC`, 636 bytes, `src/FUN_8c0722dc.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/FUN_8c0722dc/FUN_8c0722dc.json`
+- case 20
+- case 3
+- case 6
+- case 8
+- case 12
+- case 19
+- case 23
+- case 29
+- case 33
+- case 39
+- case 53
+- case 59
+- case 64
+- case 73
+- case 80
+- case 85
+- case 89
+- case 92
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 6
+- hand: 8
+- hand: 10
+- case 17
+- case 4
+- case 7
+- case 9
+- case 14
+- case 22
+- case 24
+- case 31
+- case 36
+- case 43
+- case 58
+- case 62
+- case 71
+- case 76
+- case 83
+- case 88
+- case 91
+- case 94
+- hand: 1
+- hand: 3
+- hand: 5
+- hand: 7
+- hand: 9
+- hand: 11
+- the cases run 318 of 318 instructions
 
 ### FUN_8c0725bc (`8C0725BC`, 320 bytes, `src/gen_cx.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cx/FUN_8c0725bc.json`
@@ -48319,8 +67843,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 138
 - the cases run 105 of 108 instructions
 
-### FUN_8c07a67c (`8C07A67C`, 38 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c07a67c.json`
+### FUN_8c07a67c (`8C07A67C`, 38 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c07a67c.json`
 - case 0
 - case 1
 - case 2
@@ -48870,8 +68394,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 102
 - the cases run 53 of 53 instructions
 
-### FUN_8c07e9f0 (`8C07E9F0`, 78 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c07e9f0.json`
+### FUN_8c07e9f0 (`8C07E9F0`, 78 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c07e9f0.json`
 - case 0
 - case 1
 - case 2
@@ -49442,8 +68966,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 139
 - the cases run 86 of 92 instructions
 
-### FUN_8c083bc0 (`8C083BC0`, 428 bytes, `src/gen_eo.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_eo/FUN_8c083bc0.json`
+### FUN_8c083bc0 (`8C083BC0`, 428 bytes, `src/gen_iu.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iu/FUN_8c083bc0.json`
 - case 1
 - case 2
 - case 0
@@ -49894,6 +69418,57 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 161 of 167 instructions
 
+### FUN_8c087978 (`8C087978`, 584 bytes, `src/FUN_8c087978.c`)
+- equivalent on 24 development and 23 holdout cases, in `tests/FUN_8c087978/FUN_8c087978.json`
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- hand: flags 100000 dist 5 timer 0 state 6
+- hand: flags 0 dist 5 timer 3 state 2
+- hand: flags 200 dist 30 timer 0 state 2
+- hand: flags 100200 dist 30 timer 0 state 6
+- hand: flags 0 dist 30 timer 0 state 2
+- hand: flags 0 dist 5 timer 0 state 2
+- case 41
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: flags 100000 dist 5 timer 0 state 2
+- hand: flags 0 dist 0.5 timer 0 state 2
+- hand: flags 200 dist 30 timer 0 state 2
+- hand: flags 0 dist 30 timer 0 state 6
+- hand: flags 100000 dist 5 timer 5 state 2
+- the cases run 291 of 292 instructions
+
 ### FUN_8c087c24 (`8C087C24`, 498 bytes, `src/gen_eh.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_eh/FUN_8c087c24.json`
 - case 0
@@ -50014,8 +69589,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 136
 - the cases run 36 of 36 instructions
 
-### FUN_8c0880f4 (`8C0880F4`, 212 bytes, `src/gen_dl.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_dl/FUN_8c0880f4.json`
+### FUN_8c0880f4 (`8C0880F4`, 212 bytes, `src/gen_jc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jc/FUN_8c0880f4.json`
 - case 0
 - case 0
 - case 1
@@ -50352,8 +69927,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 90
 - the cases run 69 of 69 instructions
 
-### FUN_8c08960c (`8C08960C`, 42 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c08960c.json`
+### FUN_8c08960c (`8C08960C`, 42 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c08960c.json`
 - case 1
 - case 0
 - case 2
@@ -50478,20 +70053,17 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 46 of 46 instructions
 
 ### FUN_8c089c10 (`8C089C10`, 300 bytes, `src/gen_cz.c`)
-- equivalent on 6 development and 6 holdout cases, in `tests/gen_cz/FUN_8c089c10.json`
-- endless (steady) 0
-- endless (steady) 2
-- endless (steady) 4
-- endless (steady) 6
-- endless (steady) 8
-- endless (steady) 10
-- endless (steady) 1
-- endless (steady) 3
-- endless (steady) 5
-- endless (steady) 7
-- endless (steady) 9
-- endless (steady) 11
-- the cases run 14 of 121 instructions
+- equivalent on 4 development and 5 holdout cases, in `tests/gen_cz/FUN_8c089c10.json`
+- switch value 0 (value 3 is left out: the original sets no callback there and passes its caller's r13)
+- switch value 1
+- switch value 2
+- switch value 4
+- switch value 5
+- switch value 6
+- switch value -1
+- switch value 0
+- switch value 2
+- the cases run 123 of 124 instructions
 
 ### FUN_8c089d90 (`8C089D90`, 6 bytes, `src/gen_gy.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c089d90.json`
@@ -50613,8 +70185,168 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 100
 - the cases run 47 of 47 instructions
 
-### FUN_8c08a374 (`8C08A374`, 32 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c08a374.json`
+### FUN_8c089e5c (`8C089E5C`, 222 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c089e5c.json`
+- case 7
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 77
+- case 100
+- case 147
+- case 114
+- case 57
+- case 152
+- case 89
+- case 63
+- case 153
+- case 155
+- case 86
+- case 93
+- case 69
+- case 102
+- case 101
+- case 56
+- case 125
+- case 90
+- the cases run 111 of 111 instructions
+
+### FUN_8c089fa4 (`8C089FA4`, 222 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c089fa4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 63
+- case 136
+- case 76
+- case 92
+- case 142
+- case 49
+- case 96
+- case 85
+- case 148
+- case 90
+- case 131
+- case 42
+- case 56
+- case 74
+- case 107
+- case 130
+- case 36
+- case 158
+- the cases run 111 of 111 instructions
+
+### FUN_8c08a0ec (`8C08A0EC`, 222 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c08a0ec.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 155
+- case 103
+- case 98
+- case 139
+- case 60
+- case 67
+- case 148
+- case 59
+- case 104
+- case 39
+- case 131
+- case 135
+- case 77
+- case 94
+- case 137
+- case 128
+- case 158
+- case 159
+- the cases run 111 of 111 instructions
+
+### FUN_8c08a234 (`8C08A234`, 216 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c08a234.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 79
+- case 123
+- case 147
+- case 112
+- case 100
+- case 56
+- case 96
+- case 63
+- case 99
+- case 142
+- case 90
+- case 52
+- case 61
+- case 48
+- case 69
+- case 108
+- case 134
+- case 74
+- the cases run 108 of 108 instructions
+
+### FUN_8c08a374 (`8C08A374`, 32 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c08a374.json`
 - case 1
 - case 0
 - case 2
@@ -50744,6 +70476,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 151
 - case 91
 - the cases run 143 of 143 instructions
+
+### FUN_8c08a9f8 (`8C08A9F8`, 40 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c08a9f8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 93
+- case 89
+- case 57
+- case 109
+- case 47
+- case 102
+- case 103
+- case 52
+- case 100
+- case 69
+- case 45
+- case 113
+- case 70
+- case 67
+- case 39
+- case 72
+- case 74
+- case 79
+- the cases run 20 of 20 instructions
+
+### FUN_8c08aa30 (`8C08AA30`, 52 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c08aa30.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 73
+- case 51
+- case 72
+- case 103
+- case 117
+- case 108
+- case 83
+- case 115
+- case 56
+- case 101
+- case 104
+- case 94
+- case 89
+- case 60
+- case 45
+- case 118
+- case 99
+- case 76
+- the cases run 26 of 26 instructions
 
 ### FUN_8c08ac64 (`8C08AC64`, 96 bytes, `src/gen_s.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_s/FUN_8c08ac64.json`
@@ -51363,6 +71175,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 94
 - the cases run 31 of 31 instructions
 
+### FUN_8c08ba84 (`8C08BA84`, 362 bytes, `src/FUN_8c08ba84.c`)
+- equivalent on 3 development and 1 holdout cases, in `tests/FUN_8c08ba84/FUN_8c08ba84.json`
+- hand: small time
+- hand: time past 2^31
+- hand: action missing, hangs
+- hand: holdout
+- the cases run 181 of 181 instructions
+
 ### FUN_8c08c2bc (`8C08C2BC`, 38 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c08c2bc.json`
 - case 0
@@ -51662,8 +71482,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 76
 - the cases run 22 of 40 instructions
 
-### FUN_8c08dfc8 (`8C08DFC8`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c08dfc8.json`
+### FUN_8c08dfc8 (`8C08DFC8`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c08dfc8.json`
 - case 0
 - case 1
 - case 2
@@ -51702,8 +71522,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 40
 - the cases run 18 of 18 instructions
 
-### FUN_8c08dffc (`8C08DFFC`, 216 bytes, `src/gen_cc.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cc/FUN_8c08dffc.json`
+### FUN_8c08dffc (`8C08DFFC`, 216 bytes, `src/gen_jf.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jf/FUN_8c08dffc.json`
 - case 0
 - case 0
 - case 1
@@ -51722,24 +71542,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 56
-- case 65
-- case 72
+- case 116
+- case 118
+- case 63
+- case 74
 - case 97
-- case 86
-- case 41
-- case 43
-- case 52
-- case 95
-- case 83
-- case 90
-- case 55
-- case 61
+- case 91
+- case 96
 - case 53
+- case 92
+- case 79
+- case 78
+- case 57
 - case 49
-- case 100
-- case 87
-- case 113
+- case 39
+- case 82
+- case 101
+- case 36
+- case 67
 - the cases run 25 of 30 instructions
 
 ### FUN_8c08e0e4 (`8C08E0E4`, 102 bytes, `src/gen_ak.c`)
@@ -51840,8 +71660,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 42 of 42 instructions
 
-### FUN_8c08e5ec (`8C08E5EC`, 58 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c08e5ec.json`
+### FUN_8c08e5ec (`8C08E5EC`, 58 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c08e5ec.json`
 - case 0
 - case 1
 - case 2
@@ -51999,6 +71819,92 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 93
 - case 114
 - the cases run 39 of 41 instructions
+
+### FUN_8c08e740 (`8C08E740`, 68 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c08e740.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 111
+- case 38
+- case 71
+- case 91
+- case 114
+- case 59
+- case 112
+- case 65
+- case 94
+- case 46
+- case 118
+- case 107
+- case 52
+- case 84
+- case 99
+- case 36
+- case 115
+- case 44
+- the cases run 34 of 34 instructions
+
+### FUN_8c08e798 (`8C08E798`, 50 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c08e798.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 25 of 25 instructions
+
+### FUN_8c08e7d8 (`8C08E7D8`, 4 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c08e7d8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 91
+- case 67
+- case 101
+- case 111
+- case 57
+- case 49
+- case 72
+- case 77
+- case 114
+- case 117
+- case 92
+- case 106
+- case 76
+- case 70
+- case 46
+- case 61
+- case 93
+- case 97
+- the cases run 2 of 2 instructions
 
 ### FUN_8c08e7dc (`8C08E7DC`, 56 bytes, `src/gen_p.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_p/FUN_8c08e7dc.json`
@@ -52692,11 +72598,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 42 of 309 instructions
 
-### FUN_8c08f158 (`8C08F158`, 136 bytes, `src/gen_ba.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ba/FUN_8c08f158.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 67 of 68 instructions
+### FUN_8c08f158 (`8C08F158`, 136 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/FUN_8c08f158.json`
+- case 1
+- case 0
+- case 2
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 18
+- case 19
+- case 20
+- case 21
+- case 22
+- case 23
+- case 24
+- case 25
+- case 26
+- case 114
+- case 73
+- case 81
+- case 155
+- case 154
+- case 142
+- case 57
+- case 48
+- case 134
+- case 70
+- case 109
+- case 77
+- case 91
+- case 89
+- case 92
+- case 51
+- case 49
+- case 138
+- the cases run 68 of 68 instructions
 
 ### FUN_8c08f200 (`8C08F200`, 68 bytes, `src/gen_gw.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c08f200.json`
@@ -53170,8 +73110,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 79
 - the cases run 4 of 4 instructions
 
-### FUN_8c0915b4 (`8C0915B4`, 32 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0915b4.json`
+### FUN_8c0915b4 (`8C0915B4`, 32 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0915b4.json`
 - case 1
 - case 0
 - case 2
@@ -53428,8 +73368,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 85
 - the cases run 26 of 26 instructions
 
-### FUN_8c0918ac (`8C0918AC`, 46 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0918ac.json`
+### FUN_8c0918ac (`8C0918AC`, 46 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0918ac.json`
 - case 1
 - case 0
 - case 2
@@ -53468,8 +73408,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 41
 - the cases run 23 of 23 instructions
 
-### FUN_8c0918ec (`8C0918EC`, 2286 bytes, `src/gen_hn.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_hn/FUN_8c0918ec.json`
+### FUN_8c0918ec (`8C0918EC`, 2286 bytes, `src/gen_bi.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_bi/FUN_8c0918ec.json`
 - case 0
 - case 0
 - case 0
@@ -54166,35 +74106,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 87
 - the cases run 13 of 13 instructions
 
-### FUN_8c095b2c (`8C095B2C`, 372 bytes, `src/gen_hg.c`)
-- equivalent on 13 development and 13 holdout cases, in `tests/gen_hg/FUN_8c095b2c.json`
+### FUN_8c095b2c (`8C095B2C`, 372 bytes, `src/gen_jc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jc/FUN_8c095b2c.json`
 - case 1
-- case 4
-- case 6
-- case 10
-- case 13
-- case 19
-- case 21
-- case 27
-- case 30
-- case 34
-- case 38
-- case 43
-- case 47
+- case 1
+- case 1
 - case 2
+- case 4
 - case 5
+- case 6
 - case 9
+- case 10
 - case 12
+- case 13
 - case 18
+- case 19
 - case 20
+- case 21
 - case 24
+- case 27
 - case 29
-- case 31
-- case 36
-- case 39
-- case 44
-- case 49
-- the cases run 79 of 86 instructions
+- case 148
+- case 154
+- case 112
+- case 145
+- case 125
+- case 71
+- case 91
+- case 134
+- case 133
+- case 75
+- case 159
+- case 117
+- case 111
+- case 106
+- case 147
+- case 82
+- case 108
+- case 141
+- the cases run 87 of 88 instructions
 
 ### FUN_8c095cc8 (`8C095CC8`, 58 bytes, `src/gen_p.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_p/FUN_8c095cc8.json`
@@ -54376,8 +74326,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 74
 - the cases run 48 of 59 instructions
 
-### FUN_8c0963c8 (`8C0963C8`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0963c8.json`
+### FUN_8c0963c8 (`8C0963C8`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0963c8.json`
 - case 0
 - case 1
 - case 2
@@ -55206,8 +75156,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 87
 - the cases run 4 of 4 instructions
 
-### FUN_8c096d9c (`8C096D9C`, 38 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c096d9c.json`
+### FUN_8c096d9c (`8C096D9C`, 38 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c096d9c.json`
 - case 0
 - case 1
 - case 2
@@ -56628,8 +76578,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 44
 - the cases run 24 of 24 instructions
 
-### FUN_8c09b584 (`8C09B584`, 80 bytes, `src/gen_cj.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cj/FUN_8c09b584.json`
+### FUN_8c09b584 (`8C09B584`, 80 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c09b584.json`
 - case 104
 - case 57
 - case 0
@@ -56667,6 +76617,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 62
 - case 116
 - the cases run 40 of 40 instructions
+
+### FUN_8c09b5f8 (`8C09B5F8`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c09b5f8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 42 instructions
+
+### FUN_8c09b674 (`8C09B674`, 254 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_he/FUN_8c09b674.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 14
+- case 15
+- case 16
+- case 18
+- case 19
+- case 98
+- case 110
+- case 116
+- case 123
+- case 159
+- case 94
+- case 112
+- case 135
+- case 145
+- case 106
+- case 66
+- case 136
+- case 126
+- case 103
+- case 80
+- case 121
+- case 142
+- case 109
+- the cases run 127 of 127 instructions
+
+### FUN_8c09b7d8 (`8C09B7D8`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c09b7d8.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 82
+- case 69
+- case 53
+- case 127
+- case 115
+- case 145
+- case 113
+- case 138
+- case 114
+- case 109
+- case 64
+- case 99
+- case 143
+- case 65
+- case 72
+- case 98
+- case 70
+- case 95
+- the cases run 20 of 20 instructions
+
+### FUN_8c09b80c (`8C09B80C`, 374 bytes, `src/gen_je.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_je/FUN_8c09b80c.json`
+- case 1
+- case 70
+- case 2
+- case 3
+- case 0
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 100
+- case 106
+- case 67
+- case 71
+- case 69
+- case 148
+- case 127
+- case 84
+- case 83
+- case 45
+- case 44
+- case 157
+- case 142
+- case 51
+- case 82
+- case 42
+- case 52
+- case 63
+- the cases run 88 of 185 instructions
+
+### FUN_8c09b9ec (`8C09B9EC`, 80 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c09b9ec.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 37 instructions
 
 ### FUN_8c09ba64 (`8C09BA64`, 218 bytes, `src/gen_cc.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cc/FUN_8c09ba64.json`
@@ -58245,8 +78327,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C09F24E
 - the cases run 151 of 304 instructions
 
-### FUN_8c09f35c (`8C09F35C`, 3302 bytes, `src/gen_ho.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ho/FUN_8c09f35c.json`
+### FUN_8c09f35c (`8C09F35C`, 3302 bytes, `src/gen_is.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_is/FUN_8c09f35c.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 395 of 1261 instructions
@@ -58503,8 +78585,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 104
 - the cases run 2 of 2 instructions
 
-### FUN_8c0a0630 (`8C0A0630`, 42 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0a0630.json`
+### FUN_8c0a0630 (`8C0A0630`, 42 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0a0630.json`
 - case 1
 - case 0
 - case 2
@@ -58543,8 +78625,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 74
 - the cases run 21 of 21 instructions
 
-### FUN_8c0a0664 (`8C0A0664`, 42 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0a0664.json`
+### FUN_8c0a0664 (`8C0A0664`, 42 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0a0664.json`
 - case 0
 - case 1
 - case 2
@@ -59475,6 +79557,86 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 117
 - the cases run 75 of 85 instructions
 
+### FUN_8c0a0b34 (`8C0A0B34`, 52 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0a0b34.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 60
+- case 62
+- case 107
+- case 93
+- case 103
+- case 113
+- case 101
+- case 110
+- case 40
+- case 66
+- case 55
+- case 83
+- case 70
+- case 97
+- case 114
+- case 72
+- case 59
+- case 74
+- the cases run 26 of 26 instructions
+
+### FUN_8c0a0b7c (`8C0A0B7C`, 146 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0a0b7c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 144
+- case 79
+- case 142
+- case 41
+- case 122
+- case 121
+- case 112
+- case 127
+- case 93
+- case 145
+- case 152
+- case 56
+- case 89
+- case 149
+- case 103
+- case 76
+- case 123
+- case 82
+- the cases run 63 of 73 instructions
+
 ### FUN_8c0a1144 (`8C0A1144`, 190 bytes, `src/gen_bl.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_bl/FUN_8c0a1144.json`
 - rescue: empty case
@@ -60217,8 +80379,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 45
 - the cases run 33 of 33 instructions
 
-### FUN_8c0a4ffc (`8C0A4FFC`, 38 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0a4ffc.json`
+### FUN_8c0a4ffc (`8C0A4FFC`, 38 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0a4ffc.json`
 - case 0
 - case 1
 - case 2
@@ -60342,6 +80504,298 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 57
 - case 111
 - the cases run 16 of 16 instructions
+
+### FUN_8c0a5288 (`8C0A5288`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0a5288.json`
+- case 0
+- case 2
+- case 5
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 15
+- case 17
+- case 19
+- case 22
+- case 23
+- case 24
+- case 26
+- case 29
+- case 30
+- case 31
+- case 115
+- case 79
+- case 134
+- case 119
+- case 90
+- case 91
+- case 139
+- case 158
+- case 75
+- case 86
+- case 151
+- case 94
+- case 145
+- case 155
+- case 105
+- case 137
+- case 101
+- case 143
+- the cases run 42 of 42 instructions
+
+### FUN_8c0a5304 (`8C0A5304`, 232 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c0a5304.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 15
+- case 18
+- case 20
+- case 21
+- case 22
+- case 132
+- case 80
+- case 68
+- case 108
+- case 138
+- case 92
+- case 119
+- case 74
+- case 100
+- case 101
+- case 118
+- case 120
+- case 85
+- case 77
+- case 115
+- case 153
+- case 130
+- case 96
+- the cases run 116 of 116 instructions
+
+### FUN_8c0a5430 (`8C0A5430`, 26 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0a5430.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 123
+- case 132
+- case 146
+- case 103
+- case 153
+- case 78
+- case 148
+- case 90
+- case 72
+- case 82
+- case 79
+- case 140
+- case 76
+- case 51
+- case 145
+- case 85
+- case 152
+- case 158
+- the cases run 13 of 13 instructions
+
+### FUN_8c0a5450 (`8C0A5450`, 36 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0a5450.json`
+- case 43
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 111
+- case 42
+- case 110
+- case 39
+- case 73
+- case 51
+- case 46
+- case 114
+- case 108
+- case 44
+- case 59
+- case 79
+- case 49
+- case 96
+- case 104
+- case 56
+- case 37
+- case 100
+- the cases run 18 of 18 instructions
+
+### FUN_8c0a5484 (`8C0A5484`, 90 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0a5484.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 18 of 42 instructions
+
+### FUN_8c0a550c (`8C0A550C`, 244 bytes, `src/gen_ji.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ji/FUN_8c0a550c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 70 of 122 instructions
+
+### FUN_8c0a565c (`8C0A565C`, 60 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0a565c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 78
+- case 110
+- case 106
+- case 75
+- case 71
+- case 89
+- case 66
+- case 76
+- case 83
+- case 91
+- case 65
+- case 41
+- case 102
+- case 67
+- case 80
+- case 111
+- case 50
+- case 37
+- the cases run 27 of 30 instructions
+
+### FUN_8c0a56ac (`8C0A56AC`, 4 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0a56ac.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 111
+- case 116
+- case 52
+- case 47
+- case 40
+- case 97
+- case 73
+- case 81
+- case 99
+- case 88
+- case 87
+- case 101
+- case 82
+- case 72
+- case 45
+- case 70
+- case 119
+- case 66
+- the cases run 2 of 2 instructions
+
+### FUN_8c0a56b0 (`8C0A56B0`, 58 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0a56b0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 82
+- case 128
+- case 156
+- case 73
+- case 66
+- case 39
+- case 146
+- case 132
+- case 59
+- case 110
+- case 60
+- case 57
+- case 97
+- case 102
+- case 77
+- case 94
+- case 153
+- case 68
+- the cases run 29 of 29 instructions
 
 ### FUN_8c0a5700 (`8C0A5700`, 350 bytes, `src/gen_du.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_du/FUN_8c0a5700.json`
@@ -61393,8 +81847,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 98
 - the cases run 118 of 118 instructions
 
-### FUN_8c0a9b3c (`8C0A9B3C`, 38 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0a9b3c.json`
+### FUN_8c0a9b3c (`8C0A9B3C`, 38 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0a9b3c.json`
 - case 0
 - case 1
 - case 2
@@ -61519,8 +81973,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 67
 - the cases run 15 of 15 instructions
 
-### FUN_8c0aa280 (`8C0AA280`, 686 bytes, `src/gen_fc.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_fc/FUN_8c0aa280.json`
+### FUN_8c0aa280 (`8C0AA280`, 686 bytes, `src/gen_iu.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_iu/FUN_8c0aa280.json`
 - case 0
 - case 1
 - case 2
@@ -63001,6 +83455,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 67
 - the cases run 2 of 2 instructions
 
+### FUN_8c0b0b30 (`8C0B0B30`, 8 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0b0b30.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 95
+- case 109
+- case 96
+- case 99
+- case 62
+- case 42
+- case 74
+- case 81
+- case 47
+- case 37
+- case 54
+- case 113
+- case 61
+- case 56
+- case 105
+- case 97
+- case 106
+- case 75
+- the cases run 4 of 4 instructions
+
 ### FUN_8c0b0b38 (`8C0B0B38`, 134 bytes, `src/gen_ba.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ba/FUN_8c0b0b38.json`
 - case 0
@@ -63641,8 +84135,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 106
 - the cases run 20 of 20 instructions
 
-### FUN_8c0b1234 (`8C0B1234`, 72 bytes, `src/gen_aa.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_aa/FUN_8c0b1234.json`
+### FUN_8c0b1234 (`8C0B1234`, 72 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0b1234.json`
 - case 1
 - case 0
 - case 2
@@ -63801,8 +84295,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 72
 - the cases run 17 of 17 instructions
 
-### FUN_8c0b12cc (`8C0B12CC`, 56 bytes, `src/gen_p.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_p/FUN_8c0b12cc.json`
+### FUN_8c0b12cc (`8C0B12CC`, 56 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0b12cc.json`
 - case 0
 - case 1
 - case 2
@@ -64415,8 +84909,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 103
 - the cases run 62 of 62 instructions
 
-### FUN_8c0b23e8 (`8C0B23E8`, 1302 bytes, `src/gen_fo.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_fo/FUN_8c0b23e8.json`
+### FUN_8c0b23e8 (`8C0B23E8`, 1302 bytes, `src/gen_jb.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jb/FUN_8c0b23e8.json`
 - case 4
 - case 4
 - case 4
@@ -64535,8 +85029,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 102
 - the cases run 22 of 22 instructions
 
-### FUN_8c0b2a0c (`8C0B2A0C`, 96 bytes, `src/gen_s.c`)
-- equivalent on 12 development and 18 holdout cases, in `tests/gen_s/FUN_8c0b2a0c.json`
+### FUN_8c0b2a0c (`8C0B2A0C`, 96 bytes, `src/gen_ix.c`)
+- equivalent on 12 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0b2a0c.json`
 - case 6
 - case 8
 - case 10
@@ -65532,21 +86026,51 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 17 of 17 instructions
 
 ### FUN_8c0b3ca8 (`8C0B3CA8`, 32 bytes, `src/gen_f.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_f/FUN_8c0b3ca8.json`
-- rescue: empty case
-- rescue: empty case
+- equivalent on 6 development and 6 holdout cases, in `tests/gen_f/FUN_8c0b3ca8.json`
+- hand: handlers and stack words 0
+- hand: handlers and stack words 2
+- hand: handlers and stack words 4
+- hand: handlers and stack words 6
+- hand: handlers and stack words 8
+- hand: handlers and stack words 10
+- hand: handlers and stack words 1
+- hand: handlers and stack words 3
+- hand: handlers and stack words 5
+- hand: handlers and stack words 7
+- hand: handlers and stack words 9
+- hand: handlers and stack words 11
 - the cases run 16 of 16 instructions
 
 ### FUN_8c0b3ccc (`8C0B3CCC`, 36 bytes, `src/gen_k.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_k/FUN_8c0b3ccc.json`
-- rescue: empty case
-- rescue: empty case
+- equivalent on 6 development and 6 holdout cases, in `tests/gen_k/FUN_8c0b3ccc.json`
+- hand: handlers and stack words 0
+- hand: handlers and stack words 2
+- hand: handlers and stack words 4
+- hand: handlers and stack words 6
+- hand: handlers and stack words 8
+- hand: handlers and stack words 10
+- hand: handlers and stack words 1
+- hand: handlers and stack words 3
+- hand: handlers and stack words 5
+- hand: handlers and stack words 7
+- hand: handlers and stack words 9
+- hand: handlers and stack words 11
 - the cases run 18 of 18 instructions
 
 ### FUN_8c0b3cf4 (`8C0B3CF4`, 32 bytes, `src/gen_f.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_f/FUN_8c0b3cf4.json`
-- rescue: empty case
-- rescue: empty case
+- equivalent on 6 development and 6 holdout cases, in `tests/gen_f/FUN_8c0b3cf4.json`
+- hand: handlers and stack words 0
+- hand: handlers and stack words 2
+- hand: handlers and stack words 4
+- hand: handlers and stack words 6
+- hand: handlers and stack words 8
+- hand: handlers and stack words 10
+- hand: handlers and stack words 1
+- hand: handlers and stack words 3
+- hand: handlers and stack words 5
+- hand: handlers and stack words 7
+- hand: handlers and stack words 9
+- hand: handlers and stack words 11
 - the cases run 16 of 16 instructions
 
 ### FUN_8c0b3e84 (`8C0B3E84`, 176 bytes, `src/gen_hs.c`)
@@ -69761,11 +90285,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 72 of 78 instructions
 
-### FUN_8c0b98bc (`8C0B98BC`, 398 bytes, `src/gen_dq.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_dq/FUN_8c0b98bc.json`
+### FUN_8c0b98bc (`8C0B98BC`, 398 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0b98bc.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 27 of 192 instructions
+- the cases run 27 of 199 instructions
 
 ### FUN_8c0b9a70 (`8C0B9A70`, 398 bytes, `src/gen_dq.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_dq/FUN_8c0b9a70.json`
@@ -69779,11 +90303,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 76 of 82 instructions
 
-### FUN_8c0b9ce4 (`8C0B9CE4`, 392 bytes, `src/gen_dq.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_dq/FUN_8c0b9ce4.json`
+### FUN_8c0b9ce4 (`8C0B9CE4`, 392 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0b9ce4.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 27 of 190 instructions
+- the cases run 27 of 196 instructions
 
 ### FUN_8c0b9e94 (`8C0B9E94`, 392 bytes, `src/gen_dq.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_dq/FUN_8c0b9e94.json`
@@ -69797,11 +90321,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 69 of 75 instructions
 
-### FUN_8c0ba268 (`8C0BA268`, 342 bytes, `src/gen_dx.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_dx/FUN_8c0ba268.json`
+### FUN_8c0ba268 (`8C0BA268`, 342 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0ba268.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 24 of 166 instructions
+- the cases run 24 of 171 instructions
 
 ### FUN_8c0ba3e4 (`8C0BA3E4`, 336 bytes, `src/gen_dy.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_dy/FUN_8c0ba3e4.json`
@@ -69821,11 +90345,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 72 of 78 instructions
 
-### FUN_8c0ba790 (`8C0BA790`, 380 bytes, `src/gen_ds.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ds/FUN_8c0ba790.json`
+### FUN_8c0ba790 (`8C0BA790`, 380 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0ba790.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 27 of 183 instructions
+- the cases run 27 of 190 instructions
 
 ### FUN_8c0ba930 (`8C0BA930`, 380 bytes, `src/gen_ds.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ds/FUN_8c0ba930.json`
@@ -71839,11 +92363,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 92
 - the cases run 79 of 153 instructions
 
-### FUN_8c0beaec (`8C0BEAEC`, 360 bytes, `src/gen_du.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_du/FUN_8c0beaec.json`
+### FUN_8c0beaec (`8C0BEAEC`, 360 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0beaec.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 27 of 175 instructions
+- the cases run 27 of 180 instructions
 
 ### FUN_8c0bec80 (`8C0BEC80`, 360 bytes, `src/gen_du.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_du/FUN_8c0bec80.json`
@@ -71897,11 +92421,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 118
 - the cases run 66 of 79 instructions
 
-### FUN_8c0bef8c (`8C0BEF8C`, 360 bytes, `src/gen_du.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_du/FUN_8c0bef8c.json`
+### FUN_8c0bef8c (`8C0BEF8C`, 360 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0bef8c.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 27 of 175 instructions
+- the cases run 27 of 180 instructions
 
 ### FUN_8c0bf120 (`8C0BF120`, 360 bytes, `src/gen_du.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_du/FUN_8c0bf120.json`
@@ -71921,11 +92445,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 25 of 143 instructions
 
-### FUN_8c0bf4c8 (`8C0BF4C8`, 466 bytes, `src/gen_el.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_el/FUN_8c0bf4c8.json`
+### FUN_8c0bf4c8 (`8C0BF4C8`, 466 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0bf4c8.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 27 of 222 instructions
+- the cases run 27 of 229 instructions
 
 ### FUN_8c0bf6c4 (`8C0BF6C4`, 622 bytes, `src/gen_fe.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_fe/FUN_8c0bf6c4.json`
@@ -71945,11 +92469,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 25 of 143 instructions
 
-### FUN_8c0bfb70 (`8C0BFB70`, 466 bytes, `src/gen_el.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_el/FUN_8c0bfb70.json`
+### FUN_8c0bfb70 (`8C0BFB70`, 466 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/FUN_8c0bfb70.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 27 of 222 instructions
+- the cases run 27 of 229 instructions
 
 ### FUN_8c0bfd6c (`8C0BFD6C`, 622 bytes, `src/gen_fe.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_fe/FUN_8c0bfd6c.json`
@@ -75567,6 +96091,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 71
 - the cases run 46 of 46 instructions
 
+### FUN_8c0c4480 (`8C0C4480`, 116 bytes, `src/FUN_8c0c4480.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c0c4480/FUN_8c0c4480.json`
+- case 0
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 58 of 58 instructions
+
 ### FUN_8c0c4500 (`8C0C4500`, 152 bytes, `src/gen_ar.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ar/FUN_8c0c4500.json`
 - case 0
@@ -77018,11 +97582,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 157 of 321 instructions
 
-### FUN_8c0c6f20 (`8C0C6F20`, 138 bytes, `src/gen_ax.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ax/FUN_8c0c6f20.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 23 of 69 instructions
+### FUN_8c0c6f20 (`8C0C6F20`, 138 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0c6f20.json`
+- case 0
+- case 2
+- case 4
+- case 5
+- case 7
+- case 8
+- case 9
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 19
+- case 20
+- case 21
+- case 22
+- case 24
+- case 25
+- case 96
+- case 76
+- case 82
+- case 135
+- case 78
+- case 55
+- case 54
+- case 124
+- case 71
+- case 84
+- case 49
+- case 86
+- case 52
+- case 109
+- case 95
+- case 48
+- case 137
+- case 65
+- the cases run 69 of 69 instructions
 
 ### FUN_8c0c6fb4 (`8C0C6FB4`, 1146 bytes, `src/gen_fs.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_fs/FUN_8c0c6fb4.json`
@@ -77713,21 +98311,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 156
 - the cases run 57 of 57 instructions
 
-### FUN_8c0c802c (`8C0C802C`, 788 bytes, `src/gen_dn.c`)
-- equivalent on 6 development and 6 holdout cases, in `tests/gen_dn/FUN_8c0c802c.json`
+### FUN_8c0c802c (`8C0C802C`, 788 bytes, `src/gen_fc.c`)
+- equivalent on 8 development and 8 holdout cases, in `tests/gen_fc/FUN_8c0c802c.json`
 - endless (steady) 0
 - endless (steady) 3
 - endless (steady) 5
 - endless (steady) 7
 - endless (steady) 9
 - endless (steady) 12
+- a file with every chunk type and one record
+- two records, chunk types out of range
 - endless (steady) 1
 - endless (steady) 4
 - endless (steady) 6
 - endless (steady) 8
 - endless (steady) 11
 - endless (steady) 17
-- the cases run 13 of 263 instructions
+- every chunk type again, three records
+- second table before the first
+- the cases run 249 of 266 instructions
 
 ### FUN_8c0c8344 (`8C0C8344`, 376 bytes, `src/gen_dt.c`)
 - equivalent on 6 development and 6 holdout cases, in `tests/gen_dt/FUN_8c0c8344.json`
@@ -80432,8 +101034,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 132
 - the cases run 376 of 409 instructions
 
-### FUN_8c0ca748 (`8C0CA748`, 52 bytes, `src/gen_r.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_r/FUN_8c0ca748.json`
+### FUN_8c0ca748 (`8C0CA748`, 52 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0ca748.json`
 - case 0
 - case 1
 - case 2
@@ -81050,6 +101652,720 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 70
 - the cases run 13 of 13 instructions
 
+### FUN_8c0cac98 (`8C0CAC98`, 34 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0cac98.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 73
+- case 94
+- case 124
+- case 64
+- case 76
+- case 139
+- case 52
+- case 79
+- case 43
+- case 148
+- case 37
+- case 137
+- case 100
+- case 61
+- case 110
+- case 51
+- case 90
+- case 40
+- the cases run 17 of 17 instructions
+
+### FUN_8c0cacc4 (`8C0CACC4`, 26 bytes, `src/gen_ji.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ji/FUN_8c0cacc4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 114
+- case 53
+- case 43
+- case 45
+- case 38
+- case 96
+- case 75
+- case 64
+- case 49
+- case 101
+- case 113
+- case 81
+- case 37
+- case 71
+- case 115
+- case 118
+- case 68
+- case 44
+- the cases run 13 of 13 instructions
+
+### FUN_8c0cacec (`8C0CACEC`, 1732 bytes, `src/FUN_8c0cacec.c`)
+- equivalent on 315 development and 315 holdout cases, in `tests/FUN_8c0cacec/FUN_8c0cacec.json`
+- hand: state 4 #1
+- hand: state 9 #9
+- hand: state 20 #7
+- hand: state 1 #16
+- hand: state 10 #6
+- hand: state 9 #11
+- hand: state 24 #1
+- hand: state 19 #20
+- hand: state 18 #0
+- hand: state 1 #4
+- hand: state 17 #14
+- hand: state 1 #10
+- hand: state 16 #17
+- hand: state 14 #6
+- hand: state 7 #14
+- hand: state 15 #3
+- hand: state 19 #3
+- hand: state 21 #11
+- hand: state 11 #15
+- hand: state 3 #4
+- hand: state 19 #4
+- hand: state 21 #5
+- hand: state 12 #12
+- hand: state 12 #7
+- hand: state 24 #18
+- hand: state 4 #20
+- hand: state -1 #22
+- hand: state 21 #15
+- hand: state 2 #3
+- hand: state 21 #0
+- hand: state 20 #10
+- hand: state 11 #14
+- hand: state 6 #21
+- hand: state 16 #11
+- hand: state 22 #15
+- hand: state 11 #18
+- hand: state 23 #20
+- hand: state 2 #12
+- hand: state 6 #23
+- hand: state 10 #12
+- hand: state 14 #1
+- hand: state 5 #12
+- hand: state 20 #18
+- hand: state 16 #4
+- hand: state 10 #19
+- hand: state 11 #0
+- hand: state 22 #16
+- hand: state 17 #12
+- hand: state 14 #12
+- hand: state 10 #18
+- hand: state 20 #6
+- hand: state 15 #0
+- hand: state 22 #4
+- hand: state 6 #13
+- hand: state 6 #4
+- hand: state 9 #14
+- hand: state 6 #6
+- hand: state 9 #20
+- hand: state 17 #10
+- hand: state 21 #23
+- hand: state 14 #4
+- hand: state -1 #9
+- hand: state 5 #13
+- hand: state 20 #17
+- hand: state 24 #15
+- hand: state 6 #19
+- hand: state 21 #3
+- hand: state 9 #12
+- hand: state 3 #18
+- hand: state 19 #5
+- hand: state 23 #22
+- hand: state 14 #15
+- hand: state 21 #13
+- hand: state 11 #11
+- hand: state 4 #8
+- hand: state 12 #9
+- hand: state 9 #10
+- hand: state 2 #23
+- hand: state 1 #19
+- hand: state 9 #4
+- hand: state 3 #3
+- hand: state 7 #22
+- hand: state 23 #8
+- hand: state 13 #4
+- hand: state 24 #2
+- hand: state 7 #8
+- hand: state 6 #9
+- hand: state 19 #15
+- hand: state 1 #2
+- hand: state 4 #12
+- hand: state 14 #16
+- hand: state 13 #3
+- hand: state 0 #1
+- hand: state 15 #19
+- hand: state 0 #8
+- hand: state 20 #11
+- hand: state 19 #17
+- hand: state -1 #14
+- hand: state 18 #11
+- hand: state 23 #13
+- hand: state 23 #14
+- hand: state 5 #6
+- hand: state 1 #18
+- hand: state 18 #1
+- hand: state 2 #6
+- hand: state 5 #0
+- hand: state 14 #13
+- hand: state 1 #5
+- hand: state 10 #17
+- hand: state 17 #3
+- hand: state 3 #19
+- hand: state 24 #22
+- hand: state 7 #5
+- hand: state 19 #10
+- hand: state 13 #19
+- hand: state 23 #17
+- hand: state 0 #6
+- hand: state 15 #13
+- hand: state 15 #4
+- hand: state 3 #0
+- hand: state 14 #23
+- hand: state 0 #10
+- hand: state 10 #14
+- hand: state 14 #17
+- hand: state 22 #2
+- hand: state 1 #11
+- hand: state 11 #1
+- hand: state 20 #0
+- hand: state 19 #21
+- hand: state 5 #20
+- hand: state 5 #9
+- hand: state 5 #17
+- hand: state 14 #21
+- hand: state 7 #20
+- hand: state 4 #0
+- hand: state 5 #14
+- hand: state 9 #15
+- hand: state 11 #2
+- hand: state 6 #1
+- hand: state 19 #16
+- hand: state 13 #17
+- hand: state 3 #15
+- hand: state 6 #15
+- hand: state 9 #1
+- hand: state 4 #6
+- hand: state 2 #13
+- hand: state 0 #20
+- hand: state 3 #6
+- hand: state 6 #5
+- hand: state 17 #11
+- hand: state 10 #22
+- hand: state 12 #13
+- hand: state -1 #13
+- hand: state 0 #3
+- hand: state 0 #5
+- hand: state 23 #1
+- hand: state 22 #20
+- hand: state 2 #10
+- hand: state -1 #7
+- hand: state 13 #16
+- hand: state -1 #17
+- hand: state 13 #10
+- hand: state 21 #12
+- hand: state 20 #22
+- hand: state 13 #1
+- hand: state 17 #4
+- hand: state 5 #1
+- hand: state 18 #14
+- hand: state 12 #11
+- hand: state 12 #3
+- hand: state 4 #13
+- hand: state 16 #7
+- hand: state 7 #1
+- hand: state 22 #0
+- hand: state 24 #16
+- hand: state 24 #13
+- hand: state 6 #22
+- hand: state 19 #8
+- hand: state 10 #4
+- hand: state 18 #21
+- hand: state 12 #19
+- hand: state 1 #0
+- hand: state 5 #3
+- hand: state 16 #18
+- hand: state 15 #1
+- hand: state 23 #12
+- hand: state 23 #5
+- hand: state 23 #11
+- hand: state 12 #15
+- hand: state 21 #19
+- hand: state 22 #5
+- hand: state 12 #6
+- hand: state 2 #1
+- hand: state 24 #14
+- hand: state 23 #15
+- hand: state 22 #13
+- hand: state 7 #13
+- hand: state 11 #6
+- hand: state 2 #21
+- hand: state 3 #1
+- hand: state 20 #2
+- hand: state 9 #6
+- hand: state 10 #10
+- hand: state 9 #16
+- hand: state 15 #17
+- hand: state 5 #15
+- hand: state 4 #2
+- hand: state 9 #22
+- hand: state 1 #6
+- hand: state 9 #5
+- hand: state 8 #16
+- hand: state 16 #1
+- hand: state 7 #3
+- hand: state 20 #14
+- hand: state 16 #14
+- hand: state 19 #11
+- hand: state 11 #3
+- hand: state 20 #5
+- hand: state 3 #2
+- hand: state 8 #7
+- hand: state 18 #6
+- hand: state 24 #3
+- hand: state 17 #22
+- hand: state 13 #0
+- hand: state 12 #1
+- hand: state 10 #0
+- hand: state 8 #14
+- hand: state 8 #10
+- hand: state 19 #18
+- hand: state 3 #5
+- hand: state 18 #8
+- hand: state 4 #17
+- hand: state 18 #13
+- hand: state 12 #21
+- hand: state 11 #5
+- hand: state 3 #8
+- hand: state 8 #2
+- hand: state 12 #22
+- hand: state 24 #21
+- hand: state 12 #2
+- hand: state 19 #1
+- hand: state 3 #10
+- hand: state 24 #0
+- hand: state 15 #18
+- hand: state 23 #2
+- hand: state 16 #10
+- hand: state 7 #10
+- hand: state 2 #22
+- hand: state 2 #11
+- hand: state 0 #7
+- hand: state 16 #9
+- hand: state 12 #4
+- hand: state 18 #3
+- hand: state 15 #11
+- hand: state 22 #12
+- hand: state 8 #8
+- hand: state -1 #11
+- hand: state 18 #12
+- hand: state 6 #8
+- hand: state 7 #7
+- hand: state 9 #7
+- hand: state 17 #7
+- hand: state 21 #22
+- hand: state 6 #14
+- hand: state 5 #21
+- hand: state 4 #7
+- hand: state -1 #6
+- hand: state 15 #21
+- hand: state 15 #14
+- hand: state 4 #19
+- hand: state 2 #20
+- hand: state 14 #9
+- hand: state 4 #22
+- hand: state 20 #20
+- hand: state 2 #4
+- hand: state 14 #3
+- hand: state 23 #4
+- hand: state 19 #6
+- hand: state 5 #22
+- hand: state 24 #6
+- hand: state 12 #17
+- hand: state 23 #19
+- hand: state 17 #21
+- hand: state 10 #20
+- hand: state 17 #19
+- hand: state 5 #5
+- hand: state 10 #5
+- hand: state -1 #16
+- hand: state 0 #22
+- hand: state 2 #2
+- hand: state 23 #3
+- hand: state 3 #20
+- hand: state 2 #18
+- hand: state 21 #8
+- hand: state 7 #18
+- hand: state 11 #21
+- hand: state 4 #9
+- hand: state 22 #22
+- hand: state 14 #5
+- hand: state 13 #9
+- hand: state -1 #4
+- hand: state 21 #7
+- hand: state -1 #21
+- hand: state 22 #23
+- hand: state 14 #20
+- hand: state 19 #19
+- hand: state 3 #23
+- hand: state 9 #23
+- hand: state 18 #15
+- hand: state 8 #4
+- hand: state 22 #9
+- hand: state 1 #15
+- hand: state 11 picture answer 0 2
+- hand: state 11 picture answer 1 2
+- hand: state 11 picture answer 2 2
+- hand: state 13 #5
+- hand: state 13 #23
+- hand: state 19 #7
+- hand: state 6 #12
+- hand: state 18 #5
+- hand: state 6 #20
+- hand: state 17 #15
+- hand: state 13 #12
+- hand: state 10 #3
+- hand: state 18 #2
+- hand: state 22 #6
+- hand: state 19 #2
+- hand: state 8 #13
+- hand: state 4 #14
+- hand: state 12 #10
+- hand: state 20 #1
+- hand: state 20 #8
+- hand: state 21 #21
+- hand: state 18 #7
+- hand: state 20 #21
+- hand: state 18 #18
+- hand: state 9 #21
+- hand: state 7 #9
+- hand: state 14 #8
+- hand: state 23 #7
+- hand: state 10 #23
+- hand: state 9 #3
+- hand: state -1 #0
+- hand: state 5 #2
+- hand: state 22 #8
+- hand: state 21 #4
+- hand: state 10 #9
+- hand: state 15 #7
+- hand: state 14 #10
+- hand: state 12 #23
+- hand: state 23 #23
+- hand: state 0 #23
+- hand: state 5 #7
+- hand: state 18 #22
+- hand: state 11 #17
+- hand: state 13 #7
+- hand: state 16 #3
+- hand: state 24 #10
+- hand: state 15 #9
+- hand: state 6 #10
+- hand: state 18 #20
+- hand: state 16 #2
+- hand: state 7 #4
+- hand: state 14 #22
+- hand: state 1 #23
+- hand: state 1 #22
+- hand: state 19 #9
+- hand: state 3 #14
+- hand: state 4 #5
+- hand: state 23 #0
+- hand: state 14 #14
+- hand: state 0 #12
+- hand: state 3 #12
+- hand: state 18 #16
+- hand: state 2 #9
+- hand: state 14 #11
+- hand: state -1 #18
+- hand: state 20 #13
+- hand: state 6 #0
+- hand: state 23 #9
+- hand: state 1 #13
+- hand: state -1 #1
+- hand: state 11 #20
+- hand: state 16 #20
+- hand: state 20 #4
+- hand: state 22 #11
+- hand: state 0 #15
+- hand: state 19 #14
+- hand: state 8 #6
+- hand: state 20 #16
+- hand: state 3 #11
+- hand: state 14 #19
+- hand: state 24 #5
+- hand: state 22 #3
+- hand: state 1 #17
+- hand: state 15 #5
+- hand: state 17 #9
+- hand: state -1 #23
+- hand: state 24 #23
+- hand: state 13 #13
+- hand: state -1 #2
+- hand: state 17 #23
+- hand: state 2 #0
+- hand: state 8 #9
+- hand: state 19 #12
+- hand: state 7 #19
+- hand: state 18 #4
+- hand: state 0 #4
+- hand: state 23 #18
+- hand: state 15 #2
+- hand: state 5 #18
+- hand: state 8 #17
+- hand: state 15 #12
+- hand: state 5 #23
+- hand: state 21 #9
+- hand: state 1 #14
+- hand: state 0 #17
+- hand: state 13 #20
+- hand: state 9 #19
+- hand: state 1 #8
+- hand: state -1 #5
+- hand: state 7 #15
+- hand: state 8 #11
+- hand: state 18 #9
+- hand: state 0 #18
+- hand: state 20 #3
+- hand: state 4 #23
+- hand: state 0 #11
+- hand: state 12 #0
+- hand: state 10 #11
+- hand: state 2 #7
+- hand: state 21 #20
+- hand: state 0 #13
+- hand: state -1 #10
+- hand: state -1 #8
+- hand: state 20 #15
+- hand: state 21 #14
+- hand: state 15 #16
+- hand: state 0 #16
+- hand: state 1 #1
+- hand: state 15 #20
+- hand: state 10 #21
+- hand: state 13 #11
+- hand: state 17 #20
+- hand: state 19 #22
+- hand: state 11 #8
+- hand: state 12 #16
+- hand: state 24 #17
+- hand: state 16 #16
+- hand: state 16 #0
+- hand: state 5 #8
+- hand: state 4 #18
+- hand: state 2 #14
+- hand: state 0 #14
+- hand: state 21 #18
+- hand: state 21 #1
+- hand: state 17 #5
+- hand: state 7 #0
+- hand: state 10 #15
+- hand: state 9 #18
+- hand: state 17 #6
+- hand: state 18 #17
+- hand: state 10 #2
+- hand: state 4 #15
+- hand: state 13 #2
+- hand: state 18 #19
+- hand: state 14 #18
+- hand: state 21 #16
+- hand: state 1 #12
+- hand: state 3 #7
+- hand: state 21 #6
+- hand: state 8 #12
+- hand: state 8 #22
+- hand: state 9 #0
+- hand: state 4 #3
+- hand: state 0 #19
+- hand: state 16 #23
+- hand: state 24 #19
+- hand: state 8 #5
+- hand: state 13 #21
+- hand: state 2 #8
+- hand: state 22 #7
+- hand: state 5 #16
+- hand: state 2 #5
+- hand: state 8 #18
+- hand: state 3 #17
+- hand: state 9 #13
+- hand: state 2 #15
+- hand: state 17 #8
+- hand: state 15 #22
+- hand: state 7 #21
+- hand: state 11 #16
+- hand: state 8 #21
+- hand: state 20 #19
+- hand: state 6 #11
+- hand: state 23 #16
+- hand: state 0 #9
+- hand: state 2 #17
+- hand: state 9 #8
+- hand: state 5 #4
+- hand: state 17 #16
+- hand: state 7 #16
+- hand: state 16 #12
+- hand: state 7 #23
+- hand: state 7 #12
+- hand: state 12 #20
+- hand: state -1 #19
+- hand: state 8 #23
+- hand: state 8 #1
+- hand: state 14 #0
+- hand: state 16 #13
+- hand: state 22 #17
+- hand: state 1 #21
+- hand: state 12 #8
+- hand: state 6 #2
+- hand: state 24 #7
+- hand: state 3 #22
+- hand: state 21 #2
+- hand: state 10 #16
+- hand: state -1 #12
+- hand: state 10 #7
+- hand: state 4 #4
+- hand: state 5 #11
+- hand: state 3 #9
+- hand: state 17 #13
+- hand: state 9 #17
+- hand: state 21 #17
+- hand: state 24 #9
+- hand: state 16 #21
+- hand: state 16 #6
+- hand: state 16 #5
+- hand: state 0 #0
+- hand: state 15 #6
+- hand: state 3 #16
+- hand: state 12 #14
+- hand: state 16 #8
+- hand: state 18 #23
+- hand: state -1 #15
+- hand: state 24 #4
+- hand: state 19 #23
+- hand: state 8 #0
+- hand: state 11 #23
+- hand: state 22 #1
+- hand: state 8 #15
+- hand: state 13 #15
+- hand: state 8 #20
+- hand: state 7 #2
+- hand: state 9 #2
+- hand: state 1 #3
+- hand: state 23 #21
+- hand: state 10 #13
+- hand: state 7 #17
+- hand: state 20 #9
+- hand: state 24 #11
+- hand: state 11 #13
+- hand: state 1 #7
+- hand: state 11 #19
+- hand: state 22 #10
+- hand: state 11 #7
+- hand: state 3 #21
+- hand: state 7 #6
+- hand: state 6 #3
+- hand: state 0 #21
+- hand: state 6 #17
+- hand: state 2 #19
+- hand: state 6 #18
+- hand: state 11 #12
+- hand: state 23 #10
+- hand: state 20 #12
+- hand: state 11 #10
+- hand: state 8 #3
+- hand: state 13 #8
+- hand: state 16 #22
+- hand: state 11 #22
+- hand: state 13 #22
+- hand: state 5 #10
+- hand: state -1 #20
+- hand: state 12 #5
+- hand: state 12 #18
+- hand: state 8 #19
+- hand: state 0 #2
+- hand: state 16 #15
+- hand: state 11 #4
+- hand: state 16 #19
+- hand: state -1 #3
+- hand: state 11 #9
+- hand: state 18 #10
+- hand: state 22 #18
+- hand: state 19 #13
+- hand: state 22 #19
+- hand: state 6 #7
+- hand: state 4 #11
+- hand: state 15 #10
+- hand: state 6 #16
+- hand: state 10 #8
+- hand: state 1 #20
+- hand: state 14 #7
+- hand: state 13 #6
+- hand: state 17 #0
+- hand: state 22 #21
+- hand: state 15 #23
+- hand: state 2 #16
+- hand: state 4 #21
+- hand: state 15 #8
+- hand: state 3 #13
+- hand: state 17 #18
+- hand: state 14 #2
+- hand: state 5 #19
+- hand: state 21 #10
+- hand: state 17 #1
+- hand: state 17 #17
+- hand: state 13 #14
+- hand: state 7 #11
+- hand: state 24 #8
+- hand: state 22 #14
+- hand: state 4 #10
+- hand: state 24 #12
+- hand: state 20 #23
+- hand: state 23 #6
+- hand: state 13 #18
+- hand: state 15 #15
+- hand: state 1 #9
+- hand: state 4 #16
+- hand: state 19 #0
+- hand: state 10 #1
+- hand: state 17 #2
+- hand: state 24 #20
+- hand: state 11 picture answer 0 3
+- hand: state 11 picture answer 1 3
+- hand: state 11 picture answer 2 3
+- the cases run 29 of 30 instructions
+
 ### FUN_8c0cbb08 (`8C0CBB08`, 10 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c0cbb08.json`
 - case 0
@@ -81169,6 +102485,21 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 46
 - case 99
 - the cases run 3 of 3 instructions
+
+### FUN_8c0cbb30 (`8C0CBB30`, 622 bytes, `src/FUN_8c0cbb30.c`)
+- equivalent on 5 development and 6 holdout cases, in `tests/FUN_8c0cbb30/FUN_8c0cbb30.json`
+- hand: every operation
+- hand: end 2
+- hand: 99 answers
+- hand: 100 answers
+- hand: first of each
+- hand: reverse
+- hand: end 1
+- hand: 99 later
+- hand: lasts
+- hand: 100 first
+- hand: mix
+- the cases run 16 of 19 instructions
 
 ### FUN_8c0cbde0 (`8C0CBDE0`, 224 bytes, `src/gen_dh.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_dh/FUN_8c0cbde0.json`
@@ -82216,9 +103547,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 78
 - the cases run 26 of 26 instructions
 
-### FUN_8c0cc970 (`8C0CC970`, 78 bytes, `src/gen_y.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_y/FUN_8c0cc970.json`
-- case 0
+### FUN_8c0cc970 (`8C0CC970`, 78 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0cc970.json`
 - case 0
 - case 1
 - case 2
@@ -82236,25 +103566,26 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 76
-- case 89
-- case 59
-- case 61
-- case 103
-- case 63
-- case 115
+- case 17
+- case 90
 - case 116
-- case 85
-- case 69
-- case 43
-- case 57
-- case 113
+- case 117
+- case 61
+- case 76
+- case 75
 - case 70
-- case 60
-- case 107
-- case 84
-- case 35
-- the cases run 39 of 39 instructions
+- case 57
+- case 114
+- case 93
+- case 111
+- case 40
+- case 43
+- case 72
+- case 98
+- case 104
+- case 69
+- case 63
+- the cases run 13 of 35 instructions
 
 ### FUN_8c0cc9dc (`8C0CC9DC`, 8 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c0cc9dc.json`
@@ -84510,45 +105841,21 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 94
 - the cases run 43 of 44 instructions
 
-### FUN_8c0ced1c (`8C0CED1C`, 310 bytes, `src/gen_cx.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cx/FUN_8c0ced1c.json`
-- case 0
-- case 2
-- case 4
-- case 6
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 16
-- case 18
-- case 21
-- case 24
-- case 25
-- case 26
-- case 27
-- case 28
-- case 29
-- case 68
-- case 107
-- case 78
-- case 41
-- case 84
-- case 44
-- case 73
-- case 115
-- case 40
-- case 152
-- case 129
-- case 94
-- case 110
-- case 104
-- case 52
-- case 64
-- case 133
-- case 97
-- the cases run 33 of 95 instructions
+### FUN_8c0ced1c (`8C0CED1C`, 310 bytes, `src/gen_jf.c`)
+- equivalent on 6 development and 6 holdout cases, in `tests/gen_jf/FUN_8c0ced1c.json`
+- state 12
+- state 12 drawn
+- first of the range
+- last of the range
+- below the range
+- state 0
+- middle of the range
+- above the range
+- state 11
+- state 13
+- negative state
+- state 12 again
+- the cases run 99 of 99 instructions
 
 ### FUN_8c0cee98 (`8C0CEE98`, 74 bytes, `src/gen_aa.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_aa/FUN_8c0cee98.json`
@@ -85487,8 +106794,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 125
 - the cases run 48 of 48 instructions
 
-### FUN_8c0d0010 (`8C0D0010`, 56 bytes, `src/gen_p.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_p/FUN_8c0d0010.json`
+### FUN_8c0d0010 (`8C0D0010`, 56 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/FUN_8c0d0010.json`
+- case 46
 - case 0
 - case 1
 - case 2
@@ -85506,29 +106814,29 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 17
-- case 86
-- case 38
-- case 92
-- case 45
-- case 60
-- case 79
-- case 113
-- case 69
-- case 75
+- case 83
+- case 42
+- case 85
+- case 49
+- case 50
 - case 106
-- case 61
-- case 114
-- case 52
-- case 117
-- case 105
-- case 68
-- case 64
+- case 96
+- case 91
+- case 109
 - case 78
+- case 89
+- case 102
+- case 101
+- case 39
+- case 88
+- case 58
+- case 119
+- case 112
 - the cases run 28 of 28 instructions
 
-### FUN_8c0d0068 (`8C0D0068`, 44 bytes, `src/gen_dj.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_dj/FUN_8c0d0068.json`
+### FUN_8c0d0068 (`8C0D0068`, 44 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/FUN_8c0d0068.json`
+- case 11
 - case 0
 - case 1
 - case 2
@@ -85540,31 +106848,30 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 8
 - case 9
 - case 10
-- case 11
 - case 12
 - case 13
 - case 14
 - case 15
 - case 16
 - case 17
-- case 54
-- case 52
-- case 87
-- case 42
-- case 49
-- case 36
-- case 89
+- case 113
+- case 44
+- case 90
 - case 45
-- case 66
-- case 77
-- case 85
-- case 95
-- case 86
+- case 106
+- case 92
+- case 103
+- case 117
+- case 105
+- case 82
+- case 110
+- case 42
 - case 115
-- case 107
-- case 43
-- case 84
-- case 37
+- case 95
+- case 55
+- case 88
+- case 36
+- case 47
 - the cases run 22 of 22 instructions
 
 ### FUN_8c0d00b0 (`8C0D00B0`, 62 bytes, `src/gen_n.c`)
@@ -85967,6 +107274,70 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 80
 - the cases run 45 of 45 instructions
 
+### FUN_8c0d0438 (`8C0D0438`, 946 bytes, `src/FUN_8c0d0438.c`)
+- equivalent on 30 development and 30 holdout cases, in `tests/FUN_8c0d0438/FUN_8c0d0438.json`
+- case 1
+- case 11
+- case 1
+- case 3
+- case 5
+- case 8
+- case 10
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: state 0 ret 0 frames 10 at 0.0 back 0 sum 0
+- hand: state 1 ret 0 frames 10 at 2.0 back 0 sum 0
+- hand: state 2 ret 1 frames 10 at 2.0 back 0 sum 1
+- hand: state 2 ret 0 frames 10 at 8.5 back 0 sum 2
+- hand: state 2 ret 1 frames 3 at 9.0 back 0 sum 3
+- hand: state 3 ret 0 frames 10 at 2.0 back 0 sum 5
+- hand: state 3 ret 1 frames 10 at 8.5 back 0 sum 6
+- hand: state 3 ret 0 frames 10 at 5.0 back 1 sum 7
+- hand: state 3 ret 1 frames 10 at 0.5 back 1 sum 9
+- hand: state 5 ret 0 frames 10 at 0 back 0 sum 12
+- hand: state 2 ret 0 frames -1 at 2.0 back 0 sum 4
+- hand: state 3 ret 0 frames -1 at 2.0 back 0 sum 1
+- case 27
+- case 0
+- case 2
+- case 4
+- case 7
+- case 9
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 29
+- case 31
+- case 33
+- case 35
+- hand: state 0 ret 0 frames 10 at 0.0 back 0 sum 0
+- hand: state 1 ret 0 frames 10 at 2.0 back 0 sum 0
+- hand: state 2 ret 1 frames 10 at 2.0 back 0 sum 1
+- hand: state 2 ret 0 frames 10 at 8.5 back 0 sum 2
+- hand: state 2 ret 1 frames 3 at 9.0 back 0 sum 3
+- hand: state 3 ret 0 frames 10 at 2.0 back 0 sum 5
+- hand: state 3 ret 1 frames 10 at 8.5 back 0 sum 6
+- hand: state 3 ret 0 frames 10 at 5.0 back 1 sum 7
+- hand: state 3 ret 1 frames 10 at 0.5 back 1 sum 9
+- hand: state 5 ret 0 frames 10 at 0 back 0 sum 12
+- hand: state 2 ret 0 frames -1 at 2.0 back 0 sum 4
+- hand: state 3 ret 0 frames -1 at 2.0 back 0 sum 1
+- the cases run 379 of 379 instructions
+
 ### FUN_8c0d07ec (`8C0D07EC`, 236 bytes, `src/gen_hl.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_hl/FUN_8c0d07ec.json`
 - rescue: empty case
@@ -86339,8 +107710,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 104
 - the cases run 19 of 19 instructions
 
-### FUN_8c0d1228 (`8C0D1228`, 84 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c0d1228.json`
+### FUN_8c0d1228 (`8C0D1228`, 84 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0d1228.json`
 - case 4
 - case 0
 - case 1
@@ -87978,12 +109349,68 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 100
 - the cases run 20 of 20 instructions
 
-### FUN_8c0d6674 (`8C0D6674`, 2684 bytes, `src/gen_gc.c`)
-- equivalent on 2 development and 1 holdout cases, in `tests/gen_gc/FUN_8c0d6674.json`
-- rescue: flips 8C0D70B4
-- rescue: flips 8C0D70B4
-- rescue: flips 8C0D70B4
-- the cases run 97 of 153 instructions
+### FUN_8c0d6674 (`8C0D6674`, 2684 bytes, `src/gen_jg.c`)
+- equivalent on 38 development and 21 holdout cases, in `tests/gen_jg/FUN_8c0d6674.json`
+- junk byte then end
+- start then end
+- FF01 unsupported
+- SOF1 unsupported
+- default marker then end
+- default marker fails
+- marker below the table
+- comment ok
+- comment fails
+- DRI ok
+- DRI fails
+- DQT ok
+- DHT ok
+- frame fails
+- frame no callback
+- frame callback fails
+- frame callback keeps going
+- frame callback stops
+- scan header fails
+- scan setup fails
+- scan 4:4 of every first kind
+- scan pairs
+- scan other pairs
+- scan singles
+- scan no components
+- empty scan
+- scan block 0 fails
+- scan block 1 fails
+- scan block 2 fails
+- scan block 3 fails
+- scan block 4 fails
+- scan block 5 fails
+- scan block 6 fails
+- scan block 7 fails
+- scan block 8 fails
+- scan block 9 fails
+- scan block 10 fails
+- scan block 11 fails
+- DQT fails
+- DHT fails
+- FFDC default
+- two junk bytes
+- SOF2 unsupported
+- SOF15 unsupported
+- wide scan with restarts
+- tall scan
+- pairs block 0 fails
+- pairs block 1 fails
+- pairs block 2 fails
+- pairs block 3 fails
+- mixed block 2 fails
+- mixed block 3 fails
+- mixed block 4 fails
+- mixed block 5 fails
+- single block 0 fails
+- single block 1 fails
+- single block 2 fails
+- block callback fails
+- end of scan fails
+- the cases run 157 of 159 instructions
 
 ### FUN_8c0d70f4 (`8C0D70F4`, 82 bytes, `src/gen_x.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_x/FUN_8c0d70f4.json`
@@ -88459,8 +109886,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 126
 - the cases run 38 of 45 instructions
 
-### FUN_8c0d7a98 (`8C0D7A98`, 1022 bytes, `src/gen_fu.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_fu/FUN_8c0d7a98.json`
+### FUN_8c0d7a98 (`8C0D7A98`, 1022 bytes, `src/gen_it.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_it/FUN_8c0d7a98.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 375 of 399 instructions
@@ -91379,8 +112806,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 141 of 151 instructions
 
-### FUN_8c0dc00c (`8C0DC00C`, 32 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0dc00c.json`
+### FUN_8c0dc00c (`8C0DC00C`, 32 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0dc00c.json`
 - case 1
 - case 0
 - case 2
@@ -91566,8 +112993,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 143 of 177 instructions
 
-### FUN_8c0dc43c (`8C0DC43C`, 32 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0dc43c.json`
+### FUN_8c0dc43c (`8C0DC43C`, 32 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0dc43c.json`
 - case 1
 - case 0
 - case 2
@@ -91732,8 +113159,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 116
 - the cases run 99 of 99 instructions
 
-### FUN_8c0dc7d0 (`8C0DC7D0`, 630 bytes, `src/gen_hb.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_hb/FUN_8c0dc7d0.json`
+### FUN_8c0dc7d0 (`8C0DC7D0`, 630 bytes, `src/gen_jc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jc/FUN_8c0dc7d0.json`
 - case 2
 - case 0
 - case 0
@@ -93118,8 +114545,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 86
 - the cases run 19 of 19 instructions
 
-### FUN_8c0de214 (`8C0DE214`, 108 bytes, `src/gen_ak.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/FUN_8c0de214.json`
+### FUN_8c0de214 (`8C0DE214`, 108 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0de214.json`
 - case 0
 - case 0
 - case 1
@@ -93806,8 +115233,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 108
 - the cases run 17 of 17 instructions
 
-### FUN_8c0def20 (`8C0DEF20`, 204 bytes, `src/gen_ce.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ce/FUN_8c0def20.json`
+### FUN_8c0def20 (`8C0DEF20`, 204 bytes, `src/gen_jf.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jf/FUN_8c0def20.json`
 - case 0
 - case 1
 - case 2
@@ -93826,25 +115253,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 51
+- case 137
+- case 112
+- case 43
 - case 128
-- case 148
-- case 83
-- case 56
-- case 100
-- case 109
-- case 106
-- case 90
-- case 104
+- case 61
+- case 102
 - case 151
-- case 87
-- case 134
-- case 40
-- case 45
-- case 79
-- case 115
-- case 153
-- the cases run 0 of 46 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
+- case 136
+- case 104
+- case 155
+- case 138
+- case 139
+- case 58
+- case 68
+- case 150
+- case 49
+- case 106
+- case 124
+- the cases run 19 of 46 instructions
 
 ### FUN_8c0df000 (`8C0DF000`, 64 bytes, `src/gen_n.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_n/FUN_8c0df000.json`
@@ -94005,6 +115432,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 104
 - case 56
 - the cases run 19 of 19 instructions
+
+### FUN_8c0df1a0 (`8C0DF1A0`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0df1a0.json`
+- case 4
+- case 5
+- case 6
+- case 8
+- case 9
+- case 12
+- case 13
+- case 15
+- case 18
+- case 21
+- case 23
+- case 24
+- case 26
+- case 28
+- case 30
+- case 31
+- case 32
+- case 34
+- case 105
+- case 157
+- case 109
+- case 152
+- case 122
+- case 120
+- case 156
+- case 100
+- case 88
+- case 143
+- case 136
+- case 85
+- case 89
+- case 81
+- case 159
+- case 128
+- case 91
+- case 119
+- the cases run 42 of 42 instructions
+
+### FUN_8c0df21c (`8C0DF21C`, 288 bytes, `src/gen_ge.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ge/FUN_8c0df21c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 144 of 144 instructions
+
+### FUN_8c0df3ac (`8C0DF3AC`, 76 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0df3ac.json`
+- case 1
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 107
+- case 146
+- case 48
+- case 113
+- case 133
+- case 103
+- case 43
+- case 158
+- case 88
+- case 144
+- case 141
+- case 127
+- case 52
+- case 114
+- case 79
+- case 155
+- case 142
+- case 119
+- the cases run 38 of 38 instructions
+
+### FUN_8c0df40c (`8C0DF40C`, 724 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c0df40c.json`
+- case 50
+- case 51
+- case 24
+- case 3
+- case 4
+- case 0
+- case 1
+- case 2
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 83
+- case 119
+- case 106
+- case 51
+- case 140
+- case 49
+- case 39
+- case 139
+- case 74
+- case 150
+- case 124
+- case 131
+- case 36
+- case 44
+- case 60
+- case 52
+- case 69
+- case 108
+- the cases run 338 of 362 instructions
+
+### FUN_8c0df768 (`8C0DF768`, 82 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0df768.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 38 instructions
 
 ### FUN_8c0df7e8 (`8C0DF7E8`, 280 bytes, `src/gen_cl.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cl/FUN_8c0df7e8.json`
@@ -95345,6 +116904,148 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 40 of 42 instructions
 
+### FUN_8c0e2404 (`8C0E2404`, 306 bytes, `src/gen_hy.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hy/FUN_8c0e2404.json`
+- case 8
+- case 6
+- case 7
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 21
+- case 23
+- case 24
+- case 28
+- case 147
+- case 92
+- case 152
+- case 109
+- case 89
+- case 150
+- case 156
+- case 81
+- case 101
+- case 95
+- case 114
+- case 138
+- case 91
+- case 148
+- case 112
+- case 149
+- case 132
+- case 97
+- the cases run 144 of 153 instructions
+
+### FUN_8c0e25b0 (`8C0E25B0`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0e25b0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 117
+- case 111
+- case 56
+- case 159
+- case 65
+- case 53
+- case 67
+- case 126
+- case 151
+- case 71
+- case 148
+- case 85
+- case 91
+- case 147
+- case 59
+- case 43
+- case 132
+- case 104
+- the cases run 18 of 18 instructions
+
+### FUN_8c0e25e0 (`8C0E25E0`, 426 bytes, `src/gen_hx.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hx/FUN_8c0e25e0.json`
+- case 1
+- case 3
+- case 2
+- case 0
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 98
+- case 108
+- case 97
+- case 155
+- case 92
+- case 68
+- case 130
+- case 79
+- case 91
+- case 52
+- case 76
+- case 70
+- case 37
+- case 104
+- case 135
+- case 78
+- case 153
+- case 62
+- the cases run 108 of 211 instructions
+
+### FUN_8c0e27e8 (`8C0E27E8`, 114 bytes, `src/gen_hz.c`)
+- equivalent on 6 development and 12 holdout cases, in `tests/gen_hz/FUN_8c0e27e8.json`
+- case 8
+- case 15
+- case 18
+- case 22
+- case 28
+- case 34
+- case 106
+- case 99
+- case 188
+- case 68
+- case 59
+- case 43
+- case 163
+- case 97
+- case 104
+- case 128
+- case 37
+- case 174
+- the cases run 22 of 53 instructions
+
 ### FUN_8c0e2890 (`8C0E2890`, 174 bytes, `src/gen_de.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_de/FUN_8c0e2890.json`
 - rescue: empty case
@@ -95470,6 +117171,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 53
 - case 64
 - the cases run 29 of 29 instructions
+
+### FUN_8c0e2a1c (`8C0E2A1C`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0e2a1c.json`
+- case 0
+- case 1
+- case 6
+- case 7
+- case 8
+- case 10
+- case 15
+- case 16
+- case 18
+- case 20
+- case 24
+- case 29
+- case 30
+- case 31
+- case 32
+- case 33
+- case 34
+- case 35
+- case 68
+- case 87
+- case 79
+- case 70
+- case 96
+- case 131
+- case 117
+- case 140
+- case 125
+- case 85
+- case 150
+- case 147
+- case 99
+- case 138
+- case 151
+- case 133
+- case 108
+- case 148
+- the cases run 42 of 42 instructions
+
+### FUN_8c0e2a98 (`8C0E2A98`, 352 bytes, `src/gen_ge.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ge/FUN_8c0e2a98.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 171 of 176 instructions
+
+### FUN_8c0e2c88 (`8C0E2C88`, 54 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0e2c88.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 86
+- case 146
+- case 142
+- case 115
+- case 71
+- case 43
+- case 73
+- case 154
+- case 149
+- case 36
+- case 41
+- case 145
+- case 102
+- case 52
+- case 100
+- case 55
+- case 135
+- case 76
+- the cases run 27 of 27 instructions
+
+### FUN_8c0e2cd4 (`8C0E2CD4`, 666 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c0e2cd4.json`
+- case 1
+- case 2
+- case 68
+- case 3
+- case 4
+- case 0
+- case 1
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 60
+- case 153
+- case 116
+- case 100
+- case 107
+- case 44
+- case 140
+- case 128
+- case 46
+- case 40
+- case 96
+- case 151
+- case 126
+- case 42
+- case 129
+- case 35
+- case 117
+- case 83
+- the cases run 273 of 333 instructions
+
+### FUN_8c0e2ff4 (`8C0E2FF4`, 90 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0e2ff4.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 42 instructions
 
 ### FUN_8c0e3080 (`8C0E3080`, 346 bytes, `src/gen_dw.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_dw/FUN_8c0e3080.json`
@@ -95775,45 +117608,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 147
 - the cases run 25 of 27 instructions
 
-### FUN_8c0e3894 (`8C0E3894`, 204 bytes, `src/gen_ce.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ce/FUN_8c0e3894.json`
-- case 0
-- case 1
-- case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 60
-- case 80
-- case 82
-- case 149
-- case 99
-- case 41
-- case 124
-- case 89
-- case 95
-- case 42
-- case 37
-- case 137
-- case 150
-- case 144
-- case 68
-- case 106
-- case 102
-- case 47
-- the cases run 15 of 41 instructions
+### FUN_8c0e3894 (`8C0E3894`, 204 bytes, `src/gen_jf.c`)
+- equivalent on 9 development and 6 holdout cases, in `tests/gen_jf/FUN_8c0e3894.json`
+- no object
+- empty stream
+- one-halfword tags then end
+- tag 8 patched
+- tag 8 high byte set
+- counted tags skipped
+- tags 64 and 65 skipped
+- unknown tag below the table stays
+- unknown tag above 65 stays
+- every skip kind
+- negative count
+- tag between 23 and 64 stays
+- tag 16 stays
+- tag 9 stays
+- end after skips
+- the cases run 44 of 44 instructions
 
 ### FUN_8c0e3968 (`8C0E3968`, 116 bytes, `src/gen_ai.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ai/FUN_8c0e3968.json`
@@ -96029,8 +117841,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 75
 - the cases run 101 of 131 instructions
 
-### FUN_8c0e4568 (`8C0E4568`, 38 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0e4568.json`
+### FUN_8c0e4568 (`8C0E4568`, 38 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0e4568.json`
 - case 0
 - case 1
 - case 2
@@ -96114,6 +117926,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 25 of 150 instructions
+
+### FUN_8c0e48b8 (`8C0E48B8`, 48 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0e48b8.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 63
+- case 78
+- case 59
+- case 57
+- case 104
+- case 98
+- case 113
+- case 72
+- case 62
+- case 116
+- case 64
+- case 105
+- case 107
+- case 54
+- case 118
+- case 45
+- case 40
+- case 49
+- the cases run 24 of 24 instructions
+
+### FUN_8c0e48f4 (`8C0E48F4`, 268 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0e48f4.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 32 of 126 instructions
 
 ### FUN_8c0e4a48 (`8C0E4A48`, 244 bytes, `src/gen_ct.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ct/FUN_8c0e4a48.json`
@@ -96240,8 +118098,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 16 of 34 instructions
 
-### FUN_8c0e4ec0 (`8C0E4EC0`, 46 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0e4ec0.json`
+### FUN_8c0e4ec0 (`8C0E4EC0`, 46 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0e4ec0.json`
 - case 0
 - case 1
 - case 2
@@ -97436,6 +119294,132 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 40 of 42 instructions
 
+### FUN_8c0e57dc (`8C0E57DC`, 330 bytes, `src/gen_hy.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hy/FUN_8c0e57dc.json`
+- case 0
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 16
+- case 17
+- case 19
+- case 129
+- case 103
+- case 85
+- case 117
+- case 65
+- case 79
+- case 68
+- case 144
+- case 112
+- case 55
+- case 142
+- case 58
+- case 100
+- case 78
+- case 125
+- case 158
+- case 104
+- case 110
+- the cases run 165 of 165 instructions
+
+### FUN_8c0e59a8 (`8C0E59A8`, 40 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0e59a8.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 54
+- case 136
+- case 159
+- case 83
+- case 71
+- case 117
+- case 61
+- case 128
+- case 108
+- case 121
+- case 102
+- case 112
+- case 92
+- case 140
+- case 155
+- case 89
+- case 37
+- case 48
+- the cases run 20 of 20 instructions
+
+### FUN_8c0e59dc (`8C0E59DC`, 254 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0e59dc.json`
+- case 43
+- case 120
+- case 1
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 99
+- case 79
+- case 127
+- case 106
+- case 78
+- case 43
+- case 77
+- case 154
+- case 92
+- case 69
+- case 88
+- case 42
+- case 90
+- case 44
+- case 107
+- case 100
+- case 144
+- case 137
+- the cases run 80 of 126 instructions
+
+### FUN_8c0e5b1c (`8C0E5B1C`, 116 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0e5b1c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 54 instructions
+
 ### FUN_8c0e5bc8 (`8C0E5BC8`, 258 bytes, `src/gen_cq.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_cq/FUN_8c0e5bc8.json`
 - rescue: empty case
@@ -98159,8 +120143,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 61
 - the cases run 35 of 35 instructions
 
-### FUN_8c0e6d9c (`8C0E6D9C`, 40 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0e6d9c.json`
+### FUN_8c0e6d9c (`8C0E6D9C`, 40 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0e6d9c.json`
 - case 0
 - case 1
 - case 2
@@ -98839,9 +120823,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 94
 - the cases run 16 of 16 instructions
 
-### FUN_8c0e712c (`8C0E712C`, 206 bytes, `src/gen_ce.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ce/FUN_8c0e712c.json`
-- case 0
+### FUN_8c0e712c (`8C0E712C`, 206 bytes, `src/gen_jf.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jf/FUN_8c0e712c.json`
+- case 11
 - case 0
 - case 1
 - case 2
@@ -98853,30 +120837,30 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 8
 - case 9
 - case 10
-- case 11
 - case 12
 - case 13
 - case 14
 - case 15
-- case 16
-- case 96
-- case 102
-- case 48
-- case 43
-- case 73
-- case 42
-- case 94
-- case 36
-- case 58
+- case 18
+- case 24
+- case 85
+- case 62
 - case 50
-- case 44
-- case 74
-- case 57
+- case 90
+- case 102
+- case 55
+- case 119
+- case 100
+- case 118
+- case 98
+- case 112
+- case 114
+- case 93
 - case 91
-- case 45
-- case 83
-- case 105
-- case 52
+- case 59
+- case 65
+- case 74
+- case 49
 - the cases run 33 of 67 instructions
 
 ### FUN_8c0e720c (`8C0E720C`, 326 bytes, `src/gen_dz.c`)
@@ -100881,6 +122865,132 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 88
 - the cases run 43 of 51 instructions
 
+### FUN_8c0e9f30 (`8C0E9F30`, 48 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0e9f30.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 38
+- case 74
+- case 119
+- case 57
+- case 51
+- case 40
+- case 75
+- case 84
+- case 79
+- case 62
+- case 39
+- case 85
+- case 109
+- case 115
+- case 117
+- case 54
+- case 44
+- case 69
+- the cases run 24 of 24 instructions
+
+### FUN_8c0e9f74 (`8C0E9F74`, 34 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0e9f74.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 113
+- case 56
+- case 58
+- case 48
+- case 115
+- case 46
+- case 112
+- case 43
+- case 106
+- case 40
+- case 73
+- case 100
+- case 86
+- case 72
+- case 79
+- case 47
+- case 98
+- case 44
+- the cases run 17 of 17 instructions
+
+### FUN_8c0e9f9c (`8C0E9F9C`, 322 bytes, `src/gen_hx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hx/FUN_8c0e9f9c.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 150 of 159 instructions
+
+### FUN_8c0ea15c (`8C0EA15C`, 4 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0ea15c.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 108
+- case 118
+- case 57
+- case 104
+- case 85
+- case 54
+- case 100
+- case 46
+- case 68
+- case 62
+- case 112
+- case 67
+- case 107
+- case 75
+- case 55
+- case 103
+- case 83
+- case 95
+- the cases run 2 of 2 instructions
+
 ### FUN_8c0ea160 (`8C0EA160`, 66 bytes, `src/gen_ab.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ab/FUN_8c0ea160.json`
 - case 1
@@ -101127,8 +123237,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 81
 - the cases run 75 of 75 instructions
 
-### FUN_8c0ea348 (`8C0EA348`, 70 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c0ea348.json`
+### FUN_8c0ea348 (`8C0EA348`, 70 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0ea348.json`
 - case 0
 - case 1
 - case 2
@@ -101477,6 +123587,138 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 49
 - the cases run 51 of 51 instructions
 
+### FUN_8c0eae3c (`8C0EAE3C`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0eae3c.json`
+- case 1
+- case 2
+- case 10
+- case 12
+- case 13
+- case 15
+- case 16
+- case 17
+- case 19
+- case 20
+- case 21
+- case 24
+- case 25
+- case 26
+- case 28
+- case 29
+- case 31
+- case 32
+- case 122
+- case 138
+- case 145
+- case 154
+- case 142
+- case 104
+- case 157
+- case 150
+- case 73
+- case 132
+- case 77
+- case 90
+- case 116
+- case 98
+- case 69
+- case 111
+- case 75
+- case 107
+- the cases run 42 of 42 instructions
+
+### FUN_8c0eaeb8 (`8C0EAEB8`, 344 bytes, `src/gen_ge.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ge/FUN_8c0eaeb8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 167 of 172 instructions
+
+### FUN_8c0eb0a0 (`8C0EB0A0`, 76 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0eb0a0.json`
+- case 1
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 78
+- case 114
+- case 132
+- case 52
+- case 56
+- case 45
+- case 65
+- case 79
+- case 58
+- case 48
+- case 141
+- case 112
+- case 74
+- case 80
+- case 37
+- case 42
+- case 92
+- case 55
+- the cases run 38 of 38 instructions
+
+### FUN_8c0eb100 (`8C0EB100`, 720 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c0eb100.json`
+- case 130
+- case 152
+- case 152
+- case 3
+- case 4
+- case 0
+- case 1
+- case 2
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 105
+- case 132
+- case 37
+- case 104
+- case 39
+- case 151
+- case 120
+- case 76
+- case 38
+- case 153
+- case 99
+- case 65
+- case 150
+- case 95
+- case 140
+- case 101
+- case 88
+- case 44
+- the cases run 336 of 360 instructions
+
+### FUN_8c0eb450 (`8C0EB450`, 82 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0eb450.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 17 of 38 instructions
+
 ### FUN_8c0eb4d0 (`8C0EB4D0`, 346 bytes, `src/gen_dw.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_dw/FUN_8c0eb4d0.json`
 - rescue: empty case
@@ -101602,6 +123844,155 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 96
 - case 72
 - the cases run 20 of 20 instructions
+
+### FUN_8c0eb718 (`8C0EB718`, 84 bytes, `src/gen_jd.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jd/FUN_8c0eb718.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 40 of 42 instructions
+
+### FUN_8c0eb794 (`8C0EB794`, 294 bytes, `src/gen_he.c`)
+- equivalent on 18 development and 13 holdout cases, in `tests/gen_he/FUN_8c0eb794.json`
+- case 0
+- case 19
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 15
+- case 17
+- case 21
+- case 23
+- case 131
+- case 137
+- case 151
+- case 158
+- case 134
+- case 150
+- case 133
+- case 155
+- case 135
+- case 126
+- case 144
+- case 141
+- case 140
+- the cases run 147 of 147 instructions
+
+### FUN_8c0eb930 (`8C0EB930`, 40 bytes, `src/gen_jd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0eb930.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 119
+- case 131
+- case 38
+- case 146
+- case 152
+- case 94
+- case 123
+- case 83
+- case 67
+- case 85
+- case 148
+- case 106
+- case 98
+- case 97
+- case 82
+- case 110
+- case 53
+- case 142
+- the cases run 20 of 20 instructions
+
+### FUN_8c0eb964 (`8C0EB964`, 232 bytes, `src/gen_ge.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ge/FUN_8c0eb964.json`
+- case 34
+- case 41
+- case 2
+- case 3
+- case 34
+- case 4
+- case 0
+- case 1
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 146
+- case 66
+- case 78
+- case 53
+- case 126
+- case 104
+- case 128
+- case 154
+- case 49
+- case 56
+- case 153
+- case 46
+- case 99
+- case 86
+- case 132
+- case 44
+- case 107
+- case 35
+- the cases run 97 of 116 instructions
+
+### FUN_8c0eba80 (`8C0EBA80`, 116 bytes, `src/gen_jd.c`)
+- equivalent on 6 development and 18 holdout cases, in `tests/gen_jd/FUN_8c0eba80.json`
+- case 3
+- case 4
+- case 12
+- case 27
+- case 33
+- case 34
+- case 276
+- case 118
+- case 103
+- case 106
+- case 109
+- case 251
+- case 51
+- case 198
+- case 70
+- case 178
+- case 308
+- case 147
+- case 234
+- case 289
+- case 148
+- case 160
+- case 189
+- case 174
+- the cases run 22 of 54 instructions
 
 ### FUN_8c0ebb28 (`8C0EBB28`, 236 bytes, `src/gen_ca.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ca/FUN_8c0ebb28.json`
@@ -101821,8 +124212,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 138
 - the cases run 46 of 49 instructions
 
-### FUN_8c0ebea0 (`8C0EBEA0`, 32 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0ebea0.json`
+### FUN_8c0ebea0 (`8C0EBEA0`, 32 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0ebea0.json`
 - case 1
 - case 0
 - case 2
@@ -101872,6 +124263,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 55 of 55 instructions
+
+### FUN_8c0ec0c4 (`8C0EC0C4`, 32 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0ec0c4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 45
+- case 103
+- case 116
+- case 118
+- case 81
+- case 80
+- case 43
+- case 106
+- case 94
+- case 64
+- case 97
+- case 114
+- case 50
+- case 93
+- case 66
+- case 117
+- case 42
+- the cases run 16 of 16 instructions
+
+### FUN_8c0ec0ec (`8C0EC0EC`, 104 bytes, `src/gen_ia.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ia/FUN_8c0ec0ec.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 52 of 52 instructions
 
 ### FUN_8c0ec1cc (`8C0EC1CC`, 46 bytes, `src/gen_h.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_h/FUN_8c0ec1cc.json`
@@ -102408,8 +124845,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 113
 - the cases run 53 of 53 instructions
 
-### FUN_8c0ecc40 (`8C0ECC40`, 78 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c0ecc40.json`
+### FUN_8c0ecc40 (`8C0ECC40`, 78 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0ecc40.json`
 - case 0
 - case 1
 - case 2
@@ -102620,8 +125057,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 98 of 98 instructions
 
-### FUN_8c0ed8b0 (`8C0ED8B0`, 62 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c0ed8b0.json`
+### FUN_8c0ed8b0 (`8C0ED8B0`, 62 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0ed8b0.json`
 - case 0
 - case 1
 - case 2
@@ -102998,8 +125435,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 101
 - the cases run 68 of 68 instructions
 
-### FUN_8c0ee440 (`8C0EE440`, 46 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0ee440.json`
+### FUN_8c0ee440 (`8C0EE440`, 46 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0ee440.json`
 - case 1
 - case 0
 - case 2
@@ -103587,8 +126024,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 99
 - the cases run 103 of 103 instructions
 
-### FUN_8c0ef054 (`8C0EF054`, 496 bytes, `src/gen_he.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_he/FUN_8c0ef054.json`
+### FUN_8c0ef054 (`8C0EF054`, 496 bytes, `src/gen_jc.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jc/FUN_8c0ef054.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 83 of 85 instructions
@@ -103599,8 +126036,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 16 of 34 instructions
 
-### FUN_8c0ef320 (`8C0EF320`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0ef320.json`
+### FUN_8c0ef320 (`8C0EF320`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0ef320.json`
 - case 0
 - case 1
 - case 2
@@ -103697,8 +126134,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 16 of 34 instructions
 
-### FUN_8c0ef6c0 (`8C0EF6C0`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0ef6c0.json`
+### FUN_8c0ef6c0 (`8C0EF6C0`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0ef6c0.json`
 - case 0
 - case 1
 - case 2
@@ -104560,8 +126997,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 16 of 34 instructions
 
-### FUN_8c0f0848 (`8C0F0848`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0f0848.json`
+### FUN_8c0f0848 (`8C0F0848`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0f0848.json`
 - case 0
 - case 1
 - case 2
@@ -104944,8 +127381,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 16 of 34 instructions
 
-### FUN_8c0f11f0 (`8C0F11F0`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0f11f0.json`
+### FUN_8c0f11f0 (`8C0F11F0`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0f11f0.json`
 - case 0
 - case 1
 - case 2
@@ -104989,6 +127426,132 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 40 of 42 instructions
+
+### FUN_8c0f12a0 (`8C0F12A0`, 214 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0f12a0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 14
+- case 15
+- case 18
+- case 20
+- case 21
+- case 117
+- case 93
+- case 79
+- case 98
+- case 159
+- case 102
+- case 110
+- case 107
+- case 84
+- case 129
+- case 95
+- case 113
+- case 146
+- case 68
+- case 124
+- case 99
+- case 150
+- case 140
+- the cases run 107 of 107 instructions
+
+### FUN_8c0f13c4 (`8C0F13C4`, 40 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0f13c4.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 86
+- case 101
+- case 49
+- case 118
+- case 139
+- case 112
+- case 102
+- case 131
+- case 114
+- case 105
+- case 94
+- case 59
+- case 70
+- case 45
+- case 50
+- case 87
+- case 136
+- case 72
+- the cases run 20 of 20 instructions
+
+### FUN_8c0f13f8 (`8C0F13F8`, 214 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0f13f8.json`
+- case 1
+- case 16
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 58
+- case 114
+- case 110
+- case 145
+- case 104
+- case 125
+- case 54
+- case 93
+- case 86
+- case 40
+- case 80
+- case 37
+- case 47
+- case 148
+- case 144
+- case 151
+- case 48
+- case 142
+- the cases run 72 of 107 instructions
+
+### FUN_8c0f1500 (`8C0F1500`, 116 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0f1500.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 54 instructions
 
 ### FUN_8c0f15a8 (`8C0F15A8`, 162 bytes, `src/gen_bu.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_bu/FUN_8c0f15a8.json`
@@ -105087,6 +127650,132 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - rescue: empty case
 - the cases run 40 of 42 instructions
+
+### FUN_8c0f1794 (`8C0F1794`, 244 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0f1794.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 14
+- case 15
+- case 16
+- case 18
+- case 19
+- case 116
+- case 63
+- case 78
+- case 93
+- case 58
+- case 130
+- case 127
+- case 112
+- case 141
+- case 64
+- case 149
+- case 91
+- case 155
+- case 80
+- case 132
+- case 102
+- case 96
+- case 61
+- the cases run 122 of 122 instructions
+
+### FUN_8c0f18e8 (`8C0F18E8`, 40 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0f18e8.json`
+- case 1
+- case 0
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 137
+- case 127
+- case 120
+- case 54
+- case 151
+- case 72
+- case 37
+- case 148
+- case 149
+- case 146
+- case 96
+- case 49
+- case 48
+- case 104
+- case 116
+- case 141
+- case 142
+- case 132
+- the cases run 20 of 20 instructions
+
+### FUN_8c0f191c (`8C0F191C`, 330 bytes, `src/gen_hx.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hx/FUN_8c0f191c.json`
+- case 109
+- case 2
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 36
+- case 33
+- case 38
+- case 80
+- case 138
+- case 41
+- case 106
+- case 110
+- case 150
+- case 129
+- case 139
+- case 65
+- case 67
+- case 141
+- case 99
+- case 122
+- case 71
+- case 62
+- the cases run 79 of 164 instructions
+
+### FUN_8c0f1abc (`8C0F1ABC`, 88 bytes, `src/gen_hz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_hz/FUN_8c0f1abc.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 16 of 41 instructions
 
 ### FUN_8c0f1b40 (`8C0F1B40`, 178 bytes, `src/gen_fw.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_fw/FUN_8c0f1b40.json`
@@ -105334,8 +128023,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 80
 - the cases run 45 of 52 instructions
 
-### FUN_8c0f1e14 (`8C0F1E14`, 1154 bytes, `src/gen_hp.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_hp/FUN_8c0f1e14.json`
+### FUN_8c0f1e14 (`8C0F1E14`, 1154 bytes, `src/gen_it.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_it/FUN_8c0f1e14.json`
 - case 0
 - case 1
 - case 3
@@ -105354,24 +128043,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 16
 - case 17
 - case 18
-- case 52
-- case 135
-- case 65
-- case 156
-- case 153
-- case 100
-- case 146
-- case 122
-- case 124
-- case 40
-- case 73
-- case 117
-- case 78
+- case 107
+- case 57
+- case 36
+- case 79
 - case 123
-- case 50
-- case 58
-- case 60
+- case 121
 - case 127
+- case 49
+- case 144
+- case 133
+- case 130
+- case 41
+- case 126
+- case 56
+- case 113
+- case 142
+- case 70
+- case 53
 - the cases run 29 of 514 instructions
 
 ### FUN_8c0f22d8 (`8C0F22D8`, 104 bytes, `src/gen_dm.c`)
@@ -105779,6 +128468,72 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 45
 - case 68
 - the cases run 2 of 2 instructions
+
+### FUN_8c0f4288 (`8C0F4288`, 150 bytes, `src/FUN_8c0f4288.c`)
+- equivalent on 31 development and 31 holdout cases, in `tests/FUN_8c0f4288/FUN_8c0f4288.json`
+- case 0
+- case 1
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: state 0, calls 0 0, value 0.1
+- hand: state 1, calls 0 0, value 0.1
+- hand: state 2, calls 0 0, value 0.1
+- hand: state 2, calls 0 0, value 0.4999999
+- hand: state 2, calls 0 0, value 9.0
+- hand: state 2, calls 0 1, value 0.1
+- hand: state 2, calls 0 1, value 0.4999999
+- hand: state 2, calls 0 1, value 9.0
+- hand: state 2, calls 1 0, value 0.1
+- hand: state 2, calls 1 0, value 0.4999999
+- hand: state 2, calls 1 0, value 9.0
+- hand: state 3, calls 0 0, value 0.1
+- hand: state 4, calls 0 0, value 0.1
+- case 3
+- case 2
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- hand: state 0, calls 0 0, value 0.45
+- hand: state 1, calls 0 0, value 0.45
+- hand: state 2, calls 0 0, value 0.45
+- hand: state 2, calls 0 0, value 0.4999999
+- hand: state 2, calls 0 0, value 9.0
+- hand: state 2, calls 0 1, value 0.45
+- hand: state 2, calls 0 1, value 0.4999999
+- hand: state 2, calls 0 1, value 9.0
+- hand: state 2, calls 1 0, value 0.45
+- hand: state 2, calls 1 0, value 0.4999999
+- hand: state 2, calls 1 0, value 9.0
+- hand: state 3, calls 0 0, value 0.45
+- hand: state 4, calls 0 0, value 0.45
+- the cases run 17 of 18 instructions
 
 ### FUN_8c0f4334 (`8C0F4334`, 190 bytes, `src/gen_gq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gq/FUN_8c0f4334.json`
@@ -106520,9 +129275,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 125
 - the cases run 15 of 28 instructions
 
-### FUN_8c0f5c10 (`8C0F5C10`, 182 bytes, `src/gen_cf.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cf/FUN_8c0f5c10.json`
-- case 0
+### FUN_8c0f5c10 (`8C0F5C10`, 182 bytes, `src/gen_jh.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jh/FUN_8c0f5c10.json`
+- case 3
 - case 0
 - case 1
 - case 2
@@ -106540,25 +129295,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 54
-- case 55
-- case 63
-- case 35
-- case 73
-- case 144
-- case 118
-- case 37
-- case 103
-- case 131
-- case 143
-- case 116
-- case 140
-- case 105
-- case 60
 - case 80
+- case 85
+- case 123
+- case 64
+- case 121
+- case 37
+- case 72
+- case 109
+- case 74
 - case 99
-- case 71
-- the cases run 22 of 90 instructions
+- case 47
+- case 84
+- case 135
+- case 134
+- case 108
+- case 129
+- case 131
+- case 95
+- the cases run 32 of 91 instructions
 
 ### FUN_8c0f5d18 (`8C0F5D18`, 76 bytes, `src/gen_y.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_y/FUN_8c0f5d18.json`
@@ -106938,6 +129693,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 58
 - the cases run 17 of 17 instructions
 
+### FUN_8c0f6224 (`8C0F6224`, 816 bytes, `src/FUN_8c0f6224.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c0f6224/FUN_8c0f6224.json`
+- hand: types 0 to 17
+- hand: types 18 to 36
+- hand: none
+- hand: negative and mixed
+- hand: empty list
+- hand: reverse
+- the cases run 70 of 70 instructions
+
 ### FUN_8c0f6558 (`8C0F6558`, 42 bytes, `src/gen_h.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_h/FUN_8c0f6558.json`
 - case 0
@@ -107274,9 +130039,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 154
 - the cases run 15 of 28 instructions
 
-### FUN_8c0f6aa8 (`8C0F6AA8`, 182 bytes, `src/gen_cv.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cv/FUN_8c0f6aa8.json`
-- case 0
+### FUN_8c0f6aa8 (`8C0F6AA8`, 182 bytes, `src/gen_jh.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jh/FUN_8c0f6aa8.json`
+- case 3
 - case 0
 - case 1
 - case 2
@@ -107294,25 +130059,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 123
-- case 108
-- case 43
-- case 37
-- case 131
-- case 107
+- case 38
 - case 148
 - case 77
-- case 55
-- case 100
-- case 121
-- case 44
 - case 45
-- case 150
-- case 94
-- case 133
+- case 78
+- case 118
 - case 58
-- case 145
-- the cases run 22 of 90 instructions
+- case 63
+- case 46
+- case 132
+- case 81
+- case 111
+- case 147
+- case 37
+- case 101
+- case 91
+- case 108
+- case 137
+- the cases run 32 of 91 instructions
 
 ### FUN_8c0f6bb0 (`8C0F6BB0`, 76 bytes, `src/gen_y.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_y/FUN_8c0f6bb0.json`
@@ -107360,8 +130125,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 6 of 21 instructions
 
-### FUN_8c0f6c3c (`8C0F6C3C`, 406 bytes, `src/gen_do.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_do/FUN_8c0f6c3c.json`
+### FUN_8c0f6c3c (`8C0F6C3C`, 406 bytes, `src/gen_jc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jc/FUN_8c0f6c3c.json`
+- case 0
 - case 0
 - case 0
 - case 1
@@ -107379,26 +130145,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 13
 - case 14
 - case 15
-- case 16
-- case 46
-- case 146
-- case 149
-- case 97
+- case 42
+- case 53
+- case 139
+- case 94
+- case 153
+- case 150
+- case 74
+- case 114
+- case 37
+- case 91
+- case 90
+- case 124
+- case 49
+- case 104
+- case 158
+- case 154
+- case 47
 - case 123
-- case 92
-- case 36
-- case 81
-- case 119
-- case 79
-- case 88
-- case 96
-- case 117
-- case 48
-- case 68
-- case 144
-- case 51
-- case 130
-- the cases run 51 of 94 instructions
+- the cases run 53 of 95 instructions
 
 ### FUN_8c0f6e3c (`8C0F6E3C`, 68 bytes, `src/gen_aa.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_aa/FUN_8c0f6e3c.json`
@@ -107853,8 +130618,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 146
 - the cases run 189 of 189 instructions
 
-### FUN_8c0f7ae8 (`8C0F7AE8`, 336 bytes, `src/gen_dy.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_dy/FUN_8c0f7ae8.json`
+### FUN_8c0f7ae8 (`8C0F7AE8`, 336 bytes, `src/gen_iu.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_iu/FUN_8c0f7ae8.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 168 of 168 instructions
@@ -107985,6 +130750,83 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 116
 - the cases run 120 of 137 instructions
 
+### FUN_8c0f8014 (`8C0F8014`, 1624 bytes, `src/FUN_8c0f8014.c`)
+- equivalent on 18 development and 55 holdout cases, in `tests/FUN_8c0f8014/FUN_8c0f8014.json`
+- case 97
+- case 33
+- case 26
+- case 0
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 28
+- case 30
+- case 94
+- case 7
+- case 54
+- case 1
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 27
+- case 29
+- case 31
+- state 0 without panel
+- state 1 busy 0 fade done
+- state 1 busy 1 fade done
+- state 2 busy 0 fade done
+- state 2 busy 1 fade done
+- state 1 still fading
+- confirm
+- cancel
+- direction 40 same twice
+- direction 40 changes
+- direction 40 second answer new
+- direction 80 same twice
+- direction 80 changes
+- direction 80 second answer new
+- direction 10 same twice
+- direction 10 changes
+- direction 10 second answer new
+- direction 20 same twice
+- direction 20 changes
+- direction 20 second answer new
+- state 3 nothing
+- state 5 done
+- state 5 fading
+- state 4
+- state -1
+- leave back
+- leave dir 8
+- leave dir 0
+- leave dir 1
+- leave dir 2
+- leave dir 3
+- leave dir 4
+- leave dir 5
+- leave dir 6
+- leave dir 7
+- leave dir 9
+- leave dir -2
+- the cases run 71 of 72 instructions
+
 ### FUN_8c0f8680 (`8C0F8680`, 8 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c0f8680.json`
 - case 0
@@ -108105,8 +130947,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 101
 - the cases run 13 of 13 instructions
 
-### FUN_8c0f87c0 (`8C0F87C0`, 1876 bytes, `src/gen_fh.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_fh/FUN_8c0f87c0.json`
+### FUN_8c0f87c0 (`8C0F87C0`, 1876 bytes, `src/gen_it.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_it/FUN_8c0f87c0.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 350 of 602 instructions
@@ -108535,8 +131377,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 20 of 58 instructions
 
-### FUN_8c0f9960 (`8C0F9960`, 46 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0f9960.json`
+### FUN_8c0f9960 (`8C0F9960`, 46 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0f9960.json`
 - case 0
 - case 1
 - case 2
@@ -109251,8 +132093,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 42 of 42 instructions
 
-### FUN_8c0fd44c (`8C0FD44C`, 48 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c0fd44c.json`
+### FUN_8c0fd44c (`8C0FD44C`, 48 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0fd44c.json`
 - case 0
 - case 1
 - case 2
@@ -109371,6 +132213,92 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 45
 - the cases run 32 of 32 instructions
 
+### FUN_8c0fd538 (`8C0FD538`, 68 bytes, `src/gen_hz.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_hz/FUN_8c0fd538.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 70
+- case 45
+- case 36
+- case 59
+- case 107
+- case 84
+- case 93
+- case 81
+- case 41
+- case 99
+- case 42
+- case 62
+- case 50
+- case 94
+- case 92
+- case 43
+- case 103
+- case 119
+- the cases run 34 of 34 instructions
+
+### FUN_8c0fd590 (`8C0FD590`, 50 bytes, `src/gen_ib.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_ib/FUN_8c0fd590.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 25 of 25 instructions
+
+### FUN_8c0fd5d0 (`8C0FD5D0`, 4 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c0fd5d0.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 104
+- case 44
+- case 98
+- case 115
+- case 117
+- case 57
+- case 56
+- case 77
+- case 60
+- case 42
+- case 111
+- case 80
+- case 63
+- case 90
+- case 82
+- case 96
+- case 62
+- case 84
+- the cases run 2 of 2 instructions
+
 ### FUN_8c0fd5e0 (`8C0FD5E0`, 60 bytes, `src/gen_n.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_n/FUN_8c0fd5e0.json`
 - case 0
@@ -109451,8 +132379,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 36
 - the cases run 14 of 14 instructions
 
-### FUN_8c0fd654 (`8C0FD654`, 70 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c0fd654.json`
+### FUN_8c0fd654 (`8C0FD654`, 70 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/FUN_8c0fd654.json`
 - case 1
 - case 0
 - case 2
@@ -109971,8 +132899,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 51
 - the cases run 6 of 6 instructions
 
-### FUN_8c0fde74 (`8C0FDE74`, 874 bytes, `src/gen_ha.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ha/FUN_8c0fde74.json`
+### FUN_8c0fde74 (`8C0FDE74`, 874 bytes, `src/gen_jb.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jb/FUN_8c0fde74.json`
 - case 3
 - case 3
 - case 0
@@ -110211,8 +133139,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 141
 - the cases run 48 of 48 instructions
 
-### FUN_8c0ff290 (`8C0FF290`, 38 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c0ff290.json`
+### FUN_8c0ff290 (`8C0FF290`, 38 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c0ff290.json`
 - case 0
 - case 1
 - case 2
@@ -111418,8 +134346,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 16 of 38 instructions
 
-### FUN_8c101298 (`8C101298`, 56 bytes, `src/gen_gw.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gw/FUN_8c101298.json`
+### FUN_8c101298 (`8C101298`, 56 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c101298.json`
 - case 0
 - case 1
 - case 2
@@ -111510,8 +134438,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 58
 - the cases run 47 of 57 instructions
 
-### FUN_8c1017d4 (`8C1017D4`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c1017d4.json`
+### FUN_8c1017d4 (`8C1017D4`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c1017d4.json`
 - case 0
 - case 1
 - case 2
@@ -111614,8 +134542,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 16 of 59 instructions
 
-### FUN_8c101d84 (`8C101D84`, 36 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c101d84.json`
+### FUN_8c101d84 (`8C101D84`, 36 bytes, `src/gen_ir.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ir/FUN_8c101d84.json`
 - case 0
 - case 1
 - case 2
@@ -116233,6 +139161,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - hand: one cut vertex
 - the cases run 128 of 128 instructions
 
+### FUN_8c233f24 (`8C233F24`, 764 bytes, `src/FUN_8c233f24.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c233f24/FUN_8c233f24.json`
+- hand: all inside
+- hand: some outside
+- hand: on the planes
+- hand: user words
+- hand: all outside
+- hand: one cut vertex
+- the cases run 359 of 359 instructions
+
 ### FUN_8c234238 (`8C234238`, 1152 bytes, `src/FUN_8c234238.c`)
 - equivalent on 5 development and 3 holdout cases, in `tests/FUN_8c234238/FUN_8c234238.json`
 - hand: all inside
@@ -116465,6 +139403,20 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - the cases run 53 of 55 instructions
 
+### FUN_8c235308 (`8C235308`, 112 bytes, `src/FUN_8c235308.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c235308/FUN_8c235308.json`
+- hand: 1 points 0
+- hand: 2 points 1
+- hand: 3 points 2
+- hand: 6 points 3
+- hand: 9 points 4
+- hand: 1 points 0
+- hand: 4 points 1
+- hand: 5 points 2
+- hand: 8 points 3
+- hand: 12 points 4
+- the cases run 56 of 56 instructions
+
 ### FUN_8c23537c (`8C23537C`, 110 bytes, `src/gen_ai.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ai/FUN_8c23537c.json`
 - case 15
@@ -116504,6 +139456,20 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 15
 - the cases run 53 of 55 instructions
+
+### FUN_8c2353f0 (`8C2353F0`, 124 bytes, `src/FUN_8c2353f0.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c2353f0/FUN_8c2353f0.json`
+- hand: 1 points 0
+- hand: 2 points 1
+- hand: 3 points 2
+- hand: 6 points 3
+- hand: 9 points 4
+- hand: 1 points 0
+- hand: 4 points 1
+- hand: 5 points 2
+- hand: 8 points 3
+- hand: 12 points 4
+- the cases run 62 of 62 instructions
 
 ### FUN_8c235474 (`8C235474`, 186 bytes, `src/FUN_8c235474.c`)
 - equivalent on 28 development and 18 holdout cases, in `tests/FUN_8c235474/FUN_8c235474.json`
@@ -119136,6 +142102,19 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 63
 - the cases run 217 of 400 instructions
 
+### FUN_8c251338 (`8C251338`, 954 bytes, `src/FUN_8c251338.c`)
+- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c251338/FUN_8c251338.json`
+- hand: all near-passing
+- hand: runs broken by one near vertex
+- hand: mixed near, two user words, flag set
+- hand: all failing near
+- hand: mixed near
+- hand: negative winding, flag set
+- hand: holdout mixed
+- hand: holdout three-vertex strips
+- hand: holdout runs
+- the cases run 445 of 445 instructions
+
 ### FUN_8c251700 (`8C251700`, 1232 bytes, `src/FUN_8c251700.c`)
 - equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c251700/FUN_8c251700.json`
 - hand: all near-passing
@@ -120932,6 +143911,60 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 94
 - the cases run 136 of 136 instructions
 
+### FUN_8c273cc0 (`8C273CC0`, 742 bytes, `src/FUN_8c273cc0.c`)
+- equivalent on 32 development and 18 holdout cases, in `tests/FUN_8c273cc0/FUN_8c273cc0.json`
+- case 22
+- case 22
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- hand: parallel 0 q 1 c 1 determinant case 0
+- hand: parallel 0 q 1 c 1 determinant case 0
+- hand: parallel 0 q 1 c 1 determinant case 0
+- hand: parallel 0 q 1 c 1 determinant case 0
+- hand: parallel 0 q 0 c 1 determinant case 0
+- hand: parallel 0 q 1 c 0 determinant case 0
+- hand: parallel 0 q 1 c 1 determinant case 1
+- hand: parallel 0 q 1 c 1 determinant case 1
+- hand: parallel 0 q 1 c 1 determinant case 2
+- hand: parallel 0 q 1 c 1 determinant case 2
+- hand: parallel 0 q 0 c 0 determinant case 2
+- hand: parallel 1 q 1 c 1 determinant case 0
+- hand: parallel 1 q 0 c 1 determinant case 0
+- hand: parallel 1 q 1 c 0 determinant case 0
+- case 2
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 36
+- the cases run 371 of 371 instructions
+
 ### FUN_8c27409c (`8C27409C`, 240 bytes, `src/FUN_8c27409c.c`)
 - equivalent on 30 development and 30 holdout cases, in `tests/FUN_8c27409c/FUN_8c27409c.json`
 - case 0
@@ -121347,6 +144380,20 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 39
 - case 67
 - the cases run 141 of 151 instructions
+
+### FUN_8c275af8 (`8C275AF8`, 124 bytes, `src/FUN_8c275af8.c`)
+- equivalent on 5 development and 5 holdout cases, in `tests/FUN_8c275af8/FUN_8c275af8.json`
+- hand: 1 points 0
+- hand: 3 points 1
+- hand: 6 points 2
+- hand: 4 points 3
+- hand: 1 points 4
+- hand: 2 points 5
+- hand: 8 points 6
+- hand: 5 points 7
+- hand: 1 points 8
+- hand: 12 points 9
+- the cases run 60 of 60 instructions
 
 ### FUN_8c275b88 (`8C275B88`, 88 bytes, `src/gen_dg.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_dg/FUN_8c275b88.json`
@@ -122831,6 +145878,1828 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 95
 - the cases run 18 of 18 instructions
 
+### FUN_8c278644 (`8C278644`, 40 bytes, `src/FUN_8c278644.c`)
+- equivalent on 4 development and 6 holdout cases, in `tests/FUN_8c278644/FUN_8c278644.json`
+- hand: first routine
+- hand: second routine
+- hand: other bits
+- hand: all bits
+- hand: h0
+- hand: h1
+- hand: h2
+- hand: h3
+- hand: h4
+- hand: h5
+- the cases run 20 of 20 instructions
+
+### FUN_8c27866c (`8C27866C`, 3584 bytes, `src/FUN_8c27866c.c`)
+- equivalent on 600 development and 600 holdout cases, in `tests/FUN_8c27866c/FUN_8c27866c.json`
+- hand: 0
+- hand: 1
+- hand: 2
+- hand: 3
+- hand: 4
+- hand: 5
+- hand: 6
+- hand: 7
+- hand: 8
+- hand: 9
+- hand: 10
+- hand: 11
+- hand: 12
+- hand: 13
+- hand: 14
+- hand: 15
+- hand: 16
+- hand: 17
+- hand: 18
+- hand: 19
+- hand: 20
+- hand: 21
+- hand: 22
+- hand: 23
+- hand: 24
+- hand: 25
+- hand: 26
+- hand: 27
+- hand: 28
+- hand: 29
+- hand: 30
+- hand: 31
+- hand: 32
+- hand: 33
+- hand: 34
+- hand: 35
+- hand: 36
+- hand: 37
+- hand: 38
+- hand: 39
+- hand: 40
+- hand: 41
+- hand: 42
+- hand: 43
+- hand: 44
+- hand: 45
+- hand: 46
+- hand: 47
+- hand: 48
+- hand: 49
+- hand: 50
+- hand: 51
+- hand: 52
+- hand: 53
+- hand: 54
+- hand: 55
+- hand: 56
+- hand: 57
+- hand: 58
+- hand: 59
+- hand: 60
+- hand: 61
+- hand: 62
+- hand: 63
+- hand: 64
+- hand: 65
+- hand: 66
+- hand: 67
+- hand: 68
+- hand: 69
+- hand: 70
+- hand: 71
+- hand: 72
+- hand: 73
+- hand: 74
+- hand: 75
+- hand: 76
+- hand: 77
+- hand: 78
+- hand: 79
+- hand: 80
+- hand: 81
+- hand: 82
+- hand: 83
+- hand: 84
+- hand: 85
+- hand: 86
+- hand: 87
+- hand: 88
+- hand: 89
+- hand: 90
+- hand: 91
+- hand: 92
+- hand: 93
+- hand: 94
+- hand: 95
+- hand: 96
+- hand: 97
+- hand: 98
+- hand: 99
+- hand: 100
+- hand: 101
+- hand: 102
+- hand: 103
+- hand: 104
+- hand: 105
+- hand: 106
+- hand: 107
+- hand: 108
+- hand: 109
+- hand: 110
+- hand: 111
+- hand: 112
+- hand: 113
+- hand: 114
+- hand: 115
+- hand: 116
+- hand: 117
+- hand: 118
+- hand: 119
+- hand: 120
+- hand: 121
+- hand: 122
+- hand: 123
+- hand: 124
+- hand: 125
+- hand: 126
+- hand: 127
+- hand: 128
+- hand: 129
+- hand: 130
+- hand: 131
+- hand: 132
+- hand: 133
+- hand: 134
+- hand: 135
+- hand: 136
+- hand: 137
+- hand: 138
+- hand: 139
+- hand: 140
+- hand: 141
+- hand: 142
+- hand: 143
+- hand: 144
+- hand: 145
+- hand: 146
+- hand: 147
+- hand: 148
+- hand: 149
+- hand: 150
+- hand: 151
+- hand: 152
+- hand: 153
+- hand: 154
+- hand: 155
+- hand: 156
+- hand: 157
+- hand: 158
+- hand: 159
+- hand: 160
+- hand: 161
+- hand: 162
+- hand: 163
+- hand: 164
+- hand: 165
+- hand: 166
+- hand: 167
+- hand: 168
+- hand: 169
+- hand: 170
+- hand: 171
+- hand: 172
+- hand: 173
+- hand: 174
+- hand: 175
+- hand: 176
+- hand: 177
+- hand: 178
+- hand: 179
+- hand: 180
+- hand: 181
+- hand: 182
+- hand: 183
+- hand: 184
+- hand: 185
+- hand: 186
+- hand: 187
+- hand: 188
+- hand: 189
+- hand: 190
+- hand: 191
+- hand: 192
+- hand: 193
+- hand: 194
+- hand: 195
+- hand: 196
+- hand: 197
+- hand: 198
+- hand: 199
+- hand: 200
+- hand: 201
+- hand: 202
+- hand: 203
+- hand: 204
+- hand: 205
+- hand: 206
+- hand: 207
+- hand: 208
+- hand: 209
+- hand: 210
+- hand: 211
+- hand: 212
+- hand: 213
+- hand: 214
+- hand: 215
+- hand: 216
+- hand: 217
+- hand: 218
+- hand: 219
+- hand: 220
+- hand: 221
+- hand: 222
+- hand: 223
+- hand: 224
+- hand: 225
+- hand: 226
+- hand: 227
+- hand: 228
+- hand: 229
+- hand: 230
+- hand: 231
+- hand: 232
+- hand: 233
+- hand: 234
+- hand: 235
+- hand: 236
+- hand: 237
+- hand: 238
+- hand: 239
+- hand: 240
+- hand: 241
+- hand: 242
+- hand: 243
+- hand: 244
+- hand: 245
+- hand: 246
+- hand: 247
+- hand: 248
+- hand: 249
+- hand: 250
+- hand: 251
+- hand: 252
+- hand: 253
+- hand: 254
+- hand: 255
+- hand: 256
+- hand: 257
+- hand: 258
+- hand: 259
+- hand: 260
+- hand: 261
+- hand: 262
+- hand: 263
+- hand: 264
+- hand: 265
+- hand: 266
+- hand: 267
+- hand: 268
+- hand: 269
+- hand: 270
+- hand: 271
+- hand: 272
+- hand: 273
+- hand: 274
+- hand: 275
+- hand: 276
+- hand: 277
+- hand: 278
+- hand: 279
+- hand: 280
+- hand: 281
+- hand: 282
+- hand: 283
+- hand: 284
+- hand: 285
+- hand: 286
+- hand: 287
+- hand: 288
+- hand: 289
+- hand: 290
+- hand: 291
+- hand: 292
+- hand: 293
+- hand: 294
+- hand: 295
+- hand: 296
+- hand: 297
+- hand: 298
+- hand: 299
+- hand: 300
+- hand: 301
+- hand: 302
+- hand: 303
+- hand: 304
+- hand: 305
+- hand: 306
+- hand: 307
+- hand: 308
+- hand: 309
+- hand: 310
+- hand: 311
+- hand: 312
+- hand: 313
+- hand: 314
+- hand: 315
+- hand: 316
+- hand: 317
+- hand: 318
+- hand: 319
+- hand: 320
+- hand: 321
+- hand: 322
+- hand: 323
+- hand: 324
+- hand: 325
+- hand: 326
+- hand: 327
+- hand: 328
+- hand: 329
+- hand: 330
+- hand: 331
+- hand: 332
+- hand: 333
+- hand: 334
+- hand: 335
+- hand: 336
+- hand: 337
+- hand: 338
+- hand: 339
+- hand: 340
+- hand: 341
+- hand: 342
+- hand: 343
+- hand: 344
+- hand: 345
+- hand: 346
+- hand: 347
+- hand: 348
+- hand: 349
+- hand: 350
+- hand: 351
+- hand: 352
+- hand: 353
+- hand: 354
+- hand: 355
+- hand: 356
+- hand: 357
+- hand: 358
+- hand: 359
+- hand: 360
+- hand: 361
+- hand: 362
+- hand: 363
+- hand: 364
+- hand: 365
+- hand: 366
+- hand: 367
+- hand: 368
+- hand: 369
+- hand: 370
+- hand: 371
+- hand: 372
+- hand: 373
+- hand: 374
+- hand: 375
+- hand: 376
+- hand: 377
+- hand: 378
+- hand: 379
+- hand: 380
+- hand: 381
+- hand: 382
+- hand: 383
+- hand: 384
+- hand: 385
+- hand: 386
+- hand: 387
+- hand: 388
+- hand: 389
+- hand: 390
+- hand: 391
+- hand: 392
+- hand: 393
+- hand: 394
+- hand: 395
+- hand: 396
+- hand: 397
+- hand: 398
+- hand: 399
+- hand: 400
+- hand: 401
+- hand: 402
+- hand: 403
+- hand: 404
+- hand: 405
+- hand: 406
+- hand: 407
+- hand: 408
+- hand: 409
+- hand: 410
+- hand: 411
+- hand: 412
+- hand: 413
+- hand: 414
+- hand: 415
+- hand: 416
+- hand: 417
+- hand: 418
+- hand: 419
+- hand: 420
+- hand: 421
+- hand: 422
+- hand: 423
+- hand: 424
+- hand: 425
+- hand: 426
+- hand: 427
+- hand: 428
+- hand: 429
+- hand: 430
+- hand: 431
+- hand: 432
+- hand: 433
+- hand: 434
+- hand: 435
+- hand: 436
+- hand: 437
+- hand: 438
+- hand: 439
+- hand: 440
+- hand: 441
+- hand: 442
+- hand: 443
+- hand: 444
+- hand: 445
+- hand: 446
+- hand: 447
+- hand: 448
+- hand: 449
+- hand: 450
+- hand: 451
+- hand: 452
+- hand: 453
+- hand: 454
+- hand: 455
+- hand: 456
+- hand: 457
+- hand: 458
+- hand: 459
+- hand: 460
+- hand: 461
+- hand: 462
+- hand: 463
+- hand: 464
+- hand: 465
+- hand: 466
+- hand: 467
+- hand: 468
+- hand: 469
+- hand: 470
+- hand: 471
+- hand: 472
+- hand: 473
+- hand: 474
+- hand: 475
+- hand: 476
+- hand: 477
+- hand: 478
+- hand: 479
+- hand: 480
+- hand: 481
+- hand: 482
+- hand: 483
+- hand: 484
+- hand: 485
+- hand: 486
+- hand: 487
+- hand: 488
+- hand: 489
+- hand: 490
+- hand: 491
+- hand: 492
+- hand: 493
+- hand: 494
+- hand: 495
+- hand: 496
+- hand: 497
+- hand: 498
+- hand: 499
+- hand: 500
+- hand: 501
+- hand: 502
+- hand: 503
+- hand: 504
+- hand: 505
+- hand: 506
+- hand: 507
+- hand: 508
+- hand: 509
+- hand: 510
+- hand: 511
+- hand: 512
+- hand: 513
+- hand: 514
+- hand: 515
+- hand: 516
+- hand: 517
+- hand: 518
+- hand: 519
+- hand: 520
+- hand: 521
+- hand: 522
+- hand: 523
+- hand: 524
+- hand: 525
+- hand: 526
+- hand: 527
+- hand: 528
+- hand: 529
+- hand: 530
+- hand: 531
+- hand: 532
+- hand: 533
+- hand: 534
+- hand: 535
+- hand: 536
+- hand: 537
+- hand: 538
+- hand: 539
+- hand: 540
+- hand: 541
+- hand: 542
+- hand: 543
+- hand: 544
+- hand: 545
+- hand: 546
+- hand: 547
+- hand: 548
+- hand: 549
+- hand: 550
+- hand: 551
+- hand: 552
+- hand: 553
+- hand: 554
+- hand: 555
+- hand: 556
+- hand: 557
+- hand: 558
+- hand: 559
+- hand: 560
+- hand: 561
+- hand: 562
+- hand: 563
+- hand: 564
+- hand: 565
+- hand: 566
+- hand: 567
+- hand: 568
+- hand: 569
+- hand: 570
+- hand: 571
+- hand: 572
+- hand: 573
+- hand: 574
+- hand: 575
+- hand: 576
+- hand: 577
+- hand: 578
+- hand: 579
+- hand: 580
+- hand: 581
+- hand: 582
+- hand: 583
+- hand: 584
+- hand: 585
+- hand: 586
+- hand: 587
+- hand: 588
+- hand: 589
+- hand: 590
+- hand: 591
+- hand: 592
+- hand: 593
+- hand: 594
+- hand: 595
+- hand: 596
+- hand: 597
+- hand: 598
+- hand: 599
+- hand: 600
+- hand: 601
+- hand: 602
+- hand: 603
+- hand: 604
+- hand: 605
+- hand: 606
+- hand: 607
+- hand: 608
+- hand: 609
+- hand: 610
+- hand: 611
+- hand: 612
+- hand: 613
+- hand: 614
+- hand: 615
+- hand: 616
+- hand: 617
+- hand: 618
+- hand: 619
+- hand: 620
+- hand: 621
+- hand: 622
+- hand: 623
+- hand: 624
+- hand: 625
+- hand: 626
+- hand: 627
+- hand: 628
+- hand: 629
+- hand: 630
+- hand: 631
+- hand: 632
+- hand: 633
+- hand: 634
+- hand: 635
+- hand: 636
+- hand: 637
+- hand: 638
+- hand: 639
+- hand: 640
+- hand: 641
+- hand: 642
+- hand: 643
+- hand: 644
+- hand: 645
+- hand: 646
+- hand: 647
+- hand: 648
+- hand: 649
+- hand: 650
+- hand: 651
+- hand: 652
+- hand: 653
+- hand: 654
+- hand: 655
+- hand: 656
+- hand: 657
+- hand: 658
+- hand: 659
+- hand: 660
+- hand: 661
+- hand: 662
+- hand: 663
+- hand: 664
+- hand: 665
+- hand: 666
+- hand: 667
+- hand: 668
+- hand: 669
+- hand: 670
+- hand: 671
+- hand: 672
+- hand: 673
+- hand: 674
+- hand: 675
+- hand: 676
+- hand: 677
+- hand: 678
+- hand: 679
+- hand: 680
+- hand: 681
+- hand: 682
+- hand: 683
+- hand: 684
+- hand: 685
+- hand: 686
+- hand: 687
+- hand: 688
+- hand: 689
+- hand: 690
+- hand: 691
+- hand: 692
+- hand: 693
+- hand: 694
+- hand: 695
+- hand: 696
+- hand: 697
+- hand: 698
+- hand: 699
+- hand: 700
+- hand: 701
+- hand: 702
+- hand: 703
+- hand: 704
+- hand: 705
+- hand: 706
+- hand: 707
+- hand: 708
+- hand: 709
+- hand: 710
+- hand: 711
+- hand: 712
+- hand: 713
+- hand: 714
+- hand: 715
+- hand: 716
+- hand: 717
+- hand: 718
+- hand: 719
+- hand: 720
+- hand: 721
+- hand: 722
+- hand: 723
+- hand: 724
+- hand: 725
+- hand: 726
+- hand: 727
+- hand: 728
+- hand: 729
+- hand: 730
+- hand: 731
+- hand: 732
+- hand: 733
+- hand: 734
+- hand: 735
+- hand: 736
+- hand: 737
+- hand: 738
+- hand: 739
+- hand: 740
+- hand: 741
+- hand: 742
+- hand: 743
+- hand: 744
+- hand: 745
+- hand: 746
+- hand: 747
+- hand: 748
+- hand: 749
+- hand: 750
+- hand: 751
+- hand: 752
+- hand: 753
+- hand: 754
+- hand: 755
+- hand: 756
+- hand: 757
+- hand: 758
+- hand: 759
+- hand: 760
+- hand: 761
+- hand: 762
+- hand: 763
+- hand: 764
+- hand: 765
+- hand: 766
+- hand: 767
+- hand: 768
+- hand: 769
+- hand: 770
+- hand: 771
+- hand: 772
+- hand: 773
+- hand: 774
+- hand: 775
+- hand: 776
+- hand: 777
+- hand: 778
+- hand: 779
+- hand: 780
+- hand: 781
+- hand: 782
+- hand: 783
+- hand: 784
+- hand: 785
+- hand: 786
+- hand: 787
+- hand: 788
+- hand: 789
+- hand: 790
+- hand: 791
+- hand: 792
+- hand: 793
+- hand: 794
+- hand: 795
+- hand: 796
+- hand: 797
+- hand: 798
+- hand: 799
+- hand: 800
+- hand: 801
+- hand: 802
+- hand: 803
+- hand: 804
+- hand: 805
+- hand: 806
+- hand: 807
+- hand: 808
+- hand: 809
+- hand: 810
+- hand: 811
+- hand: 812
+- hand: 813
+- hand: 814
+- hand: 815
+- hand: 816
+- hand: 817
+- hand: 818
+- hand: 819
+- hand: 820
+- hand: 821
+- hand: 822
+- hand: 823
+- hand: 824
+- hand: 825
+- hand: 826
+- hand: 827
+- hand: 828
+- hand: 829
+- hand: 830
+- hand: 831
+- hand: 832
+- hand: 833
+- hand: 834
+- hand: 835
+- hand: 836
+- hand: 837
+- hand: 838
+- hand: 839
+- hand: 840
+- hand: 841
+- hand: 842
+- hand: 843
+- hand: 844
+- hand: 845
+- hand: 846
+- hand: 847
+- hand: 848
+- hand: 849
+- hand: 850
+- hand: 851
+- hand: 852
+- hand: 853
+- hand: 854
+- hand: 855
+- hand: 856
+- hand: 857
+- hand: 858
+- hand: 859
+- hand: 860
+- hand: 861
+- hand: 862
+- hand: 863
+- hand: 864
+- hand: 865
+- hand: 866
+- hand: 867
+- hand: 868
+- hand: 869
+- hand: 870
+- hand: 871
+- hand: 872
+- hand: 873
+- hand: 874
+- hand: 875
+- hand: 876
+- hand: 877
+- hand: 878
+- hand: 879
+- hand: 880
+- hand: 881
+- hand: 882
+- hand: 883
+- hand: 884
+- hand: 885
+- hand: 886
+- hand: 887
+- hand: 888
+- hand: 889
+- hand: 890
+- hand: 891
+- hand: 892
+- hand: 893
+- hand: 894
+- hand: 895
+- hand: 896
+- hand: 897
+- hand: 898
+- hand: 899
+- hand: 900
+- hand: 901
+- hand: 902
+- hand: 903
+- hand: 904
+- hand: 905
+- hand: 906
+- hand: 907
+- hand: 908
+- hand: 909
+- hand: 910
+- hand: 911
+- hand: 912
+- hand: 913
+- hand: 914
+- hand: 915
+- hand: 916
+- hand: 917
+- hand: 918
+- hand: 919
+- hand: 920
+- hand: 921
+- hand: 922
+- hand: 923
+- hand: 924
+- hand: 925
+- hand: 926
+- hand: 927
+- hand: 928
+- hand: 929
+- hand: 930
+- hand: 931
+- hand: 932
+- hand: 933
+- hand: 934
+- hand: 935
+- hand: 936
+- hand: 937
+- hand: 938
+- hand: 939
+- hand: 940
+- hand: 941
+- hand: 942
+- hand: 943
+- hand: 944
+- hand: 945
+- hand: 946
+- hand: 947
+- hand: 948
+- hand: 949
+- hand: 950
+- hand: 951
+- hand: 952
+- hand: 953
+- hand: 954
+- hand: 955
+- hand: 956
+- hand: 957
+- hand: 958
+- hand: 959
+- hand: 960
+- hand: 961
+- hand: 962
+- hand: 963
+- hand: 964
+- hand: 965
+- hand: 966
+- hand: 967
+- hand: 968
+- hand: 969
+- hand: 970
+- hand: 971
+- hand: 972
+- hand: 973
+- hand: 974
+- hand: 975
+- hand: 976
+- hand: 977
+- hand: 978
+- hand: 979
+- hand: 980
+- hand: 981
+- hand: 982
+- hand: 983
+- hand: 984
+- hand: 985
+- hand: 986
+- hand: 987
+- hand: 988
+- hand: 989
+- hand: 990
+- hand: 991
+- hand: 992
+- hand: 993
+- hand: 994
+- hand: 995
+- hand: 996
+- hand: 997
+- hand: 998
+- hand: 999
+- hand: 1000
+- hand: 1001
+- hand: 1002
+- hand: 1003
+- hand: 1004
+- hand: 1005
+- hand: 1006
+- hand: 1007
+- hand: 1008
+- hand: 1009
+- hand: 1010
+- hand: 1011
+- hand: 1012
+- hand: 1013
+- hand: 1014
+- hand: 1015
+- hand: 1016
+- hand: 1017
+- hand: 1018
+- hand: 1019
+- hand: 1020
+- hand: 1021
+- hand: 1022
+- hand: 1023
+- hand: 1024
+- hand: 1025
+- hand: 1026
+- hand: 1027
+- hand: 1028
+- hand: 1029
+- hand: 1030
+- hand: 1031
+- hand: 1032
+- hand: 1033
+- hand: 1034
+- hand: 1035
+- hand: 1036
+- hand: 1037
+- hand: 1038
+- hand: 1039
+- hand: 1040
+- hand: 1041
+- hand: 1042
+- hand: 1043
+- hand: 1044
+- hand: 1045
+- hand: 1046
+- hand: 1047
+- hand: 1048
+- hand: 1049
+- hand: 1050
+- hand: 1051
+- hand: 1052
+- hand: 1053
+- hand: 1054
+- hand: 1055
+- hand: 1056
+- hand: 1057
+- hand: 1058
+- hand: 1059
+- hand: 1060
+- hand: 1061
+- hand: 1062
+- hand: 1063
+- hand: 1064
+- hand: 1065
+- hand: 1066
+- hand: 1067
+- hand: 1068
+- hand: 1069
+- hand: 1070
+- hand: 1071
+- hand: 1072
+- hand: 1073
+- hand: 1074
+- hand: 1075
+- hand: 1076
+- hand: 1077
+- hand: 1078
+- hand: 1079
+- hand: 1080
+- hand: 1081
+- hand: 1082
+- hand: 1083
+- hand: 1084
+- hand: 1085
+- hand: 1086
+- hand: 1087
+- hand: 1088
+- hand: 1089
+- hand: 1090
+- hand: 1091
+- hand: 1092
+- hand: 1093
+- hand: 1094
+- hand: 1095
+- hand: 1096
+- hand: 1097
+- hand: 1098
+- hand: 1099
+- hand: 1100
+- hand: 1101
+- hand: 1102
+- hand: 1103
+- hand: 1104
+- hand: 1105
+- hand: 1106
+- hand: 1107
+- hand: 1108
+- hand: 1109
+- hand: 1110
+- hand: 1111
+- hand: 1112
+- hand: 1113
+- hand: 1114
+- hand: 1115
+- hand: 1116
+- hand: 1117
+- hand: 1118
+- hand: 1119
+- hand: 1120
+- hand: 1121
+- hand: 1122
+- hand: 1123
+- hand: 1124
+- hand: 1125
+- hand: 1126
+- hand: 1127
+- hand: 1128
+- hand: 1129
+- hand: 1130
+- hand: 1131
+- hand: 1132
+- hand: 1133
+- hand: 1134
+- hand: 1135
+- hand: 1136
+- hand: 1137
+- hand: 1138
+- hand: 1139
+- hand: 1140
+- hand: 1141
+- hand: 1142
+- hand: 1143
+- hand: 1144
+- hand: 1145
+- hand: 1146
+- hand: 1147
+- hand: 1148
+- hand: 1149
+- hand: 1150
+- hand: 1151
+- hand: 1152
+- hand: 1153
+- hand: 1154
+- hand: 1155
+- hand: 1156
+- hand: 1157
+- hand: 1158
+- hand: 1159
+- hand: 1160
+- hand: 1161
+- hand: 1162
+- hand: 1163
+- hand: 1164
+- hand: 1165
+- hand: 1166
+- hand: 1167
+- hand: 1168
+- hand: 1169
+- hand: 1170
+- hand: 1171
+- hand: 1172
+- hand: 1173
+- hand: 1174
+- hand: 1175
+- hand: 1176
+- hand: 1177
+- hand: 1178
+- hand: 1179
+- hand: 1180
+- hand: 1181
+- hand: 1182
+- hand: 1183
+- hand: 1184
+- hand: 1185
+- hand: 1186
+- hand: 1187
+- hand: 1188
+- hand: 1189
+- hand: 1190
+- hand: 1191
+- hand: 1192
+- hand: 1193
+- hand: 1194
+- hand: 1195
+- hand: 1196
+- hand: 1197
+- hand: 1198
+- hand: 1199
+- the cases run 1501 of 1546 instructions
+
+### FUN_8c27946c (`8C27946C`, 1716 bytes, `src/FUN_8c27946c.c`)
+- equivalent on 300 development and 300 holdout cases, in `tests/FUN_8c27946c/FUN_8c27946c.json`
+- hand: 0
+- hand: 1
+- hand: 2
+- hand: 3
+- hand: 4
+- hand: 5
+- hand: 6
+- hand: 7
+- hand: 8
+- hand: 9
+- hand: 10
+- hand: 11
+- hand: 12
+- hand: 13
+- hand: 14
+- hand: 15
+- hand: 16
+- hand: 17
+- hand: 18
+- hand: 19
+- hand: 20
+- hand: 21
+- hand: 22
+- hand: 23
+- hand: 24
+- hand: 25
+- hand: 26
+- hand: 27
+- hand: 28
+- hand: 29
+- hand: 30
+- hand: 31
+- hand: 32
+- hand: 33
+- hand: 34
+- hand: 35
+- hand: 36
+- hand: 37
+- hand: 38
+- hand: 39
+- hand: 40
+- hand: 41
+- hand: 42
+- hand: 43
+- hand: 44
+- hand: 45
+- hand: 46
+- hand: 47
+- hand: 48
+- hand: 49
+- hand: 50
+- hand: 51
+- hand: 52
+- hand: 53
+- hand: 54
+- hand: 55
+- hand: 56
+- hand: 57
+- hand: 58
+- hand: 59
+- hand: 60
+- hand: 61
+- hand: 62
+- hand: 63
+- hand: 64
+- hand: 65
+- hand: 66
+- hand: 67
+- hand: 68
+- hand: 69
+- hand: 70
+- hand: 71
+- hand: 72
+- hand: 73
+- hand: 74
+- hand: 75
+- hand: 76
+- hand: 77
+- hand: 78
+- hand: 79
+- hand: 80
+- hand: 81
+- hand: 82
+- hand: 83
+- hand: 84
+- hand: 85
+- hand: 86
+- hand: 87
+- hand: 88
+- hand: 89
+- hand: 90
+- hand: 91
+- hand: 92
+- hand: 93
+- hand: 94
+- hand: 95
+- hand: 96
+- hand: 97
+- hand: 98
+- hand: 99
+- hand: 100
+- hand: 101
+- hand: 102
+- hand: 103
+- hand: 104
+- hand: 105
+- hand: 106
+- hand: 107
+- hand: 108
+- hand: 109
+- hand: 110
+- hand: 111
+- hand: 112
+- hand: 113
+- hand: 114
+- hand: 115
+- hand: 116
+- hand: 117
+- hand: 118
+- hand: 119
+- hand: 120
+- hand: 121
+- hand: 122
+- hand: 123
+- hand: 124
+- hand: 125
+- hand: 126
+- hand: 127
+- hand: 128
+- hand: 129
+- hand: 130
+- hand: 131
+- hand: 132
+- hand: 133
+- hand: 134
+- hand: 135
+- hand: 136
+- hand: 137
+- hand: 138
+- hand: 139
+- hand: 140
+- hand: 141
+- hand: 142
+- hand: 143
+- hand: 144
+- hand: 145
+- hand: 146
+- hand: 147
+- hand: 148
+- hand: 149
+- hand: 150
+- hand: 151
+- hand: 152
+- hand: 153
+- hand: 154
+- hand: 155
+- hand: 156
+- hand: 157
+- hand: 158
+- hand: 159
+- hand: 160
+- hand: 161
+- hand: 162
+- hand: 163
+- hand: 164
+- hand: 165
+- hand: 166
+- hand: 167
+- hand: 168
+- hand: 169
+- hand: 170
+- hand: 171
+- hand: 172
+- hand: 173
+- hand: 174
+- hand: 175
+- hand: 176
+- hand: 177
+- hand: 178
+- hand: 179
+- hand: 180
+- hand: 181
+- hand: 182
+- hand: 183
+- hand: 184
+- hand: 185
+- hand: 186
+- hand: 187
+- hand: 188
+- hand: 189
+- hand: 190
+- hand: 191
+- hand: 192
+- hand: 193
+- hand: 194
+- hand: 195
+- hand: 196
+- hand: 197
+- hand: 198
+- hand: 199
+- hand: 200
+- hand: 201
+- hand: 202
+- hand: 203
+- hand: 204
+- hand: 205
+- hand: 206
+- hand: 207
+- hand: 208
+- hand: 209
+- hand: 210
+- hand: 211
+- hand: 212
+- hand: 213
+- hand: 214
+- hand: 215
+- hand: 216
+- hand: 217
+- hand: 218
+- hand: 219
+- hand: 220
+- hand: 221
+- hand: 222
+- hand: 223
+- hand: 224
+- hand: 225
+- hand: 226
+- hand: 227
+- hand: 228
+- hand: 229
+- hand: 230
+- hand: 231
+- hand: 232
+- hand: 233
+- hand: 234
+- hand: 235
+- hand: 236
+- hand: 237
+- hand: 238
+- hand: 239
+- hand: 240
+- hand: 241
+- hand: 242
+- hand: 243
+- hand: 244
+- hand: 245
+- hand: 246
+- hand: 247
+- hand: 248
+- hand: 249
+- hand: 250
+- hand: 251
+- hand: 252
+- hand: 253
+- hand: 254
+- hand: 255
+- hand: 256
+- hand: 257
+- hand: 258
+- hand: 259
+- hand: 260
+- hand: 261
+- hand: 262
+- hand: 263
+- hand: 264
+- hand: 265
+- hand: 266
+- hand: 267
+- hand: 268
+- hand: 269
+- hand: 270
+- hand: 271
+- hand: 272
+- hand: 273
+- hand: 274
+- hand: 275
+- hand: 276
+- hand: 277
+- hand: 278
+- hand: 279
+- hand: 280
+- hand: 281
+- hand: 282
+- hand: 283
+- hand: 284
+- hand: 285
+- hand: 286
+- hand: 287
+- hand: 288
+- hand: 289
+- hand: 290
+- hand: 291
+- hand: 292
+- hand: 293
+- hand: 294
+- hand: 295
+- hand: 296
+- hand: 297
+- hand: 298
+- hand: 299
+- hand: 300
+- hand: 301
+- hand: 302
+- hand: 303
+- hand: 304
+- hand: 305
+- hand: 306
+- hand: 307
+- hand: 308
+- hand: 309
+- hand: 310
+- hand: 311
+- hand: 312
+- hand: 313
+- hand: 314
+- hand: 315
+- hand: 316
+- hand: 317
+- hand: 318
+- hand: 319
+- hand: 320
+- hand: 321
+- hand: 322
+- hand: 323
+- hand: 324
+- hand: 325
+- hand: 326
+- hand: 327
+- hand: 328
+- hand: 329
+- hand: 330
+- hand: 331
+- hand: 332
+- hand: 333
+- hand: 334
+- hand: 335
+- hand: 336
+- hand: 337
+- hand: 338
+- hand: 339
+- hand: 340
+- hand: 341
+- hand: 342
+- hand: 343
+- hand: 344
+- hand: 345
+- hand: 346
+- hand: 347
+- hand: 348
+- hand: 349
+- hand: 350
+- hand: 351
+- hand: 352
+- hand: 353
+- hand: 354
+- hand: 355
+- hand: 356
+- hand: 357
+- hand: 358
+- hand: 359
+- hand: 360
+- hand: 361
+- hand: 362
+- hand: 363
+- hand: 364
+- hand: 365
+- hand: 366
+- hand: 367
+- hand: 368
+- hand: 369
+- hand: 370
+- hand: 371
+- hand: 372
+- hand: 373
+- hand: 374
+- hand: 375
+- hand: 376
+- hand: 377
+- hand: 378
+- hand: 379
+- hand: 380
+- hand: 381
+- hand: 382
+- hand: 383
+- hand: 384
+- hand: 385
+- hand: 386
+- hand: 387
+- hand: 388
+- hand: 389
+- hand: 390
+- hand: 391
+- hand: 392
+- hand: 393
+- hand: 394
+- hand: 395
+- hand: 396
+- hand: 397
+- hand: 398
+- hand: 399
+- hand: 400
+- hand: 401
+- hand: 402
+- hand: 403
+- hand: 404
+- hand: 405
+- hand: 406
+- hand: 407
+- hand: 408
+- hand: 409
+- hand: 410
+- hand: 411
+- hand: 412
+- hand: 413
+- hand: 414
+- hand: 415
+- hand: 416
+- hand: 417
+- hand: 418
+- hand: 419
+- hand: 420
+- hand: 421
+- hand: 422
+- hand: 423
+- hand: 424
+- hand: 425
+- hand: 426
+- hand: 427
+- hand: 428
+- hand: 429
+- hand: 430
+- hand: 431
+- hand: 432
+- hand: 433
+- hand: 434
+- hand: 435
+- hand: 436
+- hand: 437
+- hand: 438
+- hand: 439
+- hand: 440
+- hand: 441
+- hand: 442
+- hand: 443
+- hand: 444
+- hand: 445
+- hand: 446
+- hand: 447
+- hand: 448
+- hand: 449
+- hand: 450
+- hand: 451
+- hand: 452
+- hand: 453
+- hand: 454
+- hand: 455
+- hand: 456
+- hand: 457
+- hand: 458
+- hand: 459
+- hand: 460
+- hand: 461
+- hand: 462
+- hand: 463
+- hand: 464
+- hand: 465
+- hand: 466
+- hand: 467
+- hand: 468
+- hand: 469
+- hand: 470
+- hand: 471
+- hand: 472
+- hand: 473
+- hand: 474
+- hand: 475
+- hand: 476
+- hand: 477
+- hand: 478
+- hand: 479
+- hand: 480
+- hand: 481
+- hand: 482
+- hand: 483
+- hand: 484
+- hand: 485
+- hand: 486
+- hand: 487
+- hand: 488
+- hand: 489
+- hand: 490
+- hand: 491
+- hand: 492
+- hand: 493
+- hand: 494
+- hand: 495
+- hand: 496
+- hand: 497
+- hand: 498
+- hand: 499
+- hand: 500
+- hand: 501
+- hand: 502
+- hand: 503
+- hand: 504
+- hand: 505
+- hand: 506
+- hand: 507
+- hand: 508
+- hand: 509
+- hand: 510
+- hand: 511
+- hand: 512
+- hand: 513
+- hand: 514
+- hand: 515
+- hand: 516
+- hand: 517
+- hand: 518
+- hand: 519
+- hand: 520
+- hand: 521
+- hand: 522
+- hand: 523
+- hand: 524
+- hand: 525
+- hand: 526
+- hand: 527
+- hand: 528
+- hand: 529
+- hand: 530
+- hand: 531
+- hand: 532
+- hand: 533
+- hand: 534
+- hand: 535
+- hand: 536
+- hand: 537
+- hand: 538
+- hand: 539
+- hand: 540
+- hand: 541
+- hand: 542
+- hand: 543
+- hand: 544
+- hand: 545
+- hand: 546
+- hand: 547
+- hand: 548
+- hand: 549
+- hand: 550
+- hand: 551
+- hand: 552
+- hand: 553
+- hand: 554
+- hand: 555
+- hand: 556
+- hand: 557
+- hand: 558
+- hand: 559
+- hand: 560
+- hand: 561
+- hand: 562
+- hand: 563
+- hand: 564
+- hand: 565
+- hand: 566
+- hand: 567
+- hand: 568
+- hand: 569
+- hand: 570
+- hand: 571
+- hand: 572
+- hand: 573
+- hand: 574
+- hand: 575
+- hand: 576
+- hand: 577
+- hand: 578
+- hand: 579
+- hand: 580
+- hand: 581
+- hand: 582
+- hand: 583
+- hand: 584
+- hand: 585
+- hand: 586
+- hand: 587
+- hand: 588
+- hand: 589
+- hand: 590
+- hand: 591
+- hand: 592
+- hand: 593
+- hand: 594
+- hand: 595
+- hand: 596
+- hand: 597
+- hand: 598
+- hand: 599
+- the cases run 696 of 786 instructions
+
 ### FUN_8c279b48 (`8C279B48`, 28 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/FUN_8c279b48.json`
 - case 0
@@ -122871,8 +147740,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 91
 - the cases run 14 of 14 instructions
 
-### FUN_8c279b70 (`8C279B70`, 106 bytes, `src/gen_ak.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/FUN_8c279b70.json`
+### FUN_8c279b70 (`8C279B70`, 106 bytes, `src/gen_jc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jc/FUN_8c279b70.json`
 - case 60
 - case 6
 - case 54
@@ -125225,11 +150094,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 159
 - the cases run 51 of 51 instructions
 
-### FUN_8c27e33a (`8C27E33A`, 550 bytes, `src/gen_eg.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_eg/FUN_8c27e33a.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 159 of 227 instructions
+### FUN_8c27e33a (`8C27E33A`, 550 bytes, `src/gen_jj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jj/FUN_8c27e33a.json`
+- case 6
+- case 0
+- case 19
+- case 12
+- case 14
+- case 52
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 15
+- case 41
+- case 46
+- case 59
+- case 105
+- case 116
+- case 63
+- case 48
+- case 71
+- case 82
+- case 118
+- case 94
+- case 92
+- case 98
+- case 104
+- case 111
+- case 100
+- case 43
+- case 107
+- the cases run 227 of 227 instructions
 
 ### FUN_8c27e664 (`8C27E664`, 22 bytes, `src/gen_e.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_e/FUN_8c27e664.json`
@@ -126640,6 +151543,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 44
 - the cases run 28 of 79 instructions
 
+### FUN_8c2807ec (`8C2807EC`, 106 bytes, `src/FUN_8c2807ec.c`)
+- equivalent on 9 development and 9 holdout cases, in `tests/FUN_8c2807ec/FUN_8c2807ec.json`
+- hand: format E00 a6 400000 load 0
+- hand: format E00 a6 0 load 0
+- hand: format E01 a6 400000 load 0
+- hand: format E01 a6 0 load 0
+- hand: format 100 a6 400000 load 0
+- hand: format 100 a6 0 load 0
+- hand: format 900 a6 400000 load 0
+- hand: format 900 a6 0 load 0
+- hand: read fails 0
+- hand: format E00 a6 400000 load 1
+- hand: format E00 a6 0 load 1
+- hand: format E01 a6 400000 load 1
+- hand: format E01 a6 0 load 1
+- hand: format 100 a6 400000 load 1
+- hand: format 100 a6 0 load 1
+- hand: format 900 a6 400000 load 1
+- hand: format 900 a6 0 load 1
+- hand: read fails 1
+- the cases run 48 of 53 instructions
+
 ### FUN_8c280870 (`8C280870`, 70 bytes, `src/gen_aa.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_aa/FUN_8c280870.json`
 - case 0
@@ -127616,6 +152541,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 103
 - case 98
 - case 57
+- the cases run 6 of 6 instructions
+
+### FUN_8c2845ac (`8C2845AC`, 12 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c2845ac.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 17
+- case 18
+- case 19
+- case 20
+- case 21
+- case 22
+- case 23
+- case 108
+- case 68
+- case 119
+- case 102
+- case 99
+- case 62
+- case 54
+- case 58
+- case 73
+- case 74
+- case 52
+- case 85
+- case 51
+- case 106
+- case 90
+- case 55
+- case 49
+- case 48
 - the cases run 6 of 6 instructions
 
 ### FUN_8c2845c0 (`8C2845C0`, 12 bytes, `src/gen_b.c`)
@@ -128959,8 +153924,87 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 64
 - the cases run 5 of 5 instructions
 
-### FUN_8c28dfac (`8C28DFAC`, 38 bytes, `src/gen_j.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c28dfac.json`
+### FUN_8c28d872 (`8C28D872`, 604 bytes, `src/FUN_8c28d872.c`)
+- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c28d872/FUN_8c28d872.json`
+- hand: none
+- hand: one
+- hand: line end
+- hand: 100
+- hand: 4k
+- hand: p3
+- hand: almost large
+- hand: 32
+- hand: 33
+- the cases run 0 of 55 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
+
+### FUN_8c28dace (`8C28DACE`, 592 bytes, `src/FUN_8c28dace.c`)
+- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c28dace/FUN_8c28dace.json`
+- hand: none
+- hand: one
+- hand: line end
+- hand: 100
+- hand: 4k
+- hand: p3
+- hand: almost large
+- hand: 32
+- hand: 33
+- the cases run 0 of 55 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
+
+### FUN_8c28dd1e (`8C28DD1E`, 592 bytes, `src/FUN_8c28dd1e.c`)
+- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c28dd1e/FUN_8c28dd1e.json`
+- hand: none
+- hand: one
+- hand: line end
+- hand: 100
+- hand: 4k
+- hand: p3
+- hand: almost large
+- hand: 32
+- hand: 33
+- the cases run 0 of 55 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
+
+### FUN_8c28dfac (`8C28DFAC`, 176 bytes, `src/gen_at.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_at/FUN_8c28dfac.json`
+- case 9
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 106
+- case 111
+- case 60
+- case 93
+- case 115
+- case 54
+- case 151
+- case 136
+- case 79
+- case 96
+- case 156
+- case 144
+- case 50
+- case 116
+- case 134
+- case 131
+- case 147
+- case 87
+- the cases run 76 of 76 instructions
+
+### FUN_8c28e626 (`8C28E626`, 26 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c28e626.json`
 - case 0
 - case 1
 - case 2
@@ -128979,25 +154023,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 57
-- case 88
-- case 83
 - case 123
-- case 147
-- case 132
-- case 70
-- case 62
-- case 159
-- case 48
-- case 93
-- case 126
-- case 155
-- case 91
-- case 152
-- case 81
-- case 71
-- case 117
-- the cases run 18 of 18 instructions
+- case 156
+- case 145
+- case 55
+- case 69
+- case 110
+- case 43
+- case 121
+- case 61
+- case 74
+- case 143
+- case 40
+- case 139
+- case 85
+- case 53
+- case 39
+- case 36
+- case 64
+- the cases run 13 of 13 instructions
 
 ### FUN_8c28eb40 (`8C28EB40`, 178 bytes, `src/gen_fw.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fw/FUN_8c28eb40.json`
@@ -129038,6 +154082,13 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 152
 - case 103
 - the cases run 36 of 67 instructions
+
+### FUN_8c28ef80 (`8C28EF80`, 4 bytes, `src/FUN_8c28ef80.c`)
+- equivalent on 2 development and 1 holdout cases, in `tests/FUN_8c28ef80/FUN_8c28ef80.json`
+- hand: plain
+- hand: registers set
+- hand: others
+- the cases run 2 of 2 instructions
 
 ### FUN_8c28f8ba (`8C28F8BA`, 70 bytes, `src/gen_aa.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_aa/FUN_8c28f8ba.json`
@@ -130534,6 +155585,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 77
 - the cases run 5 of 5 instructions
 
+### FUN_8c298700 (`8C298700`, 4 bytes, `src/gen_ib.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c298700.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 119
+- case 105
+- case 74
+- case 39
+- case 55
+- case 96
+- case 89
+- case 111
+- case 73
+- case 82
+- case 47
+- case 85
+- case 98
+- case 112
+- case 102
+- case 63
+- case 81
+- case 65
+- the cases run 2 of 2 instructions
+
 ### FUN_8c298704 (`8C298704`, 6 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/FUN_8c298704.json`
 - case 0
@@ -131695,8 +156786,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 23 of 31 instructions
 
-### FUN_8c299cec (`8C299CEC`, 38 bytes, `src/gen_j.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c299cec.json`
+### FUN_8c299cec (`8C299CEC`, 180 bytes, `src/gen_el.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_el/FUN_8c299cec.json`
+- case 9
 - case 0
 - case 1
 - case 2
@@ -131706,7 +156798,6 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 6
 - case 7
 - case 8
-- case 9
 - case 10
 - case 11
 - case 12
@@ -131715,25 +156806,38 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 64
-- case 110
-- case 131
-- case 56
-- case 114
-- case 75
-- case 132
-- case 55
-- case 98
-- case 115
-- case 60
-- case 72
-- case 67
+- case 156
+- case 41
+- case 140
+- case 81
+- case 143
 - case 87
-- case 128
-- case 40
-- case 51
-- case 106
-- the cases run 18 of 18 instructions
+- case 123
+- case 157
+- case 49
+- case 153
+- case 130
+- case 100
+- case 116
+- case 120
+- case 127
+- case 141
+- case 56
+- case 135
+- the cases run 76 of 76 instructions
+
+### FUN_8c299dca (`8C299DCA`, 556 bytes, `src/FUN_8c299dca.c`)
+- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c299dca/FUN_8c299dca.json`
+- hand: none
+- hand: one
+- hand: line end
+- hand: 100
+- hand: 4k
+- hand: p3
+- hand: almost large
+- hand: 32
+- hand: 33
+- the cases run 0 of 55 instructions (nothing compared: no case showed a write, a call, a device access or a change of SR, and the C returns nothing)
 
 ### FUN_8c29a0ec (`8C29A0EC`, 10 bytes, `src/gen_b.c`)
 - equivalent on 1 development and 0 holdout cases, in `tests/gen_b/FUN_8c29a0ec.json`
@@ -131780,8 +156884,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 104
 - the cases run 24 of 24 instructions
 
-### FUN_8c29a5be (`8C29A5BE`, 162 bytes, `src/gen_bu.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bu/FUN_8c29a5be.json`
+### FUN_8c29a5be (`8C29A5BE`, 162 bytes, `src/gen_jr.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jr/FUN_8c29a5be.json`
+- case 1
 - case 3
 - case 4
 - case 5
@@ -131799,25 +156904,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 18
 - case 19
 - case 20
-- case 21
-- case 57
-- case 88
-- case 46
-- case 153
-- case 96
-- case 81
-- case 43
+- case 56
+- case 108
+- case 45
+- case 154
+- case 95
+- case 73
+- case 80
+- case 42
 - case 157
-- case 90
-- case 98
-- case 64
-- case 79
-- case 147
-- case 111
-- case 120
-- case 93
-- case 126
-- case 156
+- case 89
+- case 97
+- case 63
+- case 78
+- case 148
+- case 68
+- case 110
+- case 119
+- case 82
 - the cases run 46 of 62 instructions
 
 ### FUN_8c29a84c (`8C29A84C`, 178 bytes, `src/FUN_8c29a84c.c`)
@@ -131866,11 +156970,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 35 of 120 instructions
 
-### FUN_8c29aa4a (`8C29AA4A`, 154 bytes, `src/gen_ar.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ar/FUN_8c29aa4a.json`
+### FUN_8c29aa4a (`8C29AA4A`, 154 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/FUN_8c29aa4a.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 24 of 76 instructions
+- the cases run 24 of 77 instructions
 
 ### FUN_8c29ac30 (`8C29AC30`, 30 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/FUN_8c29ac30.json`
@@ -132192,8 +157296,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 116
 - the cases run 86 of 86 instructions
 
-### FUN_8c29ae3a (`8C29AE3A`, 26 bytes, `src/gen_gy.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gy/FUN_8c29ae3a.json`
+### FUN_8c29ae3a (`8C29AE3A`, 26 bytes, `src/gen_jr.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jr/FUN_8c29ae3a.json`
 - case 0
 - case 1
 - case 2
@@ -132312,9 +157416,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 37
 - the cases run 11 of 47 instructions
 
-### FUN_8c29aff8 (`8C29AFF8`, 38 bytes, `src/gen_j.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c29aff8.json`
-- case 7
+### FUN_8c29aff8 (`8C29AFF8`, 38 bytes, `src/gen_js.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_js/FUN_8c29aff8.json`
 - case 0
 - case 1
 - case 2
@@ -132322,35 +157425,36 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 4
 - case 5
 - case 6
+- case 7
 - case 8
 - case 9
 - case 10
 - case 11
 - case 12
 - case 13
-- case 14
 - case 15
 - case 16
 - case 17
-- case 91
-- case 72
-- case 118
-- case 106
-- case 113
-- case 37
+- case 18
+- case 79
+- case 105
 - case 99
+- case 96
+- case 64
+- case 41
+- case 57
+- case 74
+- case 82
+- case 62
+- case 59
+- case 43
+- case 119
+- case 92
+- case 110
 - case 53
-- case 63
-- case 111
-- case 97
-- case 67
-- case 52
-- case 80
-- case 70
-- case 100
-- case 50
-- case 95
-- the cases run 19 of 19 instructions
+- case 42
+- case 69
+- the cases run 13 of 19 instructions
 
 ### FUN_8c29b01e (`8C29B01E`, 148 bytes, `src/gen_au.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_au/FUN_8c29b01e.json`
@@ -134806,14 +159910,48 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 47 of 53 instructions
 
-### FUN_8c29ccd6 (`8C29CCD6`, 80 bytes, `src/gen_y.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_y/FUN_8c29ccd6.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 34 of 40 instructions
+### FUN_8c29ccd6 (`8C29CCD6`, 80 bytes, `src/gen_jr.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jr/FUN_8c29ccd6.json`
+- case 0
+- case 1
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 11
+- case 12
+- case 13
+- case 15
+- case 16
+- case 17
+- case 18
+- case 19
+- case 21
+- case 54
+- case 89
+- case 84
+- case 73
+- case 98
+- case 66
+- case 67
+- case 53
+- case 116
+- case 64
+- case 88
+- case 51
+- case 59
+- case 86
+- case 46
+- case 42
+- case 63
+- case 81
+- the cases run 29 of 40 instructions
 
-### FUN_8c29ceb0 (`8C29CEB0`, 234 bytes, `src/gen_hl.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_hl/FUN_8c29ceb0.json`
+### FUN_8c29ceb0 (`8C29CEB0`, 234 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/FUN_8c29ceb0.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 46 of 117 instructions
@@ -135537,11 +160675,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 63
 - the cases run 20 of 20 instructions
 
-### FUN_8c29dbe4 (`8C29DBE4`, 138 bytes, `src/gen_ax.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ax/FUN_8c29dbe4.json`
+### FUN_8c29dbe4 (`8C29DBE4`, 138 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/FUN_8c29dbe4.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 21 of 68 instructions
+- the cases run 21 of 69 instructions
 
 ### FUN_8c29dc6e (`8C29DC6E`, 50 bytes, `src/gen_r.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_r/FUN_8c29dc6e.json`
@@ -135623,11 +160761,44 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 50
 - the cases run 93 of 101 instructions
 
-### FUN_8c29dd96 (`8C29DD96`, 74 bytes, `src/gen_aa.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_aa/FUN_8c29dd96.json`
-- case 12
+### FUN_8c29dd96 (`8C29DD96`, 74 bytes, `src/gen_jr.c`)
+- equivalent on 16 development and 15 holdout cases, in `tests/gen_jr/FUN_8c29dd96.json`
 - case 36
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 16
+- case 18
+- case 20
+- case 26
+- case 28
+- case 32
+- case 34
+- case 37
+- case 39
 - case 15
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 14
+- case 17
+- case 19
+- case 25
+- case 27
+- case 29
+- case 33
+- case 35
+- case 38
+- the cases run 35 of 37 instructions
+
+### FUN_8c29dde0 (`8C29DDE0`, 96 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/FUN_8c29dde0.json`
+- case 0
 - case 1
 - case 2
 - case 3
@@ -135639,35 +160810,31 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 9
 - case 10
 - case 11
+- case 12
+- case 13
 - case 14
+- case 15
 - case 16
 - case 17
-- case 18
-- case 76
-- case 92
-- case 115
-- case 63
-- case 55
-- case 80
-- case 41
-- case 46
-- case 59
-- case 47
-- case 43
-- case 79
-- case 88
-- case 119
-- case 44
-- case 77
-- case 117
+- case 170
+- case 188
+- case 142
+- case 53
 - case 45
-- the cases run 37 of 37 instructions
-
-### FUN_8c29dde0 (`8C29DDE0`, 96 bytes, `src/gen_s.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_s/FUN_8c29dde0.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 18 of 48 instructions
+- case 96
+- case 144
+- case 85
+- case 105
+- case 46
+- case 98
+- case 140
+- case 64
+- case 184
+- case 50
+- case 62
+- case 161
+- case 57
+- the cases run 30 of 48 instructions
 
 ### FUN_8c29de40 (`8C29DE40`, 36 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c29de40.json`
@@ -136521,11 +161688,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 115
 - the cases run 36 of 36 instructions
 
-### FUN_8c2a57bc (`8C2A57BC`, 106 bytes, `src/gen_gj.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_gj/FUN_8c2a57bc.json`
+### FUN_8c2a57bc (`8C2A57BC`, 106 bytes, `src/gen_jk.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jk/FUN_8c2a57bc.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 35 of 51 instructions
+- the cases run 35 of 53 instructions
 
 ### FUN_8c2a5826 (`8C2A5826`, 8 bytes, `src/FUN_8c2a5826.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/FUN_8c2a5826/FUN_8c2a5826.json`
@@ -137719,6 +162886,76 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 119
 - the cases run 14 of 14 instructions
 
+### _c_strcmp1 (`8C010600`, 168 bytes, `src/_c_strcmp1.c`)
+- equivalent on 30 development and 12 holdout cases, in `tests/_c_strcmp1/_c_strcmp1.json`
+- hand: equal long aligned
+- hand: differ at 0 aligned
+- hand: b ends at 0 aligned
+- hand: differ at 1 aligned
+- hand: b ends at 1 aligned
+- hand: differ at 2 aligned
+- hand: b ends at 2 aligned
+- hand: differ at 3 aligned
+- hand: b ends at 3 aligned
+- hand: differ at 4 aligned
+- hand: b ends at 4 aligned
+- hand: differ at 5 aligned
+- hand: b ends at 5 aligned
+- hand: differ at 10 aligned
+- hand: b ends at 10 aligned
+- hand: differ at 13 aligned
+- hand: b ends at 13 aligned
+- hand: differ at 19 aligned
+- hand: b ends at 19 aligned
+- hand: equal 0
+- hand: equal 1
+- hand: equal 2
+- hand: equal 3
+- hand: equal 4
+- hand: equal 7
+- hand: equal 8
+- hand: equal 12
+- hand: equal 15
+- hand: equal 16
+- hand: equal 17
+- hand: unaligned equal
+- hand: unaligned differ
+- hand: unaligned a shorter
+- hand: b shorter unaligned
+- hand: aligned a shorter
+- hand: high bytes
+- hand: unaligned end at 0
+- hand: unaligned end at 1
+- hand: unaligned end at 2
+- hand: unaligned end at 3
+- hand: unaligned end at 4
+- hand: unaligned end at 8
+- the cases run 81 of 81 instructions
+
+### _calcnpw (`8C010778`, 222 bytes, `src/_calcnpw.c`)
+- equivalent on 10 development and 10 holdout cases, in `tests/_calcnpw/_calcnpw.json`
+- hand: 0
+- hand: 2
+- hand: 4
+- hand: 6
+- hand: 8
+- hand: 10
+- hand: 12
+- hand: 14
+- hand: 16
+- hand: 18
+- hand: 1
+- hand: 3
+- hand: 5
+- hand: 7
+- hand: 9
+- hand: 11
+- hand: 13
+- hand: 15
+- hand: 17
+- hand: 19
+- the cases run 111 of 111 instructions
+
 ### _destructFiber (`8C28BB06`, 34 bytes, `src/gen_l.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_l/_destructFiber.json`
 - case 2
@@ -137758,6 +162995,27 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 107
 - case 51
 - the cases run 17 of 17 instructions
+
+### _div64 (`8C010878`, 402 bytes, `src/_div64.c`)
+- equivalent on 10 development and 7 holdout cases, in `tests/_div64/_div64.json`
+- hand: one by one
+- hand: one by three
+- hand: bigger divisor
+- hand: zero dividend
+- hand: tiny dividend
+- hand: random 0
+- hand: random 1
+- hand: random 2
+- hand: random 3
+- hand: random 4
+- hand: holdout 0
+- hand: holdout 1
+- hand: holdout 2
+- hand: holdout 3
+- hand: holdout 4
+- hand: holdout unnormalised
+- hand: holdout zero divisor
+- the cases run 150 of 189 instructions
 
 ### _duchek (`8C010A0C`, 58 bytes, `src/gen_p.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_p/_duchek.json`
@@ -140695,6 +165953,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 82
 - the cases run 21 of 21 instructions
 
+### buFormatDisk (`8C28FF64`, 192 bytes, `src/buFormatDisk.c`)
+- equivalent on 21 development and 21 holdout cases, in `tests/buFormatDisk/buFormatDisk.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 32
+- case 34
+- case 36
+- hand: idle 0
+- hand: idle 1
+- hand: idle 2
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 33
+- case 35
+- case 37
+- hand: idle 0
+- hand: idle 1
+- hand: idle 2
+- the cases run 47 of 47 instructions
+
 ### buGetDiskFree (`8C290052`, 38 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/buGetDiskFree.json`
 - case 23
@@ -141414,6 +166718,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 42
 - case 81
 - the cases run 34 of 34 instructions
+
+### buReadFile (`8C29028E`, 130 bytes, `src/buReadFile.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/buReadFile/buReadFile.json`
+- case 4
+- case 1
+- case 3
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 0
+- case 2
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 37 of 37 instructions
 
 ### buRemount (`8C28FF32`, 4 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/buRemount.json`
@@ -143459,8 +168803,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 92 of 342 instructions
 
-### gdFsLoadDirG (`8C285C06`, 268 bytes, `src/gen_co.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_co/gdFsLoadDirG.json`
+### gdFsLoadDirG (`8C285C06`, 268 bytes, `src/gen_jj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jj/gdFsLoadDirG.json`
 - case 128
 - case 1
 - case 27
@@ -144971,11 +170315,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 26
 - the cases run 26 of 26 instructions
 
-### kdRecvFrame (`8C287D74`, 442 bytes, `src/gen_em.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_em/kdRecvFrame.json`
+### kdRecvFrame (`8C287D74`, 442 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/kdRecvFrame.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 106 of 177 instructions
+- the cases run 108 of 183 instructions
 
 ### kdSendFrame (`8C287AC4`, 486 bytes, `src/gen_ej.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ej/kdSendFrame.json`
@@ -145176,6 +170520,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 113
 - case 66
 - the cases run 8 of 8 instructions
+
+### kdVbOverHandler (`8C287852`, 110 bytes, `src/kdVbOverHandler.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/kdVbOverHandler/kdVbOverHandler.json`
+- hand: list 0
+- hand: list 1
+- hand: list 2
+- hand: list 3
+- hand: list 4
+- hand: list 0
+- the cases run 17 of 17 instructions
 
 ### kmActivateFrameBuffer (`8C227AB6`, 446 bytes, `src/gen_em.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_em/kmActivateFrameBuffer.json`
@@ -145823,8 +171177,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 41
 - the cases run 19 of 19 instructions
 
-### kmChangeDisplayFilterMode (`8C226460`, 480 bytes, `src/gen_ek.c`)
-- equivalent on 6 development and 6 holdout cases, in `tests/gen_ek/kmChangeDisplayFilterMode.json`
+### kmChangeDisplayFilterMode (`8C226460`, 480 bytes, `src/gen_jp.c`)
+- equivalent on 6 development and 6 holdout cases, in `tests/gen_jp/kmChangeDisplayFilterMode.json`
 - endless (steady) 0
 - endless (steady) 2
 - endless (steady) 4
@@ -145837,7 +171191,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - endless (steady) 7
 - endless (steady) 9
 - endless (steady) 11
-- the cases run 81 of 145 instructions
+- the cases run 81 of 148 instructions
 
 ### kmChangeLatencyModel (`8C22DB80`, 114 bytes, `src/gen_ai.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ai/kmChangeLatencyModel.json`
@@ -146085,9 +171439,10 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 67
 - the cases run 31 of 34 instructions
 
-### kmCreateVertexBuffer (`8C22D46E`, 872 bytes, `src/gen_ev.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ev/kmCreateVertexBuffer.json`
-- case 16
+### kmCreateVertexBuffer (`8C22D46E`, 872 bytes, `src/gen_jo.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jo/kmCreateVertexBuffer.json`
+- case 37
+- case 20
 - case 0
 - case 1
 - case 2
@@ -146104,26 +171459,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 13
 - case 14
 - case 15
-- case 17
-- case 97
-- case 48
-- case 154
+- case 121
 - case 132
-- case 148
-- case 51
-- case 92
-- case 124
-- case 129
-- case 101
-- case 83
-- case 107
+- case 68
+- case 88
 - case 39
-- case 114
-- case 134
-- case 59
-- case 136
-- case 141
-- the cases run 71 of 334 instructions
+- case 145
+- case 97
+- case 52
+- case 118
+- case 153
+- case 45
+- case 129
+- case 138
+- case 86
+- case 147
+- case 41
+- case 119
+- case 95
+- the cases run 77 of 335 instructions
 
 ### kmDiscardVertexBuffer (`8C22DB12`, 54 bytes, `src/gen_p.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_p/kmDiscardVertexBuffer.json`
@@ -146205,44 +171559,44 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 66
 - the cases run 124 of 266 instructions
 
-### kmFlushVertexBuffer (`8C22D8C0`, 124 bytes, `src/gen_ae.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ae/kmFlushVertexBuffer.json`
-- case 21
-- case 13
-- case 14
+### kmFlushVertexBuffer (`8C22D8C0`, 124 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/kmFlushVertexBuffer.json`
+- case 12
 - case 15
-- case 16
-- case 18
-- case 19
 - case 20
+- case 21
 - case 23
-- case 24
-- case 26
+- case 25
+- case 27
 - case 28
 - case 29
 - case 30
-- case 31
-- case 33
+- case 32
 - case 38
+- case 39
 - case 40
-- case 124
-- case 139
-- case 132
-- case 137
-- case 98
+- case 46
+- case 47
+- case 50
+- case 51
+- case 121
+- case 85
+- case 141
 - case 103
-- case 129
-- case 86
+- case 125
+- case 107
+- case 111
+- case 115
+- case 150
+- case 134
+- case 97
+- case 87
+- case 94
+- case 98
+- case 91
+- case 152
 - case 147
-- case 145
-- case 75
-- case 138
-- case 133
-- case 117
-- case 104
-- case 144
-- case 149
-- case 142
+- case 151
 - the cases run 62 of 62 instructions
 
 ### kmFreeTexture (`8C229AC8`, 36 bytes, `src/gen_j.c`)
@@ -146765,9 +172119,9 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 69
 - the cases run 43 of 43 instructions
 
-### kmLoadYUVTexture (`8C2298D2`, 364 bytes, `src/gen_dt.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_dt/kmLoadYUVTexture.json`
-- case 10
+### kmLoadYUVTexture (`8C2298D2`, 364 bytes, `src/gen_jj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jj/kmLoadYUVTexture.json`
+- case 36
 - case 0
 - case 1
 - case 2
@@ -146785,25 +172139,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 115
-- case 158
-- case 66
-- case 99
-- case 95
-- case 108
-- case 154
-- case 63
-- case 71
-- case 88
-- case 52
-- case 90
-- case 35
-- case 125
-- case 124
 - case 136
-- case 81
-- case 127
-- the cases run 50 of 158 instructions
+- case 83
+- case 41
+- case 139
+- case 121
+- case 35
+- case 96
+- case 87
+- case 89
+- case 37
+- case 56
+- case 57
+- case 82
+- case 135
+- case 130
+- case 122
+- case 39
+- case 129
+- the cases run 50 of 159 instructions
 
 ### kmProcessVertexRenderState (`8C22C180`, 1922 bytes, `src/gen_fh.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fh/kmProcessVertexRenderState.json`
@@ -146925,8 +172279,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 64
 - the cases run 18 of 18 instructions
 
-### kmReLoadMipmap (`8C229B58`, 106 bytes, `src/gen_ak.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/kmReLoadMipmap.json`
+### kmReLoadMipmap (`8C229B58`, 106 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/kmReLoadMipmap.json`
 - case 5
 - case 61
 - case 3
@@ -146963,7 +172317,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 107
 - case 79
 - case 77
-- the cases run 49 of 51 instructions
+- the cases run 49 of 53 instructions
 
 ### kmRender (`8C2282E0`, 1472 bytes, `src/gen_fm.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fm/kmRender.json`
@@ -148331,11 +173685,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 134
 - the cases run 14 of 14 instructions
 
-### kmSetSystemConfiguration (`8C22DC60`, 1552 bytes, `src/gen_fn.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_fn/kmSetSystemConfiguration.json`
+### kmSetSystemConfiguration (`8C22DC60`, 1552 bytes, `src/gen_jo.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jo/kmSetSystemConfiguration.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 461 of 627 instructions
+- the cases run 461 of 629 instructions
 
 ### kmSetTexOverflowCallback (`8C225EF2`, 28 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/kmSetTexOverflowCallback.json`
@@ -149079,11 +174433,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 66
 - the cases run 6 of 6 instructions
 
-### kmiAllocSysConfig (`8C22EA80`, 384 bytes, `src/gen_ds.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ds/kmiAllocSysConfig.json`
+### kmiAllocSysConfig (`8C22EA80`, 384 bytes, `src/gen_jo.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jo/kmiAllocSysConfig.json`
+- case 11
+- case 35
 - case 0
-- case 36
-- case 46
 - case 1
 - case 2
 - case 3
@@ -149094,30 +174448,30 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 8
 - case 9
 - case 10
-- case 11
 - case 12
 - case 13
 - case 14
 - case 15
-- case 110
-- case 123
-- case 100
-- case 137
-- case 62
-- case 91
-- case 109
-- case 85
-- case 159
-- case 74
-- case 75
-- case 148
-- case 76
-- case 97
-- case 98
-- case 112
-- case 45
-- case 72
-- the cases run 78 of 162 instructions
+- case 16
+- case 59
+- case 87
+- case 118
+- case 41
+- case 146
+- case 92
+- case 114
+- case 136
+- case 66
+- case 73
+- case 150
+- case 64
+- case 144
+- case 158
+- case 95
+- case 78
+- case 65
+- case 48
+- the cases run 78 of 164 instructions
 
 ### kmiBGPlanePutColor (`8C22F0DC`, 52 bytes, `src/gen_r.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_r/kmiBGPlanePutColor.json`
@@ -149519,9 +174873,49 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 36
 - the cases run 11 of 11 instructions
 
-### kmiCopyToFrameBuffer (`8C227420`, 226 bytes, `src/gen_cb.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cb/kmiCopyToFrameBuffer.json`
-- case 104
+### kmiCopyTextureToTexture (`8C227546`, 58 bytes, `src/kmiCopyTextureToTexture.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/kmiCopyTextureToTexture/kmiCopyTextureToTexture.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 2 of 2 instructions
+
+### kmiCopyToFrameBuffer (`8C227420`, 226 bytes, `src/gen_jj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jj/kmiCopyToFrameBuffer.json`
+- case 13
 - case 1
 - case 0
 - case 2
@@ -149539,24 +174933,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 69
-- case 70
-- case 116
-- case 66
-- case 130
+- case 74
+- case 44
 - case 154
-- case 128
-- case 76
-- case 83
-- case 143
-- case 65
-- case 153
-- case 114
-- case 156
-- case 84
-- case 121
-- case 155
-- case 80
+- case 58
+- case 92
+- case 88
+- case 81
+- case 79
+- case 106
+- case 100
+- case 46
+- case 102
+- case 140
+- case 109
+- case 132
+- case 95
+- case 50
+- case 59
 - the cases run 93 of 93 instructions
 
 ### kmiCopyToPVRMemory (`8C2273BC`, 22 bytes, `src/gen_e.c`)
@@ -151093,17 +176487,17 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 85
 - the cases run 40 of 40 instructions
 
-### kmiInitNTSC (`8C284124`, 670 bytes, `src/gen_fb.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_fb/kmiInitNTSC.json`
+### kmiInitNTSC (`8C284124`, 670 bytes, `src/gen_jo.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jo/kmiInitNTSC.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 185 of 239 instructions
+- the cases run 185 of 243 instructions
 
-### kmiInitPAL (`8C283DE0`, 836 bytes, `src/gen_ev.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ev/kmiInitPAL.json`
+### kmiInitPAL (`8C283DE0`, 836 bytes, `src/gen_jo.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jo/kmiInitPAL.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 187 of 310 instructions
+- the cases run 187 of 313 instructions
 
 ### kmiInitRenderer (`8C2282BA`, 4 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/kmiInitRenderer.json`
@@ -151185,8 +176579,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 95
 - the cases run 2 of 2 instructions
 
-### kmiInitVGA (`8C284400`, 232 bytes, `src/gen_bz.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_bz/kmiInitVGA.json`
+### kmiInitVGA (`8C284400`, 232 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/kmiInitVGA.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 112 of 116 instructions
@@ -151367,8 +176761,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 99
 - the cases run 42 of 42 instructions
 
-### kmiInitializeHardware (`8C224822`, 106 bytes, `src/gen_ak.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ak/kmiInitializeHardware.json`
+### kmiInitializeHardware (`8C224822`, 106 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/kmiInitializeHardware.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 53 of 53 instructions
@@ -151844,8 +177238,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 73
 - the cases run 14 of 14 instructions
 
-### kmiReqRestOfDMA (`8C227CA0`, 178 bytes, `src/gen_cv.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cv/kmiReqRestOfDMA.json`
+### kmiReqRestOfDMA (`8C227CA0`, 178 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/kmiReqRestOfDMA.json`
 - case 9
 - case 0
 - case 1
@@ -151856,33 +177250,33 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 6
 - case 7
 - case 8
-- case 9
 - case 10
 - case 11
 - case 15
+- case 16
 - case 17
-- case 26
+- case 24
+- case 25
 - case 29
-- case 30
-- case 155
-- case 109
-- case 136
-- case 121
+- case 146
+- case 110
 - case 148
-- case 82
-- case 132
-- case 124
-- case 151
-- case 108
-- case 139
-- case 140
-- case 112
-- case 153
-- case 134
-- case 152
-- case 149
-- case 97
-- the cases run 66 of 89 instructions
+- case 136
+- case 150
+- case 145
+- case 133
+- case 98
+- case 137
+- case 67
+- case 96
+- case 130
+- case 101
+- case 158
+- case 144
+- case 127
+- case 131
+- case 63
+- the cases run 60 of 89 instructions
 
 ### kmiResetBoard (`8C224100`, 30 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/kmiResetBoard.json`
@@ -154362,8 +179756,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 39
 - the cases run 38 of 60 instructions
 
-### lsc_StatRead (`8C29E798`, 214 bytes, `src/gen_ce.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ce/lsc_StatRead.json`
+### lsc_StatRead (`8C29E798`, 214 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/lsc_StatRead.json`
 - case 1
 - case 0
 - case 2
@@ -154400,7 +179794,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 62
 - case 159
 - case 136
-- the cases run 29 of 106 instructions
+- the cases run 29 of 107 instructions
 
 ### lsc_StatWait (`8C29E6F0`, 134 bytes, `src/lsc_StatWait.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/lsc_StatWait/lsc_StatWait.json`
@@ -154852,6 +180246,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 139
 - the cases run 61 of 74 instructions
 
+### mpdrv_sdckbenable (`8C289EF4`, 72 bytes, `src/mpdrv_sdckbenable.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/mpdrv_sdckbenable/mpdrv_sdckbenable.json`
+- hand: a 0 pending 0
+- hand: a 1 pending 2
+- hand: a FFFF pending 1
+- hand: a 1234 pending 4
+- hand: a 80000001 pending 8
+- hand: a 7 pending 0
+- the cases run 29 of 29 instructions
+
 ### mpdrv_setcmd (`8C289A38`, 618 bytes, `src/gen_ff.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ff/mpdrv_setcmd.json`
 - rescue: empty case
@@ -154898,11 +180302,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 130
 - the cases run 178 of 245 instructions
 
-### mwRnaAdjustBuf (`8C21F0D4`, 184 bytes, `src/gen_bn.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_bn/mwRnaAdjustBuf.json`
+### mwRnaAdjustBuf (`8C21F0D4`, 184 bytes, `src/gen_jr.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jr/mwRnaAdjustBuf.json`
 - rescue: empty case
 - rescue: empty case
-- the cases run 15 of 91 instructions
+- the cases run 15 of 92 instructions
 
 ### mwRnaClearOvrflwFlg (`8C21F8EA`, 6 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/mwRnaClearOvrflwFlg.json`
@@ -154944,8 +180348,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 116
 - the cases run 3 of 3 instructions
 
-### mwRnaContinue (`8C21F046`, 110 bytes, `src/gen_ai.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ai/mwRnaContinue.json`
+### mwRnaContinue (`8C21F046`, 110 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwRnaContinue.json`
 - case 0
 - case 1
 - case 1
@@ -154984,8 +180388,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 78
 - the cases run 29 of 41 instructions
 
-### mwRnaCreate (`8C21E53C`, 238 bytes, `src/gen_bz.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bz/mwRnaCreate.json`
+### mwRnaCreate (`8C21E53C`, 238 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwRnaCreate.json`
 - case 0
 - case 42
 - case 1
@@ -155022,10 +180426,10 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 40
 - case 39
 - case 74
-- the cases run 45 of 118 instructions
+- the cases run 45 of 119 instructions
 
-### mwRnaDestroy (`8C21E62A`, 152 bytes, `src/gen_ar.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ar/mwRnaDestroy.json`
+### mwRnaDestroy (`8C21E62A`, 152 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwRnaDestroy.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 15 of 56 instructions
@@ -156126,8 +181530,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 114
 - the cases run 12 of 12 instructions
 
-### mwRnaPause (`8C21EFC8`, 126 bytes, `src/gen_ae.c`)
-- equivalent on 15 development and 18 holdout cases, in `tests/gen_ae/mwRnaPause.json`
+### mwRnaPause (`8C21EFC8`, 126 bytes, `src/gen_jq.c`)
+- equivalent on 14 development and 18 holdout cases, in `tests/gen_jq/mwRnaPause.json`
 - case 12
 - case 13
 - case 15
@@ -156142,29 +181546,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 43
 - case 45
 - case 46
-- case 47
-- case 80
-- case 54
+- case 77
 - case 52
+- case 47
+- case 55
 - case 59
-- case 48
-- case 62
 - case 117
-- case 81
-- case 90
-- case 65
-- case 72
-- case 115
-- case 108
 - case 78
-- case 74
-- case 105
+- case 81
+- case 63
+- case 65
+- case 115
 - case 106
-- case 114
+- case 74
+- case 71
+- case 90
+- case 102
+- case 109
+- case 48
 - the cases run 21 of 63 instructions
 
-### mwRnaSetBitPerSmpl (`8C21F548`, 88 bytes, `src/gen_cj.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cj/mwRnaSetBitPerSmpl.json`
+### mwRnaSetBitPerSmpl (`8C21F548`, 88 bytes, `src/gen_jr.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jr/mwRnaSetBitPerSmpl.json`
 - case 12
 - case 0
 - case 1
@@ -156203,8 +181606,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 96
 - the cases run 38 of 44 instructions
 
-### mwRnaSetDrctLvl (`8C21F754`, 92 bytes, `src/gen_u.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_u/mwRnaSetDrctLvl.json`
+### mwRnaSetDrctLvl (`8C21F754`, 92 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwRnaSetDrctLvl.json`
 - case 0
 - case 0
 - case 8
@@ -156243,8 +181646,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 97
 - the cases run 40 of 40 instructions
 
-### mwRnaSetFilter (`8C21F8F0`, 80 bytes, `src/gen_y.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_y/mwRnaSetFilter.json`
+### mwRnaSetFilter (`8C21F8F0`, 80 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwRnaSetFilter.json`
 - case 0
 - case 1
 - case 2
@@ -156283,8 +181686,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 42
 - the cases run 27 of 36 instructions
 
-### mwRnaSetFx (`8C21F688`, 108 bytes, `src/gen_ak.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ak/mwRnaSetFx.json`
+### mwRnaSetFx (`8C21F688`, 108 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwRnaSetFx.json`
 - case 4
 - case 5
 - case 1
@@ -156363,8 +181766,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 122
 - the cases run 65 of 67 instructions
 
-### mwRnaSetOutPan (`8C21F624`, 100 bytes, `src/gen_gh.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_gh/mwRnaSetOutPan.json`
+### mwRnaSetOutPan (`8C21F624`, 100 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwRnaSetOutPan.json`
 - case 0
 - case 3
 - case 1
@@ -156403,8 +181806,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 86
 - the cases run 36 of 42 instructions
 
-### mwRnaSetOutVol (`8C21F5DA`, 74 bytes, `src/gen_cj.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cj/mwRnaSetOutVol.json`
+### mwRnaSetOutVol (`8C21F5DA`, 74 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwRnaSetOutVol.json`
 - case 27
 - case 27
 - case 0
@@ -156443,14 +181846,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 80
 - the cases run 37 of 37 instructions
 
-### mwRnaSetPitch (`8C21F6F4`, 96 bytes, `src/gen_s.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_s/mwRnaSetPitch.json`
+### mwRnaSetPitch (`8C21F6F4`, 96 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwRnaSetPitch.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 17 of 48 instructions
 
-### mwRnaSetPlaySw (`8C21EB5E`, 122 bytes, `src/gen_bx.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bx/mwRnaSetPlaySw.json`
+### mwRnaSetPlaySw (`8C21EB5E`, 122 bytes, `src/gen_jr.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jr/mwRnaSetPlaySw.json`
 - case 0
 - case 1
 - case 2
@@ -156610,10 +182013,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 99
 - the cases run 140 of 146 instructions
 
-### mwRnaSetTransSw (`8C21EA86`, 216 bytes, `src/gen_bx.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bx/mwRnaSetTransSw.json`
-- case 2
-- case 2
+### mwRnaSetTransSw (`8C21EA86`, 216 bytes, `src/gen_jr.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jr/mwRnaSetTransSw.json`
 - case 0
 - case 1
 - case 4
@@ -156622,33 +182023,35 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 7
 - case 8
 - case 9
-- case 10
 - case 11
-- case 12
 - case 13
 - case 14
 - case 15
-- case 16
 - case 17
-- case 143
-- case 37
-- case 48
-- case 129
-- case 127
-- case 57
-- case 142
-- case 145
-- case 96
-- case 116
-- case 66
-- case 86
-- case 122
-- case 97
-- case 83
-- case 52
-- case 112
-- case 123
-- the cases run 49 of 96 instructions
+- case 18
+- case 19
+- case 21
+- case 22
+- case 23
+- case 41
+- case 69
+- case 150
+- case 44
+- case 149
+- case 146
+- case 105
+- case 79
+- case 108
+- case 115
+- case 82
+- case 58
+- case 139
+- case 133
+- case 45
+- case 132
+- case 89
+- case 130
+- the cases run 35 of 96 instructions
 
 ### mwRnaSetupSnd (`8C21E48A`, 10 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/mwRnaSetupSnd.json`
@@ -156690,49 +182093,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 42
 - the cases run 5 of 5 instructions
 
-### mwRnaStart (`8C21E6C2`, 78 bytes, `src/gen_z.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_z/mwRnaStart.json`
-- case 8
-- case 0
-- case 1
-- case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 17
-- case 18
-- case 91
-- case 94
-- case 111
-- case 104
-- case 76
-- case 92
-- case 97
-- case 108
-- case 105
-- case 117
-- case 107
-- case 73
-- case 90
-- case 70
-- case 89
-- case 71
-- case 85
-- case 93
-- the cases run 30 of 39 instructions
+### mwRnaStart (`8C21E6C2`, 78 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwRnaStart.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 15 of 39 instructions
 
-### mwRnaStop (`8C21E714`, 80 bytes, `src/gen_y.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_y/mwRnaStop.json`
-- case 12
+### mwRnaStop (`8C21E714`, 80 bytes, `src/gen_js.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_js/mwRnaStop.json`
 - case 12
 - case 0
 - case 1
@@ -156747,28 +182115,29 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 10
 - case 13
 - case 14
-- case 15
 - case 16
 - case 17
-- case 102
-- case 70
-- case 84
-- case 91
-- case 44
-- case 58
-- case 61
-- case 63
-- case 57
+- case 19
+- case 20
+- case 54
+- case 76
+- case 115
 - case 46
-- case 77
-- case 37
-- case 51
-- case 83
-- case 111
-- case 89
-- case 59
+- case 39
+- case 58
+- case 95
+- case 75
+- case 41
+- case 60
+- case 104
 - case 53
-- the cases run 40 of 40 instructions
+- case 48
+- case 67
+- case 110
+- case 51
+- case 62
+- case 91
+- the cases run 22 of 40 instructions
 
 ### mwRnaUnlockCs (`8C21FAC0`, 22 bytes, `src/gen_e.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_e/mwRnaUnlockCs.json`
@@ -156810,8 +182179,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 115
 - the cases run 11 of 11 instructions
 
-### mwSbClosePort (`8C21FFA2`, 258 bytes, `src/gen_cr.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_cr/mwSbClosePort.json`
+### mwSbClosePort (`8C21FFA2`, 258 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwSbClosePort.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 20 of 103 instructions
@@ -157016,11 +182385,45 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 78
 - the cases run 6 of 6 instructions
 
-### mwSbGetPlayPos (`8C220214`, 86 bytes, `src/gen_bx.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_bx/mwSbGetPlayPos.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 37 of 43 instructions
+### mwSbGetPlayPos (`8C220214`, 86 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwSbGetPlayPos.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 136
+- case 154
+- case 107
+- case 50
+- case 142
+- case 126
+- case 91
+- case 117
+- case 84
+- case 158
+- case 62
+- case 134
+- case 152
+- case 58
+- case 66
+- case 69
+- case 153
+- the cases run 21 of 43 instructions
 
 ### mwSbGetSfreq (`8C22026E`, 4 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/mwSbGetSfreq.json`
@@ -157062,8 +182465,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 61
 - the cases run 2 of 2 instructions
 
-### mwSbGetTrnsStat (`8C220792`, 74 bytes, `src/gen_aa.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_aa/mwSbGetTrnsStat.json`
+### mwSbGetTrnsStat (`8C220792`, 74 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwSbGetTrnsStat.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 32 of 37 instructions
@@ -157114,8 +182517,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 11 of 11 instructions
 
-### mwSbOpenPort (`8C21FBF6`, 940 bytes, `src/gen_et.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_et/mwSbOpenPort.json`
+### mwSbOpenPort (`8C21FBF6`, 940 bytes, `src/gen_jo.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jo/mwSbOpenPort.json`
 - case 0
 - case 1
 - case 2
@@ -157152,10 +182555,10 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 75
 - case 56
 - case 84
-- the cases run 36 of 419 instructions
+- the cases run 36 of 427 instructions
 
-### mwSbPlay (`8C2200C8`, 80 bytes, `src/gen_y.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_y/mwSbPlay.json`
+### mwSbPlay (`8C2200C8`, 80 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwSbPlay.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 30 of 40 instructions
@@ -157246,8 +182649,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 76 of 97 instructions
 
-### mwSbSetPan (`8C22035E`, 82 bytes, `src/gen_x.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_x/mwSbSetPan.json`
+### mwSbSetPan (`8C22035E`, 82 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwSbSetPan.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 36 of 41 instructions
@@ -157292,14 +182695,14 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 91
 - the cases run 2 of 2 instructions
 
-### mwSbSetVol (`8C2202C0`, 152 bytes, `src/gen_ar.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ar/mwSbSetVol.json`
+### mwSbSetVol (`8C2202C0`, 152 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwSbSetVol.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 38 of 76 instructions
 
-### mwSbStop (`8C220118`, 38 bytes, `src/gen_bx.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_bx/mwSbStop.json`
+### mwSbStop (`8C220118`, 38 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwSbStop.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 14 of 19 instructions
@@ -157590,8 +182993,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 56 of 69 instructions
 
-### mwlRnaAddWrPos (`8C21E8FA`, 250 bytes, `src/gen_cr.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cr/mwlRnaAddWrPos.json`
+### mwlRnaAddWrPos (`8C21E8FA`, 250 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwlRnaAddWrPos.json`
 - case 2
 - case 3
 - case 4
@@ -157610,24 +183013,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 23
 - case 26
 - case 27
-- case 121
-- case 143
+- case 106
+- case 114
+- case 148
+- case 85
+- case 105
+- case 115
+- case 135
+- case 149
+- case 103
+- case 154
+- case 82
 - case 87
 - case 97
-- case 85
-- case 95
-- case 106
-- case 135
-- case 93
-- case 77
+- case 134
+- case 159
+- case 123
+- case 138
 - case 140
-- case 158
-- case 149
-- case 104
-- case 105
-- case 142
-- case 91
-- case 102
 - the cases run 60 of 125 instructions
 
 ### mwlRnaAlloc (`8C21E4E4`, 88 bytes, `src/gen_u.c`)
@@ -157876,8 +183279,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 112
 - the cases run 31 of 31 instructions
 
-### mwlRnaStartTrans (`8C21EBD8`, 394 bytes, `src/gen_dq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_dq/mwlRnaStartTrans.json`
+### mwlRnaStartTrans (`8C21EBD8`, 394 bytes, `src/gen_jo.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jo/mwlRnaStartTrans.json`
 - case 36
 - case 0
 - case 1
@@ -158002,8 +183405,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 132
 - the cases run 28 of 28 instructions
 
-### mwlSbCopySndToWrk (`8C2207DC`, 80 bytes, `src/gen_y.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_y/mwlSbCopySndToWrk.json`
+### mwlSbCopySndToWrk (`8C2207DC`, 80 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwlSbCopySndToWrk.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 35 of 40 instructions
@@ -158208,14 +183611,48 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 39
 - the cases run 133 of 133 instructions
 
-### mwlSbSetDrctLvl (`8C220500`, 106 bytes, `src/gen_ak.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ak/mwlSbSetDrctLvl.json`
-- rescue: empty case
-- rescue: empty case
-- the cases run 36 of 53 instructions
+### mwlSbSetDrctLvl (`8C220500`, 106 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwlSbSetDrctLvl.json`
+- case 6
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 71
+- case 212
+- case 96
+- case 98
+- case 51
+- case 59
+- case 53
+- case 122
+- case 196
+- case 182
+- case 245
+- case 151
+- case 167
+- case 89
+- case 172
+- case 144
+- case 150
+- case 54
+- the cases run 42 of 53 instructions
 
-### mwlSbSetFx (`8C2203BC`, 152 bytes, `src/gen_ar.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ar/mwlSbSetFx.json`
+### mwlSbSetFx (`8C2203BC`, 152 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/mwlSbSetFx.json`
 - case 0
 - case 48
 - case 1
@@ -158234,40 +183671,40 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 78
-- case 230
-- case 127
-- case 240
-- case 205
-- case 207
-- case 99
-- case 44
-- case 47
-- case 155
-- case 179
-- case 212
-- case 157
-- case 234
-- case 37
-- case 40
-- case 200
-- case 100
+- case 110
+- case 193
+- case 81
+- case 217
+- case 186
+- case 43
+- case 128
+- case 39
+- case 41
+- case 195
+- case 59
+- case 247
+- case 75
+- case 160
+- case 229
+- case 94
+- case 46
+- case 189
 - the cases run 47 of 60 instructions
 
-### mwlSbSetPitch (`8C220462`, 144 bytes, `src/gen_au.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_au/mwlSbSetPitch.json`
+### mwlSbSetPitch (`8C220462`, 144 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwlSbSetPitch.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 55 of 72 instructions
 
-### mwlSbTrnsDat (`8C220610`, 168 bytes, `src/gen_bq.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_bq/mwlSbTrnsDat.json`
+### mwlSbTrnsDat (`8C220610`, 168 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwlSbTrnsDat.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 71 of 84 instructions
 
-### mwlSbTrnsEx (`8C2206B8`, 138 bytes, `src/gen_ax.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_ax/mwlSbTrnsEx.json`
+### mwlSbTrnsEx (`8C2206B8`, 138 bytes, `src/gen_jq.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jq/mwlSbTrnsEx.json`
 - rescue: empty case
 - rescue: empty case
 - the cases run 54 of 69 instructions
@@ -160731,8 +186168,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 118
 - the cases run 56 of 56 instructions
 
-### njSetBorderColor (`8C27F230`, 24 bytes, `src/gen_e.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_e/njSetBorderColor.json`
+### njSetBorderColor (`8C27F230`, 24 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/njSetBorderColor.json`
 - case 0
 - case 1
 - case 2
@@ -160751,24 +186188,24 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 121
-- case 39
-- case 97
-- case 82
-- case 113
-- case 155
-- case 143
-- case 78
-- case 149
 - case 147
+- case 131
+- case 42
+- case 55
+- case 59
+- case 86
+- case 119
+- case 96
 - case 67
-- case 152
-- case 64
-- case 101
-- case 68
-- case 133
-- case 61
-- case 122
+- case 52
+- case 143
+- case 108
+- case 50
+- case 83
+- case 148
+- case 140
+- case 66
+- case 107
 - the cases run 12 of 12 instructions
 
 ### njSetCurrentContext (`8C27E560`, 54 bytes, `src/gen_p.c`)
@@ -161443,10 +186880,44 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 89
 - the cases run 31 of 66 instructions
 
-### ntInfIsNetworkInfo (`8C0CB63A`, 28 bytes, `src/gen_f.c`)
-- equivalent on 1 development and 1 holdout cases, in `tests/gen_f/ntInfIsNetworkInfo.json`
-- rescue: empty case
-- rescue: empty case
+### ntInfIsNetworkInfo (`8C0CB63A`, 28 bytes, `src/gen_ix.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ix/ntInfIsNetworkInfo.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 115
+- case 87
+- case 77
+- case 41
+- case 99
+- case 97
+- case 68
+- case 50
+- case 60
+- case 61
+- case 92
+- case 65
+- case 79
+- case 116
+- case 62
+- case 70
+- case 82
+- case 53
 - the cases run 14 of 14 instructions
 
 ### nuTexFseek (`8C27F936`, 44 bytes, `src/gen_h.c`)
@@ -161954,6 +187425,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 62
 - the cases run 44 of 44 instructions
 
+### save_net_info (`8C0CB436`, 170 bytes, `src/save_net_info.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/save_net_info/save_net_info.json`
+- case 7
+- case 15
+- case 1
+- case 3
+- case 5
+- case 8
+- case 10
+- case 12
+- case 14
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 73
+- case 0
+- case 2
+- case 4
+- case 6
+- case 9
+- case 11
+- case 13
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- the cases run 65 of 68 instructions
+
 ### sbExitSystem (`8C014018`, 56 bytes, `src/gen_p.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_p/sbExitSystem.json`
 - rescue: empty case
@@ -162407,8 +187918,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 177
 - the cases run 37 of 39 instructions
 
-### sdDrvPstmSetPan (`8C29F144`, 150 bytes, `src/gen_at.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_at/sdDrvPstmSetPan.json`
+### sdDrvPstmSetPan (`8C29F144`, 150 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/sdDrvPstmSetPan.json`
 - case 1
 - case 0
 - case 2
@@ -162427,28 +187938,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 120
-- case 134
-- case 132
-- case 140
-- case 155
-- case 129
-- case 102
-- case 145
+- case 122
+- case 159
+- case 86
+- case 144
+- case 53
+- case 133
+- case 124
+- case 109
 - case 85
-- case 46
-- case 108
-- case 136
-- case 88
-- case 107
-- case 67
-- case 76
-- case 123
-- case 51
-- the cases run 52 of 74 instructions
+- case 157
+- case 96
+- case 150
+- case 113
+- case 121
+- case 80
+- case 149
+- case 128
+- case 127
+- the cases run 52 of 75 instructions
 
-### sdDrvPstmSetPitch (`8C29F204`, 168 bytes, `src/gen_bq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bq/sdDrvPstmSetPitch.json`
+### sdDrvPstmSetPitch (`8C29F204`, 168 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/sdDrvPstmSetPitch.json`
 - case 1
 - case 0
 - case 2
@@ -162467,28 +187978,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 116
-- case 119
-- case 102
 - case 107
-- case 98
-- case 43
-- case 72
+- case 117
+- case 52
+- case 100
 - case 91
-- case 95
-- case 112
-- case 76
 - case 58
-- case 73
-- case 152
-- case 138
-- case 155
-- case 78
-- case 46
-- the cases run 57 of 83 instructions
+- case 131
+- case 130
+- case 114
+- case 56
+- case 97
+- case 119
+- case 74
+- case 135
+- case 76
+- case 68
+- case 142
+- case 94
+- the cases run 57 of 84 instructions
 
-### sdDrvPstmSetVol (`8C29F2D8`, 150 bytes, `src/gen_at.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_at/sdDrvPstmSetVol.json`
+### sdDrvPstmSetVol (`8C29F2D8`, 150 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/sdDrvPstmSetVol.json`
 - case 1
 - case 0
 - case 2
@@ -162507,25 +188018,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 17
 - case 18
-- case 137
+- case 126
+- case 78
+- case 120
+- case 95
+- case 146
 - case 121
-- case 130
-- case 124
-- case 106
-- case 135
-- case 153
-- case 147
-- case 86
-- case 87
-- case 76
-- case 61
-- case 145
-- case 99
-- case 109
-- case 140
-- case 72
-- case 45
-- the cases run 52 of 74 instructions
+- case 53
+- case 79
+- case 42
+- case 70
+- case 71
+- case 150
+- case 96
+- case 111
+- case 50
+- case 80
+- case 143
+- case 117
+- the cases run 52 of 75 instructions
 
 ### sdDrvShotSetPan (`8C29F398`, 80 bytes, `src/gen_y.c`)
 - equivalent on 6 development and 18 holdout cases, in `tests/gen_y/sdDrvShotSetPan.json`
@@ -162673,6 +188184,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 78
 - case 45
 - the cases run 16 of 58 instructions
+
+### sdHostCmdPrimBufFlushCallback (`8C29F73C`, 148 bytes, `src/sdHostCmdPrimBufFlushCallback.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/sdHostCmdPrimBufFlushCallback/sdHostCmdPrimBufFlushCallback.json`
+- hand: 0 entries
+- hand: 1 entries
+- hand: 5 entries
+- hand: 2 entries
+- hand: 3 entries
+- hand: 8 entries
+- the cases run 56 of 56 instructions
 
 ### sdHostCmdPrimBufInit (`8C29F7D0`, 146 bytes, `src/gen_au.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_au/sdHostCmdPrimBufInit.json`
@@ -164869,8 +190390,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 76
 - the cases run 28 of 28 instructions
 
-### sdPstmSetDrctLev (`8C2A331C`, 168 bytes, `src/gen_bq.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_bq/sdPstmSetDrctLev.json`
+### sdPstmSetDrctLev (`8C2A331C`, 168 bytes, `src/gen_jk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jk/sdPstmSetDrctLev.json`
 - case 1
 - case 38
 - case 0
@@ -164889,25 +190410,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 14
 - case 15
 - case 16
-- case 100
-- case 40
-- case 43
-- case 65
-- case 74
-- case 93
-- case 107
-- case 82
-- case 85
-- case 71
-- case 69
-- case 48
-- case 144
-- case 57
-- case 77
-- case 53
-- case 84
+- case 156
+- case 97
 - case 120
-- the cases run 62 of 83 instructions
+- case 118
+- case 73
+- case 141
+- case 69
+- case 138
+- case 95
+- case 129
+- case 58
+- case 59
+- case 145
+- case 111
+- case 56
+- case 83
+- case 143
+- case 80
+- the cases run 62 of 84 instructions
 
 ### sdPstmSetDrctLevMw (`8C2A33F4`, 6 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/sdPstmSetDrctLevMw.json`
@@ -167004,6 +192525,16 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 155
 - the cases run 67 of 67 instructions
 
+### sprintf (`8C013AD0`, 54 bytes, `src/sprintf.c`)
+- equivalent on 3 development and 3 holdout cases, in `tests/sprintf/sprintf.json`
+- hand: plain
+- hand: n=%d.
+- hand: %s and %x
+- hand: 
+- hand: %c%c
+- hand: %05d|%-4s|
+- the cases run 23 of 27 instructions
+
 ### strcat (`8C013B18`, 30 bytes, `src/gen_f.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_f/strcat.json`
 - case 1
@@ -167705,6 +193236,62 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 138
 - case 134
 - the cases run 149 of 190 instructions
+
+### syChainClx1Handler (`8C28E36E`, 198 bytes, `src/syChainClx1Handler.c`)
+- equivalent on 26 development and 26 holdout cases, in `tests/syChainClx1Handler/syChainClx1Handler.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- hand: group 54, 0
+- hand: group 54, 1
+- hand: group 54, 2
+- hand: group 54, 3
+- hand: group 54, 4
+- hand: group 50, 5
+- hand: group 58, 6
+- hand: group 53, 7
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- hand: group 54, 0
+- hand: group 54, 1
+- hand: group 54, 2
+- hand: group 54, 3
+- hand: group 54, 4
+- hand: group 50, 5
+- hand: group 58, 6
+- hand: group 53, 7
+- the cases run 85 of 85 instructions
 
 ### syChainDeleteHandler (`8C28E434`, 362 bytes, `src/gen_du.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_du/syChainDeleteHandler.json`
@@ -172004,8 +197591,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 116
 - the cases run 3 of 3 instructions
 
-### vmsfs_c_dispatch (`8C290A4E`, 566 bytes, `src/gen_ef.c`)
-- equivalent on 6 development and 6 holdout cases, in `tests/gen_ef/vmsfs_c_dispatch.json`
+### vmsfs_c_dispatch (`8C290A4E`, 566 bytes, `src/gen_jc.c`)
+- equivalent on 6 development and 6 holdout cases, in `tests/gen_jc/vmsfs_c_dispatch.json`
 - endless (steady) 0
 - endless (steady) 2
 - endless (steady) 4
@@ -172100,8 +197687,8 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 68
 - the cases run 9 of 9 instructions
 
-### vmsfs_c_fiber0 (`8C2909DC`, 4 bytes, `src/gen_b.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsfs_c_fiber0.json`
+### vmsfs_c_fiber0 (`8C2909DC`, 4 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber0.json`
 - case 0
 - case 1
 - case 2
@@ -172120,28 +197707,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 79
-- case 55
+- case 44
+- case 91
+- case 74
 - case 85
+- case 94
+- case 102
+- case 37
+- case 67
 - case 95
-- case 118
-- case 82
-- case 86
-- case 93
-- case 88
-- case 50
-- case 69
-- case 73
-- case 54
-- case 89
-- case 61
-- case 84
-- case 52
+- case 109
+- case 80
 - case 99
+- case 63
+- case 66
+- case 114
+- case 101
+- case 73
+- case 97
 - the cases run 2 of 2 instructions
 
-### vmsfs_c_fiber1 (`8C2909E0`, 4 bytes, `src/gen_b.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsfs_c_fiber1.json`
+### vmsfs_c_fiber1 (`8C2909E0`, 4 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber1.json`
 - case 0
 - case 1
 - case 2
@@ -172160,28 +197747,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 101
-- case 97
-- case 113
-- case 51
-- case 111
-- case 102
-- case 117
-- case 79
 - case 82
-- case 45
-- case 103
-- case 107
-- case 115
-- case 63
+- case 114
+- case 60
+- case 79
+- case 76
+- case 56
+- case 75
 - case 90
-- case 70
-- case 53
-- case 46
+- case 50
+- case 43
+- case 110
+- case 68
+- case 106
+- case 101
+- case 94
+- case 71
+- case 54
+- case 42
 - the cases run 2 of 2 instructions
 
-### vmsfs_c_fiber2 (`8C2909E4`, 4 bytes, `src/gen_b.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsfs_c_fiber2.json`
+### vmsfs_c_fiber2 (`8C2909E4`, 4 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber2.json`
 - case 0
 - case 1
 - case 2
@@ -172201,27 +197788,27 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 16
 - case 17
 - case 98
-- case 96
-- case 83
-- case 93
-- case 100
-- case 81
-- case 37
-- case 42
-- case 106
-- case 94
-- case 59
+- case 116
 - case 115
-- case 38
+- case 100
+- case 85
+- case 45
+- case 48
 - case 50
-- case 66
-- case 80
-- case 67
-- case 70
+- case 57
+- case 74
+- case 94
+- case 91
+- case 76
+- case 104
+- case 52
+- case 44
+- case 89
+- case 77
 - the cases run 2 of 2 instructions
 
-### vmsfs_c_fiber3 (`8C2909E8`, 4 bytes, `src/gen_b.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsfs_c_fiber3.json`
+### vmsfs_c_fiber3 (`8C2909E8`, 4 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber3.json`
 - case 0
 - case 1
 - case 2
@@ -172240,184 +197827,184 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
+- case 82
+- case 45
+- case 67
+- case 43
+- case 81
+- case 54
+- case 103
 - case 80
-- case 52
-- case 61
+- case 71
+- case 97
+- case 50
 - case 92
-- case 118
+- case 47
+- case 98
+- case 105
+- case 102
+- case 106
+- case 93
+- the cases run 2 of 2 instructions
+
+### vmsfs_c_fiber4 (`8C2909EC`, 4 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber4.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 67
+- case 48
+- case 104
+- case 41
+- case 65
+- case 106
+- case 93
+- case 64
+- case 47
+- case 100
+- case 111
+- case 66
+- case 117
+- case 63
+- case 53
+- case 110
+- case 109
+- case 62
+- the cases run 2 of 2 instructions
+
+### vmsfs_c_fiber5 (`8C2909F0`, 4 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber5.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 54
 - case 95
 - case 94
-- case 82
-- case 85
-- case 108
-- case 119
-- case 39
-- case 104
-- case 36
-- case 59
-- case 88
-- case 71
-- case 100
-- the cases run 2 of 2 instructions
-
-### vmsfs_c_fiber4 (`8C2909EC`, 4 bytes, `src/gen_b.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsfs_c_fiber4.json`
-- case 0
-- case 1
-- case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 72
-- case 55
-- case 81
-- case 118
-- case 111
-- case 117
-- case 46
-- case 83
-- case 96
-- case 104
-- case 106
-- case 52
-- case 101
-- case 82
-- case 56
-- case 109
-- case 68
-- case 108
-- the cases run 2 of 2 instructions
-
-### vmsfs_c_fiber5 (`8C2909F0`, 4 bytes, `src/gen_b.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsfs_c_fiber5.json`
-- case 0
-- case 1
-- case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 37
-- case 62
-- case 43
-- case 116
-- case 108
+- case 80
 - case 49
-- case 102
-- case 68
-- case 96
+- case 39
 - case 99
-- case 60
-- case 81
-- case 97
-- case 76
-- case 90
-- case 118
-- case 111
-- case 69
-- the cases run 2 of 2 instructions
-
-### vmsfs_c_fiber6 (`8C2909F4`, 88 bytes, `src/gen_u.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_u/vmsfs_c_fiber6.json`
-- case 0
-- case 1
-- case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 103
-- case 36
-- case 45
-- case 74
-- case 101
-- case 94
-- case 63
-- case 60
-- case 118
-- case 69
-- case 48
-- case 87
-- case 109
-- case 70
-- case 46
-- case 111
-- case 113
-- case 55
-- the cases run 2 of 2 instructions
-
-### vmsfs_c_fiber7 (`8C290A4C`, 2 bytes, `src/gen_b.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsfs_c_fiber7.json`
-- case 0
-- case 1
-- case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 71
-- case 77
-- case 63
-- case 59
-- case 52
-- case 90
-- case 44
-- case 74
-- case 93
-- case 65
-- case 45
-- case 36
-- case 78
 - case 73
-- case 89
-- case 38
-- case 82
+- case 79
+- case 87
+- case 50
+- case 104
+- case 96
+- case 98
+- case 111
 - case 83
+- case 63
+- case 67
+- the cases run 2 of 2 instructions
+
+### vmsfs_c_fiber6 (`8C2909F4`, 88 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber6.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 91
+- case 58
+- case 71
+- case 55
+- case 54
+- case 40
+- case 74
+- case 106
+- case 87
+- case 42
+- case 88
+- case 49
+- case 110
+- case 48
+- case 115
+- case 92
+- case 68
+- case 86
+- the cases run 2 of 2 instructions
+
+### vmsfs_c_fiber7 (`8C290A4C`, 2 bytes, `src/gen_jq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jq/vmsfs_c_fiber7.json`
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 38
+- case 75
+- case 59
+- case 105
+- case 109
+- case 81
+- case 104
+- case 85
+- case 101
+- case 57
+- case 46
+- case 72
+- case 117
+- case 54
+- case 96
+- case 116
+- case 63
+- case 44
 - the cases run 1 of 1 instructions
 
 ### vmsfs_c_getstate (`8C290D70`, 16 bytes, `src/gen_b.c`)
@@ -172866,27 +198453,30 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 109
 - the cases run 3 of 3 instructions
 
-### vmsfs_connect (`8C291A92`, 214 bytes, `src/gen_ce.c`)
-- equivalent on 9 development and 9 holdout cases, in `tests/gen_ce/vmsfs_connect.json`
-- case 14
-- case 27
-- case 48
-- case 68
-- case 79
-- case 107
-- case 115
-- case 133
-- case 152
-- case 4
-- case 39
-- case 50
-- case 71
-- case 90
-- case 111
-- case 130
-- case 134
-- case 158
-- the cases run 72 of 106 instructions
+### vmsfs_connect (`8C291A92`, 214 bytes, `src/gen_jn.c`)
+- equivalent on 11 development and 10 holdout cases, in `tests/gen_jn/vmsfs_connect.json`
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- hand: search
+- the cases run 100 of 107 instructions
 
 ### vmsfs_diskfree (`8C292238`, 278 bytes, `src/gen_cl.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_cl/vmsfs_diskfree.json`
@@ -173966,45 +199556,11 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 144
 - the cases run 42 of 71 instructions
 
-### vmsfs_init (`8C29150E`, 250 bytes, `src/gen_cr.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cr/vmsfs_init.json`
-- case 2
-- case 1
-- case 0
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 110
-- case 107
-- case 70
-- case 127
-- case 94
-- case 65
-- case 93
-- case 83
-- case 136
-- case 62
-- case 98
-- case 49
-- case 60
-- case 122
-- case 48
-- case 144
-- case 97
-- case 134
-- the cases run 97 of 97 instructions
+### vmsfs_init (`8C29150E`, 250 bytes, `src/gen_jj.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_jj/vmsfs_init.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 87 of 97 instructions
 
 ### vmsfs_init_work_new (`8C291608`, 60 bytes, `src/gen_p.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_p/vmsfs_init_work_new.json`
@@ -174415,44 +199971,44 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 115
 - the cases run 54 of 54 instructions
 
-### vmsfs_read_retry (`8C28FA54`, 180 bytes, `src/gen_cv.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cv/vmsfs_read_retry.json`
+### vmsfs_read_retry (`8C28FA54`, 180 bytes, `src/gen_jl.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jl/vmsfs_read_retry.json`
 - case 1
-- case 11
-- case 7
-- case 0
-- case 2
 - case 3
 - case 4
+- case 0
+- case 2
 - case 5
 - case 6
+- case 7
 - case 8
 - case 9
 - case 10
+- case 11
 - case 12
 - case 13
 - case 14
 - case 15
 - case 16
 - case 17
-- case 67
-- case 48
-- case 57
-- case 49
-- case 77
-- case 71
-- case 116
-- case 39
-- case 118
+- case 113
+- case 97
+- case 83
 - case 135
-- case 54
-- case 102
-- case 143
-- case 69
-- case 109
-- case 158
-- case 47
-- case 127
+- case 52
+- case 71
+- case 53
+- case 81
+- case 100
+- case 152
+- case 148
+- case 107
+- case 132
+- case 151
+- case 45
+- case 147
+- case 150
+- case 103
 - the cases run 90 of 90 instructions
 
 ### vmsfs_resetwork (`8C29179A`, 74 bytes, `src/gen_aa.c`)
@@ -175187,10 +200743,10 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 143
 - the cases run 47 of 104 instructions
 
-### vmsio_block_read (`8C2910CA`, 304 bytes, `src/gen_cz.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_cz/vmsio_block_read.json`
-- case 1
-- case 40
+### vmsio_block_read (`8C2910CA`, 304 bytes, `src/gen_jj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jj/vmsio_block_read.json`
+- case 137
+- case 52
 - case 0
 - case 1
 - case 2
@@ -175207,28 +200763,28 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 13
 - case 14
 - case 15
-- case 58
-- case 64
-- case 157
-- case 150
-- case 122
-- case 123
-- case 140
-- case 53
-- case 117
-- case 119
-- case 139
+- case 99
+- case 86
+- case 151
+- case 129
+- case 133
+- case 61
 - case 67
-- case 100
-- case 109
-- case 70
-- case 98
-- case 118
-- case 44
-- the cases run 66 of 126 instructions
+- case 45
+- case 111
+- case 124
+- case 107
+- case 55
+- case 117
+- case 43
+- case 73
+- case 41
+- case 144
+- case 51
+- the cases run 92 of 130 instructions
 
-### vmsio_block_write (`8C2911FA`, 478 bytes, `src/gen_ek.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ek/vmsio_block_write.json`
+### vmsio_block_write (`8C2911FA`, 478 bytes, `src/gen_jj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jj/vmsio_block_write.json`
 - case 115
 - case 115
 - case 23
@@ -175265,7 +200821,7 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 143
 - case 122
 - case 148
-- the cases run 133 of 195 instructions
+- the cases run 133 of 206 instructions
 
 ### vmsio_exit (`8C290EEC`, 4 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsio_exit.json`
@@ -175307,19 +200863,19 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 64
 - the cases run 2 of 2 instructions
 
-### vmsio_get_media_info (`8C290EF0`, 474 bytes, `src/gen_ek.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ek/vmsio_get_media_info.json`
-- case 4
+### vmsio_get_media_info (`8C290EF0`, 474 bytes, `src/gen_jj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_jj/vmsio_get_media_info.json`
+- case 10
 - case 0
 - case 2
 - case 1
 - case 3
+- case 4
 - case 5
 - case 6
 - case 7
 - case 8
 - case 9
-- case 10
 - case 11
 - case 12
 - case 13
@@ -175327,25 +200883,25 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - case 16
 - case 17
-- case 132
-- case 59
-- case 58
-- case 98
-- case 155
-- case 55
-- case 42
-- case 133
-- case 120
-- case 152
-- case 57
-- case 80
 - case 123
-- case 127
-- case 37
-- case 96
-- case 101
-- case 93
-- the cases run 79 of 211 instructions
+- case 58
+- case 133
+- case 131
+- case 74
+- case 100
+- case 141
+- case 52
+- case 45
+- case 82
+- case 51
+- case 64
+- case 67
+- case 59
+- case 155
+- case 142
+- case 98
+- case 116
+- the cases run 79 of 216 instructions
 
 ### vmsio_init (`8C290EE4`, 8 bytes, `src/gen_b.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_b/vmsio_init.json`
@@ -175466,6 +201022,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 83
 - case 154
 - the cases run 32 of 32 instructions
+
+### vsprintf (`8C013BE8`, 34 bytes, `src/vsprintf.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/vsprintf/vsprintf.json`
+- case 0
+- case 2
+- case 4
+- case 6
+- case 8
+- case 10
+- case 12
+- case 14
+- case 16
+- case 18
+- case 20
+- case 22
+- case 24
+- case 26
+- case 28
+- case 30
+- case 32
+- case 34
+- case 1
+- case 3
+- case 5
+- case 7
+- case 9
+- case 11
+- case 13
+- case 15
+- case 17
+- case 19
+- case 21
+- case 23
+- case 25
+- case 27
+- case 29
+- case 31
+- case 33
+- case 35
+- the cases run 17 of 17 instructions
 
 ### wait_done (`8C0CB3C8`, 30 bytes, `src/gen_gm.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_gm/wait_done.json`

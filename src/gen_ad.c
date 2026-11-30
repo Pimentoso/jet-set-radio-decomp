@@ -55,38 +55,3 @@ int kmiInitInterrupt(void)
     return t0;
 }
 
-int FUN_8c05dd58(int a4)
-{
-    int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-    register int t5;
-
-    t1 = (((struct o0_int *)0x8C2C6FA8)->v);
-    t2 = 0x8C2C6FA8;
-    if (t1 != 0) {
-        (((struct o8_uint *)0x8C2C6FA8)->v) = ((((struct o4_int *)0x8C2C6FA8)->v));
-        (((struct o4_uint *)0x8C2C6FA8)->v) = (FUN_8c0361ec());
-        t3 = 0x8C2C6FAC;
-        t4 = t1;
-        for (;;) {
-            t1 = *(int *)((t4 + 0x0));
-            if ((int)t1 < 0) {
-                break;
-            }
-            t3 = (*(int *)((t4 + 0x0)));
-            if (((int)t3 > (int)((((struct o8_int *)0x8C2C6FA8)->v))) && (t0 = (((struct o4_int *)0x8C2C6FA8)->v), (int)t0 >= (int)t3)) {
-                *(volatile int *)((t4 + 0x4));
-                thunk_FUN_8c059d28_8c05ddb8();
-            } else {
-                t5 = t3;
-            }
-            t4 = (t4 + 0x8);
-            t3 = t5;
-        }
-        t2 = t1;
-    }
-    return t2;
-}

@@ -208,7 +208,7 @@ int FUN_8c02fefc(int a4);
 int FUN_8c069374(int a4);
 int kmiExecuteDMAChain(void);
 int FUN_8c0694c8(int a4);
-int FUN_8c0ced1c(int a4);
+void FUN_8c0ced1c(int a4);
 int FUN_8c0ed990(int a4, int a5, int a6, int a7);
 float FUN_8c27319c(int a4, int a5, int a6);
 
@@ -1645,42 +1645,6 @@ int FUN_8c0694c8(int a4)
     return 0x80;
 }
 
-int FUN_8c0ced1c(int a4)
-{
-    int stk[3];
-    register int t12;
-    register int t22;
-    register int t25;
-
-    FUN_8c0e9e8c();
-    if ((((((struct o6C_int *)(a4))->v)) & 0x1) != 0) {
-        njSetTexture(((((struct oD0_int *)(a4))->v)));
-        njPushMatrix(0x0);
-        FUN_8c0ceb18(((int)stk + 0), a4);
-        njTranslateEx(((int)stk + 0));
-        FUN_8c236c9a(((((struct oC8_int *)(a4))->v)));
-        njPopMatrix(0x1);
-    }
-    t12 = (((struct oB4_int *)(a4))->v);
-    if ((int)t12 <= (int)0xC) {
-        t22 = t12;
-        if (t12 != 12) {
-        } else {
-            FUN_8c0e9e20();
-            FUN_8c08ba38(0x6, (a4 + 0xC8), 0x0, (a4 + 0xCC));
-            njPushMatrix(0x0);
-            njScale(0x0, 1.5f, 1.5f, 1.5f);
-            FUN_8c0b93c4(((((struct oC8_int *)(a4))->v)), ((((struct oCC_int *)(a4))->v)), 0x0, ((((struct oD4_float *)(a4))->v)));
-            t22 = (njPopMatrix(0x1));
-        }
-        return t22;
-    }
-    if (((int)t12 <= (int)0x6F) && ((int)t12 >= (int)0x61)) {
-        t25 = *(int *)((((t12 - 0x61) << 2) + 0x8C0CED90));
-        return ((int (*)(void))(t25))();
-    }
-    return t12;
-}
 
 int FUN_8c0ed990(int a4, int a5, int a6, int a7)
 {

@@ -117,7 +117,7 @@ int FUN_8c0cff30(void);
 int FUN_8c0cff54(int);
 int FUN_8c0db4c4(int);
 int FUN_8c0de40c(void);
-int FUN_8c0e3894(int, int);
+void FUN_8c0e3894(int, int);
 int FUN_8c2259c0(int, int, int);
 int FUN_8c233068(int, int);
 int FUN_8c233372(int);
@@ -1572,13 +1572,6 @@ float FUN_8c08e7dc(int a4, int a5)
     return u0;
 }
 
-int FUN_8c0b12cc(int a4, int a5, int a6)
-{
-    njControl3D(0x0);
-    njColorBlendingMode();
-    njColorBlendingMode();
-    return (FUN_8c0b1324(a4, a5, a6));
-}
 
 int FUN_8c0c2724(int a4)
 {
@@ -1613,21 +1606,6 @@ int FUN_8c0c2724(int a4)
     return (t0 + 0x1);
 }
 
-int FUN_8c0d0010(void)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-
-    t0 = _jtActionGet(0x2);
-    t1 = t0;
-    if (t0 == 0) {
-        t0 = FUN_8c04fba8();
-        t2 = _jtActionGet(t0);
-        t1 = (FUN_8c0b3cf4(t2, 0x8C0D0438, 0x8C0D07EC, 0x8C0D03B4, 0x8C0D0918, 0x148));
-    }
-    return t1;
-}
 
 float FUN_8c0d8eb4(int a4, int a5, float f4)
 {

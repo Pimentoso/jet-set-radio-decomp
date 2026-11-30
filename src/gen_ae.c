@@ -1191,36 +1191,6 @@ int FUN_8c0d022c(int a4, int a5)
     return t1;
 }
 
-int mwRnaPause(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-    register int t3;
-    register int t21;
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        t21 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        mwRnaLockCs(((int)stk + 4));
-        if ((*(signed char *)((a4 + 0x7))) == 0) {
-            t3 = mwRnaGetPlaySw(a4);
-            (((struct o88_uint *)(a4))->v) = ((t3 << 1) | (mwRnaGetTransSw(a4)));
-            mwlRnaAddRdPos(a4);
-            mwRnaSetPlaySw(a4, 0x0);
-            *(unsigned char *)((a4 + 0x7)) = 0x1;
-            if ((unsigned char)(*(signed char *)((a4 + 0x5))) == 1) {
-                (((struct o8C_uint *)(a4))->v) = 0x1;
-                mwRnaUnlockCs(((int)stk + 4));
-                mwlRnaWaitTransEnd(a4);
-                mwRnaLockCs(((int)stk + 4));
-                (((struct o8C_uint *)(a4))->v) = 0x0;
-            }
-            mwRnaAdjustBuf(a4);
-        }
-        t21 = (mwRnaUnlockCs(((int)stk + 4)));
-    }
-    return t21;
-}
 
 int FUN_8c277d78(int a4, int a5)
 {
@@ -1948,26 +1918,6 @@ int kmuiChkParamType(int a4, int a5, int a6)
     return 0x3;
 }
 
-int kmFlushVertexBuffer(int a4)
-{
-    int stk[2];
-    register int t8;
-
-    *(volatile int *)(((a4 << 2) + (*(int *)0x8C32FB4C)));
-    *(volatile int *)(((a4 << 2) + 0x8C32FB98));
-    
-    for (;;) {
-        *(int *)((int)stk + 0) = ((int)stk + 4);
-        *(volatile int *)((((a4 << 2) + 0x8C32FB98) + 0x0));
-        t8 = kmiDMAtoTARequest(((int)stk + 4));
-        if (t8 != 0x100) {
-            break;
-        }
-    }
-    *(unsigned int *)((((*(int *)0x8C32FB4C) + (a4 << 2)) + 0x0)) = (((*(int *)(((a4 << 2) + 0x8C32FBB8))) << 2) + (*(int *)(((a4 << 2) + 0x8C32FB98))));
-    *(unsigned int *)0x8C32F904 = (*(int *)(((*(int *)(((int)stk + 4))) + 0x0)));
-    return 0x0;
-}
 
 int FUN_8c034f74(int a4)
 {

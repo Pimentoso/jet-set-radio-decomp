@@ -1349,47 +1349,6 @@ int FUN_8c0e94a0(int a4)
     return t3;
 }
 
-int mwRnaAdjustBuf(int a4, int a5, int a6, int a7)
-{
-    int stk[6];
-    register int t3;
-    register int t12;
-    register int t13;
-    register int t16;
-    register int t18;
-    register int t29;
-    int t11;
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        return (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    }
-    mwRnaLockCs((((int)stk + 4) + 0x4));
-    if ((unsigned char)(*(signed char *)((a4 + 0x5))) == 1) {
-        t3 = mwRnaGetTransSw(a4);
-        if (t3 == 1) {
-            mwlRnaAddWrPos(a4);
-        } else {
-            mwlRnaAddFlshPos(a4);
-        }
-        *(unsigned char *)((a4 + 0x5)) = 0x0;
-    }
-    if (((*(int *)((a4 + 0x30))) != 0) && (t11 = *(int *)((a4 + 0x34)), (int)t11 > 0)) {
-        t12 = *(int *)((a4 + 0x38));
-        t13 = *(int *)((a4 + 0x30));
-        *(unsigned int *)(((int)stk + 12)) = t12;
-        t16 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))(((((struct o54_int *)((*(int *)((t12 + 0x0)))))->v))))(t12, t13, ((int)stk + 4), a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-        if (((((struct o88_int *)(a4))->v)) == 2) {
-            t18 = *(int *)((a4 + 0x28));
-            (((struct o50_uint *)(a4))->v) = ((int)((int)((((((struct o50_int *)(a4))->v)) + t18) - (*(int *)(((int)stk + 4)))) % (int)t18));
-        }
-        t29 = *(int *)((a4 + 0x28));
-        *(unsigned int *)((a4 + 0x2C)) = ((int)((int)(((*(int *)((a4 + 0x2C))) + t29) - (*(int *)(((int)stk + 4)))) % (int)t29));
-        *(unsigned int *)((a4 + 0x30)) = (((*(int *)((a4 + 0x30))) + t16) - (*(int *)(((int)stk + 4))));
-        *(unsigned int *)((a4 + 0x34)) = ((*(int *)((a4 + 0x34))) - t16);
-    }
-    return (mwRnaUnlockCs((((int)stk + 4) + 0x4)));
-}
 
 int FUN_8c23151e(void)
 {

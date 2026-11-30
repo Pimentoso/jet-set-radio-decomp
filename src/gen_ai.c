@@ -1944,25 +1944,6 @@ int FUN_8c0da5f0(int a4, int a5, int a6)
     return 0x1;
 }
 
-int mwRnaContinue(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-    int t4;
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        return (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    }
-    mwRnaLockCs(((int)stk + 4));
-    if ((unsigned char)(*(signed char *)((a4 + 0x7))) == 1) {
-        t4 = (((struct o88_int *)(a4))->v);
-        if ((t4 != 0) && (t4 != 1)) {
-            mwRnaSetPlaySw(a4, 0x1);
-        }
-        *(unsigned char *)((a4 + 0x7)) = 0x0;
-    }
-    return (mwRnaUnlockCs(((int)stk + 4)));
-}
 
 int SJUNI_Reset(int a4)
 {

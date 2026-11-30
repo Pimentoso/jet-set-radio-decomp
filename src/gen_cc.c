@@ -233,53 +233,6 @@ int FUN_8c0dad04(int a4);
 int FUN_8c0401a4(int a4);
 int FUN_8c08dffc(int a4, int a5, int a6, int a7);
 
-int ADXB_DecodeHeaderWav(int a4, int a5, int a6)
-{
-    int stk[10];
-    register int t2;
-    register int t13;
-
-    *(unsigned int *)(((int)stk + 32)) = a5;
-    *(unsigned int *)(((int)stk + 36)) = a6;
-    *(unsigned short *)((a4 + 0x2)) = 0x1;
-    *(int *)((int)stk + 24) = (0xAA + a4);
-    *(int *)((int)stk + 20) = (a4 + 0x10);
-    *(int *)((int)stk + 16) = (a4 + 0x18);
-    *(int *)((int)stk + 12) = (a4 + 0x14);
-    *(int *)((int)stk + 8) = (a4 + 0xE);
-    *(int *)((int)stk + 4) = (a4 + 0xF);
-    *(int *)((int)stk + 0) = (a4 + 0xD);
-    t2 = ADX_DecodeInfoWav((*(int *)(((int)stk + 32))), (*(int *)(((int)stk + 36))), (((int)stk + 0) + 0x1C), (a4 + 0xC), (a4 + 0xD), (a4 + 0xF), (a4 + 0xE), (a4 + 0x14), (a4 + 0x18), (a4 + 0x10));
-    t13 = 0x0;
-    if ((int)t2 < 0) {
-    } else {
-        *(unsigned short *)((a4 + 0x1C)) = 0x0;
-        (((struct o4A_ushort *)(a4))->v) = 0x0;
-        (((struct o48_ushort *)(a4))->v) = 0x0;
-        (((struct o26_ushort *)(a4))->v) = 0x0;
-        (((struct o24_ushort *)(a4))->v) = 0x0;
-        *(unsigned int *)((a4 + 0x34)) = 0x0;
-        *(unsigned int *)((a4 + 0x30)) = 0x0;
-        *(unsigned int *)((a4 + 0x2C)) = 0x0;
-        *(unsigned int *)((a4 + 0x28)) = 0x0;
-        *(unsigned int *)((a4 + 0x20)) = 0x0;
-        (((struct o58_uint *)(a4))->v) = (*(signed char *)((a4 + 0xE)));
-        (((struct o5C_uint *)(a4))->v) = (*(signed char *)((a4 + 0xF)));
-        (((struct o60_uint *)(a4))->v) = (*(int *)((a4 + 0x10)));
-        (((struct o64_uint *)(a4))->v) = (*(int *)((a4 + 0x3C)));
-        (((struct o68_uint *)(a4))->v) = ((((struct o40_int *)(a4))->v));
-        (((struct o6C_uint *)(a4))->v) = ((((struct o44_int *)(a4))->v));
-        (((struct o7C_ushort *)(a4))->v) = ((((struct o48_short *)(a4))->v));
-        (((struct o7E_ushort *)(a4))->v) = ((((struct o4A_short *)(a4))->v));
-        (((struct o80_uint *)(a4))->v) = (a4 + 0x4C);
-        (((struct o9C_uint *)(a4))->v) = 0x0;
-        (((struct o98_uint *)(a4))->v) = 0x0;
-        (((struct oA8_ushort *)(a4))->v) = 0x1;
-        memset((a4 + 0x4C), 0x0, 0x4);
-        t13 = (*(short *)(((int)stk + 28)));
-    }
-    return t13;
-}
 
 int FUN_8c0241bc(void)
 {
@@ -1138,28 +1091,6 @@ int FUN_8c065a38(int a4)
     return (FUN_8c27c894((((int)stk + 0) + 0x3C)));
 }
 
-int FUN_8c06fe18(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-
-    if ((unsigned int)a4 <= (unsigned int)0x4) {
-        if (a4 != 4) {
-            t0 = *(int *)((((a4 << 2) + 0x8C2C74F0) + 0x0));
-            *(unsigned int *)((((a4 << 2) + 0x8C2C74F0) + 0x0)) = (t0 + 0x1);
-            return (t0 + 0x1);
-        }
-        t0 = *(int *)0x8C2C74F4;
-        *(unsigned int *)0x8C2C74F4 = (t0 + 0x1);
-        return (t0 + 0x1);
-    }
-    if (((unsigned int)a4 <= (unsigned int)0x20) && ((unsigned int)a4 >= (unsigned int)0x17)) {
-        t0 = *(int *)((((a4 - 0x17) << 2) + 0x8C06FE44));
-        return ((int (*)(int, int, int, int))(t0))(a4, a5, a6, a7);
-    }
-    t0 = *(int *)((((a4 << 2) + 0x8C2C74F0) + 0x0));
-    *(unsigned int *)((((a4 << 2) + 0x8C2C74F0) + 0x0)) = (t0 + 0x1);
-    return (t0 + 0x1);
-}
 
 int FUN_8c058ff0(int a4)
 {
@@ -1495,26 +1426,3 @@ int FUN_8c0401a4(int a4)
     return 0x5BC;
 }
 
-int FUN_8c08dffc(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t2;
-    register int t3;
-
-    t0 = _jtActionGet(0x1A);
-    if (t0 != 0) {
-        t2 = *(int *)0x8C2AFEA0;
-        if (t2 == 0) {
-            if ((unsigned int)a4 <= (unsigned int)0xD) {
-                if ((unsigned int)a4 >= (unsigned int)0x5) {
-                    t3 = *(int *)((((a4 - 0x5) << 2) + 0x8C08E034));
-                    return ((int (*)(int, int, int, int))(t3))(t0, a5, a6, a7);
-                }
-                return 0x5;
-            }
-            return 0xD;
-        }
-        return t2;
-    }
-    return t0;
-}

@@ -802,18 +802,6 @@ int FUN_8c056f18(int a4)
     return t21;
 }
 
-int FUN_8c05eabc(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-
-    t0 = (((struct o6C_int *)(a4))->v);
-    if (((int)t0 <= (int)0x7) && ((int)t0 >= (int)0x3)) {
-        t1 = *(int *)((((t0 - 0x3) << 2) + 0x8C05EAE0));
-        return ((int (*)(int, int, int, int))(t1))(a4, a5, a6, a7);
-    }
-    return 0x0;
-}
 
 int FUN_8c093e3c(int a4, float f4)
 {
@@ -1402,48 +1390,6 @@ int FUN_8c0a9344(int a4)
     return t14;
 }
 
-int FUN_8c0c6f20(int a4, int a5, int a6, int a7, int a8, int a9)
-{
-    int stk[19];
-    register int t18;
-    register int t11;
-    register int t1;
-    register int t2;
-    register float u3;
-    register float u4;
-    register float u5;
-    register int t10;
-    register int t26;
-
-    stk[9] = a8;
-    stk[10] = a9;
-    if (a7 != 0) {
-        t18 = a7;
-        if ((a7 != 1) && (a7 != 2)) {
-            t11 = 0xFFFFFFFE;
-            if ((unsigned int)(a7 - 2) > (unsigned int)0x0) {
-                t1 = 0x0;
-                t2 = 0x0;
-                for (;;) {
-                    u3 = (((struct o4_float *)(a6))->v);
-                    u4 = *(float *)((((a6 + 0x14) + t1) + 0x0));
-                    u5 = *(float *)((((a6 + 0x10) + t1) + 0x0));
-                    *(volatile int *)(((((int)stk + 4) + 0x24) + 0x0));
-                    t10 = FUN_8c0c65d8(a4, a5, (*(float *)((a6 + 0x0))), u3, (*(float *)((((a6 + 0x8) + t1) + 0x0))), (*(float *)((((a6 + 0xC) + t1) + 0x0))), u5, u4);
-                    t2 = (t2 + 0x1);
-                    t1 = (t1 + 0x8);
-                    if ((unsigned int)(a7 - 2) <= (unsigned int)t2) {
-                        break;
-                    }
-                }
-                t11 = t10;
-            }
-            t18 = t11;
-        }
-        t26 = t18;
-    }
-    return t26;
-}
 
 int FUN_8c0e7d3c(int a4)
 {
@@ -1526,27 +1472,6 @@ int mwlRnaAddRdPos(int a4, int a5, int a6, int a7)
     return (mwRnaUnlockCs(((int)stk + 0)));
 }
 
-int mwlSbTrnsEx(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-
-    t0 = sdMemBlkSetPrm((*(int *)((((a5 << 2) + (a4 + 0x28)) + 0x0))), a7, 0x20, 0x0, 0x0);
-    if (t0 != 0) {
-        return (mwRnaErrCallFunc(t0, 0x0, 0x0, 0x0, 0x8C2A5EEC));
-    }
-    t0 = *(int *)((a4 + 0x10));
-    t1 = (a6 * t0);
-    if ((int)(a6 * t0) < 0) {
-        t1 = ((a6 * t0) + 0x7);
-    }
-    t0 = sdMemBlkTransfer((*(int *)((((a4 + 0x28) + (a5 << 2)) + 0x0))), ((*(int *)((((a4 + 0x38) + (a5 << 2)) + 0x0))) + (((t1 >> 1) >> 1) >> 1)));
-    t1 = t0;
-    if (t0 != 0) {
-        t1 = (mwRnaErrCallFunc(t0, 0x0, 0x0, 0x0, 0x8C2A5F1C));
-    }
-    return t1;
-}
 
 int FUN_8c22a0f2(int a4)
 {
@@ -1797,45 +1722,6 @@ int vmsfs_read_disk_image(int a4, int a5)
     return t2;
 }
 
-int FUN_8c29dbe4(int a4, int a5, int a6, int a7)
-{
-    int stk[6];
-    register int t2;
-    register int t6;
-    register int t9;
-    register int t16;
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A8EC0;
-        FUN_8c29e4d4(a4, a5, a6, a7, 0x8C2A8EC0);
-        t16 = 0x0;
-    } else {
-        FUN_8c297550(((int)stk + 4));
-        t2 = FUN_8c29dbbc();
-        if (t2 == 0) {
-            *(int *)((int)stk + 0) = 0x8C2A8EEC;
-            FUN_8c29e4d4(0x0, 0x0, 0x0, 0x0, 0x8C2A8EEC);
-        } else {
-            *(unsigned int *)((t2 + 0x8)) = a4;
-            *(unsigned char *)((t2 + 0x1)) = 0x0;
-            t6 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((a4 + 0x0))) + 0x24)))))(a4, 0x0, a6, a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-            *(unsigned int *)((t2 + 0x18)) = t6;
-            *(unsigned int *)((t2 + 0x14)) = ((int)((int)((t6 << 2) << 1) / (int)0xA));
-            t9 = (t2 + 0x34);
-            for (;;) {
-                if ((unsigned int)t9 >= (unsigned int)((t2 + 0x34) + 0x2C0)) {
-                    break;
-                }
-                *(unsigned int *)((t9 + 0x24)) = 0x0;
-                t9 = (t9 + 0x2C);
-            }
-            *(unsigned char *)((t2 + 0x0)) = 0x1;
-        }
-        FUN_8c297568(((int)stk + 4));
-        t16 = t2;
-    }
-    return t16;
-}
 
 int sdHostCmd2ndBufInit(int a4, int a5, int a6)
 {
@@ -1924,82 +1810,6 @@ float FUN_8c01a610(int a4)
     return u10;
 }
 
-int FUN_8c03919c(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-    register int t5;
-    register int t6;
-    register int t7;
-    register int t8;
-    register int t9;
-    register int t10;
-    register int t11;
-    register int t12;
-    register int t13;
-    register int t14;
-    register int t15;
-    register int t16;
-
-    t0 = _jtActionGet(0x8A9);
-    t1 = t0;
-    if (t0 != 0) {
-        t2 = (((struct o6EC_int *)(a4))->v);
-        t3 = 0x6EC;
-        if (t2 != 0) {
-            t4 = *(int *)((t2 + (a5 << 2)));
-            if (t4 != 0) {
-                t5 = (a5 << 2);
-                t6 = t2;
-                t2 = t4;
-                for (;;) {
-                    t4 = *(int *)((t2 + 0x0));
-                    if (t4 == 0) {
-                        break;
-                    }
-                    t5 = (*(int *)((t4 + 0x24)));
-                    t7 = t6;
-                    if (t5 == 0) {
-                        t5 = (*(int *)((t4 + 0x0)));
-                        if ((int)t5 >= 0) {
-                            t6 = 0x0;
-                            t5 = 0x8C10B820;
-                            t5 = (*(int *)((t5 + 0x0)));
-                            t8 = t6;
-                            t9 = t6;
-                            t10 = t6;
-                            t11 = t6;
-                            t12 = t6;
-                            t13 = t6;
-                            t14 = t6;
-                            t15 = t6;
-                            t5 = 0x8C10B818;
-                            t6 = 0x8C10B814;
-                            t16 = *(int *)((t5 + 0x0));
-                            t5 = 0x8C091268;
-                            t5 = (SetObjCarStop(t0, (*(int *)((t6 + 0x0))), t16, (*(int *)0x8C10B81C), t15, t14, t13, t12, t11, t10, t9, t8));
-                            *(unsigned int *)((t4 + 0x24)) = t5;
-                        } else {
-                            t4 = t6;
-                        }
-                        t7 = t4;
-                    }
-                    t2 = (t2 + 0x4);
-                    t6 = t7;
-                }
-                t0 = t5;
-            } else {
-                t0 = (a5 << 2);
-            }
-            t3 = t0;
-        }
-        t1 = t3;
-    }
-    return t1;
-}
 
 int FUN_8c040a30(int a4)
 {

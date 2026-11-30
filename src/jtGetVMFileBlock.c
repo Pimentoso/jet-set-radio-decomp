@@ -1,7 +1,7 @@
 /* manual: notes the slot in actpVMcontrol and answers by operation (1 to 13): 1 to 6 and 13 ask for the file's info (its word at +24, -1 when that is 0 or there is none), 8 and 9 raise the unit's request byte (+0x1584 or +0x1585 of the unit's 0x1514-byte block) and return 4 or 30. The others return what was left in r0: the table's address, or 0xA91C outside 1 to 13 */
-int jtGetVMFileInfo(int, int);
+int jtGetVMFileInfo(int, int, int);
 
-int jtGetVMFileBlock(int unit, int op)
+int jtGetVMFileBlock(int unit, int op, int i)
 {
     int info;
 
@@ -14,7 +14,7 @@ int jtGetVMFileBlock(int unit, int op)
     case 5:
     case 6:
     case 13:
-        info = jtGetVMFileInfo(unit, op);
+        info = jtGetVMFileInfo(unit, op, i);
         if (info != 0 && *(unsigned short *)(info + 24) != 0) {
             return *(unsigned short *)(info + 24);
         }

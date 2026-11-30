@@ -140,9 +140,9 @@ int FUN_8c0b8488(int, int, int, int);
 int FUN_8c0c2c60(void);
 int FUN_8c0c5114(int, int, int, int, int, int, int, int, int);
 int FUN_8c0c54c0(int);
-int FUN_8c0c85e8(void);
-int FUN_8c0c86f0(void);
-int FUN_8c0c883c(void);
+int FUN_8c0c85e8(int);
+int FUN_8c0c86f0(int);
+int FUN_8c0c883c(int);
 int FUN_8c0ca0d8(int, int);
 int FUN_8c0cd3c4(int, int);
 int FUN_8c0d8efc(int);
@@ -504,22 +504,22 @@ int FUN_8c0d5e10(int a4)
 int FUN_8c0cee98(int a4, int a5)
 {
     *(volatile int *)(((a4 + 0x78) + 0x0));
-    (((struct o134_uint *)(a4))->v) = (FUN_8c0c883c());
+    (((struct o134_uint *)(a4))->v) = (FUN_8c0c883c((*(int *)(a4 + 0x78))));
     *(volatile int *)(((a4 + 0x78) + 0x0));
-    (((struct o12C_uint *)(a4))->v) = (FUN_8c0c85e8());
+    (((struct o12C_uint *)(a4))->v) = (FUN_8c0c85e8((*(int *)(a4 + 0x78))));
     *(volatile int *)(((a4 + 0x78) + 0x0));
-    (((struct o130_uint *)(a4))->v) = (*(int *)(((FUN_8c0c86f0()) + (a5 << 2))));
+    (((struct o130_uint *)(a4))->v) = (*(int *)(((FUN_8c0c86f0((*(int *)(a4 + 0x78)))) + (a5 << 2))));
     return 0x130;
 }
 
 int FUN_8c0cfd50(int a4, int a5)
 {
     *(volatile int *)(((a4 + 0x78) + 0x0));
-    (((struct o124_uint *)(a4))->v) = (FUN_8c0c883c());
+    (((struct o124_uint *)(a4))->v) = (FUN_8c0c883c((*(int *)(a4 + 0x78))));
     *(volatile int *)(((a4 + 0x78) + 0x0));
-    (((struct o11C_uint *)(a4))->v) = (FUN_8c0c85e8());
+    (((struct o11C_uint *)(a4))->v) = (FUN_8c0c85e8((*(int *)(a4 + 0x78))));
     *(volatile int *)(((a4 + 0x78) + 0x0));
-    (((struct o120_uint *)(a4))->v) = (*(int *)(((FUN_8c0c86f0()) + (a5 << 2))));
+    (((struct o120_uint *)(a4))->v) = (*(int *)(((FUN_8c0c86f0((*(int *)(a4 + 0x78)))) + (a5 << 2))));
     return 0x120;
 }
 
@@ -567,23 +567,6 @@ int mwSbGetBitPerSmpl(int a4)
     return (*(int *)((a4 + 0x10)));
 }
 
-int mwSbGetTrnsStat(int a4, int a5)
-{
-    int stk[5];
-    register int t6;
-
-    *(unsigned int *)(((int)stk + 12)) = a5;
-    *(unsigned int *)(((int)stk + 16)) = a4;
-    mwRnaLockCs((((int)stk + 4) + 0x4));
-    sdMemBlkServer();
-    mwRnaUnlockCs((((int)stk + 4) + 0x4));
-    t6 = sdMemBlkGetStat((*(int *)(((((*(int *)(((int)stk + 12))) << 2) + ((*(int *)(((int)stk + 16))) + 0x20)) + 0x0))), ((int)stk + 4));
-    if (t6 != 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5F50;
-        mwRnaErrCallFunc(t6, 0x0, 0x0, 0x0, 0x8C2A5F50);
-    }
-    return (*(int *)(((int)stk + 4)));
-}
 
 int FUN_8c2774b0(void)
 {
@@ -716,26 +699,6 @@ int cmp_fname(int a4, int a5)
     return 0x0;
 }
 
-int FUN_8c29dd96(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-    register int t7;
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A8F14;
-        return (FUN_8c29e4d4(a4, a5, a6, a7, 0x8C2A8F14));
-    }
-    FUN_8c297550(((int)stk + 4));
-    if ((*(signed char *)((a4 + 0x1))) != 0) {
-        FUN_8c29dde0(a4);
-    }
-    t7 = 0x1;
-    if ((int)(*(int *)((a4 + 0x24))) > 0) {
-        t7 = 0x2;
-    }
-    *(unsigned char *)((a4 + 0x1)) = t7;
-    return (FUN_8c297568(((int)stk + 4)));
-}
 
 int FUN_8c03c944(int a4)
 {
@@ -934,30 +897,6 @@ float FUN_8c0a5204(int a4)
     return u10;
 }
 
-int FUN_8c0b1234(int a4, int a5)
-{
-    register int t3;
-    register int t6;
-    register int t4;
-    register int t5;
-
-    njControl3D(0x0);
-    njColorBlendingMode();
-    t3 = *(int *)((a5 + 0x4));
-    t6 = (njColorBlendingMode());
-    if ((int)t3 > 0) {
-        t4 = 0x0;
-        for (;;) {
-            t5 = FUN_8c0b1324(a4, a5, t4);
-            t4 = (t4 + 0x1);
-            if ((int)t3 <= (int)t4) {
-                break;
-            }
-        }
-        t6 = t5;
-    }
-    return t6;
-}
 
 int FUN_8c0c4304(float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {

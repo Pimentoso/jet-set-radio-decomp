@@ -458,43 +458,6 @@ int halve(int a4, int a5, int a6)
     return (((int (*)(int, int, int, int))(filter_row))(t36, t38, (t46 + t38), (((int)stk + 8) + 0xC)));
 }
 
-int mwSbSetNumChan(int a4, int a5, int a6, int a7)
-{
-    int stk[7];
-    register int t1;
-    register int t6;
-    register int t12;
-
-    *(unsigned int *)((a4 + 0xC)) = a5;
-    t1 = sdPstmSetUseChMw((*(int *)((a4 + 0x30))), a5);
-    if (t1 != 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5D7C;
-        mwRnaErrCallFunc(t1, 0x0, 0x0, 0x0, 0x8C2A5D7C);
-    }
-    t6 = mwSbGetVol(a4);
-    mwSbSetVol(a4, t6);
-    if (a5 == 1) {
-        (((struct o4C_uint *)(a4))->v) = 0x0;
-        (((struct o50_uint *)(a4))->v) = 0x0;
-    } else {
-        (((struct o4C_uint *)(a4))->v) = 0xFFFFFFF1;
-        (((struct o50_uint *)(a4))->v) = 0xF;
-    }
-    t12 = 0x0;
-    for (;;) {
-        if ((int)t12 >= (int)(*(int *)((a4 + 0xC)))) {
-            break;
-        }
-        mwSbSetPan(a4, t12, (*(int *)((((t12 << 2) + (a4 + 0x4C)) + 0x0))));
-        t12 = (t12 + 0x1);
-    }
-    mwSbGetExPrm(a4, 0x0, ((int)stk + 4), (((int)stk + 4) + 0x4));
-    mwSbSetExPrm(a4, 0x0, (*(int *)(((int)stk + 4))), (*(int *)(((int)stk + 8))), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12));
-    mwSbGetExPrm(a4, 0x1, ((int)stk + 4), (((int)stk + 4) + 0x4));
-    mwSbSetExPrm(a4, 0x1, (*(int *)(((int)stk + 4))), (*(int *)(((int)stk + 8))), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12));
-    mwSbGetExPrm(a4, 0x2, ((int)stk + 4), (((int)stk + 4) + 0x4));
-    return (mwSbSetExPrm(a4, 0x2, (*(int *)(((int)stk + 4))), (*(int *)(((int)stk + 8))), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12)));
-}
 
 int FUN_8c236bc4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
@@ -2183,3 +2146,42 @@ int vmsfs_fsetparam(int a4, int a5, int a6)
     }
     return 0xFFFFFF01;
 }
+
+int mwSbSetNumChan(int a4, int a5, int a6, int a7)
+{
+    int stk[7];
+    register int t1;
+    register int t6;
+    register int t12;
+
+    *(unsigned int *)((a4 + 0xC)) = a5;
+    t1 = sdPstmSetUseChMw((*(int *)((a4 + 0x30))), a5);
+    if (t1 != 0) {
+        *(int *)((int)stk + 0) = 0x8C2A5D7C;
+        mwRnaErrCallFunc(t1, 0x0, 0x0, 0x0, 0x8C2A5D7C);
+    }
+    t6 = mwSbGetVol(a4);
+    mwSbSetVol(a4, t6);
+    if (a5 == 1) {
+        (((struct o4C_uint *)(a4))->v) = 0x0;
+        (((struct o50_uint *)(a4))->v) = 0x0;
+    } else {
+        (((struct o4C_uint *)(a4))->v) = 0xFFFFFFF1;
+        (((struct o50_uint *)(a4))->v) = 0xF;
+    }
+    t12 = 0x0;
+    for (;;) {
+        if ((int)t12 >= (int)(*(int *)((a4 + 0xC)))) {
+            break;
+        }
+        mwSbSetPan(a4, t12, (*(int *)((((t12 << 2) + (a4 + 0x4C)) + 0x0))));
+        t12 = (t12 + 0x1);
+    }
+    mwSbGetExPrm(a4, 0x0, ((int)stk + 4), (((int)stk + 4) + 0x4));
+    mwSbSetExPrm(a4, 0x0, (*(int *)(((int)stk + 4))), (*(int *)(((int)stk + 8))), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12));
+    mwSbGetExPrm(a4, 0x1, ((int)stk + 4), (((int)stk + 4) + 0x4));
+    mwSbSetExPrm(a4, 0x1, (*(int *)(((int)stk + 4))), (*(int *)(((int)stk + 8))), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12));
+    mwSbGetExPrm(a4, 0x2, ((int)stk + 4), (((int)stk + 4) + 0x4));
+    return (mwSbSetExPrm(a4, 0x2, (*(int *)(((int)stk + 4))), (*(int *)(((int)stk + 8))), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12)));
+}
+

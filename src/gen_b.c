@@ -98,7 +98,7 @@ int FUN_8c05d59c(int, int);
 int FUN_8c05d5c8(int, int);
 int FUN_8c05d71c(int, int);
 int FUN_8c06bf04(int, int, float, float, float, float, float, float, float, float);
-int FUN_8c06f830(void);
+int FUN_8c06f830(int, int, int, int);
 int FUN_8c0b0b38(int, float);
 int FUN_8c0b2324(int, int, int, int);
 int FUN_8c0b23e8(int, int, int, int);
@@ -111,8 +111,8 @@ int FUN_8c0c58e0(int, int);
 int FUN_8c0c5b64(int, int, int);
 int FUN_8c0c7d74(int, int);
 int FUN_8c0c88e4(int);
-int FUN_8c0c89b0(void);
-int FUN_8c0c89f4(void);
+int FUN_8c0c89b0(int);
+int FUN_8c0c89f4(int);
 int FUN_8c0cab8c(int);
 int FUN_8c0cabb0(int);
 int FUN_8c0cabd4(int);
@@ -199,15 +199,15 @@ int FUN_8c09b4d8(void);
 int FUN_8c0badd0(float f4, float f5, float f6);
 int FUN_8c0c25c8(void);
 int FUN_8c0c5728(int a4);
-int FUN_8c0c85a8(void);
+int FUN_8c0c85a8(int);
 int FUN_8c0c7b54(int a4, int a5, int a6);
-int FUN_8c0c85bc(void);
-int FUN_8c0c8600(void);
-int FUN_8c0c8614(void);
-int FUN_8c0c87d4(void);
-int FUN_8c0c87e8(void);
-int FUN_8c0c8810(void);
-int FUN_8c0c87fc(void);
+int FUN_8c0c85bc(int);
+int FUN_8c0c8600(int);
+int FUN_8c0c8614(int);
+int FUN_8c0c87d4(int);
+int FUN_8c0c87e8(int);
+int FUN_8c0c8810(int);
+int FUN_8c0c87fc(int);
 int FUN_8c0c9e50(void);
 int jtAfterImageInit(void);
 int FUN_8c0db62c(int a4, int a5);
@@ -488,7 +488,7 @@ int thunk_FUN_8c026cec(float f4);
 int BupLoad(int a4, int a5, int a6);
 int thunk_FUN_8c04fe14(int a4, int a5, float f4, float f5, float f6, float f7);
 int FUN_8c03c3a0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
-int thunk_FUN_8c06f830(void);
+int thunk_FUN_8c06f830(int, int, int, int);
 int thunk_FUN_8c03de18(int a4);
 int FUN_8c04c828(int a4);
 int FUN_8c04dac8(void);
@@ -815,9 +815,9 @@ int FUN_8c0c5728(int a4)
     return FUN_8c0c5b64(a4, ((((struct oBC_int *)(a4))->v)), ((((struct o100_int *)(((((struct oB8_int *)(a4))->v))))->v)));
 }
 
-int FUN_8c0c85a8(void)
+int FUN_8c0c85a8(int a4)
 {
-    return (*(int *)(((FUN_8c0c89b0()) + 0x4)));
+    return (*(int *)(((FUN_8c0c89b0(a4)) + 0x4)));
 }
 
 int FUN_8c0c7b54(int a4, int a5, int a6)
@@ -826,39 +826,39 @@ int FUN_8c0c7b54(int a4, int a5, int a6)
     return FUN_8c0c7d74((*(int *)((a4 + 0x0))), a6);
 }
 
-int FUN_8c0c85bc(void)
+int FUN_8c0c85bc(int a4)
 {
-    return (*(int *)(((FUN_8c0c89b0()) + 0x24)));
+    return (*(int *)(((FUN_8c0c89b0(a4)) + 0x24)));
 }
 
-int FUN_8c0c8600(void)
+int FUN_8c0c8600(int a4)
 {
-    return (*(int *)(((FUN_8c0c89b0()) + 0x14)));
+    return (*(int *)(((FUN_8c0c89b0(a4)) + 0x14)));
 }
 
-int FUN_8c0c8614(void)
+int FUN_8c0c8614(int a4)
 {
-    return (*(int *)(((FUN_8c0c89b0()) + 0x34)));
+    return (*(int *)(((FUN_8c0c89b0(a4)) + 0x34)));
 }
 
-int FUN_8c0c87d4(void)
+int FUN_8c0c87d4(int a4)
 {
-    return (*(int *)(((FUN_8c0c89f4()) + 0x4)));
+    return (*(int *)(((FUN_8c0c89f4(a4)) + 0x4)));
 }
 
-int FUN_8c0c87e8(void)
+int FUN_8c0c87e8(int a4)
 {
-    return (*(int *)(((FUN_8c0c89f4()) + 0x24)));
+    return (*(int *)(((FUN_8c0c89f4(a4)) + 0x24)));
 }
 
-int FUN_8c0c8810(void)
+int FUN_8c0c8810(int a4)
 {
-    return (*(int *)(((FUN_8c0c89f4()) + 0x34)));
+    return (*(int *)(((FUN_8c0c89f4(a4)) + 0x34)));
 }
 
-int FUN_8c0c87fc(void)
+int FUN_8c0c87fc(int a4)
 {
-    return (*(int *)(((FUN_8c0c89f4()) + 0x14)));
+    return (*(int *)(((FUN_8c0c89f4(a4)) + 0x14)));
 }
 
 int FUN_8c0c9e50(void)
@@ -2664,9 +2664,9 @@ int FUN_8c03c3a0(int a4, float f4, float f5, float f6, float f7, float f8, float
     return FUN_8c06bf04(a4, 0x7, f4, f5, f6, f7, f8, f9, f10, f11);
 }
 
-int thunk_FUN_8c06f830(void)
+int thunk_FUN_8c06f830(int a4, int a5, int a6, int a7)
 {
-    return FUN_8c06f830();
+    return FUN_8c06f830(a4, a5, a6, a7);
 }
 
 int thunk_FUN_8c03de18(int a4)
@@ -3972,37 +3972,9 @@ void FUN_8c29e578(void)
     
 }
 
-int vmsfs_c_fiber2(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x2, a5, a6);
-}
 
-int vmsfs_c_fiber0(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x0, a5, a6);
-}
 
-int vmsfs_c_fiber1(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x1, a5, a6);
-}
 
-int vmsfs_c_fiber5(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x5, a5, a6);
-}
 
-int vmsfs_c_fiber3(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x3, a5, a6);
-}
 
-int vmsfs_c_fiber4(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x4, a5, a6);
-}
 
-int vmsfs_c_fiber7(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x7, a5, a6);
-}

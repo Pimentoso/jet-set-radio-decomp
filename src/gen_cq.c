@@ -338,67 +338,6 @@ int FUN_8c049ccc(int a4, float f4, float f5, float f6)
     return (FUN_8c0b4174());
 }
 
-int FUN_8c0315b8(int a4)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register float u0;
-    register float u1;
-    register float u2;
-
-    t0 = *(int *)(((a4 << 2) + 0x8C107310));
-    if (t0 != 0) {
-        t1 = t0;
-        for (;;) {
-            t2 = *(int *)((t1 + 0x0));
-            if ((int)t2 <= (int)0xFFFFFFFE) {
-                return t2;
-            }
-            t0 = *(int *)((t1 + 0x0));
-            if ((int)t0 >= 0) {
-                u0 = (FUN_8c0c35b8((t1 + 0x4)));
-                u1 = 422500.0f;
-                u2 = u0;
-                if (u2 > u1) {
-                    t1 = (t1 + 0x28);
-                    continue;
-                }
-                t2 = FUN_8c0c3df8((t1 + 0x4));
-                if (t2 == 0) {
-                    t1 = (t1 + 0x28);
-                    continue;
-                }
-                u0 = 90000.0f;
-                u1 = (*(float *)0x8C2E4ABC);
-                u1 = (u1 * u0);
-                if (u1 > u2) {
-                    t2 = (*(int *)(((t0 << 2) + 0x8C1083AC)));
-                    t3 = (*(int *)(((t0 << 2) + 0x8C108484)));
-                } else {
-                    t2 = (*(int *)(((t0 << 2) + 0x8C10855C)));
-                    t3 = (*(int *)(((t0 << 2) + 0x8C108634)));
-                }
-                njSetTexture(t3);
-                FUN_8c27a9f8();
-                njTranslateEx((t1 + 0x4));
-                njRotateXYZ(0x0, (*(int *)((t1 + 0x10))), (*(int *)((t1 + 0x14))), (*(int *)((t1 + 0x18))));
-                if (((int)t0 <= (int)0x34) && ((int)t0 >= (int)0x2E)) {
-                    break;
-                }
-                FUN_8c0ca8a4(t2, (*(float *)0x8C2E4A1C));
-                FUN_8c27a8a0();
-                t1 = (t1 + 0x28);
-                continue;
-            }
-            t1 = (t1 + 0x28);
-        }
-        t1 = *(int *)((((t0 - 0x2E) << 2) + 0x8C031664));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x8C107310;
-}
 
 int FUN_8c051f68(void)
 {

@@ -776,51 +776,6 @@ int FUN_8c0b7bb0(int a4, int a5, int a6, int a7, float f4)
     return t36;
 }
 
-int ADXB_DecodeHeaderAdx(int a4, int a5, int a6)
-{
-    int stk[7];
-    register int t0;
-    register int t20;
-    register int t1;
-
-    *(unsigned short *)((a4 + 0x2)) = 0x1;
-    *(int *)((int)stk + 20) = (a4 + 0x10);
-    *(int *)((int)stk + 16) = (a4 + 0x18);
-    *(int *)((int)stk + 12) = (a4 + 0x14);
-    *(int *)((int)stk + 8) = (a4 + 0xE);
-    *(int *)((int)stk + 4) = (a4 + 0xF);
-    *(int *)((int)stk + 0) = (a4 + 0xD);
-    t0 = FUN_8c2995fe(a5, a6, (((int)stk + 0) + 0x18), (a4 + 0xC));
-    t20 = 0x0;
-    if ((int)t0 >= 0) {
-        t1 = ADX_DecodeInfoExADPCM2(a5, a6, (a4 + 0x1C));
-        t20 = 0x0;
-        if ((int)t1 < 0) {
-        } else {
-            FUN_8c29da22((*(int *)((a4 + 0x8))), (*(int *)((a4 + 0x14))), (*(short *)((a4 + 0x1C))));
-            *(int *)((int)stk + 20) = (a4 + 0x34);
-            *(int *)((int)stk + 16) = (a4 + 0x30);
-            *(int *)((int)stk + 12) = (a4 + 0x2C);
-            *(int *)((int)stk + 8) = (a4 + 0x28);
-            *(int *)((int)stk + 4) = (a4 + 0x26);
-            FUN_8c299794(a5, a6, (a4 + 0x20), (a4 + 0x24), (a4 + 0x26), (a4 + 0x28), (a4 + 0x2C), (a4 + 0x30), (a4 + 0x34));
-            (((struct o58_uint *)(a4))->v) = (*(signed char *)((a4 + 0xE)));
-            (((struct o5C_uint *)(a4))->v) = (*(signed char *)((a4 + 0xF)));
-            (((struct o60_uint *)(a4))->v) = (*(int *)((a4 + 0x10)));
-            (((struct o64_uint *)(a4))->v) = (*(int *)((a4 + 0x3C)));
-            (((struct o68_uint *)(a4))->v) = ((((struct o40_int *)(a4))->v));
-            (((struct o6C_uint *)(a4))->v) = ((((struct o44_int *)(a4))->v));
-            (((struct o7C_ushort *)(a4))->v) = ((((struct o48_short *)(a4))->v));
-            (((struct o7E_ushort *)(a4))->v) = ((((struct o4A_short *)(a4))->v));
-            (((struct o80_uint *)(a4))->v) = (a4 + 0x4C);
-            (((struct o9C_uint *)(a4))->v) = 0x0;
-            (((struct oA8_ushort *)(a4))->v) = 0x0;
-            memset((a4 + 0x4C), 0x0, 0x4);
-            t20 = (*(short *)(((int)stk + 24)));
-        }
-    }
-    return t20;
-}
 
 int FUN_8c0302cc(void)
 {
@@ -1271,63 +1226,6 @@ int syG2DmaOpen(int a4, int a5)
     return t27;
 }
 
-int gdFsLoadDirG(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-    register int t5;
-    int t6;
-    register int t7;
-    register int t8;
-    register int t9;
-    register int t11;
-
-    t4 = *(int *)0x8C2AF3C8;
-    t5 = a5;
-    if (a5 == 0) {
-        t5 = (*(int *)((t4 + 0x10)));
-    }
-    t6 = *(signed char *)((a4 + 0x0));
-    t7 = *(int *)0x8C338D40;
-    if ((t6 != 47) && (t6 != 92)) {
-        t6 = gdFsSearchName(a4, (*(int *)((t4 + 0x10))), 0x0);
-        t8 = 0xFFFFFFF8;
-        if (t6 != 0) {
-            t9 = *(int *)(((*(int *)0x8C2AF3C8) + 0x10));
-            t8 = 0xFFFFFFF5;
-            if (((unsigned char)(*(signed char *)((((t9 + 0x10) + ((t6 - 1) * 0x2C)) + 0x8))) & 2) == 0) {
-            } else {
-                t11 = *(int *)((((t9 + 0x10) + ((t6 - 1) * 0x2C)) + 0x0));
-                t8 = gdFsGetDirEnt(((*(int *)0x8C2AF3C8) + 0x40), (t11 + 0x96), t5, (*(int *)((((t9 + 0x10) + ((t6 - 1) * 0x2C)) + 0x4))));
-                if (((*(short *)(((*(int *)0x8C338D40) + 0x0))) == 1) && ((t0 = *(int *)0x8C338D40, t1 = *(int *)((t0 + 0x4)), t1 == (t11 + 0x96)) && ((t8 == 0) || (t8 == -12)))) {
-                    FUN_8c28565e(t5);
-                }
-            }
-        }
-        t0 = t8;
-    } else {
-        if ((*(short *)((t7 + 0x0))) == 1) {
-            *(volatile int *)((t4 + 0x4));
-            *(volatile int *)((t4 + 0x8));
-            t1 = (gdFsSearchPath_dds((0x8 + t7)));
-        } else {
-            t1 = (gdFsSearchPath(((t4 + 0x40) + 0x40), (*(int *)((t4 + 0x4))), (*(int *)((t4 + 0x8))), a4));
-        }
-        t4 = 0xFFFFFFF8;
-        if (t1 != 0) {
-            t6 = gdFsGetDirEnt(((*(int *)0x8C2AF3C8) + 0x40), (0x96 + t1), t5, 0x800);
-            if (((*(short *)(((*(int *)0x8C338D40) + 0x0))) == 1) && ((t2 = *(int *)0x8C338D40, t3 = *(int *)((t2 + 0x4)), t3 == (0x96 + t1)) && ((t6 == 0) || (t6 == -12)))) {
-                FUN_8c28565e(t5);
-            }
-            t4 = t6;
-        }
-        t0 = t4;
-    }
-    return t0;
-}
 
 void FUN_8c06e9f4(int a4, int a5, int a6, int a7)
 {

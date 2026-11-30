@@ -296,32 +296,6 @@ int FUN_8c0cd6fc(int a4, int a5, int a6, int a7)
     return t14;
 }
 
-int mwRnaSetDrctLvl(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-
-    if (a4 == 0) {
-        t0 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        t1 = 0xFFFFFFD3;
-        if ((int)a5 < (int)0xFFFFFFD3) {
-        } else {
-            t2 = a5;
-            if ((int)a5 > 0) {
-                t2 = 0x0;
-            }
-            t1 = t2;
-        }
-        t2 = *(int *)((a4 + 0x38));
-        t3 = ((int (*)(int, int, int, int))(((((struct o44_int *)((*(int *)((t2 + 0x0)))))->v))))(t2, 0x2, t1, 0x0);
-        (((struct o84_uint *)(a4))->v) = t1;
-        t0 = 0x84;
-    }
-    return t0;
-}
 
 int kmuiChkSpriteSetting(int a4, int a5, int a6)
 {
@@ -2017,10 +1991,6 @@ int buLoadFile(int a4, int a5, int a6, int a7)
     return t4;
 }
 
-int vmsfs_c_fiber6(int a4, int a5, int a6)
-{
-    return vmsfs_c_dispatch(0x6, a5, a6);
-}
 
 int read_fat(int a4)
 {

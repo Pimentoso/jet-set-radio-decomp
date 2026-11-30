@@ -20,7 +20,7 @@ int sdDrvInit(int);
 int sdMemBlkCreate(int);
 int sdMemBlkDestroy(int);
 int sdMemBlkSetPrm(int, int, int, int, int);
-int syFree(void);
+int syFree(int);
 int vmsfs_c_init(int);
 int vmsfs_init(int, int, int);
 int FUN_8c0b1c2c(int a4);
@@ -65,7 +65,7 @@ int FUN_8c0b1c2c(int a4)
         t29 = (FUN_8c0b2098());
     }
     if (t0 != 0) {
-        t29 = (syFree());
+        t29 = (syFree(t0));
     }
     return t29;
 }

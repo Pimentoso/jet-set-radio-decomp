@@ -148,6 +148,7 @@ class Memory:
         self.seq_reads = {}       # RAM addr -> what each read returns, in order (the last value stays): a word an interrupt changes
         self.seq_used = {}        # RAM addr -> how many reads took one of those values
         self.ever_written = set() # the stack words the function's body stored at any time (pushes left out): set by it, not a leftover
+        self.ever_bytes = set()   # the same by byte: which bytes of a word of ever_written were stored
         self.watch = None         # (lo, hi): the callee probe's range, the caller's frame (frame_reach)
         self.watched = set()      # the words of it the probe read before writing them
         self.watch_wrote = set()  # the words of it the probe wrote
@@ -236,6 +237,7 @@ class Memory:
             self.arg_pushed.discard(a & ~3)     # a plain store over a word is not a push (pushed() adds it back)
             self.body_written.add(a & ~3)
             self.ever_written.add(a & ~3)
+            self.ever_bytes.update(range(a, a + size))
 
     def pushed(self, addr, size, save=False):
         """A push (@-r15): the prologue's saved registers and a call's pushed arguments, not the contents of a frame buffer."""
@@ -244,6 +246,12 @@ class Memory:
                 self.arg_pushed.add(self.phys(addr + k) & ~3)
             self.body_written.discard(self.phys(addr + k) & ~3)
             self.ever_written.discard(self.phys(addr + k) & ~3)
+            self.ever_bytes.difference_update(range(self.phys(addr + k) & ~3, (self.phys(addr + k) & ~3) + 4))
+
+    def byte_mask(self, addr):
+        """0xFF for each byte of the stack word at addr that was stored at some time (little-endian)."""
+        a = self.phys(addr) & ~3
+        return sum(0xFF << (8 * k) for k in range(4) if a + k in self.ever_bytes)
 
 
 class _CowPages(dict):
@@ -317,8 +325,12 @@ class _Regs(list):
 
     def __setitem__(s, i, v):
         list.__setitem__(s, i, v)
-        s.written = s.written | (1 << i) if isinstance(i, int) else 0xFFFF
-        s.ever = s.ever | (1 << i) if isinstance(i, int) else 0xFFFF
+        if isinstance(i, int):
+            bits = 1 << i
+        else:                                    # a slice (a vector result): its own registers
+            bits = sum(1 << k for k in range(*i.indices(len(s))))
+        s.written |= bits
+        s.ever |= bits
 
 
 class CPU:
@@ -331,8 +343,9 @@ class CPU:
         self.spc = self.ssr = 0       # rte returns to SPC and loads SR from SSR (run() sets them to the return address and the entry SR)
         self.vbr = 0
         self.fpul = 0
-        self.fr = [0] * 16        # float32 bits, current bank
-        self.xf = [0] * 16        # the other bank
+        self.fr = _Regs([0] * 16)        # float32 bits, current bank (which were assigned since the last call: _Regs)
+        self.held = ()                   # (r.written, fr.written) as they were when a callee that runs for real was entered
+        self.xf = _Regs([0] * 16)        # the other bank
         self.sz = self.prec = self.frbit = 0
         self.fpscr_rest = 0x00040001   # DN = 1, RM = 01: round to zero (what games run with)
         self.steps = 0
@@ -676,11 +689,16 @@ class CPU:
             if self.inside and target == self.inside[-1]:
                 self.inside.pop()                 # a deep callee returned
                 self.r.written = 0                # and left r4-r7 undefined: what the caller set before it no longer counts
+                self.fr.written = self.xf.written = 0
             self.pc = target
             return
         if self.inside and call != 'call':        # inside a deep callee: its branches are its own
             self.pc = target
             return
+        if call != 'call' and not (self.lo <= target < self.hi):
+            same = (self.lo & 0xE0000000) | (target & 0x1FFFFFFF)      # the function's own code by another mirror of the RAM (a label
+            if self.lo <= same < self.hi:                               # ORed with A0000000: the rest of a cache routine runs
+                target = same                                           # uncached) is a branch inside it
         if call != 'call' and not (self.lo <= target < self.hi) and target not in self.tails:
             e = shared_epilogue(lambda x: self.m.read(x, 2, fetch=True), target)
             if e:
@@ -920,6 +938,7 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
     entry_args = [cpu.r[i] for i in range(4, 8)]      # r4-r7 as the case gave them: a call's argument register that still holds this was not set by the function
     post_args = list(entry_args); post_fargs = list(entry_fargs)   # r4-r7 / fr4-fr11 right after the last call
     cpu.r.written = 0                                  # registers written from here on are the function's
+    cpu.fr.written = cpu.xf.written = 0
     cpu.r.ever = 0
 
     def frame_bufs(c):
@@ -936,6 +955,12 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
             out['r%d' % i] = run
         return out
 
+    def frame_masks(bufs, c):
+        """For each word of frame_bufs, the bytes of it stored at some time."""
+        return {r: [mem.byte_mask((c.r[int(r[1:])] & M32) + 4 * k) for k in range(len(run))] for r, run in bufs.items()}
+
+    took = {}
+
     def frame_reach(c, target):
         """{argument register: [[offset, word, stored], ...]} for each of r4-r7 that points into this function's frame: the words the
         callee itself reads through it before writing them, found by running the callee (its code in the run's memory, every call it
@@ -945,6 +970,7 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
         right from the argument since the last call miss fields stored after a call that filled the record's start (a C that
         kept those fields in locals passed the record unfilled and was not caught)"""
         lo, hi = c.r[15] & M32, entry_r15 & M32
+        took.clear()                     # {register: bytes from it the callee writes}, when its run returns: how far a fill may go
         ptrs = sorted((c.r[i] & M32, i) for i in range(4, 8) if lo <= (c.r[i] & M32) < hi)
         if not ptrs:
             return {}
@@ -957,7 +983,7 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
         m2.watch = (Memory.phys(ptrs[0][0]), Memory.phys(hi))
         c2 = CPU(m2)
         c2.r = _Regs(list(c.r))
-        c2.fr, c2.xf = list(c.fr), list(c.xf)
+        c2.fr, c2.xf = _Regs(list(c.fr)), _Regs(list(c.xf))
         c2.frbit, c2.sz, c2.prec, c2.fpscr_rest = c.frbit, c.sz, c.prec, c.fpscr_rest
         c2.t, c2.s, c2.q, c2.mq, c2.srx = c.t, c.s, c.q, c.mq, c.srx
         c2.gbr, c2.mach, c2.macl, c2.vbr, c2.fpul = c.gbr, c.mach, c.macl, c.vbr, c.fpul
@@ -967,6 +993,12 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
                 c2.step()
         except Stop:
             pass                                 # what it read until it stopped
+        if c2.pc == SENTINEL:
+            for n, (p, i) in enumerate(ptrs):
+                top = ptrs[n + 1][0] if n + 1 < len(ptrs) and ptrs[n + 1][0] != p else hi
+                wrote = [a for a in m2.watch_wrote if Memory.phys(p) <= a < Memory.phys(top)]
+                if wrote:
+                    took['r%d' % i] = max(wrote) - Memory.phys(p) + 4
         out = {}
         for n, (p, i) in enumerate(ptrs):
             top = ptrs[n + 1][0] if n + 1 < len(ptrs) and ptrs[n + 1][0] != p else hi
@@ -979,19 +1011,29 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
         if deep is True or (callable(deep) and deep(target)):   # True: every call; a test: those it accepts
             if kind in ('call', 'jump'):
                 c.inside.append(c.pr)            # runs until it returns here (a tail jump: to our caller); not a call out
+                if not c.held:                   # what the function had assigned before it: a runtime helper keeps r4-r7 (the call record's 'wr')
+                    c.held = (c.r.written, c.fr.written)
             return False
         wrote = c.r.written                      # the registers the function wrote since the last call
+        held_r, held_f = c.held or (0, 0)        # and those it wrote before a callee that ran for real since then
+        bufs = frame_bufs(c)
         calls.append({'to': '%08X' % (target & M32), 'kind': kind,
                       'r4-r7': ['%08X' % c.r[i] for i in range(4, 8)],
                       'fr4-fr11': ['%08X' % c.fr[i] for i in range(4, 12)],
                       'chg': [(i in given_args and not after_call) or (c.r[i] != entry_args[i - 4] and c.r[i] != post_args[i - 4]) for i in range(4, 8)],
                       'fchg': [(i in given_fargs and not after_call) or (c.fr[i] != entry_fargs[i - 4] and c.fr[i] != post_fargs[i - 4]) for i in range(4, 12)],
+                      # after an earlier mocked call ('later'), the argument registers the function assigned since it ('wr', 'fwr'),
+                      # whatever value they hold: a real callee may change r4-r7 and fr4-fr11, so one the function did not assign
+                      # again holds nothing it can pass. The register values are left as they are (equiv.set_since)
+                      'later': bool(after_call),
+                      'wr': [bool((wrote | held_r) >> i & 1) for i in range(4, 8)],
+                      'fwr': [bool((c.fr.written | held_f) >> i & 1) for i in range(4, 12)],
                       'stack': '%08X' % mem.read(c.r[15] & M32, 4, True),
                       'stackw': ['%08X' % mem.read((c.r[15] + 4 * k) & M32, 4, True) for k in range(16)],
                       # which of those words this function stored since its last call: the others are leftovers, not arguments
                       'stackchg': [Memory.phys((c.r[15] + 4 * k) & M32) & ~3 in mem.stack_written for k in range(16)],
                       'stackpush': [Memory.phys((c.r[15] + 4 * k) & M32) & ~3 in mem.arg_pushed for k in range(16)],
-                      'bufs': frame_bufs(c), 'reach': frame_reach(c, target)})
+                      'bufs': bufs, 'bufmask': frame_masks(bufs, c), 'reach': frame_reach(c, target)})
         mem.body_written.clear()
         mem.arg_pushed.clear()
         mem.stack_written.clear()   # words passed on the stack (a 5th argument on)   # the word on top of the stack: the first argument of a variadic call
@@ -1016,7 +1058,9 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
             if not 0x0C000000 <= (c.r[int(k[1:])] & 0x1FFFFFFF) < 0x0E000000:
                 continue                                         # a value, not an address in RAM or the stack (angDiff(0, ...): the fill went to
                                                                  # address 0 on one side of a check only, Virtua Tennis playerPut)
-            mem.load(c.r[int(k[1:])] & M32, bytes.fromhex(v))
+            # no further than the callee writes through this argument, where its run showed that: the fill's length is the case's,
+            # not the object's, and ran on into the caller's neighbouring locals
+            mem.load(c.r[int(k[1:])] & M32, bytes.fromhex(v)[:took.get(k)])
         sp_word = mem.read(c.r[15] & M32, 4, True) & M32
         sp_set = calls[-1]['stackchg'][0] if calls else True     # the caller stored the word at SP for this call: else a leftover (endingSceneDraw,
                                                                  # Virtua Tennis: a leftover 8C125E09 got a fill one byte into the game's own table)
@@ -1033,6 +1077,8 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
             else:
                 c.r[int(k[1:])] = int(v, 16) & M32
         c.r.written = 0                                        # the mock's own writes (the answer) are not the function's
+        c.fr.written = c.xf.written = 0
+        c.held = ()
         post_args[:] = [c.r[i] for i in range(4, 8)]           # a real callee leaves r4-r7 and fr4-fr11 undefined: what still holds these values
         post_fargs[:] = [c.fr[i] for i in range(4, 12)]        # at the next call was not set for it (a leftover, not an argument)
         after_call.append(1)

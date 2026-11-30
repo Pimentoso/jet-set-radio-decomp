@@ -564,56 +564,6 @@ int FUN_8c0baf40(int a4, float f4, float f5, float f6, float f7, float f8, float
     return t0;
 }
 
-int FUN_8c0de214(int a4)
-{
-
-    register int R5;
-    register int T_;
-    register int v0_0;
-    register int v0_1;
-    register int v0_2;
-    register int v0_3;
-    v0_1 = a4;
-    v0_2 = (((struct o4_int *)0x8C2FE7A0)->v);
-    v0_0 = (v0_2);
-    v0_1 = (v0_1);
-    v0_1 = (((((struct o0_int *)0x8C2FE7A0)->v)));
-    if ((v0_2 == 0)) goto L_8C0DE278;
-    v0_2 = (((struct o6C_int *)(v0_0))->v);
-    v0_0 = ((v0_2 & 0x1));
-    if (((v0_2 & 0x1) == 0)) goto L_8C0DE272;
-    if ((v0_1 == 0)) goto L_8C0DE278;
-    L_8C0DE268:;
-    v0_3 = *(int *)((v0_1 + 0x0));
-    v0_2 = (v0_3);
-    if (!((v0_3 != 0))) goto L_8C0DE278;
-    v0_3 = *(int *)0x8C1D0D58;
-    v0_0 = (v0_3);
-    if ((v0_3 == 0)) goto L_8C0DE266;
-    if ((v0_2 == 0)) goto L_8C0DE266;
-    v0_3 = *(int *)((v0_2 + 0x0));
-    v0_0 = (v0_3);
-    if ((v0_3 != 31)) goto L_8C0DE266;
-    v0_2 = *(int *)(((v0_2 + 0x4) + 0x4));
-    v0_0 = (v0_2);
-    if ((v0_2 == 0)) goto L_8C0DE266;
-    v0_2 = *(int *)((v0_1 + 0x4));
-    v0_0 = (v0_2);
-    if ((v0_2 != 0)) goto L_8C0DE266;
-    *(unsigned int *)((v0_1 + 0x4)) = 0x1;
-    *(volatile int *)((v0_1 + 0x8));
-    v0_0 = ((thunk_FUN_8c059d28_8c0de290()));
-    goto L_8C0DE266;
-    L_8C0DE278:;
-    return v0_0;
-    L_8C0DE266:;
-    v0_1 = ((v0_1 + 0xC));
-    goto L_8C0DE268;
-    L_8C0DE272:;
-    *(unsigned int *)0x8C1D0D58 = 0x1;
-    v0_0 = (0x1);
-    goto L_8C0DE278;
-}
 
 int FUN_8c0dd598(int a4, int a5, int a6, int a7)
 {
@@ -757,36 +707,6 @@ int FUN_8c0e9834(int a4, int a5)
     return t11;
 }
 
-int mwRnaSetFx(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t2;
-    register int t3;
-
-    if (a4 == 0) {
-        t0 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        if (((int)a5 >= 0) && ((int)a5 <= (int)0x10)) {
-            t0 = 0xFFFFFFD3;
-            if ((int)a6 < (int)0xFFFFFFD3) {
-            } else {
-                t2 = a6;
-                if ((int)a6 > 0) {
-                    t2 = 0x0;
-                }
-                t0 = t2;
-            }
-            t2 = *(int *)((a4 + 0x38));
-            t3 = ((int (*)(int, int, int, int))(((((struct o44_int *)((*(int *)((t2 + 0x0)))))->v))))(t2, 0x0, a5, t0);
-            (((struct o6C_uint *)(a4))->v) = a5;
-            (((struct o70_uint *)(a4))->v) = t0;
-            t0 = 0x70;
-        } else {
-            t0 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5A18));
-        }
-    }
-    return t0;
-}
 
 int kmiTAallocEx(int a4, int a5, int a6)
 {
@@ -1147,43 +1067,6 @@ float FUN_8c0f08b8(int a4, int a5)
     return u0;
 }
 
-int mwlSbSetDrctLvl(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-
-    t0 = 0xFFFFFF81;
-    if ((int)a5 < (int)0xFFFFFFD6) {
-    } else {
-        t1 = 0x7F;
-        if ((int)a5 >= 0) {
-        } else {
-            t1 = ((a5 << 1) + a5);
-        }
-        t0 = t1;
-    }
-    t1 = a4;
-    t2 = 0x0;
-    for (;;) {
-        if ((int)t2 >= (int)(*(int *)((a4 + 0xC)))) {
-            break;
-        }
-        t1 = (*(int *)((a4 + 0x30)));
-        t3 = (sdPstmSetDrctLevMw(t1, t2, t0));
-        t1 = t3;
-        if (t1 != 0) {
-            t3 = (mwRnaErrCallFunc(t1, 0x0, 0x0, 0x0, 0x8C2A5EB4));
-        } else {
-            t3 = t1;
-        }
-        t2 = (t2 + 0x1);
-        t1 = t3;
-    }
-    (((struct o64_uint *)(a4))->v) = a5;
-    return 0x64;
-}
 
 int kmChangeContextUserClipMode(int a4)
 {
@@ -1195,103 +1078,7 @@ int kmChangeContextUserClipMode(int a4)
     return 0x0;
 }
 
-int kmReLoadMipmap(int a4, int a5, int a6)
-{
-    int t35;
-    int t1;
-    register int t61;
-    int t20;
 
-    if (((*(int *)((a4 + 0x8))) == 0x28000000) && (t1 = *(int *)((a4 + 0x18)), (t1 & 1) != 0)) {
-        t61 = (FUN_8c22a36e(a4, a5, a6));
-    } else {
-        if (((*(int *)((a4 + 0x8))) == 0x30000000) && (t20 = *(int *)((a4 + 0x18)), (t20 & 1) != 0)) {
-            t61 = (kmtex_ReloadPalettized8MM(a4, a5, a6));
-        } else {
-            if ((unsigned short)(*(int *)((a4 + 0x0))) == 3) {
-                t61 = (FUN_8c22a6c0(a4, a5, a6));
-            } else {
-                if (((*(int *)((a4 + 0x18))) & 8) != 0) {
-                    t61 = (FUN_8c22a6c0(a4, a5, a6));
-                } else {
-                    t35 = *(int *)((a4 + 0x18));
-                    t61 = 0x4;
-                    if (((0x4 & t35) != 0) && ((0x1 & t35) != 0)) {
-                        t61 = (kmtex_ReloadTwiddledMM(a4, a5, a6));
-                    }
-                }
-            }
-        }
-    }
-    return t61;
-}
-
-float FUN_8c279b70(int a4, int a5, float f4)
-{
-
-    register int R0;
-    register int R2;
-    register int R3;
-    register float F0;
-    register int T_;
-    register int v0_0;
-    register int v0_1;
-    register float w0_0;
-    register float w0_1;
-    v0_0 = a4;
-    v0_1 = a5;
-    w0_0 = f4;
-    v0_1 = (0x11);
-    if (((unsigned int)v0_0 >= (unsigned int)0x11)) goto L_8C279BC6;
-    switch (((v0_0 << 1))) { case 0: goto L_8C279BA2; case 2: goto L_8C279BA6; case 4: goto L_8C279BD4; case 6: goto L_8C279BAC; case 8: goto L_8C279BD2; case 10: goto L_8C279BBE; case 12: goto L_8C279BD0; case 14: goto L_8C279BBC; case 16: goto L_8C279BCE; case 18: goto L_8C279BBA; case 20: goto L_8C279BCC; case 22: goto L_8C279BB8; case 24: goto L_8C279BCA; case 26: goto L_8C279BB6; case 28: goto L_8C279BC8; case 30: goto L_8C279BB4; case 32: goto L_8C279BC6; }
-    L_8C279BD4:;
-    return w0_0;
-    L_8C279BD2:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BD4;
-    L_8C279BD0:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BD2;
-    L_8C279BCE:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BD0;
-    L_8C279BCC:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BCE;
-    L_8C279BCA:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BCC;
-    L_8C279BC8:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BCA;
-    L_8C279BC6:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BC8;
-    L_8C279BBE:;
-    w0_1 = (w0_0 * w0_0);
-    return (w0_1 * w0_0);
-    L_8C279BBC:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BBE;
-    L_8C279BBA:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BBC;
-    L_8C279BB8:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BBA;
-    L_8C279BB6:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BB8;
-    L_8C279BB4:;
-    w0_0 = ((w0_0 * w0_0));
-    goto L_8C279BB6;
-    L_8C279BAC:;
-    return (w0_0 * _builtin_sqrtf(w0_0));
-    L_8C279BA6:;
-    return _builtin_sqrtf(w0_0);
-    L_8C279BA2:;
-    return 1.0f;
-}
 
 int FUN_8c27b6f0(int a4, int a5, int a6, int a7)
 {
@@ -1353,20 +1140,6 @@ int vmsio_ismount(int a4)
     return 0x0;
 }
 
-int kmiInitializeHardware(void)
-{
-    kmiModuleInitialize();
-    kmiInitializeDevice();
-    kmiInitializeTA();
-    kmiFBinit();
-    kmiInitInterrupt();
-    kmiInitializeFog();
-    (((struct o0_uint *)0x8C32F934)->v) = 0x100000;
-    (((struct o4_uint *)0x8C32F934)->v) = 0x0;
-    (((struct o8_uint *)0x8C32F934)->v) = 0x0;
-    (((struct oC_uint *)0x8C32F934)->v) = 0x0;
-    return (kmiSetTAEnvironment(((unsigned int)((((struct o4_int *)0x8C32F544)->v)) >> 7), ((unsigned int)((((struct o8_int *)0x8C32F544)->v)) >> 7), ((unsigned int)((((struct oC_int *)0x8C32F544)->v)) >> 7), ((unsigned int)((((struct o10_int *)0x8C32F544)->v)) >> 7), (((((struct o0_int *)0x8C32F544)->v)))));
-}
 
 int FUN_8c29c314(int a4, int a5, int a6, int a7)
 {

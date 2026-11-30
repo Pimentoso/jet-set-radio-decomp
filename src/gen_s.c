@@ -629,27 +629,6 @@ float FUN_8c0b7598(int a4, int a5)
     return u1;
 }
 
-int FUN_8c0b2a0c(int a4, int a5, int a6, int a7, int a8)
-{
-    int stk[4];
-    register int t15;
-    register int t6;
-
-    t15 = 0x0;
-    if (a4 != 0) {
-        *(unsigned int *)((a5 + 0x0)) = (FUN_8c29c522((*(int *)((a4 + 0x0)))));
-        t15 = 0x0;
-        if ((int)(*(int *)((a5 + 0x0))) >= (int)0x2) {
-            ADXT_GetTime((*(int *)((a4 + 0x0))), a6, ((int)stk + 0));
-            t6 = FUN_8c29c5c2((*(int *)((a4 + 0x0))));
-            *(volatile int *)((a6 + 0x0));
-            *(unsigned int *)((a7 + 0x0)) = (FUN_8c013de0());
-            *(unsigned int *)((a8 + 0x0)) = (t6 - (*(int *)((a7 + 0x0))));
-            t15 = 0x1;
-        }
-    }
-    return t15;
-}
 
 int FUN_8c0b8248(void)
 {
@@ -1015,30 +994,6 @@ int FUN_8c0de95c(int a4, float f4, float f5, float f6)
     return (t3 + 0x7C);
 }
 
-int mwRnaSetPitch(int a4, int a5, int a6, int a7)
-{
-    int stk[8];
-    register int t1;
-    register int t6;
-    register int t7;
-    register int t10;
-
-    *(unsigned int *)(((int)stk + 16)) = a5;
-    *(unsigned int *)(((int)stk + 20)) = a6;
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A5948;
-        return (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    }
-    t1 = *(int *)((a4 + 0x38));
-    *(unsigned int *)(((int)stk + 12)) = t1;
-    t6 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))(((((struct o44_int *)((*(int *)((t1 + 0x0)))))->v))))(t1, 0x1, (*(int *)(((int)stk + 16))), (*(int *)(((int)stk + 20))), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-    t7 = *(int *)((a4 + 0x38));
-    *(unsigned int *)(((int)stk + 12)) = t7;
-    t10 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))(((((struct o48_int *)((*(int *)((t7 + 0x0)))))->v))))(t7, 0x1, ((int)stk + 4), (((int)stk + 4) + 0x4), *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-    (((struct o74_uint *)(a4))->v) = (*(int *)(((int)stk + 4)));
-    (((struct o78_uint *)(a4))->v) = (*(int *)(((int)stk + 8)));
-    return 0x78;
-}
 
 int kmiInitializeBackGroundPlane(void)
 {
@@ -1228,35 +1183,6 @@ int ADXF_OpenAfs(int a4, int a5)
     return t10;
 }
 
-int FUN_8c29dde0(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-    register int t21;
-
-    if (a4 == 0) {
-        *(int *)((int)stk + 0) = 0x8C2A8F14;
-        t21 = (FUN_8c29e4d4(a4, a5, a6, a7, 0x8C2A8F14));
-    } else {
-        t21 = (FUN_8c297550(((int)stk + 4)));
-        if (a4 != 0) {
-            if ((*(int *)((a4 + 0x28))) != 0) {
-                if ((*(signed char *)((a4 + 0x2))) == 1) {
-                    thunk_gdFsStopRd((*(int *)((a4 + 0x28))));
-                    *(unsigned char *)((a4 + 0x2)) = 0x0;
-                }
-                thunk_gdFsClose((*(int *)((a4 + 0x28))));
-                *(unsigned int *)((a4 + 0x28)) = 0x0;
-            }
-            *(unsigned int *)((a4 + 0x2C)) = 0x0;
-            *(unsigned int *)((a4 + 0x1C)) = 0x0;
-            *(unsigned int *)((a4 + 0x20)) = 0x0;
-            *(unsigned int *)((a4 + 0x24)) = 0x0;
-            *(unsigned char *)((a4 + 0x1)) = 0x0;
-            t21 = (FUN_8c297568(((int)stk + 4)));
-        }
-    }
-    return t21;
-}
 
 int sdMemBlkSetTransferMode(int a4, int a5, int a6, int a7)
 {

@@ -155,7 +155,7 @@ int FUN_8c0bbd78(int, int, int, int, int, float, float, float);
 int FUN_8c0be358(int, int, int, int, int);
 int FUN_8c0c0004(int, int, int, float);
 int FUN_8c0c0738(int);
-int FUN_8c0c87b8(void);
+int FUN_8c0c87b8(int);
 int FUN_8c0d5df0(int);
 int FUN_8c0d5e10(int);
 int FUN_8c0d6194(int, int, int);
@@ -262,13 +262,13 @@ float FUN_8c01f128(int a4, int a5, int a6)
         if (a6 != 1) {
             if (a6 != 2) {
             } else {
-                t35 = (*(int *)(((FUN_8c0c87b8()) + 0x4)));
+                t35 = (*(int *)(((FUN_8c0c87b8(t11)) + 0x4)));
             }
         } else {
-            t35 = (*(int *)(((FUN_8c0c87b8()) + 0x0)));
+            t35 = (*(int *)(((FUN_8c0c87b8(t11)) + 0x0)));
         }
     } else {
-        t35 = (*(int *)((((FUN_8c0c87b8()) + (((((struct oAC_int *)(a4))->v)) << 2)) + 0x8)));
+        t35 = (*(int *)((((FUN_8c0c87b8(t11)) + (((((struct oAC_int *)(a4))->v)) << 2)) + 0x8)));
     }
     if (((((struct o70_int *)(a4))->v)) != a6) {
         (((struct oD4_float *)(a4))->v) = 0.0f;
@@ -1921,118 +1921,3 @@ int FUN_8c27b0d8(int a4, int a5, int a6, int a7)
     goto L_8C27B202;
 }
 
-int kdRecvFrame(void)
-{
-    int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-    register int t5;
-    register int t6;
-    register int t7;
-    register int t8;
-    register int t9;
-    register int t10;
-
-    t1 = _builtin_get_imask();
-    _builtin_set_imask(0xF);
-    t2 = mpdrv_frame_recv_pre();
-    if (t2 == -2) {
-        (((struct o10E8_uint *)((*(int *)0x8C33AB34)))->v) = 0x1;
-    } else {
-        if ((int)t2 < 0) {
-            t3 = (((struct o34_int *)0x8C33903C)->v);
-            if (t3 != 0) {
-                t4 = ((int (*)(int, int, int, int))(t3))(0x2, 0xFFFFFFF8, ((((struct o4_int *)0x8C33903C)->v)), t2);
-            }
-        } else {
-            mpdrv_frame_recv_main();
-            t3 = (((struct o0_int *)0x8C3392BC)->v);
-            t4 = *(volatile int *)0xA05F810C;
-            t5 = *(volatile int *)0xA05F80DC;
-            *(unsigned short *)(((0x8C339068 + (t3 << 1)) + 0x0)) = ((t4 & 0x3FF) + ((unsigned short)(*(short *)(((0x8C33906C + (t3 << 1)) + 0x0))) * (unsigned short)(t5 & 0x3FF)));
-            copy_device();
-            mpdrv_frame_recv_post();
-            t3 = mpdrv_get_gunmode();
-            t4 = t3;
-            if (t3 != 0) {
-                t3 = (((struct o38_int *)0x8C33903C)->v);
-                if (t3 != 0) {
-                    t5 = ((int (*)(void))(t3))();
-                    if (t5 != 0) {
-                        (((struct oC_uint *)0x8C3392BC)->v) = (FUN_8c287caa());
-                        t3 = 0x8C3392C8;
-                    }
-                    t5 = t3;
-                } else {
-                    (((struct oC_uint *)0x8C3392BC)->v) = (FUN_8c287caa());
-                    t5 = 0x8C3392C8;
-                }
-                t3 = (((struct oFBC_int *)((*(int *)0x8C33AB34)))->v);
-                t6 = 0xFBC;
-                t7 = t5;
-                t5 = t3;
-                if ((t3 != 0) && (t0 = (((struct oC_int *)0x8C3392BC)->v), t0 != 0)) {
-                    t0 = *(volatile int *)0xA05F8040;
-                    (((struct o4_uint *)0x8C3392BC)->v) = t0;
-                    *(volatile unsigned int *)0xA05F8040 = ((((struct oFBC_int *)((*(int *)0x8C33AB34)))->v));
-                    t0 = *(volatile int *)0xA05F80E8;
-                    *(volatile unsigned int *)0xA05F80E8 = (t0 | 0x8);
-                    (((struct o8_uint *)0x8C3392BC)->v) = 0x1;
-                    (((struct o28_uint *)0x8C3392BC)->v) = (((((struct o28_int *)0x8C3392BC)->v)) + 0x1);
-                    t6 = (t0 | 0x8);
-                    t7 = 0x8C3392C4;
-                    t5 = 0x8C3392C0;
-                    t0 = 0x8C3392E4;
-                }
-                t4 = t6;
-                t3 = t7;
-                t6 = t5;
-                t5 = t0;
-            }
-            t0 = t4;
-            t4 = t3;
-            t3 = t6;
-            t6 = t5;
-            t5 = 0x0;
-            t7 = 0x8C339078;
-            for (;;) {
-                if ((int)t5 >= (int)0x30) {
-                    break;
-                }
-                if ((*(int *)((t7 + 0x8))) != 0) {
-                    *(volatile int *)((t7 + 0x4));
-                    t6 = (*(int *)((t7 + 0x0)));
-                    t0 = (kdGetStatus(t6));
-                    if (t0 != 0) {
-                        t8 = *(int *)((t7 + 0x8));
-                        *(unsigned int *)((t7 + 0x8)) = 0x0;
-                        t6 = (*(int *)((t7 + 0x0)));
-                        t0 = (kdGetDeviceInfo(t6));
-                        t9 = t0;
-                        t6 = (*(int *)((t7 + 0x0)));
-                        t0 = (kdGetDevice(t6));
-                        t4 = (t8);
-                        t6 = (*(int *)((t7 + 0x0)));
-                        t0 = (((int (*)(int, int, int, int))(t4))(t6, (*(int *)((t7 + 0x4))), t0, t9));
-                    }
-                } else {
-                    t8 = t4;
-                    t9 = t3;
-                    t10 = t6;
-                }
-                t4 = t8;
-                t7 = (t7 + 0xC);
-                t3 = t9;
-                t6 = t10;
-                t5 = (t5 + 0x1);
-            }
-            (((struct o10E8_uint *)((*(int *)0x8C33AB34)))->v) = 0x0;
-            (((struct o0_uint *)0x8C3392BC)->v) = (((((struct o0_int *)0x8C3392BC)->v)) ^ 0x1);
-            (((struct o0_uint *)0x8C33903C)->v) = (((((struct o0_int *)0x8C33903C)->v)) + 0x1);
-        }
-    }
-    _builtin_set_imask(((unsigned int)(((t1 & 0xF) << 2) << 2) >> 4));
-    return t2;
-}

@@ -118,26 +118,3 @@ int FUN_8c0f5a60(int a4, int a5, int a6)
     return t1;
 }
 
-int mwRnaSetOutPan(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-
-    if (a4 == 0) {
-        t0 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        t1 = 0xFFFFFFF1;
-        if ((int)a6 >= (int)0xFFFFFFF1) {
-            t2 = a6;
-            if ((int)a6 > (int)0xF) {
-                t2 = 0xF;
-            }
-            t1 = t2;
-        }
-        t2 = *(int *)((a4 + 0x38));
-        t0 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)((t2 + 0x0))) + 0x3C)))))(t2, a5, t1, a7);
-        *(unsigned int *)((((a5 << 2) + (a4 + 0x64)) + 0x0)) = t1;
-    }
-    return t0;
-}

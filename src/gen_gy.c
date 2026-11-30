@@ -537,20 +537,6 @@ int FUN_8c05d824(int a4, int a5)
     return 0x6C;
 }
 
-int FUN_8c0918ac(int a4)
-{
-    register int t0;
-
-    t0 = (((struct oC0_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b75f8();
-    }
-    t0 = (((struct oC4_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b75f8();
-    }
-    return (FUN_8c0c2c34((*(int *)((a4 + 0x4)))));
-}
 
 int FUN_8c09bbc8(int a4, float f4)
 {
@@ -560,14 +546,6 @@ int FUN_8c09bbc8(int a4, float f4)
     return (FUN_8c236c9a(((((struct o4C_int *)(a4))->v))));
 }
 
-int FUN_8c0e4ec0(int a4)
-{
-    thunk_syFree_8c0b75f8();
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB8_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
 int FUN_8c0ed94c(int a4)
 {
@@ -582,29 +560,7 @@ int FUN_8c0ed94c(int a4)
     return t4;
 }
 
-int FUN_8c0ee440(int a4)
-{
-    register int t4;
-    register int t6;
 
-    thunk_syFree_8c0b75f8();
-    thunk_syFree_8c0b75f8();
-    t4 = (((struct o94_int *)(a4))->v);
-    t6 = 0x94;
-    if (t4 != 0) {
-        t6 = (FUN_8c0c54d8(t4));
-    }
-    return t6;
-}
-
-int FUN_8c0f9960(int a4)
-{
-    thunk_syFree_8c0b75f8();
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oC0_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
 int FUN_8c018fc4(int a4)
 {
@@ -677,43 +633,8 @@ int FUN_8c05d85c(int a4, int a5)
     return 0x6C;
 }
 
-int FUN_8c08960c(int a4)
-{
-    register int t2;
 
-    thunk_syFree();
-    t2 = (((struct oC0_int *)(a4))->v);
-    if (t2 != 0) {
-        thunk_syFree_8c0b78c4();
-    }
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
-int FUN_8c0a0630(int a4)
-{
-    register int t0;
-
-    t0 = (((struct o78_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b78c4();
-    }
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct o70_int *)(a4))->v)) + 0x24)) = 0x0;
-    return 0x0;
-}
-
-int FUN_8c0a0664(int a4)
-{
-    register int t0;
-
-    t0 = (((struct o78_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b78c4();
-    }
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct o74_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
 int FUN_8c0b0e28(int a4)
 {
@@ -1002,14 +923,6 @@ float FUN_8c0e5d48(int a4, int a5)
     return u3;
 }
 
-int FUN_8c0e6d9c(int a4)
-{
-    thunk_syFree_8c0b75f8();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oA8_int *)(a4))->v)) + 0x30)) = 0x0;
-    *(unsigned int *)0x8C2FE800 = 0x0;
-    return 0x8C2FE800;
-}
 
 int FUN_8c0eb6e0(int a4)
 {
@@ -1071,33 +984,9 @@ int FUN_8c0fd16c(int a4)
     return 0xB4;
 }
 
-int FUN_8c07a67c(int a4)
-{
-    thunk_syFree();
-    thunk_syFree_8c0b78c4();
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
-int FUN_8c096d9c(int a4)
-{
-    thunk_syFree_8c0b6ebc();
-    thunk_syFree_8c0b78c4();
-    return (FUN_8c0c2c34((*(int *)((a4 + 0x4)))));
-}
 
-int FUN_8c0a4ffc(int a4)
-{
-    thunk_syFree();
-    thunk_syFree_8c0b78c4();
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
-int FUN_8c0a9b3c(int a4)
-{
-    thunk_syFree();
-    thunk_syFree_8c0b78c4();
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
 int FUN_8c0dff7c(int a4)
 {
@@ -1106,19 +995,7 @@ int FUN_8c0dff7c(int a4)
     return (FUN_8c296076(((((struct oAC_int *)(a4))->v))));
 }
 
-int FUN_8c0e4568(int a4)
-{
-    thunk_syFree();
-    thunk_syFree_8c0b78c4();
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
-int FUN_8c0ff290(int a4)
-{
-    thunk_syFree();
-    thunk_syFree_8c0b78c4();
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
 int FUN_8c04e3b0(int a4)
 {
@@ -1141,85 +1018,15 @@ int FUN_8c051288(int a4, int a5, int a6, int a7)
     return ((int (*)(int, int, int, int))(0x8C051344))(a4, a5, a6, a7);
 }
 
-int FUN_8c058cf8(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct o6C_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c05afd4(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct o6C_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c08dfc8(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB4_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c0963c8(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB4_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c0ef320(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB4_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c0ef6c0(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB4_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c0f0848(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB8_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c0f11f0(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB4_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c1017d4(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oBC_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
-int FUN_8c101d84(int a4)
-{
-    thunk_syFree_8c0b78c4();
-    FUN_8c0c2c34((*(int *)((a4 + 0x4))));
-    *(unsigned int *)((((((struct oB8_int *)(a4))->v)) + 0x30)) = 0x0;
-    return 0x0;
-}
 
 int FUN_8c06dae4(int a4)
 {
@@ -1324,66 +1131,11 @@ int FUN_8c0468ec(int a4)
     return (FUN_8c0da66c(((((struct o74_int *)(a4))->v))));
 }
 
-int FUN_8c046a38(int a4)
-{
-    thunk_syFree();
-    return (syFree(((((struct o78_int *)(a4))->v))));
-}
 
-int FUN_8c04e04c(int a4)
-{
-    register int t0;
 
-    t0 = (((struct oBC_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b78c4();
-    }
-    return (FUN_8c0c2c34((*(int *)((a4 + 0x4)))));
-}
 
-int FUN_8c08a374(int a4)
-{
-    register int t0;
 
-    t0 = (((struct oE8_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree();
-    }
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
-int FUN_8c0915b4(int a4)
-{
-    register int t0;
-
-    t0 = (((struct o94_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b75f8();
-    }
-    return (FUN_8c0c2c34((*(int *)((a4 + 0x4)))));
-}
-
-int FUN_8c0dc00c(int a4)
-{
-    register int t0;
-
-    t0 = (((struct oBC_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b78c4();
-    }
-    return (FUN_8c0c2c34((*(int *)((a4 + 0x4)))));
-}
-
-int FUN_8c0dc43c(int a4)
-{
-    register int t0;
-
-    t0 = (((struct oBC_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b78c4();
-    }
-    return (FUN_8c0c2c34((*(int *)((a4 + 0x4)))));
-}
 
 int FUN_8c0e79a8(int a4, int a5, int a6, int a7)
 {
@@ -1393,16 +1145,6 @@ int FUN_8c0e79a8(int a4, int a5, int a6, int a7)
     return (((int (*)(int))(FUN_8c0b2bc4))(((((struct o15C_int *)(a4))->v))));
 }
 
-int FUN_8c0ebea0(int a4)
-{
-    register int t0;
-
-    t0 = (((struct o8C_int *)(a4))->v);
-    if (t0 != 0) {
-        thunk_syFree_8c0b78c4();
-    }
-    return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
-}
 
 float FUN_8c0eee80(int a4, int a5)
 {
@@ -1663,10 +1405,6 @@ int FUN_8c285636(int a4, int a5, int a6, int a7)
     return ((int (*)(int, int, int, int))(0x8C2845AC))(t5, t6, t0, a7);
 }
 
-int FUN_8c29ae3a(int a4, int a5, int a6, int a7)
-{
-    return (FUN_8c299c96(a4, a5, a6, a7, 0x8C2A83F8, a5));
-}
 
 int FUN_8c019058(void)
 {

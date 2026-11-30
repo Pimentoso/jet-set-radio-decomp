@@ -412,45 +412,6 @@ int FUN_8c0dc6c4(int a4)
     return t7;
 }
 
-int FUN_8c05bd7c(int a4)
-{
-    register int t0;
-    register int t1;
-    register float u0;
-
-    t0 = (((struct o6C_int *)(a4))->v);
-    if (t0 != 0) {
-        t1 = t0;
-        if (t0 != 1) {
-        } else {
-            (((struct oE0_uint *)(a4))->v) = (((((struct oE0_int *)(a4))->v)) - 1);
-            t0 = (((struct oE0_int *)(a4))->v);
-            t1 = t0;
-            if ((int)t0 < 0) {
-                t1 = (FUN_8c0b408c(a4));
-            }
-        }
-        t0 = t1;
-    } else {
-        u0 = (FUN_8c27cc70((int)((float)(((((struct oE0_int *)(a4))->v)) << 14) / 10.0f)));
-        u0 *= -300.0f;
-        (((struct oD4_float *)(a4))->v) = (u0 + 100.0f);
-        FUN_8c27cc70((int)((float)(((((struct oE0_int *)(a4))->v)) << 14) / 10.0f));
-        (((struct oD8_float *)(a4))->v) = 140.0f;
-        (((struct oE0_uint *)(a4))->v) = (((((struct oE0_int *)(a4))->v)) - 1);
-        t1 = 0xE0;
-        if ((int)((((struct oE0_int *)(a4))->v)) < 0) {
-            (((struct oE0_uint *)(a4))->v) = 0x19;
-            (((struct oD4_float *)(a4))->v) = 100.0f;
-            (((struct oD8_float *)(a4))->v) = 140.0f;
-            (((struct oDC_float *)(a4))->v) = -2.0f;
-            (((struct o6C_uint *)(a4))->v) = (((((struct o6C_int *)(a4))->v)) + 0x1);
-            t1 = 0x6C;
-        }
-        t0 = t1;
-    }
-    return t0;
-}
 
 int FUN_8c08dc28(int a4, int a5)
 {
@@ -603,45 +564,6 @@ int FUN_8c044330(int a4)
     return t0;
 }
 
-int FUN_8c05b8e0(int a4)
-{
-    register int t0;
-    register int t1;
-    register float u0;
-
-    t0 = (((struct o6C_int *)(a4))->v);
-    if (t0 != 0) {
-        t1 = t0;
-        if (t0 != 1) {
-        } else {
-            (((struct o84_uint *)(a4))->v) = (((((struct o84_int *)(a4))->v)) - 1);
-            t0 = (((struct o84_int *)(a4))->v);
-            t1 = t0;
-            if ((int)t0 < 0) {
-                t1 = (FUN_8c0b408c(a4));
-            }
-        }
-        t0 = t1;
-    } else {
-        u0 = (FUN_8c27cc70((int)((float)(((((struct o84_int *)(a4))->v)) << 14) / 10.0f)));
-        u0 *= -300.0f;
-        (((struct o78_float *)(a4))->v) = (u0 + 100.0f);
-        FUN_8c27cc70((int)((float)(((((struct o84_int *)(a4))->v)) << 14) / 10.0f));
-        (((struct o7C_float *)(a4))->v) = 96.0f;
-        (((struct o84_uint *)(a4))->v) = (((((struct o84_int *)(a4))->v)) - 1);
-        t1 = 0x84;
-        if ((int)((((struct o84_int *)(a4))->v)) < 0) {
-            (((struct o84_uint *)(a4))->v) = 0xC;
-            (((struct o78_float *)(a4))->v) = 100.0f;
-            (((struct o7C_float *)(a4))->v) = 96.0f;
-            (((struct o80_float *)(a4))->v) = -2.0f;
-            (((struct o6C_uint *)(a4))->v) = (((((struct o6C_int *)(a4))->v)) + 0x1);
-            t1 = 0x6C;
-        }
-        t0 = t1;
-    }
-    return t0;
-}
 
 int FUN_8c0e3460(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
@@ -818,47 +740,6 @@ int FUN_8c05aec8(int a4, int a5)
     return (FUN_8c05b248(a4));
 }
 
-int FUN_8c05bbec(int a4)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register float u0;
-
-    t0 = (((struct o6C_int *)(a4))->v);
-    if (t0 != 0) {
-        t1 = t0;
-        if (t0 != 1) {
-        } else {
-            (((struct o8C_uint *)(a4))->v) = (((((struct o8C_int *)(a4))->v)) - 1);
-            t0 = (((struct o8C_int *)(a4))->v);
-            t2 = t0;
-            if ((int)t0 < 0) {
-                t2 = (FUN_8c0b408c(a4));
-            }
-            t1 = t2;
-        }
-        t0 = t1;
-    } else {
-        u0 = (FUN_8c27cc70((int)((float)(((((struct o88_int *)(a4))->v)) << 14) / 10.0f)));
-        u0 *= -300.0f;
-        (((struct o7C_float *)(a4))->v) = (u0 + 100.0f);
-        FUN_8c27cc70((int)((float)(((((struct o88_int *)(a4))->v)) << 14) / 10.0f));
-        (((struct o80_float *)(a4))->v) = 140.0f;
-        (((struct o88_uint *)(a4))->v) = (((((struct o88_int *)(a4))->v)) - 1);
-        t1 = (((struct o88_int *)(a4))->v);
-        t2 = t1;
-        if ((int)t1 < 0) {
-            (((struct o7C_float *)(a4))->v) = 100.0f;
-            (((struct o80_float *)(a4))->v) = 140.0f;
-            (((struct o84_float *)(a4))->v) = -2.0f;
-            (((struct o6C_uint *)(a4))->v) = (((((struct o6C_int *)(a4))->v)) + 0x1);
-            t2 = 0x6C;
-        }
-        t0 = t2;
-    }
-    return t0;
-}
 
 int FUN_8c0f6f6c(int a4)
 {

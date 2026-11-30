@@ -6,13 +6,13 @@
 #define SCORE (*(int *)(obj + 0x3C0))
 #define DELAY (*(int *)0x8C2FEAC8)
 
-int thunk_FUN_8c10037c(void);
+int thunk_FUN_8c10037c(char *);
 void FUN_8c1001c0(char *);
 void FUN_8c04a008(int);
 
 void exGamePlayer(char *obj)
 {
-    switch (thunk_FUN_8c10037c()) {
+    switch (thunk_FUN_8c10037c(obj)) {
     case 0:
         if (MOVE == 2 || MOVE == 3) {
             HELD_A += *(float *)(obj + 0xDC);

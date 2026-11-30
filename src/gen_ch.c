@@ -45,7 +45,7 @@ int sdModuleClosePort(int, int);
 int sdPstmResetPrm(int, int);
 int sdPstmStop(int);
 int sdSysErrTrap(int, int);
-int syFree(void);
+int syFree(int);
 int syG2DmaEndIntrruptHandler(int);
 int syG2DmaIsBusy(int, int);
 int thunk_FUN_8c059d28_8c05db40(void);
@@ -207,57 +207,6 @@ int adxt_RcvrReplay(int a4, int a5, int a6, int a7)
     return ADXCRS_Unlock();
 }
 
-int FUN_8c05daac(int a4)
-{
-
-    register int R2;
-    register int R5;
-    register int T_;
-    register int v0_0;
-    register int v0_1;
-    register int v0_2;
-    v0_1 = a4;
-    v0_2 = *(int *)0x8C2C6F60;
-    v0_0 = (0x8C2C6F60);
-    v0_1 = (v0_1);
-    v0_1 = (v0_2);
-    if ((v0_2 == 0)) goto L_8C05DB26;
-    L_8C05DB20:;
-    v0_2 = *(int *)((v0_1 + 0x0));
-    v0_0 = (v0_2);
-    if (!((v0_2 != 0))) goto L_8C05DB26;
-    if (((*(int *)((v0_1 + 0x14))) == 0)) goto L_8C05DB1E;
-    if ((v0_0 == 1)) goto L_8C05DAD2;
-    if ((v0_0 == 2)) goto L_8C05DAFA;
-    goto L_8C05DB1E;
-    L_8C05DB26:;
-    return v0_0;
-    L_8C05DB1E:;
-    v0_1 = ((v0_1 + 0x18));
-    goto L_8C05DB20;
-    L_8C05DAFA:;
-    v0_0 = (FUN_8c0ab17c((*(int *)((v0_1 + 0xC))))) == 0;
-    if (v0_0) goto L_8C05DB1A;
-    if (((*(int *)((v0_1 + 0x10))) != 0)) goto L_8C05DB1E;
-    *(unsigned int *)((v0_1 + 0x10)) = 0x1;
-    *(volatile int *)((v0_1 + 0x14));
-    thunk_FUN_8c059d28_8c05db40();
-    goto L_8C05DB1E;
-    L_8C05DB1A:;
-    *(unsigned int *)((v0_1 + 0x10)) = 0x0;
-    goto L_8C05DB1E;
-    L_8C05DAD2:;
-    v0_0 = (FUN_8c03e3dc((*(int *)((v0_1 + 0x8))), (*(int *)((v0_1 + 0x4))))) == 0;
-    if (v0_0) goto L_8C05DAF4;
-    if (((*(int *)((v0_1 + 0x10))) != 0)) goto L_8C05DB1E;
-    *(unsigned int *)((v0_1 + 0x10)) = 0x1;
-    *(volatile int *)((v0_1 + 0x14));
-    thunk_FUN_8c059d28_8c05db40();
-    goto L_8C05DB1E;
-    L_8C05DAF4:;
-    *(unsigned int *)((v0_1 + 0x10)) = 0x0;
-    goto L_8C05DB1E;
-}
 
 int ADXT_StopWithoutLsc(int a4, int a5, int a6, int a7)
 {
@@ -307,17 +256,17 @@ int FUN_8c0dac54(int a4)
     }
     t0 = (((struct o74_int *)(a4))->v);
     if (t0 != 0) {
-        syFree();
+        syFree(t0);
     }
     t0 = (((struct o78_int *)(a4))->v);
     if (t0 != 0) {
-        syFree();
+        syFree(t0);
     }
     t0 = (((struct o7C_int *)(a4))->v);
     if (t0 != 0) {
-        syFree();
+        syFree(t0);
     }
-    return (syFree());
+    return (syFree(a4));
 }
 
 int mwRnaInit(void)

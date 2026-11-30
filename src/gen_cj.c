@@ -34,7 +34,7 @@ int mwRnaAdjustBuf(int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetSfreq(int);
 int mwlRnaAddRdPos(int, int, int, int);
-int syFree(void);
+int syFree(int);
 int thunk_FUN_8c059d28_8c09b5ec(void);
 int thunk_mwRnaSetPlaySw(int, int);
 int FUN_8c0da0ac(void);
@@ -82,7 +82,7 @@ int FUN_8c0da0ac(void)
                     (((struct oB8_uint *)(t4))->v) = 0x0;
                 }
             }
-            t0 = syFree();
+            t0 = syFree(t2);
             t2 = t3;
             if (t3 == 0) {
                 break;
@@ -104,28 +104,6 @@ int kmSetCheapShadowMode(int a4)
     return 0x0;
 }
 
-int mwRnaSetBitPerSmpl(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-    register int t3;
-
-    if (a4 == 0) {
-        t0 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        t1 = *(int *)((a4 + 0x28));
-        t0 = *(int *)((a4 + 0x8));
-        t3 = (t1 * t0);
-        if ((int)(t1 * t0) < 0) {
-            t3 = ((t1 * t0) + 0x7);
-        }
-        *(unsigned int *)((a4 + 0x28)) = ((((int)((int)(((t3 >> 1) >> 1) >> 1) / (int)a5)) << 2) << 1);
-        t1 = *(int *)((a4 + 0x38));
-        t0 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)((t1 + 0x0))) + 0x2C)))))(t1, a5, a6, a7);
-        *(unsigned int *)((a4 + 0x8)) = a5;
-    }
-    return t0;
-}
 
 int ADXT_Pause(int a4, int a5)
 {
@@ -150,57 +128,7 @@ int ADXT_Pause(int a4, int a5)
     return thunk_mwRnaSetPlaySw((*(int *)((a4 + 0xC))), 0x1);
 }
 
-int FUN_8c09b584(int a4)
-{
-    int t0;
-    register int t1;
 
-    if ((((((struct o4_int *)0x8C2C7968)->v)) == 0) && (t0 = (((struct o0_int *)0x8C2C7968)->v), t0 == 1)) {
-        (((struct o4_uint *)0x8C2C7968)->v) = 0x1;
-        FUN_8c0423cc();
-        t0 = (thunk_FUN_8c059d28_8c09b5ec());
-    } else {
-        t1 = (((struct o8_int *)0x8C2C7968)->v);
-        t0 = t1;
-        if (t1 == 0) {
-            t1 = (((struct o0_int *)0x8C2C7968)->v);
-            t0 = t1;
-            if (t1 == 2) {
-                (((struct o8_uint *)0x8C2C7968)->v) = 0x1;
-                FUN_8c0423dc();
-                t0 = (thunk_FUN_8c059d28_8c09b5ec());
-            }
-        }
-    }
-    return t0;
-}
-
-int mwRnaSetOutVol(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-
-    if (a4 == 0) {
-        t0 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        t1 = 0x0;
-        if ((int)a5 >= 0) {
-        } else {
-            t2 = a5;
-            if ((int)a5 <= (int)0xFFFFFC19) {
-                t2 = 0xFFFFFC19;
-            }
-            t1 = t2;
-        }
-        t2 = *(int *)((a4 + 0x38));
-        t3 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)((t2 + 0x0))) + 0x34)))))(t2, t1, a6, a7);
-        (((struct o60_uint *)(a4))->v) = t1;
-        t0 = 0x60;
-    }
-    return t0;
-}
 
 int FUN_8c0143b8(void)
 {
@@ -220,20 +148,6 @@ int FUN_8c0143b8(void)
     return 0x0;
 }
 
-int mwRnaGetTime(int a4, int a5, int a6, int a7)
-{
-    register int t5;
-
-    if (a4 == 0) {
-        t5 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        mwlRnaAddRdPos(a4, a5, a6, a7);
-        *(unsigned int *)((a5 + 0x0)) = (((((struct o4C_int *)(a4))->v)) - (*(int *)((a4 + 0x34))));
-        t5 = mwRnaGetSfreq(a4);
-        *(unsigned int *)((a6 + 0x0)) = t5;
-    }
-    return t5;
-}
 
 int send_message_in_current_mode(int a4)
 {
@@ -272,3 +186,19 @@ int FUN_8c0ef8b8(void)
     t0 = _jtActionGet(0x8);
     return (FUN_8c0b408c(t0));
 }
+
+int mwRnaGetTime(int a4, int a5, int a6, int a7)
+{
+    register int t5;
+
+    if (a4 == 0) {
+        t5 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
+    } else {
+        mwlRnaAddRdPos(a4, a5, a6, a7);
+        *(unsigned int *)((a5 + 0x0)) = (((((struct o4C_int *)(a4))->v)) - (*(int *)((a4 + 0x34))));
+        t5 = mwRnaGetSfreq(a4);
+        *(unsigned int *)((a6 + 0x0)) = t5;
+    }
+    return t5;
+}
+

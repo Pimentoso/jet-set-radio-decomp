@@ -82,7 +82,7 @@ int FUN_8c233068(int, int);
 int FUN_8c237732(int);
 int FUN_8c272f2c(int);
 float FUN_8c272f90(int);
-extern int FUN_8c27409c();
+int FUN_8c27409c(int, int, int, int, int);
 int FUN_8c279f68(int, int, int, int);
 int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(void);
@@ -1589,24 +1589,33 @@ int FUN_8c0955fc(int a4)
 int FUN_8c0569d8(int a4, int a5, int a6, int a7)
 {
     int stk[25];
-    register int t0;
+    register int t45;
     register int t2;
-    register float u6;
-    register float u7;
-    register float t11;
     register int t14;
     register int t15;
     register int t16;
     register int t17;
-    register float t34;
-    register int t40;
+    register int t46;
+    register int t47;
+    register int t48;
+    register int t8;
+    register float t11;
+    register int t42;
+    register float u6;
+    register float u7;
     register float u58;
     register float u59;
     register float u60;
     register float u62;
     register float u63;
-    register float u65;
     register float u66;
+    register float u87;
+    register float u89;
+    register float u37;
+    register int t0;
+    register float t34;
+    register int t40;
+    register float u65;
     register float u67;
     register float u68;
     register int t69;
@@ -1616,22 +1625,12 @@ int FUN_8c0569d8(int a4, int a5, int a6, int a7)
     register float u75;
     register float u77;
     register float u79;
-    register int t80;
     register int t83;
     register float t84;
-    register int t86;
-    register float u87;
-    register float u89;
-    register int t45;
-    register int t46;
-    register int t47;
-    register int t48;
     register int t1;
     register int t3;
     register int t4;
     register int t5;
-    register int t42;
-    register float u37;
 
     *(unsigned int *)(((int)stk + 0)) = a5;
     *(unsigned int *)(((int)stk + 4)) = a7;
@@ -1641,16 +1640,17 @@ int FUN_8c0569d8(int a4, int a5, int a6, int a7)
         u6 = 0.0f;
         u7 = 10000.0f;
         for (;;) {
-            t3 = FUN_8c013e94((t2 + 0x1), 0x3);
-            t11 = FUN_8c104968((((((t2 << 1) + t2) << 2) + a6) + 0x34), (((((t3 << 1) + t3) << 2) + a6) + 0x34));
+            t8 = FUN_8c013e94((t2 + 0x1), 0x3);
+            t11 = FUN_8c104968((((((t2 << 1) + t2) << 2) + a6) + 0x34), (((((t8 << 1) + t8) << 2) + a6) + 0x34));
             if (u7 > t11) {
                 u7 = t11;
                 t5 = t2;
-                t4 = t3;
+                t4 = t8;
             }
             if (t11 > u6) {
                 u6 = t11;
                 t1 = t2;
+                t3 = t8;
             }
             t2 = (t2 + 0x1);
             if ((unsigned int)0x3 <= (unsigned int)t2) {
@@ -1727,7 +1727,7 @@ int FUN_8c0569d8(int a4, int a5, int a6, int a7)
     (((struct o28_float *)(((int)stk + 0)))->v) = ((((u67 + u71) * 0.5f)) - u77);
     u79 = ((u63 + u66) * 0.5f);
     (((struct o2C_float *)(((int)stk + 0)))->v) = ((((u72 + u73) * 0.5f)) - u79);
-    t80 = ((int (*)(int, int, int, int, float, float, float, float))(FUN_8c27409c))(a6, (((int)stk + 0) + 0x18), t69, ((a6 + 0x3C) + (((t45 << 1) + t45) << 2)), ((u63 + u66) * 0.5f), ((u59 + u62) * 0.5f), 0.5f, ((u58 + u60) * 0.5f));
+    FUN_8c27409c(a6, (((int)stk + 0) + 0x18), t69, ((a6 + 0x3C) + (((t45 << 1) + t45) << 2)), *(int *)((int)stk + 0));
     *(float *)(((int)stk + 84)) = (-(FUN_8c27cc70((*(int *)(((int)stk + 0))))));
     t83 = *(int *)(((int)stk + 0));
     (((struct o58_float *)(((int)stk + 0)))->v) = 0.0f;
@@ -1738,7 +1738,7 @@ int FUN_8c0569d8(int a4, int a5, int a6, int a7)
     *(float *)(((int)stk + 32)) = 0.0f;
     (((struct o28_float *)(((int)stk + 0)))->v) = 0.0f;
     njUnitVector((((int)stk + 0) + 0x24));
-    t86 = ((int (*)(int, int, int, int, int))(FUN_8c27409c))((((int)stk + 0) + 0x54), (((int)stk + 0) + 0x18), (((int)stk + 0) + 0x48), 0x0, *(int *)((int)stk + 0));
+    FUN_8c27409c((((int)stk + 0) + 0x54), (((int)stk + 0) + 0x18), (((int)stk + 0) + 0x48), 0x0, *(int *)((int)stk + 0));
     u87 = *(float *)(((int)stk + 80));
     if (u87 == 0.0f) {
         u89 = *(float *)(((int)stk + 72));
