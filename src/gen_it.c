@@ -1155,6 +1155,8 @@ int FUN_8c0621d4(int a4)
     return (FUN_8c0c1790((0x140 - t149), 0xE8, ((((struct o48_int *)(((((struct o0_int *)0x8C90000C)->v))))->v)), 0xFF000000, -2.0f, 0.75f));
 }
 
+/* manual: the printf calls that format values pass them: the generator pushed each value into a local and passed only the
+   format, so the callee printed whatever was on the stack. */
 int FUN_8c0f1e14(int a4, int a5, int a6, int a7)
 {
     int stk[21];
@@ -1251,12 +1253,12 @@ int FUN_8c0f1e14(int a4, int a5, int a6, int a7)
         } else {
             *(int *)((int)stk + 16) = t29;
             *(int *)((int)stk + 12) = 0x8C1FB25D;
-            t30 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(0x13000E, 0x0, 0x0, 0x0, 0x8C1FB25D);
+            t30 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))(0x13000E, 0x0, 0x0, 0x0, 0x8C1FB25D, t29);
         }
         FUN_8c27314e(0xAAFF00FF);
         *(int *)((int)stk + 16) = (((int)stk + 20) + 0x20);
         *(int *)((int)stk + 12) = 0x8C1FB261;
-        t34 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(0x17000E, 0x0, 0x0, 0x0, 0x8C1FB261);
+        t34 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))(0x17000E, 0x0, 0x0, 0x0, 0x8C1FB261, ((int)stk + 52));
         FUN_8c27314e(0xAA999933);
         *(int *)((int)stk + 16) = 0x8C1FB264;
         t36 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(0x8000F, 0x0, 0x0, 0x0, 0x8C1FB264);
@@ -1272,19 +1274,19 @@ int FUN_8c0f1e14(int a4, int a5, int a6, int a7)
         t44 = (*(int *)(((int)stk + 24)));
         *(int *)((int)stk + 4) = t44;
         *(int *)((int)stk + 0) = 0x8C1FB269;
-        t45 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(0x13000F, 0x0, 0x0, 0x0, 0x8C1FB269);
+        t45 = ((int (*)(int, int, int, int, int, int, int, int, int))(nwEditWinPrintf))(0x13000F, 0x0, 0x0, 0x0, 0x8C1FB269, t10, t11, t12, (*(int *)((int)stk + 16)));
         t55 = 0x11;
         if ((*(int *)(((int)stk + 48))) != -1) {
             FUN_8c27314e(0xAA00FFFF);
             t48 = *(int *)(((int)stk + 48));
             *(int *)((int)stk + 16) = (((((t48 << 2) << 2) - t48) << 2) + 0x8C1FAD28);
             *(int *)((int)stk + 12) = 0x8C1FB279;
-            t49 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(0x30011, 0x0, 0x0, 0x0, 0x8C1FB279);
+            t49 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))(0x30011, 0x0, 0x0, 0x0, 0x8C1FB279, (*(int *)((int)stk + 16)));
             FUN_8c27314e(0xAAFFFF00);
             t51 = *(int *)(((int)stk + 48));
             *(int *)((int)stk + 16) = ((((((t51 << 2) << 2) - t51) << 2) + 0x8C1FAD28) + 0x1E);
             *(int *)((int)stk + 12) = 0x8C1FB261;
-            t53 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(((((0x3 + (*(int *)(((int)stk + 36)))) + 0x5) << 16) | 0x11), 0x0, 0x0, 0x0, 0x8C1FB261);
+            t53 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))(((((0x3 + (*(int *)(((int)stk + 36)))) + 0x5) << 16) | 0x11), 0x0, 0x0, 0x0, 0x8C1FB261, (*(int *)((int)stk + 16)));
             t55 = 0x12;
         }
         t68 = t55;
@@ -1296,12 +1298,12 @@ int FUN_8c0f1e14(int a4, int a5, int a6, int a7)
             t61 = *(int *)(((int)stk + 44));
             *(int *)((int)stk + 16) = (((((t61 << 2) << 2) - t61) << 2) + 0x8C1FAD28);
             *(int *)((int)stk + 12) = 0x8C1FB261;
-            t62 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))((0x60000 | t55), 0x0, 0x0, 0x0, 0x8C1FB261);
+            t62 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))((0x60000 | t55), 0x0, 0x0, 0x0, 0x8C1FB261, (*(int *)((int)stk + 16)));
             FUN_8c27314e(0xAAFFFF00);
             t64 = *(int *)(((int)stk + 44));
             *(int *)((int)stk + 16) = ((((((t64 << 2) << 2) - t64) << 2) + 0x8C1FAD28) + 0x1E);
             *(int *)((int)stk + 12) = 0x8C1FB261;
-            t66 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(((((0x3 + (*(int *)(((int)stk + 32)))) + 0x5) << 16) | t55), t55, 0x0, 0x0, 0x8C1FB261);
+            t66 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))(((((0x3 + (*(int *)(((int)stk + 32)))) + 0x5) << 16) | t55), t55, 0x0, 0x0, 0x8C1FB261, (*(int *)((int)stk + 16)));
             t68 = (t55 + 0x1);
         }
         if ((*(int *)(((int)stk + 40))) != -1) {
@@ -1312,12 +1314,12 @@ int FUN_8c0f1e14(int a4, int a5, int a6, int a7)
             t74 = *(int *)(((int)stk + 40));
             *(int *)((int)stk + 16) = (((((t74 << 2) << 2) - t74) << 2) + 0x8C1FAD28);
             *(int *)((int)stk + 12) = 0x8C1FB261;
-            t75 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))((0x60000 | t68), 0x0, 0x0, 0x0, 0x8C1FB261);
+            t75 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))((0x60000 | t68), 0x0, 0x0, 0x0, 0x8C1FB261, (*(int *)((int)stk + 16)));
             FUN_8c27314e(0xAAFFFF00);
             t77 = *(int *)(((int)stk + 40));
             *(int *)((int)stk + 16) = ((((((t77 << 2) << 2) - t77) << 2) + 0x8C1FAD28) + 0x1E);
             *(int *)((int)stk + 12) = 0x8C1FB261;
-            t79 = ((int (*)(int, int, int, int, int))(nwEditWinPrintf))(((((0x3 + (*(int *)(((int)stk + 28)))) + 0x5) << 16) | t68), 0x0, 0x0, 0x0, 0x8C1FB261);
+            t79 = ((int (*)(int, int, int, int, int, int))(nwEditWinPrintf))(((((0x3 + (*(int *)(((int)stk + 28)))) + 0x5) << 16) | t68), 0x0, 0x0, 0x0, 0x8C1FB261, (*(int *)((int)stk + 16)));
         }
         return (FUN_8c27314e(0xFFFFFFFF));
     }

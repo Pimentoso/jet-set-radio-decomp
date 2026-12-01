@@ -3,12 +3,76 @@
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {
+    "r7": "0CF03000",
+    "r5": "0CF09000"
+   },
+   "about": "fuzz: 30 new instructions"
+  },
+  {
+   "regs": {
+    "r7": "00000000",
+    "r5": "0CF09000",
+    "r4": "0CF0E000"
+   },
+   "calls": [
+    {
+     "r0": "00000004"
+    },
+    {
+     "r0": "0CF0C000"
+    },
+    {
+     "r0": "FFFFFFFF",
+     "fr0": "0CF08800"
+    }
+   ],
+   "about": "fuzz: 2 new instructions"
   }
  ],
  "holdout": [
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {
+    "r7": "0CF03000",
+    "r5": "0CF09000",
+    "r4": "0CF0E000"
+   },
+   "calls": [
+    {
+     "r0": "00000004"
+    },
+    {
+     "r0": "0CF0C000"
+    }
+   ],
+   "about": "fuzz: 59 new instructions"
+  },
+  {
+   "regs": {
+    "r7": "0CF03000",
+    "r5": "0CF09000",
+    "r4": "00000004",
+    "r6": "0CF00000"
+   },
+   "calls": [
+    {
+     "r0": "00000004"
+    },
+    {
+     "r0": "0CF0C000"
+    },
+    {},
+    {
+     "r0": "0CF02000"
+    }
+   ],
+   "about": "fuzz: 93 new instructions"
   }
  ]
 }

@@ -776,8 +776,11 @@ int FUN_8c0602e8(int a4)
     return t0;
 }
 
+/* manual: each product and the sum it goes into are statements of their own: fused, one rounding was lost. */
 int FUN_8c0aa280(int a4)
 {
+    register float w;
+    int w0;
     int stk[10];
     register int t7;
     register int t27;
@@ -810,8 +813,9 @@ int FUN_8c0aa280(int a4)
     if (t7 == 0) {
         return (FUN_8c0b408c(a4));
     } else {
-        t10 = *(int *)(((t7 + 0xB8) + 0x4));
-        *(unsigned int *)(((((int)stk + 0) + 0x18) + 0x0)) = ((((struct oB8_int *)(t7))->v));
+        w0 = *(volatile int *)((t7 + 0xB8));
+        t10 = *(volatile int *)(((t7 + 0xB8) + 0x4));
+        *(unsigned int *)(((((int)stk + 0) + 0x18) + 0x0)) = w0;
         *(unsigned int *)(((((int)stk + 0) + 0x18) + 0x4)) = t10;
         *(unsigned int *)(((((int)stk + 0) + 0x18) + 0x8)) = (*(int *)(((t7 + 0xB8) + 0x8)));
         njSubVector((((int)stk + 0) + 0x18), (a4 + 0x88));
@@ -854,9 +858,12 @@ int FUN_8c0aa280(int a4)
             (((struct oB0_uint *)(a4))->v) = (asmEnemyLibAngleSupple(((((struct oB0_int *)(a4))->v)), (*(int *)(((int)stk + 16))), ((((struct o238_int *)(a4))->v))));
             FUN_8c105520((a4 + 0xAC), (a4 + 0xD8));
             njUnitVector((a4 + 0xD8));
-            (((struct o94_float *)(a4))->v) = (((((((struct oD8_float *)(a4))->v)) * ((((struct oE4_float *)(a4))->v)))) + ((((struct o94_float *)(a4))->v)));
-            (((struct o98_float *)(a4))->v) = (((((((struct oDC_float *)(a4))->v)) * ((((struct oE4_float *)(a4))->v)))) + ((((struct o98_float *)(a4))->v)));
-            (((struct o9C_float *)(a4))->v) = (((((((struct oE0_float *)(a4))->v)) * ((((struct oE4_float *)(a4))->v)))) + ((((struct o9C_float *)(a4))->v)));
+            w = ((((((struct oD8_float *)(a4))->v)) * ((((struct oE4_float *)(a4))->v))));
+            (((struct o94_float *)(a4))->v) = w + ((((struct o94_float *)(a4))->v));
+            w = ((((((struct oDC_float *)(a4))->v)) * ((((struct oE4_float *)(a4))->v))));
+            (((struct o98_float *)(a4))->v) = w + ((((struct o98_float *)(a4))->v));
+            w = ((((((struct oE0_float *)(a4))->v)) * ((((struct oE4_float *)(a4))->v))));
+            (((struct o9C_float *)(a4))->v) = w + ((((struct o9C_float *)(a4))->v));
             (((struct o224_uint *)(a4))->v) = (((((struct o228_int *)(a4))->v)) + ((((struct o224_int *)(a4))->v)));
             if ((int)((((struct o224_int *)(a4))->v)) >= (int)0x10000) {
                 t85 = (((struct o4_int *)0x8C1CAD20)->v);
@@ -875,11 +882,14 @@ int FUN_8c0aa280(int a4)
             t104 = FUN_8c27cc70(((((struct o224_int *)(a4))->v)));
             u105 = (((struct o22C_float *)(a4))->v);
             u108 = (u105 * t104);
-            (((struct o88_float *)(a4))->v) = (((((((struct o218_float *)(a4))->v)) * u108)) + ((((struct o94_float *)(a4))->v)));
+            w = ((((((struct o218_float *)(a4))->v)) * u108));
+            (((struct o88_float *)(a4))->v) = w + ((((struct o94_float *)(a4))->v));
             u111 = (u105 * t104);
-            (((struct o8C_float *)(a4))->v) = (((((((struct o21C_float *)(a4))->v)) * u111)) + ((((struct o98_float *)(a4))->v)));
+            w = ((((((struct o21C_float *)(a4))->v)) * u111));
+            (((struct o8C_float *)(a4))->v) = w + ((((struct o98_float *)(a4))->v));
             u115 = (u105 * t104);
-            (((struct o90_float *)(a4))->v) = (((((((struct o220_float *)(a4))->v)) * u115)) + ((((struct o9C_float *)(a4))->v)));
+            w = ((((((struct o220_float *)(a4))->v)) * u115));
+            (((struct o90_float *)(a4))->v) = w + ((((struct o9C_float *)(a4))->v));
             (((struct o22C_float *)(a4))->v) = (((((struct o22C_float *)(a4))->v)) * 0.99000001f);
             return 0x8C0AA5E4;
         }

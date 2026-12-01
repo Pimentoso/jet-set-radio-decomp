@@ -3,12 +3,48 @@
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {
+    "r7": "0000002C"
+   },
+   "calls": [
+    {
+     "r0": "0CF00800"
+    }
+   ],
+   "about": "fuzz: 50 new instructions"
+  },
+  {
+   "regs": {
+    "r7": "0000002C",
+    "r4": "0CF00000",
+    "r5": "00000008"
+   },
+   "calls": [
+    {
+     "r0": "00000010"
+    }
+   ],
+   "about": "fuzz: 13 new instructions"
   }
  ],
  "holdout": [
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {
+    "r7": "0000002C",
+    "r4": "BF800000"
+   },
+   "calls": [
+    {
+     "r0": "0CF0E000"
+    }
+   ],
+   "about": "fuzz: 40 new instructions"
   }
  ]
 }

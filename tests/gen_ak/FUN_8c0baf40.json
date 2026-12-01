@@ -3,6 +3,14 @@
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {
+    "r7": "00000003",
+    "r6": "00000000",
+    "r4": "80000000"
+   },
+   "about": "fuzz: 40 new instructions"
   }
  ],
  "holdout": [

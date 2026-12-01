@@ -44,7 +44,7 @@ int njSetTexture(int);
 int njTranslateEx(int);
 int rand(void);
 int FUN_8c0471c0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
-float FUN_8c0921e0(int a4);
+void FUN_8c0921e0(int a4);
 int FUN_8c095de0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 
 int FUN_8c0471c0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
@@ -74,7 +74,9 @@ int FUN_8c0471c0(int a4, float f4, float f5, float f6, float f7, float f8, float
     return t0;
 }
 
-float FUN_8c0921e0(int a4)
+/* manual: void. It returns nothing of its own: what the original leaves in fr0 is its last callee's. It was written to return an
+   earlier callee's value, kept across the calls. */
+void FUN_8c0921e0(int a4)
 {
 
     register int R2;
@@ -122,7 +124,7 @@ float FUN_8c0921e0(int a4)
     if ((v0_0 == 0)) goto L_8C092286;
     v0_1 = ((FUN_8c236c86(v0_2)));
     L_8C092286:;
-    return F0;
+    return;
     L_8C092250:;
     v0_3 = (((struct oA8_int *)(v0_0))->v);
     v0_1 = (0xA8);

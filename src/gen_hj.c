@@ -519,9 +519,11 @@ int FUN_8c0ef4d0(int a4)
     return (FUN_8c27a8a0());
 }
 
+/* manual: the first of the copied words is read first, as the original does (volatile). */
 int FUN_8c044030(int a4)
 {
     int t0;
+    int t2;
     register int t1;
     register float u0;
 
@@ -548,8 +550,9 @@ int FUN_8c044030(int a4)
         } else {
             FUN_8c0b408c(a4);
         }
-        t0 = *(int *)(((t1 + 0x74C) + 0x4));
-        (((struct o84_uint *)(a4))->v) = ((((struct o74C_int *)(t1))->v));
+        t2 = *(volatile int *)((t1 + 0x74C));
+        t0 = *(volatile int *)(((t1 + 0x74C) + 0x4));
+        (((struct o84_uint *)(a4))->v) = t2;
         *(unsigned int *)(((a4 + 0x84) + 0x4)) = t0;
         t0 = *(int *)(((t1 + 0x74C) + 0x8));
         *(unsigned int *)(((a4 + 0x84) + 0x8)) = t0;

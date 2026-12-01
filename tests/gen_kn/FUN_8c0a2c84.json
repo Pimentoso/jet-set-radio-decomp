@@ -1,0 +1,23 @@
+{
+ "dev": [
+  {
+   "about": "rescue: empty case",
+   "regs": {}
+  },
+  {
+   "regs": {},
+   "calls": [
+    {
+     "r0": "0CF0F000"
+    }
+   ],
+   "about": "fuzz: 123 new instructions"
+  }
+ ],
+ "holdout": [
+  {
+   "about": "rescue: empty case",
+   "regs": {}
+  }
+ ]
+}

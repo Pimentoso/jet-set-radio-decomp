@@ -651,7 +651,7 @@ def gap_pool_items(B, F, end):
     def covered(x):
         i = bisect.bisect_right(first, x) - 1
         return i >= 0 and x < spans[i][1]
-    roots = set(boundaries.discover(True)) | set(boundaries.gap_candidates(B.BIN, B.BASE, sorted(tuple(f) for f in F)))
+    roots = set(boundaries.discover())
     roots = {(r & 0x1FFFFFFF) | 0x0C000000 for r in roots}
     items, done = [], set()
     for r in sorted(roots):
@@ -1262,6 +1262,9 @@ def main():
         os.path.getsize(OUT + '/game.bin'), len(B.BIN), hi, fixed, fit_text(hi, fixed)))
     if hi >= fixed:
         sys.exit(1)
+    import dbg_patch                            # last: the payload goes after everything the checks above read
+    if dbg_patch.wanted():
+        say(dbg_patch.apply(OUT + '/game.bin', OUT + '/game.map'))
 
 
 def keep_escapes(items, keep, mirror=lambda a: a):

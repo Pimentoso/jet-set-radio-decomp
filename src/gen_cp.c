@@ -9,6 +9,7 @@ int njRotateXYZ(int, int, int, int);
 int njTranslateEx(int);
 int FUN_8c0bb180(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 
+/* manual: the four words are read in the original's order (volatile): the compiler had swapped two. */
 int FUN_8c0bb180(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
     register int t0;
@@ -23,10 +24,10 @@ int FUN_8c0bb180(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
         t0 = a4;
         for (;;) {
             t2 = *(int *)((a5 + 0x0));
-            t3 = *(int *)((t2 + 0x0));
-            t4 = *(int *)((t2 + 0x4));
-            t5 = *(int *)((t2 + 0x8));
-            t6 = *(int *)((t2 + 0xC));
+            t3 = *(volatile int *)((t2 + 0x0));
+            t4 = *(volatile int *)((t2 + 0x4));
+            t5 = *(volatile int *)((t2 + 0x8));
+            t6 = *(volatile int *)((t2 + 0xC));
             FUN_8c27a9f8(f4, f5, f6, f7, f8, f9, f10, f11);
             if ((t3 & 0x1) != 0) {
                 njTranslateEx((t4 + (((a6 << 1) + a6) << 2)));

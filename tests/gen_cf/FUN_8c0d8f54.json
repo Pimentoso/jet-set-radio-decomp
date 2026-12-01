@@ -3,6 +3,13 @@
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {},
+   "poke": {
+    "0C2FE578": "00e0f00c"
+   },
+   "about": "fuzz: 37 new instructions"
   }
  ],
  "holdout": [

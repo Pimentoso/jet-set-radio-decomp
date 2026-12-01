@@ -88,7 +88,7 @@ int FUN_8c27c8ac(int, int, int, int, int);
 int FUN_8c27c8ba(int, int, int, int);
 int FUN_8c280d16(int, int);
 int FUN_8c280e64(int, float, float, float);
-int FUN_8c28d872(void);
+int FUN_8c28d872(int, int);
 int FUN_8c28dd1e(int, int);
 int FUN_8c296076(int);
 int FUN_8c29a956(int, int, int);
@@ -498,14 +498,13 @@ int FUN_8c0167f8(int a4, int a5, int a6, int a7)
                         t9 = *(int *)((t8 + 0x14));
                         if ((t9 != 4) && (t9 != 5)) {
                             FUN_8c28dd1e((*(int *)((t8 + 0x8))), (((((((struct o88_int *)(a4))->v)) << 8) << 2) << 1));
-                            *(volatile int *)((a4 + 0x88));
-                            *(volatile int *)((((((struct o94_int *)(a4))->v)) + 0x8));
-                            FUN_8c28d872();
+                            /* manual: the buffer and its size, as the original passes them; without them the cache discard takes leftover registers */
+                            FUN_8c28d872((*(int *)((((((struct o94_int *)(a4))->v)) + 0x8))), (((((((struct o88_int *)(a4))->v)) << 8) << 2) << 1));
                             FUN_8c29a956((*(int *)((((((struct o6C_int *)(a4))->v)) + 0x0))), ((((struct o88_int *)(a4))->v)), (*(int *)((((((struct o94_int *)(a4))->v)) + 0x8))));
                         } else {
                             FUN_8c28dd1e(0x8CF00000, (((((((struct o88_int *)(a4))->v)) << 8) << 2) << 1));
-                            *(volatile int *)((a4 + 0x88));
-                            FUN_8c28d872();
+                            /* manual: same, for the fixed buffer */
+                            FUN_8c28d872(0x8CF00000, (((((((struct o88_int *)(a4))->v)) << 8) << 2) << 1));
                             FUN_8c29a956((*(int *)((((((struct o6C_int *)(a4))->v)) + 0x0))), ((((struct o88_int *)(a4))->v)), 0x8CF00000);
                         }
                         (((struct o80_uint *)(a4))->v) = 0x4;

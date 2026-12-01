@@ -105,7 +105,7 @@ int filter_row(int a4, int a5, int a6, int a7, int a8, int a9);
 int _jtSndActSeSet(int a4, int a5, int a6, int a7, int a8, int a9);
 int FUN_8c251be8(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 float FUN_8c0d9b54(int a4, int a5);
-float FUN_8c080448(int a4);
+void FUN_8c080448(int a4);
 float FUN_8c0adc50(int a4);
 int FUN_8c281d1a(int a4, int a5, int a6, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c098814(int a4);
@@ -948,7 +948,8 @@ float FUN_8c0d9b54(int a4, int a5)
     goto L_8C0D9BB2;
 }
 
-float FUN_8c080448(int a4)
+/* manual: void. Its one caller drops the result, and what the original leaves in fr0 is not a value it computes to return. */
+void FUN_8c080448(int a4)
 {
     int stk[11];
 
@@ -986,7 +987,7 @@ float FUN_8c080448(int a4)
     v0_2 = (v0_2);
     if (((v0_5 & 0x1) == 0)) goto L_8C08048A;
     L_8C0807BA:;
-    return F0;
+    return;
     L_8C08048A:;
     v0_5 = *(int *)((v0_2 + v0_4));
     v0_4 = (v0_5);

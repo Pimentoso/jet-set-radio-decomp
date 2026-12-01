@@ -1314,6 +1314,7 @@ int FUN_8c0bef8c(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
     return t57;
 }
 
+/* manual: the three words are read in the original's order (volatile): the compiler had swapped two. */
 int FUN_8c0ba268(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
     int stk[14];
@@ -1340,9 +1341,9 @@ int FUN_8c0ba268(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
         t0 = a4;
         for (;;) {
             t1 = *(int *)((a5 + 0x0));
-            t2 = *(int *)((t1 + 0x4));
-            t3 = *(int *)((t1 + 0x8));
-            t4 = *(int *)((t1 + 0xC));
+            t2 = *(volatile int *)((t1 + 0x4));
+            t3 = *(volatile int *)((t1 + 0x8));
+            t4 = *(volatile int *)((t1 + 0xC));
             FUN_8c27a9f8();
             if (((*(int *)(((*(int *)((a5 + 0x0))) + 0x0))) & 0x1) != 0) {
                 t9 = *(int *)((a5 + 0x4));

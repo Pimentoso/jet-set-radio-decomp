@@ -1,0 +1,50 @@
+{
+ "dev": [
+  {
+   "about": "rescue: empty case",
+   "regs": {}
+  },
+  {
+   "regs": {},
+   "calls": [
+    {
+     "r0": "0CF0F000"
+    }
+   ],
+   "about": "fuzz: 43 new instructions"
+  },
+  {
+   "regs": {},
+   "calls": [
+    {
+     "r0": "00000001",
+     "fr0": "40000000"
+    }
+   ],
+   "about": "fuzz: 16 new instructions"
+  }
+ ],
+ "holdout": [
+  {
+   "about": "rescue: empty case",
+   "regs": {}
+  },
+  {
+   "regs": {
+    "r6": "00000000"
+   },
+   "calls": [
+    {
+     "r0": "0CF01800"
+    },
+    {
+     "r0": "00000008"
+    },
+    {
+     "r0": "00000000"
+    }
+   ],
+   "about": "fuzz: 22 new instructions"
+  }
+ ]
+}

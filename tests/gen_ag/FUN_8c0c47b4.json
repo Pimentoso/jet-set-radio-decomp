@@ -3,12 +3,29 @@
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {},
+   "poke": {
+    "0C2FCA08": "00010000"
+   },
+   "about": "fuzz: 45 new instructions"
   }
  ],
  "holdout": [
   {
    "about": "rescue: empty case",
    "regs": {}
+  },
+  {
+   "regs": {
+    "r5": "FFFFFFFF",
+    "r7": "40000000"
+   },
+   "poke": {
+    "0C2FCA08": "0078f00c"
+   },
+   "about": "fuzz: 3 new instructions"
   }
  ]
 }

@@ -1,11 +1,12 @@
 # Jet Set Radio decomp
 
-![decomp progress](badges/progress.svg?p=100.0&b=100.0&a=72&s=4)
+![decomp progress](badges/progress.svg?p=98.5&b=93.1&a=67&s=6)
 
 **Explore this decomp project with [Shuriken Explorer](https://consolesplayingconsoles.github.io/dc-shuriken-explorer/) and see the game's models, skeletons, animations, textures, images, sounds, text and side-by-side C and assembly code directly in your browser.**
 
-A decompilation of the Dreamcast **Jet Set Radio**, in progress. It rebuilds the game's executable byte for byte.
-A function is **done** when its C behaves like the original's code: [`tools/sim/equiv.py`](tools/sim/equiv.py) runs both on test cases and compares
+A decompilation of the Dreamcast **Jet Set Radio**, in progress.
+
+It rebuilds the game's executable byte for byte. A function is **done** when its C behaves like the original's code: [`tools/sim/equiv.py`](tools/sim/equiv.py) runs both on test cases and compares
 every register and memory write the original makes. The C is not the original's bytes. The game is built from it with the
 movable build (`make c`), which compiles the C, lays it out where the original code was, and keeps the original's data and
 library code at their addresses. How strong each function's proof is depends on how much of its code the cases run;
@@ -25,23 +26,23 @@ everything game-derived on your machine, and `.gitignore` keeps it out of git.
 
 <!-- progress -->
 ```
-TOTAL TEST COVERAGE           71.8%  the instructions the cases ran, of all instructions, over the 5558 functions that can be C; the 5558 functions that reached the check are measured, the others count 0
-FUNCTIONS LEFT  (100.0% complete) 0  of the 5558 functions that can be C (8 with no C form are counted apart)
-BYTES LEFT      (100.0% complete) 0  of 985988 bytes of code that can be C
-FUNCTIONS                            
-  unnamed                      4404  functions still called FUN_... (4404 of 5891)
-  Not written C                   0  0 bytes
-  Written C with errors           0  0 bytes
-  Not drawn                       0  0 bytes
-  Drawn with errors               0  0 bytes
-  Checked with errors             0  0 bytes
-  No C form                    0.1%  an instruction or a register convention with no C form
-  documented                  19.8%  1166 named functions in docs/*.md
-SDK                                  
-  with C                     100.0%  2039 of 2039
-  object code only             0.0%  0 of 2039
-  not done                     0.0%  0 of 2039
-  no C form                    1.1%  an instruction or a register convention with no C form
+TOTAL TEST COVERAGE            67.1%  the instructions the cases ran, of all instructions, over the 7227 functions that can be C; the 7120 functions that reached the check are measured, the others count 0
+FUNCTIONS LEFT  (98.5% complete) 107  of the 7227 functions that can be C (2 with no C form are counted apart)
+BYTES LEFT    (93.1% complete) 92620  of 1342894 bytes of code that can be C
+FUNCTIONS                             
+  unnamed                       5778  functions still called FUN_... (5778 of 7265)
+  Not written C                    8  1360 bytes
+  Written C with errors            0  0 bytes
+  Not drawn                        0  0 bytes
+  Drawn with errors               98  91168 bytes
+  Checked with errors              1  92 bytes
+  No C form                     0.0%  an instruction or a register convention with no C form
+  documented                   20.0%  1456 named functions in docs/*.md
+SDK                                   
+  with C                       95.6%  2311 of 2418
+  object code only              0.0%  0 of 2418
+  not done                      4.4%  107 of 2418
+  no C form                     1.0%  an instruction or a register convention with no C form
 ```
 <!-- /progress -->
 
@@ -62,8 +63,8 @@ This decomp follows the steps of the dc-decomp-kickoff skill: six from the disc 
 | 6 | **Experience-driven agentic decomp**    | 100%                                           |                                    | Takes what is left one pocket at a time, function by function: C and test cases until each function is proven. The plan is in the repo's [`AGENTS.md`](AGENTS.md).                                                                                                                                                                      |
 | 7 | **Code size reduction**                 | -                                              |                                    | Shrinks the code compiled from the proven C to the size of the original game code. A smaller version of a function replaces the old one only if it is still equivalent to the original.                                                                                                                                    |
 | 8 | **Build from C**                        | -                                              | The disc as a `.gdi`               | Builds the executable from the C and a disc image with it (`make disc GDI="your disc.gdi"`). Libraries, data and SDK stay as they are; pointers to game functions follow them.                                                                                                                                             |
-| 9 | **Runtime repairs**                     | BOOTS TO MENU, PLAYABLE, STABLE ([`status.txt`](status.txt)) | Flycast GDB                        | Runs the game using Flycast GDB, locates and tracks bugs and iterates builds until the game is stable.                                                                                                                                                                                                                     |
-| 10 | **Native port**                         | Native column ([`status.txt`](status.txt))                   | Docker, the disc as a `.gdi`       | Builds the game from the proven C as an x86-64 Linux program and runs it outside the console (experimental). Every SDK function needs C except the hardware drivers.                                                                                                                                                       |
+| 9 | **Runtime repairs**                     | BOOTS TO MENU, PLAYABLE, STABLE ([`status.txt`](status.txt)) | Flycast GDB, coder's cable (optional) | Runs the game using Flycast GDB or, on the console, the serial debugger, locates and tracks bugs and iterates builds until the game is stable. After a tools update, a read-only survey lists the generated functions worth generating again.                                                                                                                                                                                                                     |
+| 10 | **Native port**                         | Native column ([`status.txt`](status.txt))                   | Docker, the disc as a `.gdi`       | Builds the game from the checked C as an x86-64 Linux program and runs it outside the console (experimental). Every SDK function needs C except the hardware drivers.                                                                                                                                                      |
 
 ## Build
 
