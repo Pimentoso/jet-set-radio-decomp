@@ -1866,6 +1866,8 @@ def _run(name,passthru=False,frame=False,flat=False):
         if mn=='fabs':
             c.FR[a[0]]=('e','_builtin_fabsf(%s)'%fx(c.gf(a[0]))); return      # the compiler's own fabs (it clears the sign bit: fabs(-0.0) is +0.0); built in, not declared
         if mn=='lds' and a[1]=='fpul': c.fpul=c.gi(a[0]); return
+        if mn=='lds.l' and a[1]=='fpul' and re.match(r'@r\d+\+$',a[0]):      # a word into FPUL, the register moved on (a pool constant after mova)
+            rn=a[0][1:-1]; b=c.gi(rn); c.fpul=load('l',addr_expr(b,0)); c.R[rn]=iop('add',b,4); return
         if mn=='float' and a[0]=='fpul':
             s_=ex(c.fpul)
             if re.search(r'\b0x[89A-Fa-f][0-9A-Fa-f]{7}\b',s_) and not s_.startswith('(int)'): s_='(int)%s'%s_      # a constant above 0x7FFFFFFF is unsigned in C: the sum would convert as unsigned

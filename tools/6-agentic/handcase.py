@@ -51,6 +51,19 @@ def free_name():
                 return n
 
 
+def verdict(report, fn):
+    """equiv.py's verdict on fn (its line naming fn: EQUIVALENT, DIFFERS or -) and the "not run: ..." line after it, if any. The last
+    line alone is not the verdict: equiv prints the instructions no case ran after it. With no verdict line, the report's last line
+    (an error) and no "not run"."""
+    lines = report.strip().splitlines()
+    for i, l in enumerate(lines):
+        p = l.split()
+        if len(p) > 1 and p[0] == fn and p[1] in ('EQUIVALENT', 'DIFFERS', '-'):
+            after = lines[i + 1].strip() if i + 1 < len(lines) else ''
+            return l.strip(), after if after.startswith('not run:') else ''
+    return (lines[-1].strip() if lines else ''), ''
+
+
 def main(argv):
     if len(argv) < 3:
         sys.exit(__doc__)
@@ -71,8 +84,10 @@ def main(argv):
             os.makedirs('tests/%s' % stem)
             json.dump(cases, open('tests/%s/%s.json' % (stem, fn), 'w'), indent=1)
             r = subprocess.run(['python3', 'tools/sim/equiv.py', layout.c_path(stem), fn], capture_output=True, text=True)
-            line = (r.stdout + r.stderr).strip().splitlines()[-1] if (r.stdout + r.stderr).strip() else ''
+            line, unrun = verdict(r.stdout + r.stderr, fn)
             print('%s as %s: %s' % (fn, variant, line[:200]))
+            if unrun:
+                print('    %s' % unrun[:200])
             if ' EQUIVALENT' in line:
                 print('kept in src/%s.c' % stem)
                 return

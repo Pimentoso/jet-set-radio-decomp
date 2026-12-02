@@ -688,12 +688,20 @@ def repair(case, run, rng, hw=False, rounds=8, block=0x0CF00000):
             ks = [k for k, x in enumerate(tr) if (x[1] & 0xF0FF) == 0x4010]   # dt Rn
             if not ks:
                 return None
-            k = ks[0]; reg = (tr[k][1] >> 8) & 15
-            prov = provenance(tr, k, reg, False, True)
-            nc = apply(c, prov, 2) if prov else None
-            if not nc:                                                    # the count is a loaded word shifted right: 2 once shifted
-                sc = shifted_count(tr, k, reg)
-                nc = apply(c, sc[0], 2 << sc[1]) if sc else None
+            nc = None
+            tried = set()
+            for k in ks[:400]:                                            # the first count that changes the case: a loop that reads a fresh
+                reg = (tr[k][1] >> 8) & 15                                # count from each record it walks has the first one set already
+                prov = provenance(tr, k, reg, False, True)
+                if prov and prov in tried:
+                    continue
+                tried.add(prov)
+                nc = apply(c, prov, 2) if prov else None
+                if not nc:                                                # the count is a loaded word shifted right: 2 once shifted
+                    sc = shifted_count(tr, k, reg)
+                    nc = apply(c, sc[0], 2 << sc[1]) if sc else None
+                if nc and nc != c:
+                    break
         else:                                                             # the first access outside RAM, or the one that stopped the run
             low = lambda a: (a & 0x1FFFFFFF) < sh4sim.ROM_HI
             k = next((i for i, x in enumerate(tr) if access(x[1], x[2]) and (low(access(x[1], x[2])[0]) if romw and not r['error']

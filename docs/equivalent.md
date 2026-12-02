@@ -36723,46 +36723,6 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: empty case
 - the cases run 86 of 91 instructions
 
-### FUN_8c03d090 (`8C03D090`, 4 bytes, `src/gen_ib.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_ib/FUN_8c03d090.json`
-- case 0
-- case 1
-- case 2
-- case 3
-- case 4
-- case 5
-- case 6
-- case 7
-- case 8
-- case 9
-- case 10
-- case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 74
-- case 95
-- case 63
-- case 72
-- case 38
-- case 98
-- case 79
-- case 67
-- case 89
-- case 108
-- case 97
-- case 82
-- case 64
-- case 55
-- case 78
-- case 48
-- case 100
-- case 109
-- the cases run 2 of 2 instructions
-
 ### FUN_8c03d0c8 (`8C03D0C8`, 84 bytes, `src/gen_kr.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_kr/FUN_8c03d0c8.json`
 - case 0
@@ -62671,6 +62631,22 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 51
 - case 89
 - the cases run 20 of 20 instructions
+
+### FUN_8c05e20c (`8C05E20C`, 144 bytes, `src/gen_au.c`)
+- equivalent on 8 development and 4 holdout cases, in `tests/gen_au/FUN_8c05e20c.json`
+- guard zero
+- guard zero, other a5
+- slot nonzero, no action
+- slot nonzero, action found
+- empty slot, no table, state != 89D
+- empty slot, no table, state == 89D
+- empty slot, table entry is 82
+- empty slot, table entry not 82
+- slot nonzero, action found, a5=2
+- empty slot, no table, a5=2, state 89E
+- empty slot, table 82, action found
+- empty slot, table entry not 82, state 89D, action found
+- the cases run 72 of 72 instructions
 
 ### FUN_8c05e2d4 (`8C05E2D4`, 94 bytes, `src/gen_s.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_s/FUN_8c05e2d4.json`
@@ -151801,45 +151777,46 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 136
 - the cases run 14 of 14 instructions
 
-### FUN_8c0e8404 (`8C0E8404`, 284 bytes, `src/gen_db.c`)
-- equivalent on 18 development and 18 holdout cases, in `tests/gen_db/FUN_8c0e8404.json`
-- case 6
-- case 0
-- case 4
-- case 1
+### FUN_8c0e8404 (`8C0E8404`, 284 bytes, `src/gen_np.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_np/FUN_8c0e8404.json`
+- case 94
+- case 111
+- case 111
 - case 2
+- case 60
+- case 62
+- case 94
+- case 0
+- case 1
 - case 3
+- case 4
 - case 5
+- case 6
 - case 7
 - case 8
 - case 9
 - case 10
 - case 11
-- case 12
-- case 13
-- case 14
-- case 15
-- case 16
-- case 17
-- case 128
-- case 141
-- case 157
-- case 51
+- case 98
+- case 119
+- case 131
+- case 126
 - case 123
-- case 97
-- case 39
-- case 85
-- case 99
-- case 96
-- case 72
-- case 87
-- case 121
-- case 71
-- case 82
+- case 159
 - case 53
-- case 40
-- case 150
-- the cases run 43 of 141 instructions
+- case 65
+- case 157
+- case 45
+- case 36
+- case 146
+- case 122
+- case 58
+- case 44
+- case 77
+- case 140
+- case 114
+- the cases run 124 of 142 instructions
+- not run: 8c0e8468-8c0e8472 (6), 8c0e847c-8c0e8486 (6), 8c0e84ea-8c0e84f4 (6)
 
 ### FUN_8c0e8558 (`8C0E8558`, 36 bytes, `src/gen_j.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_j/FUN_8c0e8558.json`
@@ -174566,26 +174543,92 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - hand: one cut vertex
 - the cases run 128 of 128 instructions
 
-### FUN_8c233f24 (`8C233F24`, 764 bytes, `src/FUN_8c233f24.c`)
-- equivalent on 3 development and 3 holdout cases, in `tests/FUN_8c233f24/FUN_8c233f24.json`
-- hand: all inside
-- hand: some outside
-- hand: on the planes
-- hand: user words
-- hand: all outside
-- hand: one cut vertex
+### FUN_8c233f24 (`8C233F24`, 764 bytes, `src/gen_oa.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oa/FUN_8c233f24.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 3 strips, 2 extra shorts per entry, lengths [-3]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [5]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
 - the cases run 359 of 359 instructions
 
-### FUN_8c234238 (`8C234238`, 1152 bytes, `src/FUN_8c234238.c`)
-- equivalent on 5 development and 3 holdout cases, in `tests/FUN_8c234238/FUN_8c234238.json`
-- hand: all inside
-- hand: runs broken by one outside vertex
-- hand: mixed z, two user words
-- hand: all outside
-- hand: mixed z
-- hand: holdout mixed
-- hand: holdout three-vertex strips
-- hand: holdout runs
+### FUN_8c234238 (`8C234238`, 1152 bytes, `src/gen_os.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_os/FUN_8c234238.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 3 strips, 2 extra shorts per entry, lengths [-3]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [5]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
 - the cases run 539 of 539 instructions
 
 ### FUN_8c2346d4 (`8C2346D4`, 822 bytes, `src/gen_ew.c`)
@@ -177009,17 +177052,210 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 51
 - the cases run 151 of 151 instructions
 
+### FUN_8c23ad40 (`8C23AD40`, 944 bytes, `src/gen_ol.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ol/FUN_8c23ad40.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 468 of 468 instructions
+
 ### FUN_8c23b10c (`8C23B10C`, 1022 bytes, `src/gen_ke.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ke/FUN_8c23b10c.json`
 - rescue: flips 8C23B4D4
 - rescue: flips 8C23B4D4
 - the cases run 144 of 508 instructions
 
+### FUN_8c23b52c (`8C23B52C`, 970 bytes, `src/gen_oq.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_oq/FUN_8c23b52c.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], 0DFFFF00 = 00000001
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3], 0DFFFF00 = 00000001
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8], 0DFFFF00 = 00000001
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4], 0DFFFF00 = 00000001
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5], 0DFFFF00 = 00000001
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- the cases run 484 of 484 instructions
+
 ### FUN_8c23b914 (`8C23B914`, 1090 bytes, `src/gen_ka.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ka/FUN_8c23b914.json`
 - rescue: flips 8C23BD1E
 - rescue: flips 8C23BD1E
 - the cases run 218 of 524 instructions
+
+### FUN_8c23bd70 (`8C23BD70`, 874 bytes, `src/gen_op.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_op/FUN_8c23bd70.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], 0DFFFF00 = 00000001
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3], 0DFFFF00 = 00000001
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8], 0DFFFF00 = 00000001
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4], 0DFFFF00 = 00000001
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5], 0DFFFF00 = 00000001
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- the cases run 425 of 425 instructions
+
+### FUN_8c23c0f4 (`8C23C0F4`, 1174 bytes, `src/gen_pb.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pb/FUN_8c23c0f4.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 283 of 565 instructions
+- not run: 8c23c222-8c23c22c (6), 8c23c27a-8c23c29c (18), 8c23c2be-8c23c3ba (127), 8c23c3d4-8c23c454 (65), 8c23c4b2-8c23c4c8 (12), 8c23c4e0-8c23c54a (54)
 
 ### FUN_8c23c5a4 (`8C23C5A4`, 1192 bytes, `src/gen_fq.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fq/FUN_8c23c5a4.json`
@@ -177061,11 +177297,108 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 130
 - the cases run 531 of 579 instructions
 
+### FUN_8c23ca68 (`8C23CA68`, 1192 bytes, `src/gen_oy.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oy/FUN_8c23ca68.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 504 of 576 instructions
+- not run: 8c23cbe6-8c23cc08 (18), 8c23cc90-8c23ccb2 (18), 8c23cd54-8c23cd76 (18), 8c23ce44-8c23ce66 (18)
+
 ### FUN_8c23cf28 (`8C23CF28`, 1270 bytes, `src/gen_ks.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ks/FUN_8c23cf28.json`
 - rescue: flips 8C23D3E6
 - rescue: flips 8C23D3E6
 - the cases run 210 of 604 instructions
+
+### FUN_8c23d438 (`8C23D438`, 1006 bytes, `src/gen_or.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_or/FUN_8c23d438.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], 0DFFFF00 = 00000001
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3], 0DFFFF00 = 00000001
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8], 0DFFFF00 = 00000001
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4], 0DFFFF00 = 00000001
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5], 0DFFFF00 = 00000001
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4], 0DFFFF00 = 00000001
+- the cases run 483 of 483 instructions
 
 ### FUN_8c23d840 (`8C23D840`, 1378 bytes, `src/gen_lm.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lm/FUN_8c23d840.json`
@@ -177113,6 +177446,50 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 147
 - the cases run 77 of 565 instructions
 
+### FUN_8c23e268 (`8C23E268`, 784 bytes, `src/gen_ob.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ob/FUN_8c23e268.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 389 of 389 instructions
+
 ### FUN_8c23e594 (`8C23E594`, 1124 bytes, `src/gen_lv.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lv/FUN_8c23e594.json`
 - rescue: flips 8C23E9C2
@@ -177159,17 +177536,151 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 50
 - the cases run 551 of 598 instructions
 
+### FUN_8c23ef00 (`8C23EF00`, 994 bytes, `src/gen_om.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_om/FUN_8c23ef00.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 488 of 488 instructions
+
 ### FUN_8c23f300 (`8C23F300`, 1040 bytes, `src/gen_lm.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lm/FUN_8c23f300.json`
 - rescue: flips 8C23F6D8
 - rescue: flips 8C23F6D8
 - the cases run 152 of 519 instructions
 
+### FUN_8c23f730 (`8C23F730`, 808 bytes, `src/gen_oe.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oe/FUN_8c23f730.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 403 of 403 instructions
+
 ### FUN_8c23fa74 (`8C23FA74`, 1122 bytes, `src/gen_lz.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lz/FUN_8c23fa74.json`
 - rescue: flips 8C23FE9E
 - rescue: flips 8C23FE9E
 - the cases run 192 of 560 instructions
+
+### FUN_8c23fef8 (`8C23FEF8`, 958 bytes, `src/gen_ou.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ou/FUN_8c23fef8.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 160 of 472 instructions
+- not run: 8c23ffda-8c24009c (98), 8c2400ac-8c240160 (91), 8c240166-8c2401e0 (62), 8c240200-8c240278 (61)
+- 31 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared
 
 ### FUN_8c2402d8 (`8C2402D8`, 1040 bytes, `src/gen_lq.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lq/FUN_8c2402d8.json`
@@ -177183,11 +177694,107 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C240DEA
 - the cases run 151 of 497 instructions
 
+### FUN_8c240e48 (`8C240E48`, 794 bytes, `src/gen_oc.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oc/FUN_8c240e48.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 388 of 388 instructions
+
 ### FUN_8c24117c (`8C24117C`, 868 bytes, `src/gen_me.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_me/FUN_8c24117c.json`
 - rescue: flips 8C2414AA
 - rescue: flips 8C2414AA
 - the cases run 148 of 430 instructions
+
+### FUN_8c241508 (`8C241508`, 634 bytes, `src/gen_og.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_og/FUN_8c241508.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], the first cross product points away (z < 0)
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4], the first cross product points away (z < 0)
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5], the first cross product points away (z < 0)
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6], the first cross product points away (z < 0)
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6], the first cross product points away (z < 0)
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6], the first cross product points away (z < 0)
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4], the first cross product points away (z < 0)
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4], the first cross product points away (z < 0)
+- the cases run 307 of 307 instructions
 
 ### FUN_8c24179c (`8C24179C`, 836 bytes, `src/gen_jw.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jw/FUN_8c24179c.json`
@@ -177293,11 +177900,67 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 35; clip words 0 or 1 (1); the mocked callees fill only their output vector
 - the cases run 333 of 333 instructions
 
+### FUN_8c242050 (`8C242050`, 486 bytes, `src/gen_nv.c`)
+- equivalent on 12 development and 12 holdout cases, in `tests/gen_nv/FUN_8c242050.json`
+- case 0: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 1: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 6: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 8: 1 strips, 2 extra shorts per entry, lengths [6]
+- case 9: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 10: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 11: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 12: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 13: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 14: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 15: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 16: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 17: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 18: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 19: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 20: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 21: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 22: 3 strips, 2 extra shorts per entry, lengths [-5]
+- case 23: 1 strips, 1 extra shorts per entry, lengths [-3]
+- the cases run 235 of 235 instructions
+
 ### FUN_8c242244 (`8C242244`, 748 bytes, `src/gen_ln.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ln/FUN_8c242244.json`
 - rescue: flips 8C2424FC
 - rescue: flips 8C2424FC
 - the cases run 143 of 368 instructions
+
+### FUN_8c242544 (`8C242544`, 364 bytes, `src/gen_nu.c`)
+- equivalent on 12 development and 12 holdout cases, in `tests/gen_nu/FUN_8c242544.json`
+- case 0: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 1: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 6: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 8: 1 strips, 2 extra shorts per entry, lengths [6]
+- case 9: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 10: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 11: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 12: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 13: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 14: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 15: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 16: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 17: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 18: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 19: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 20: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 21: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 22: 3 strips, 2 extra shorts per entry, lengths [-5]
+- case 23: 1 strips, 1 extra shorts per entry, lengths [-3]
+- the cases run 174 of 174 instructions
 
 ### FUN_8c2426bc (`8C2426BC`, 680 bytes, `src/gen_kp.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_kp/FUN_8c2426bc.json`
@@ -177345,11 +178008,92 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 151
 - the cases run 482 of 519 instructions
 
+### FUN_8c242dbc (`8C242DBC`, 898 bytes, `src/gen_oi.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oi/FUN_8c242dbc.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 440 of 440 instructions
+
 ### FUN_8c243150 (`8C243150`, 980 bytes, `src/gen_lm.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lm/FUN_8c243150.json`
 - rescue: flips 8C2434EE
 - rescue: flips 8C2434EE
 - the cases run 153 of 480 instructions
+
+### FUN_8c243538 (`8C243538`, 694 bytes, `src/gen_ns.c`)
+- equivalent on 16 development and 16 holdout cases, in `tests/gen_ns/FUN_8c243538.json`
+- case 1
+- case 2
+- case 17
+- case 24
+- case 28
+- case 48
+- case 54
+- case 63
+- case 96
+- case 112
+- case 117
+- case 130
+- case 135
+- case 145
+- case 150
+- case 156
+- case 0
+- case 13
+- case 21
+- case 27
+- case 31
+- case 52
+- case 57
+- case 73
+- case 101
+- case 116
+- case 129
+- case 131
+- case 140
+- case 146
+- case 154
+- case 159
+- the cases run 334 of 335 instructions
+- not run: 8c2435aa (1)
 
 ### FUN_8c243800 (`8C243800`, 906 bytes, `src/gen_lh.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lh/FUN_8c243800.json`
@@ -178297,6 +179041,239 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 159
 - the cases run 112 of 117 instructions
 
+### FUN_8c24ced8 (`8C24CED8`, 404 bytes, `src/gen_nc.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nc/FUN_8c24ced8.json`
+- case 27
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 152
+- case 133
+- case 103
+- case 56
+- case 143
+- case 141
+- case 59
+- case 147
+- case 83
+- case 122
+- case 47
+- case 85
+- case 52
+- case 42
+- case 126
+- case 54
+- case 75
+- case 154
+- the cases run 115 of 202 instructions
+- not run: 8c24cf32-8c24cf34 (2), 8c24cf7a-8c24cfcc (42), 8c24cfd0-8c24cffa (22), 8c24d00a-8c24d032 (21)
+
+### FUN_8c24d088 (`8C24D088`, 498 bytes, `src/gen_nm.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nm/FUN_8c24d088.json`
+- case 133
+- case 65
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 90
+- case 74
+- case 100
+- case 125
+- case 99
+- case 97
+- case 141
+- case 132
+- case 94
+- case 159
+- case 133
+- case 85
+- case 73
+- case 150
+- case 113
+- case 109
+- case 157
+- case 80
+- the cases run 136 of 249 instructions
+- not run: 8c24d0e4-8c24d0e6 (2), 8c24d138-8c24d18c (43), 8c24d192-8c24d1bc (22), 8c24d1d2-8c24d1fa (21), 8c24d248-8c24d278 (25)
+
+### FUN_8c24d29c (`8C24D29C`, 388 bytes, `src/gen_my.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_my/FUN_8c24d29c.json`
+- case 29
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 153
+- case 50
+- case 145
+- case 65
+- case 157
+- case 85
+- case 55
+- case 91
+- case 81
+- case 49
+- case 130
+- case 39
+- case 69
+- case 94
+- case 154
+- case 79
+- case 118
+- case 134
+- the cases run 112 of 187 instructions
+- not run: 8c24d2ea-8c24d2ec (2), 8c24d33a-8c24d380 (36), 8c24d394-8c24d3b8 (19), 8c24d3d2-8c24d3f4 (18)
+
+### FUN_8c24d42c (`8C24D42C`, 538 bytes, `src/gen_ng.c`)
+- equivalent on 9 development and 8 holdout cases, in `tests/gen_ng/FUN_8c24d42c.json`
+- case 120
+- case 20
+- case 26
+- case 32
+- case 83
+- case 102
+- case 120
+- case 130
+- case 157
+- case 0
+- case 21
+- case 29
+- case 78
+- case 85
+- case 117
+- case 122
+- case 142
+- the cases run 178 of 261 instructions
+- not run: 8c24d4a4-8c24d4a6 (2), 8c24d522-8c24d56a (37), 8c24d580-8c24d5a4 (19), 8c24d5bc-8c24d5c8 (7), 8c24d5e8-8c24d60a (18)
+
+### FUN_8c24d658 (`8C24D658`, 234 bytes, `src/gen_nx.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_nx/FUN_8c24d658.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [-8]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- the cases run 117 of 117 instructions
+
+### FUN_8c24d754 (`8C24D754`, 446 bytes, `src/gen_nw.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_nw/FUN_8c24d754.json`
+- case 0: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 1: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 6: 2 strips, 1 extra shorts per entry, lengths [-8]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 8: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 9: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 10: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 11: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 12: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 13: 2 strips, 2 extra shorts per entry, lengths [-8]
+- case 14: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 15: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 16: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 17: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 18: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 19: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 20: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 21: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 22: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 23: 1 strips, 1 extra shorts per entry, lengths [-6]
+- case 24: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 25: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 26: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 27: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 28: 1 strips, 0 extra shorts per entry, lengths [-8]
+- case 29: 2 strips, 0 extra shorts per entry, lengths [-4]
+- case 30: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 31: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 32: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 33: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 34: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 35: 1 strips, 2 extra shorts per entry, lengths [4]
+- case 36: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 37: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 38: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 39: 1 strips, 1 extra shorts per entry, lengths [4]
+- the cases run 220 of 220 instructions
+
 ### FUN_8c24d924 (`8C24D924`, 1030 bytes, `src/gen_ft.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ft/FUN_8c24d924.json`
 - case 0
@@ -178336,6 +179313,173 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 126
 - case 78
 - the cases run 280 of 500 instructions
+
+### FUN_8c24dd3c (`8C24DD3C`, 532 bytes, `src/gen_ne.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_ne/FUN_8c24dd3c.json`
+- case 36
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 103
+- case 159
+- case 59
+- case 155
+- case 44
+- case 88
+- case 45
+- case 131
+- case 152
+- case 79
+- case 91
+- case 111
+- case 137
+- case 143
+- case 40
+- case 95
+- case 101
+- case 65
+- the cases run 136 of 251 instructions
+- not run: 8c24ddae-8c24ddb0 (2), 8c24ddfe-8c24de6c (56), 8c24de90-8c24dec8 (29), 8c24dee6-8c24df1c (28)
+
+### FUN_8c24df5c (`8C24DF5C`, 676 bytes, `src/gen_of.c`)
+- equivalent on 28 development and 28 holdout cases, in `tests/gen_of/FUN_8c24df5c.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], 0C32FDE0 = 80020000
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6], 0C32FDE0 = 80020000
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5], 0C32FDE0 = 80020000
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5], 0C32FDE0 = 80020000
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], 0C32FDE0 = 00020000
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6], 0C32FDE0 = 00020000
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5], 0C32FDE0 = 00020000
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5], 0C32FDE0 = 00020000
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [-8]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4], 0C32FDE0 = 80020000
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4], 0C32FDE0 = 80020000
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5], 0C32FDE0 = 80020000
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6], 0C32FDE0 = 80020000
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4], 0C32FDE0 = 00020000
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4], 0C32FDE0 = 00020000
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5], 0C32FDE0 = 00020000
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6], 0C32FDE0 = 00020000
+- the cases run 325 of 325 instructions
+
+### FUN_8c24e218 (`8C24E218`, 328 bytes, `src/gen_nk.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nk/FUN_8c24e218.json`
+- case 15
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 16
+- case 17
+- case 143
+- case 87
+- case 121
+- case 131
+- case 51
+- case 84
+- case 150
+- case 52
+- case 78
+- case 133
+- case 106
+- case 99
+- case 72
+- case 36
+- case 107
+- case 37
+- case 138
+- case 38
+- the cases run 163 of 164 instructions
+- not run: 8c24e278 (1)
+
+### FUN_8c24e388 (`8C24E388`, 596 bytes, `src/gen_nh.c`)
+- equivalent on 10 development and 10 holdout cases, in `tests/gen_nh/FUN_8c24e388.json`
+- case 144
+- case 5
+- case 40
+- case 60
+- case 80
+- case 90
+- case 124
+- case 131
+- case 133
+- case 145
+- case 3
+- case 17
+- case 42
+- case 77
+- case 87
+- case 101
+- case 127
+- case 132
+- case 142
+- case 151
+- the cases run 157 of 284 instructions
+- not run: 8c24e410 (1), 8c24e44c-8c24e456 (6), 8c24e45e-8c24e4ce (57), 8c24e4f0-8c24e528 (29), 8c24e540-8c24e54a (6), 8c24e568-8c24e59e (28)
 
 ### FUN_8c24e5ec (`8C24E5EC`, 1110 bytes, `src/gen_fs.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fs/FUN_8c24e5ec.json`
@@ -178377,6 +179521,47 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 86
 - the cases run 196 of 539 instructions
 
+### FUN_8c24ea54 (`8C24EA54`, 622 bytes, `src/gen_no.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_no/FUN_8c24ea54.json`
+- case 8
+- case 12
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 9
+- case 10
+- case 11
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 103
+- case 87
+- case 61
+- case 122
+- case 154
+- case 111
+- case 64
+- case 127
+- case 116
+- case 92
+- case 43
+- case 41
+- case 58
+- case 99
+- case 98
+- case 38
+- case 53
+- case 74
+- the cases run 196 of 311 instructions
+- not run: 8c24eaac-8c24eaae (2), 8c24eb06-8c24eb8e (69), 8c24eb94-8c24ebbe (22), 8c24ec2c-8c24ec56 (22)
+
 ### FUN_8c24f034 (`8C24F034`, 870 bytes, `src/gen_ev.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ev/FUN_8c24f034.json`
 - case 30
@@ -178416,6 +179601,96 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 101
 - case 150
 - the cases run 345 of 424 instructions
+
+### FUN_8c24f3a8 (`8C24F3A8`, 1072 bytes, `src/gen_pc.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pc/FUN_8c24f3a8.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [-8]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- the cases run 256 of 509 instructions
+- not run: 8c24f3c8-8c24f3d8 (9), 8c24f408-8c24f512 (134), 8c24f524-8c24f5fa (108), 8c24f662 (1), 8c24f790 (1)
+
+### FUN_8c24fd70 (`8C24FD70`, 1574 bytes, `src/gen_pf.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pf/FUN_8c24fd70.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [-8]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- the cases run 365 of 759 instructions
+- not run: 8c24fd92-8c24fda6 (11), 8c24fdd8-8c24ff44 (183), 8c24ff58-8c2500e2 (198), 8c250146 (1), 8c250316 (1)
 
 ### FUN_8c250dfc (`8C250DFC`, 822 bytes, `src/gen_ew.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ew/FUN_8c250dfc.json`
@@ -178457,31 +179732,143 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 63
 - the cases run 217 of 400 instructions
 
-### FUN_8c251338 (`8C251338`, 954 bytes, `src/FUN_8c251338.c`)
-- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c251338/FUN_8c251338.json`
-- hand: all near-passing
-- hand: runs broken by one near vertex
-- hand: mixed near, two user words, flag set
-- hand: all failing near
-- hand: mixed near
-- hand: negative winding, flag set
-- hand: holdout mixed
-- hand: holdout three-vertex strips
-- hand: holdout runs
+### FUN_8c251140 (`8C251140`, 476 bytes, `src/gen_nd.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nd/FUN_8c251140.json`
+- case 20
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 70
+- case 49
+- case 131
+- case 152
+- case 59
+- case 148
+- case 86
+- case 103
+- case 119
+- case 147
+- case 102
+- case 61
+- case 87
+- case 112
+- case 89
+- case 117
+- case 146
+- case 64
+- the cases run 151 of 238 instructions
+- not run: 8c25119c-8c25119e (2), 8c251226-8c251278 (42), 8c25127c-8c2512a6 (22), 8c2512ba-8c2512e2 (21)
+
+### FUN_8c251338 (`8C251338`, 954 bytes, `src/gen_oo.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_oo/FUN_8c251338.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], 0C32FDE0 = 80000000
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6], 0C32FDE0 = 80000000
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8], 0C32FDE0 = 80000000
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4], 0C32FDE0 = 80000000
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3], 0C32FDE0 = 80000000
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4], 0C32FDE0 = 80000000
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5], 0C32FDE0 = 80000000
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6], 0C32FDE0 = 80000000
 - the cases run 445 of 445 instructions
 
-### FUN_8c251700 (`8C251700`, 1232 bytes, `src/FUN_8c251700.c`)
-- equivalent on 6 development and 3 holdout cases, in `tests/FUN_8c251700/FUN_8c251700.json`
-- hand: all near-passing
-- hand: runs broken by one near vertex
-- hand: mixed near, two user words, flag set
-- hand: all failing near
-- hand: mixed near
-- hand: negative winding, flag set
-- hand: holdout mixed
-- hand: holdout three-vertex strips
-- hand: holdout runs
-- the cases run 568 of 568 instructions
+### FUN_8c251700 (`8C251700`, 1232 bytes, `src/gen_pa.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pa/FUN_8c251700.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- the cases run 564 of 568 instructions
+- not run: 8c25191e-8c251924 (4)
 
 ### FUN_8c251be8 (`8C251BE8`, 902 bytes, `src/gen_eu.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_eu/FUN_8c251be8.json`
@@ -178523,6 +179910,225 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 73
 - the cases run 201 of 439 instructions
 
+### FUN_8c251f84 (`8C251F84`, 610 bytes, `src/gen_nn.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nn/FUN_8c251f84.json`
+- case 43
+- case 34
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 79
+- case 51
+- case 74
+- case 147
+- case 87
+- case 96
+- case 125
+- case 58
+- case 157
+- case 66
+- case 132
+- case 71
+- case 133
+- case 137
+- case 141
+- case 149
+- case 93
+- case 76
+- the cases run 176 of 305 instructions
+- not run: 8c251fe0-8c251fe2 (2), 8c25207e-8c2520d2 (43), 8c2520d8-8c252102 (22), 8c25211e-8c252146 (21), 8c252194-8c2521e4 (41)
+
+### FUN_8c252208 (`8C252208`, 420 bytes, `src/gen_nl.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nl/FUN_8c252208.json`
+- case 24
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 80
+- case 146
+- case 139
+- case 93
+- case 115
+- case 143
+- case 42
+- case 101
+- case 36
+- case 134
+- case 148
+- case 125
+- case 127
+- case 45
+- case 140
+- case 89
+- case 118
+- case 105
+- the cases run 151 of 210 instructions
+- not run: 8c252264-8c252266 (2), 8c2522ee-8c252324 (28), 8c252328-8c252344 (15), 8c252358-8c252372 (14)
+
+### FUN_8c2523c8 (`8C2523C8`, 724 bytes, `src/gen_od.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_od/FUN_8c2523c8.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5], 0C32FDE0 = 80000000
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6], 0C32FDE0 = 80000000
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8], 0C32FDE0 = 80000000
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4], 0C32FDE0 = 80000000
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3], 0C32FDE0 = 80000000
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4], 0C32FDE0 = 80000000
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5], 0C32FDE0 = 80000000
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6], 0C32FDE0 = 80000000
+- the cases run 356 of 356 instructions
+
+### FUN_8c2526b0 (`8C2526B0`, 312 bytes, `src/gen_nj.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nj/FUN_8c2526b0.json`
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 16
+- case 17
+- case 18
+- case 97
+- case 142
+- case 139
+- case 71
+- case 48
+- case 107
+- case 141
+- case 96
+- case 125
+- case 114
+- case 57
+- case 46
+- case 138
+- case 44
+- case 42
+- case 150
+- case 58
+- case 87
+- the cases run 155 of 156 instructions
+- not run: 8c2526ec (1)
+
+### FUN_8c2527fc (`8C2527FC`, 628 bytes, `src/gen_ny.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ny/FUN_8c2527fc.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- the cases run 311 of 311 instructions
+
 ### FUN_8c252a80 (`8C252A80`, 1584 bytes, `src/gen_fl.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fl/FUN_8c252a80.json`
 - case 0
@@ -178562,6 +180168,147 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 132
 - case 41
 - the cases run 347 of 772 instructions
+
+### FUN_8c2530c4 (`8C2530C4`, 1006 bytes, `src/gen_oz.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oz/FUN_8c2530c4.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- the cases run 244 of 481 instructions
+- not run: 8c2530e4-8c2530f4 (9), 8c25310e-8c25320e (129), 8c253230-8c2532f2 (98), 8c253356 (1)
+
+### FUN_8c2534d4 (`8C2534D4`, 692 bytes, `src/gen_nr.c`)
+- equivalent on 18 development and 8 holdout cases, in `tests/gen_nr/FUN_8c2534d4.json`
+- case 146
+- case 2
+- case 11
+- case 16
+- case 17
+- case 21
+- case 29
+- case 34
+- case 43
+- case 48
+- case 49
+- case 59
+- case 60
+- case 65
+- case 68
+- case 69
+- case 75
+- case 77
+- case 146
+- case 145
+- case 151
+- case 153
+- case 157
+- case 137
+- case 143
+- case 134
+- the cases run 213 of 333 instructions
+- not run: 8c25356a-8c25356c (2), 8c253616-8c25368a (59), 8c253690-8c2536ca (30), 8c253712-8c25374a (29)
+
+### FUN_8c2537a0 (`8C2537A0`, 334 bytes, `src/gen_nb.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nb/FUN_8c2537a0.json`
+- case 13
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 14
+- case 15
+- case 16
+- case 17
+- case 65
+- case 56
+- case 78
+- case 72
+- case 128
+- case 130
+- case 125
+- case 145
+- case 54
+- case 50
+- case 137
+- case 39
+- case 40
+- case 82
+- case 127
+- case 104
+- case 57
+- case 141
+- the cases run 166 of 167 instructions
+- not run: 8c253800 (1)
+
+### FUN_8c253914 (`8C253914`, 612 bytes, `src/gen_ni.c`)
+- equivalent on 10 development and 9 holdout cases, in `tests/gen_ni/FUN_8c253914.json`
+- case 58
+- case 9
+- case 42
+- case 64
+- case 84
+- case 93
+- case 103
+- case 118
+- case 128
+- case 152
+- case 0
+- case 33
+- case 58
+- case 70
+- case 91
+- case 98
+- case 104
+- case 122
+- case 140
+- the cases run 285 of 292 instructions
+- not run: 8c25399c (1), 8c253adc-8c253ae6 (6)
 
 ### FUN_8c253b88 (`8C253B88`, 1658 bytes, `src/gen_fk.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fk/FUN_8c253b88.json`
@@ -178683,6 +180430,47 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 59
 - the cases run 222 of 807 instructions
 
+### FUN_8c254f80 (`8C254F80`, 690 bytes, `src/gen_nq.c`)
+- equivalent on 18 development and 18 holdout cases, in `tests/gen_nq/FUN_8c254f80.json`
+- case 23
+- case 75
+- case 0
+- case 1
+- case 2
+- case 3
+- case 4
+- case 5
+- case 6
+- case 7
+- case 8
+- case 9
+- case 10
+- case 11
+- case 12
+- case 13
+- case 14
+- case 15
+- case 158
+- case 131
+- case 139
+- case 81
+- case 87
+- case 130
+- case 123
+- case 117
+- case 36
+- case 54
+- case 146
+- case 143
+- case 149
+- case 56
+- case 151
+- case 99
+- case 65
+- case 73
+- the cases run 227 of 345 instructions
+- not run: 8c255062-8c2550f0 (72), 8c2550f6-8c255122 (23), 8c255198-8c2551c4 (23)
+
 ### FUN_8c25560c (`8C25560C`, 1174 bytes, `src/gen_fr.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fr/FUN_8c25560c.json`
 - case 63
@@ -178722,6 +180510,51 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 85
 - case 146
 - the cases run 537 of 575 instructions
+
+### FUN_8c255ab0 (`8C255AB0`, 1090 bytes, `src/gen_pe.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pe/FUN_8c255ab0.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- the cases run 262 of 519 instructions
+- not run: 8c255ad0-8c255ae0 (9), 8c255b10-8c255c24 (139), 8c255c34-8c255d0a (108), 8c255d72 (1)
 
 ### FUN_8c25755c (`8C25755C`, 1234 bytes, `src/gen_fp.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fp/FUN_8c25755c.json`
@@ -179443,6 +181276,50 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 15
 - the cases run 79 of 79 instructions
 
+### FUN_8c258f9c (`8C258F9C`, 1400 bytes, `src/gen_pd.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pd/FUN_8c258f9c.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 687 of 687 instructions
+
 ### FUN_8c25952c (`8C25952C`, 1482 bytes, `src/gen_jv.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jv/FUN_8c25952c.json`
 - rescue: flips 8C259ABE
@@ -179633,6 +181510,50 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 148
 - the cases run 89 of 804 instructions
 
+### FUN_8c25df08 (`8C25DF08`, 1160 bytes, `src/gen_ot.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ot/FUN_8c25df08.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 570 of 570 instructions
+
 ### FUN_8c25e3a8 (`8C25E3A8`, 1562 bytes, `src/gen_ju.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ju/FUN_8c25e3a8.json`
 - rescue: flips 8C25E98A
@@ -179679,11 +181600,99 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 153
 - the cases run 884 of 981 instructions
 
+### FUN_8c25f1d0 (`8C25F1D0`, 1010 bytes, `src/gen_on.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_on/FUN_8c25f1d0.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 496 of 496 instructions
+
 ### FUN_8c25f5e0 (`8C25F5E0`, 1056 bytes, `src/gen_ks.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ks/FUN_8c25f5e0.json`
 - rescue: flips 8C25F9C8
 - rescue: flips 8C25F9C8
 - the cases run 160 of 527 instructions
+
+### FUN_8c25fa20 (`8C25FA20`, 824 bytes, `src/gen_oh.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oh/FUN_8c25fa20.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 411 of 411 instructions
 
 ### FUN_8c25fd74 (`8C25FD74`, 1138 bytes, `src/gen_lh.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lh/FUN_8c25fd74.json`
@@ -179730,6 +181739,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 120
 - case 117
 - the cases run 580 of 581 instructions
+
+### FUN_8c2606c8 (`8C2606C8`, 974 bytes, `src/gen_ov.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ov/FUN_8c2606c8.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 168 of 480 instructions
+- not run: 8c2607ba-8c26086c (90), 8c26087c-8c260940 (99), 8c260946-8c2609c0 (62), 8c2609e0-8c260a58 (61)
+- 30 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared
 
 ### FUN_8c260ab8 (`8C260AB8`, 1056 bytes, `src/gen_kv.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_kv/FUN_8c260ab8.json`
@@ -179885,6 +181940,142 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 101
 - the cases run 75 of 576 instructions
 
+### FUN_8c262264 (`8C262264`, 1026 bytes, `src/gen_ow.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ow/FUN_8c262264.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 221 of 512 instructions
+- not run: 8c2623b6-8c262410 (46), 8c262414-8c26252a (140), 8c262530-8c262596 (52), 8c2625c0-8c262628 (53)
+- 30 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared
+
+### FUN_8c262690 (`8C262690`, 1174 bytes, `src/gen_pg.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pg/FUN_8c262690.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 240 of 571 instructions
+- not run: 8c2627be-8c2627c8 (6), 8c2627d2-8c2627f8 (20), 8c262804-8c262984 (193), 8c2629aa-8c262a16 (55), 8c262a78-8c262ae8 (57)
+
+### FUN_8c262ebc (`8C262EBC`, 1106 bytes, `src/gen_ph.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ph/FUN_8c262ebc.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 237 of 552 instructions
+- not run: 8c262fea-8c262ff4 (6), 8c263000-8c26304e (40), 8c263052-8c26318a (157), 8c263192-8c2631fe (55), 8c263260-8c2632d0 (57)
+
 ### FUN_8c26333c (`8C26333C`, 902 bytes, `src/FUN_8c26333c.c`)
 - equivalent on 26 development and 18 holdout cases, in `tests/FUN_8c26333c/FUN_8c26333c.json`
 - case 1; clip words 0 or 1 (0); the mocked callees fill only their output vector
@@ -179987,11 +182178,91 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 34; clip words 0 or 1 (1); the mocked callees fill only their output vector
 - the cases run 470 of 470 instructions
 
+### FUN_8c263ab8 (`8C263AB8`, 928 bytes, `src/gen_ok.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ok/FUN_8c263ab8.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 456 of 456 instructions
+
 ### FUN_8c263e68 (`8C263E68`, 1030 bytes, `src/gen_lz.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lz/FUN_8c263e68.json`
 - rescue: flips 8C264238
 - rescue: flips 8C264238
 - the cases run 212 of 507 instructions
+
+### FUN_8c264284 (`8C264284`, 736 bytes, `src/gen_nt.c`)
+- equivalent on 16 development and 16 holdout cases, in `tests/gen_nt/FUN_8c264284.json`
+- case 1
+- case 3
+- case 14
+- case 24
+- case 27
+- case 53
+- case 68
+- case 73
+- case 81
+- case 92
+- case 95
+- case 113
+- case 129
+- case 142
+- case 144
+- case 155
+- case 0
+- case 4
+- case 20
+- case 25
+- case 51
+- case 63
+- case 71
+- case 80
+- case 83
+- case 94
+- case 97
+- case 117
+- case 138
+- case 143
+- case 146
+- case 157
+- the cases run 360 of 360 instructions
 
 ### FUN_8c264574 (`8C264574`, 968 bytes, `src/gen_lz.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lz/FUN_8c264574.json`
@@ -180039,11 +182310,144 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 95
 - the cases run 813 of 885 instructions
 
+### FUN_8c265078 (`8C265078`, 914 bytes, `src/gen_oj.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_oj/FUN_8c265078.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 448 of 448 instructions
+
 ### FUN_8c26541c (`8C26541C`, 996 bytes, `src/gen_ky.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ky/FUN_8c26541c.json`
 - rescue: flips 8C2657CA
 - rescue: flips 8C2657CA
 - the cases run 161 of 488 instructions
+
+### FUN_8c265814 (`8C265814`, 710 bytes, `src/gen_nz.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_nz/FUN_8c265814.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 343 of 343 instructions
+
+### FUN_8c265aec (`8C265AEC`, 922 bytes, `src/gen_ox.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ox/FUN_8c265aec.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 158 of 452 instructions
+- not run: 8c265bac-8c265bb6 (6), 8c265bc2-8c265be8 (20), 8c265bfc-8c265cf4 (125), 8c265cfa-8c265d8a (73), 8c265dc4-8c265e4e (70)
 
 ### FUN_8c265e9c (`8C265E9C`, 1878 bytes, `src/gen_fh.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fh/FUN_8c265e9c.json`
@@ -181690,6 +184094,20 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 121
 - the cases run 131 of 131 instructions
 
+### FUN_8c2737ca (`8C2737CA`, 284 bytes, `src/FUN_8c2737ca.c`)
+- equivalent on 7 development and 3 holdout cases, in `tests/FUN_8c2737ca/FUN_8c2737ca.json`
+- one digit
+- two digits
+- four digits
+- eight digits
+- no digits
+- negative count
+- negative x and y
+- three digits, other queue address
+- eight digits, scale 0.5
+- five digits
+- the cases run 142 of 142 instructions
+
 ### FUN_8c273930 (`8C273930`, 408 bytes, `src/gen_mu.c`)
 - equivalent on 8 development and 8 holdout cases, in `tests/gen_mu/FUN_8c273930.json`
 - case 0
@@ -182042,6 +184460,20 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 151
 - case 42
 - the cases run 212 of 212 instructions
+
+### FUN_8c274cf0 (`8C274CF0`, 170 bytes, `src/gen_mz.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_mz/FUN_8c274cf0.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 37 of 85 instructions
+- not run: 8c274d18-8c274d76 (48)
+
+### FUN_8c274db8 (`8C274DB8`, 238 bytes, `src/gen_mx.c`)
+- equivalent on 1 development and 1 holdout cases, in `tests/gen_mx/FUN_8c274db8.json`
+- rescue: empty case
+- rescue: empty case
+- the cases run 45 of 119 instructions
+- not run: 8c274de8-8c274e7a (74)
 
 ### FUN_8c274ea6 (`8C274EA6`, 216 bytes, `src/gen_kf.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_kf/FUN_8c274ea6.json`
@@ -245988,6 +248420,12 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 126
 - case 115
 - the cases run 29 of 29 instructions
+
+### syIntAdrChk_init (`8C28EA74`, 204 bytes, `src/gen_na.c`)
+- equivalent on 1 development and 0 holdout cases, in `tests/gen_na/syIntAdrChk_init.json`
+- case 0
+- the cases run 62 of 102 instructions
+- not run: 8c28eaa8-8c28eaaa (2), 8c28eabc-8c28eb06 (38)
 
 ### syIntAdrChk_printh (`8C28ECB8`, 60 bytes, `src/gen_kf.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_kf/syIntAdrChk_printh.json`

@@ -154,6 +154,9 @@ class Memory:
         self.ever_bytes = set()   # the same by byte: which bytes of a word of ever_written were stored
         self.watch = None         # (lo, hi): the callee probe's range, the caller's frame (frame_reach)
         self.watched = set()      # the words of it the probe read before writing them
+        self.frame_top = None     # the entry SP: the words below it are the function's own frame
+        self.any_stored = set()   # the stack words anything stored in this run, pushes included
+        self.frame_unset = set()  # the words of the frame read before anything stored them: what the caller's earlier calls left there
         self.watch_wrote = set()  # the words of it the probe wrote
 
     @staticmethod
@@ -179,6 +182,8 @@ class Memory:
             self.watched.add(a & ~3)
         if not fetch and len(self.reads) < 4000:
             self.reads.append(a)
+        if not fetch and self.frame_top and self.stack[0] <= a < self.frame_top and (a & ~3) not in self.any_stored:
+            self.frame_unset.add(a & ~3)
         sq = self.seq_reads.get(a) if not fetch else None
         if sq:                                   # a word that changes between reads (an interrupt, a counter): the case lists what each read returns
             self.seq_used['%08X' % a] = self.seq_used.get('%08X' % a, 0) + 1
@@ -236,6 +241,7 @@ class Memory:
         if not in_stack:
             self.writes.append((a, size, value))
         else:
+            self.any_stored.add(a & ~3)
             self.stack_written.add(a & ~3)      # the words of the stack written since the last call: what a call passes there
             self.saved.discard(a & ~3)          # a plain store there: a local now, no saved register
             self.arg_pushed.discard(a & ~3)     # a plain store over a word is not a push (pushed() adds it back)
@@ -941,6 +947,8 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
     calls = []
     returns = list(case.get('calls', []))
     entry_r15 = cpu.r[15]
+    kept_entry = [cpu.r[i] for i in range(8, 16)]           # r8-r14 and r15: the calling convention hands them back as they came
+    mem.frame_top = Memory.phys(cpu.r[15])
     xf_entry = list(cpu.xf)
     given_args = {int(k[1:]) for k in case.get('regs', {}) if re.match(r'r[4-7]$', k)}   # the arguments the case passes in are the function's own
     entry_fargs = [cpu.fr[i] for i in range(4, 12)]   # fr4-fr11 as the case gave them: a float argument register that still holds this was not set by the function
@@ -1143,6 +1151,9 @@ def run(case, case_dir='.', code=None, deep=False, entry=None, end=None, argc=No
                         **{'fr%d' % i: '%08X' % cpu.fr[i] for i in range(16)}),     # every register: a routine with @out in its C is compared on the ones it names
             'out_set': {'r0': bool(cpu.r.ever & 1)},               # False: the function never assigned r0 (a call's result counts), it returns what it was given
             'r15_balanced': cpu.r[15] == entry_r15,
+            'kept_changed': ['r%d' % i for i in range(8, 16) if cpu.r[i] != kept_entry[i - 8]],      # equiv.same compares them: C that writes one
+                                                                                                       # without saving it breaks its caller
+            'frame_unset': sorted(mem.frame_unset),      # equiv.caller_stack: a result that changes with them depends on the caller's stack
             'xf': ['%08X' % v for v in cpu.xf], 'xf_changed': cpu.xf != xf_entry,
             'covered': sorted(a for a in cpu.covered if cpu.lo <= a < end),      # from a body laid out before the entry too (functions.txt `B`)
             'reads': mem.reads, 'seq_used': dict(mem.seq_used), 'trace': cpu.trace}

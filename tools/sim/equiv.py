@@ -875,8 +875,12 @@ def same(a, b, outs, back, arity=None, ind=None, indmap=None):
     the compiled C (one of its own functions or data) to the game's address of the same name."""
     arity = arity or {}
     fix = lambda h: '%08X' % back.get(int(h, 16), int(h, 16))
-    for k in ('error', 'out', 'calls', 'writes', 'devices', 'cache', 'sr', 'seq_used', 'xf'):
+    for k in ('error', 'out', 'kept_changed', 'calls', 'writes', 'devices', 'cache', 'sr', 'seq_used', 'xf'):
         x, y = a.get(k), b.get(k)
+        if k == 'kept_changed' and not a.get('error'):      # r8-r14 and r15 handed back as they came: C that writes one without saving it
+            if x != y:                                     # (a pragma that drops the saves) passed, and its caller lost the pointer it kept there
+                return False, 'kept registers: changed at return, original %s / C %s' % (', '.join(x or []) or 'none', ', '.join(y or []) or 'none')
+            continue
         if k == 'sr' and x and y:          # the state SR keeps (interrupt mask...), not the M, Q, S, T flags
             x, y = '%08X' % (int(x, 16) & 0xFFFFFCFC), '%08X' % (int(y, 16) & 0xFFFFFCFC)
         if k == 'out':
@@ -1069,6 +1073,24 @@ def fuzz_words(seed, fn, n, count=24):
     return [rnd.choice((0x3F800000 | rnd.randrange(1, 0x7FFFFF), 0x41000000 | rnd.randrange(0x7FFFFF), rnd.randrange(1, 200))) for _ in range(count)]
 
 
+def caller_stack(case, orig, rerun, outs, back, arity=None, ind=None, indmap=None):
+    """Does the original's result on this case depend on words of its frame it read before anything stored them (sh4sim frame_unset)?
+    The original runs again with those words changed, twice: a different result, or a fault, and the case depends on what the caller's
+    earlier calls left on the stack. Such a case says nothing about the C (a local the original leaves unset for one input, poked by
+    the case, matched only by C whose frame put that local at the same offset): it is set aside and counted, not compared."""
+    words = orig.get('frame_unset') or []
+    if orig['error'] or not words:
+        return False
+    for fill in (lambda a: 0x3F800000 | (a & 0x7FFFFC) | 1, lambda a: (a >> 2) & 0xFF | 0x100):
+        pk = dict(case.get('poke', {}))
+        for a in words:      # lower-case keys: a case's own poke of the same address (upper case) stays, applied before these
+            pk['%08x' % a] = fill(a).to_bytes(4, 'little').hex()
+        other = rerun(dict(case, poke=pk))
+        if other['error'] or not same(orig, other, outs, back, arity, ind, indmap)[0]:
+            return True
+    return False
+
+
 def main(argv):
     global SHOW
     quiet = '-q' in argv
@@ -1078,6 +1100,13 @@ def main(argv):
     if len(argv) < 2:
         sys.exit(__doc__)
     cfile = argv[1]
+    # `#pragma noregalloc` / `noregsave` change the registers the compiled function keeps for its caller and the layout of its frame: C
+    # built with one saved only pr and wrote r12-r14, and its caller, which keeps its pointers there, faulted; the frame it kept also hid
+    # a case that read a stack word the original never set. C meant to behave like the compiler's build of the original has neither
+    pragmas = re.findall(r'^[ \t]*#[ \t]*pragma[ \t]+(noreg(?:alloc|save))\b', open(cfile, errors='replace').read(), re.M)
+    if pragmas:
+        sys.exit('[ERROR] %s has #pragma %s: not checked. C built like the original has no #pragma noregalloc or noregsave; '
+                 'delete the line' % (cfile, ', '.join(sorted(set(pragmas)))))
     stem = os.path.splitext(os.path.basename(cfile))[0]
     fuzz = os.environ.get('STACKFUZZ')        # a diagnostic run: the cases' own stack is zeros, where a C that reads its own frame for a word the caller pushed gives the same answer; here those words are not
     if fuzz:
@@ -1150,6 +1179,7 @@ def main(argv):
         c_at = syms['_' + fn]
         c_end = min([a for a in syms.values() if a > c_at] + [SCRATCH + len(code)])
         ok, why, n = True, '', 0
+        leftover = 0                                  # cases whose original result depends on the caller's stack (caller_stack): not compared
         seen = set()
         observed = False                              # did any case have something to compare (a write, a call, a device access, a cache operation, a changing SR)?
         srs = set()
@@ -1184,6 +1214,10 @@ def main(argv):
                 continue                      # words the original takes for pointers can fault it: no verdict from such a case
             if alias_unusable(case, orig):
                 continue                      # an aliased input the original cannot run on: no verdict from such a case
+            if not fuzz and caller_stack(case, orig, lambda c: sh4sim.run(c, '.', deep=with_real(helpers_orig, c, table), argc=argc, stackfill=stackfill),
+                                         rets.get(fn, ['r0', 'fr0']), back, arity, indirect_arity(cfile, fn), indirect_targets(cfile, fn, table)):
+                leftover += 1
+                continue
             seen.update(orig.get('covered', []))
             srs.add(orig.get('sr'))
             observed = observed or bool(orig.get('calls') or orig.get('writes') or orig.get('devices') or orig.get('cache') or orig.get('seq_used') or orig.get('xf_changed')) or len(srs) > 1
@@ -1213,16 +1247,19 @@ def main(argv):
         total = instruction_total(exe_bytes, base, start, size, None if b0 is None else (start & 0xE0000000) | (b0 & 0x1FFFFFFF))
         cov = len([a for a in total if a in seen])
         covtext = '%d of %d instructions' % (cov, len(total)) if total else ''
-        results[fn] = (ok, why or '%d cases (%s), %s' % (n, ', '.join('%d %s' % (v, k) for k, v in counts.items()), covtext))
+        aside = ('; %d cases depend on the caller\'s stack (the original reads a word of its frame it never set): not compared' % leftover) if leftover else ''
+        if ok and not n and leftover:
+            ok, why = False, 'every case depends on the caller\'s stack (the original reads a word of its frame it never set): nothing compared'
+        results[fn] = (ok, why or '%d cases (%s), %s%s' % (n, ', '.join('%d %s' % (v, k) for k, v in counts.items()), covtext, aside))
         # Nothing gates: a function that passes is Equivalent, whatever its cases covered. The coverage is evidence (docs/equivalent.md) and the
         # total over all of them is the quality figure the status and the badge show.
         if ok and total and len(total) > 6 and not observed and not rets.get(fn, ['r0']):     # a void C and an original that does nothing observable: nothing was compared
             covtext = '0 of %d instructions (nothing compared: no case showed a write, a call, a device access, a cache operation or a change of SR, and the C returns nothing)' % len(total)
-            results[fn] = (True, '%d cases (%s), %s' % (n, ', '.join('%d %s' % (v, k) for k, v in counts.items()), covtext))
+            results[fn] = (True, '%d cases (%s), %s%s' % (n, ', '.join('%d %s' % (v, k) for k, v in counts.items()), covtext, aside))
         if ok:
             unrun[fn] = unrun_text(total, seen)
             evidence[fn] = (start, size, cfile, counts,
-                            [c.get('about', '') for k in ('dev', 'holdout') for c in sets.get(k, [])] + ['the cases run %s' % covtext, unrun[fn]])
+                            [c.get('about', '') for k in ('dev', 'holdout') for c in sets.get(k, [])] + ['the cases run %s' % covtext, unrun[fn], aside[2:]])
             cache[key] = {'fn': fn, 'why': results[fn][1], 'covtext': covtext, 'unrun': unrun[fn]}
         report(fn)
     if any(ok for ok, _ in results.values()) and not (stem.startswith('zz_') or fuzz):

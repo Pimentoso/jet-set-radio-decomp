@@ -327,9 +327,9 @@ def flush(items,notdrawn,ri,vi,pt,order,bn):
         if not os.environ.get('GEN_KEEP'): scratch.remove_own()      # GEN_KEEP=1 leaves the scratch C to look at
     finally:
         unlock()
+size=lambda n:gen_core.SPANS[n][1]          # set before the rounds: the second-pass hint at the end reads it when no round ran
 for ri,(vi,pt) in enumerate(rounds):
     if not remaining: break
-    size=lambda n:gen_core.SPANS[n][1]
     total=sum(size(n) for n in remaining)
     note('round %d: drawing cases for %d functions, %d bytes; checked and written every %d bytes (the biggest are drawn first)'%(ri,len(remaining),total,BATCH))
     ROUND[:]=[vi,pt]
