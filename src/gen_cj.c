@@ -93,42 +93,6 @@ int FUN_8c0da0ac(void)
     return t1;
 }
 
-int kmSetCheapShadowMode(int a4)
-{
-    if ((int)a4 < 0) {
-        *(unsigned int *)0x8C2AADA0 = 0x1;
-    } else {
-        *(unsigned int *)0x8C2AADA0 = 0x0;
-    }
-    kmiWriteRegister(0x74, (((0x1 - (*(int *)0x8C2AADA0)) << 8) | (unsigned char)a4));
-    return 0x0;
-}
-
-
-int ADXT_Pause(int a4, int a5)
-{
-    int t0;
-
-    t0 = FUN_8c29c522(a4);
-    (((struct o72_uchar *)(a4))->v) = a5;
-    if ((t0 != 3) && (t0 != 4)) {
-        return t0;
-    }
-    if (a5 == 1) {
-        thunk_mwRnaSetPlaySw((*(int *)((a4 + 0xC))), 0x0);
-        t0 = 0x7A120;
-        for (;;) {
-            t0 = (t0 - 0x1);
-            if (t0 == 0) {
-                break;
-            }
-        }
-        return mwRnaAdjustBuf((*(int *)((a4 + 0xC))));
-    }
-    return thunk_mwRnaSetPlaySw((*(int *)((a4 + 0xC))), 0x1);
-}
-
-
 
 int FUN_8c0143b8(void)
 {
@@ -148,24 +112,6 @@ int FUN_8c0143b8(void)
     return 0x0;
 }
 
-
-int send_message_in_current_mode(int a4)
-{
-    register int t1;
-    register int t3;
-    register int t0;
-
-    t1 = a4;
-    for (;;) {
-        if ((*(signed char *)((t1 + 0x0))) == 0) {
-            break;
-        }
-        t3 = *(signed char *)((t1 + 0x0));
-        t1 = (t1 + 0x1);
-        t0 = (FUN_8c28eb40(t3));
-    }
-    return t0;
-}
 
 int FUN_8c02ec9c(void)
 {
@@ -187,18 +133,4 @@ int FUN_8c0ef8b8(void)
     return (FUN_8c0b408c(t0));
 }
 
-int mwRnaGetTime(int a4, int a5, int a6, int a7)
-{
-    register int t5;
-
-    if (a4 == 0) {
-        t5 = (mwRnaErrCallFunc(a4, a5, a6, a7, 0x8C2A5948));
-    } else {
-        mwlRnaAddRdPos(a4, a5, a6, a7);
-        *(unsigned int *)((a5 + 0x0)) = (((((struct o4C_int *)(a4))->v)) - (*(int *)((a4 + 0x34))));
-        t5 = mwRnaGetSfreq(a4);
-        *(unsigned int *)((a6 + 0x0)) = t5;
-    }
-    return t5;
-}
 

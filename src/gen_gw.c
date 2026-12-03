@@ -771,24 +771,6 @@ int FUN_8c05bd08(int a4, int a5)
     return 0xE0;
 }
 
-int FUN_8c29cf9a(int a4)
-{
-    register int t0;
-    register int t2;
-    register int t8;
-
-    t0 = *(int *)((a4 + 0x8));
-    t2 = FUN_8c29b95a((*(int *)((a4 + 0x4))));
-    if ((*(signed char *)((a4 + 0x6C))) == 0) {
-        FUN_8c29b8b6((*(int *)((a4 + 0x4))), 0xFFFFFFFF);
-        return ADXSTM_SetEos((*(int *)((a4 + 0x8))), 0x7FFFFFFF);
-    }
-    t8 = t2;
-    if ((int)t2 < 0) {
-        t8 = (t2 + 0x7FF);
-    }
-    return ADXSTM_Seek(t0, ((int)t8 >> 11));
-}
 
 int FUN_8c0167a0(int a4)
 {
@@ -1463,53 +1445,6 @@ int FUN_8c028430(int a4)
     return 0x8C;
 }
 
-
-
-void FUN_8c225ff4(int a4)
-{
-    int stk[2];
-    register int t1;
-    register int t4;
-    register int t8;
-    register int t11;
-    register int t6;
-
-    if (a4 != 1) {
-        if (a4 != 2) {
-            if (a4 != 3) {
-                if (a4 != 4) {
-                    t1 = (*(int *)((((int)stk + 4) + 0x0)));
-                    *(int *)((int)stk + 0) = t1;
-                    kmSetBorderColor(t1);
-                    for (;;) {
-                    }
-                }
-                t6 = 0xFFFF00FF;
-            } else {
-                *(unsigned int *)((((int)stk + 4) + 0x0)) = 0xFF00FF00;
-                t4 = (*(int *)((((int)stk + 4) + 0x0)));
-                *(int *)((int)stk + 0) = t4;
-                kmSetBorderColor(t4);
-                for (;;) {
-                }
-            }
-        } else {
-            t6 = 0xFFFF0000;
-        }
-        *(unsigned int *)((((int)stk + 4) + 0x0)) = t6;
-        t8 = (*(int *)((((int)stk + 4) + 0x0)));
-        *(int *)((int)stk + 0) = t8;
-        kmSetBorderColor(t8);
-        for (;;) {
-        }
-    }
-    *(unsigned int *)((((int)stk + 4) + 0x0)) = 0xFF0000FF;
-    t11 = (*(int *)((((int)stk + 4) + 0x0)));
-    *(int *)((int)stk + 0) = t11;
-    kmSetBorderColor(t11);
-    for (;;) {
-    }
-}
 
 int FUN_8c050440(int a4)
 {

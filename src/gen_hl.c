@@ -265,10 +265,6 @@ extern float _builtin_sqrtf(float);
 int _jtActionGet(int);
 int _jtActionGetFreeID(int, int);
 int _jtActionSetInit(int, int, int, int, int, int, int, int, int);
-static float iaFsrra(float x)
-{
-    return _builtin_fsrra(x);
-}
 int jtArcTan(float, float);
 int jtCalcPoint(int, int);
 int jtColiObjectMalloc(int, int, int, int);
@@ -1470,104 +1466,6 @@ int FUN_8c07a548(int a4)
     return 0xCC;
 }
 
-float FUN_8c279c98(int a4, int a5, int a6)
-{
-    register float u1;
-    register int t0;
-    register float u5;
-    register float u3;
-    register float u0;
-    register float u4;
-    register float u6;
-    register float u7;
-    register float u8;
-    register float u2;
-    register int t1;
-    float u11[4];
-    float u12[4];
-    float u14[4];
-    float u15[4];
-
-    t0 = (((struct o4_int *)0x8C330B60)->v);
-    u0 = (((struct o90_float *)(a4))->v);
-    u1 = (((struct o4_float *)((0x90 + a4)))->v);
-    u2 = (((struct o4_float *)(((0x90 + a4) + 0x4)))->v);
-    u3 = *(float *)((t0 + 0x0));
-    u4 = (((struct o4_float *)(t0))->v);
-    u5 = (((struct o4_float *)((t0 + 0x4)))->v);
-    t0 = (((struct o8_int *)0x8C330B60)->v);
-    u11[0] = (u0 - u3);
-    u11[1] = (u1 - u4);
-    u11[2] = (u2 - u5);
-    u11[3] = 0.0f;
-    u12[0] = (*(float *)((t0 + 0x0)));
-    u12[1] = ((((struct o4_float *)(t0))->v));
-    u12[2] = ((((struct o4_float *)((t0 + 0x4)))->v));
-    u12[3] = 0.0f;
-    u6 = _builtin_fipr(u11, u12);
-    u14[0] = (u0 - u3);
-    u14[1] = (u1 - u4);
-    u14[2] = (u2 - u5);
-    u14[3] = 0.0f;
-    u15[0] = (u0 - u3);
-    u15[1] = (u1 - u4);
-    u15[2] = (u2 - u5);
-    u15[3] = 0.0f;
-    u1 = _builtin_fipr(u14, u15);
-    u2 = (u0 - u3);
-    if ((u6 > 0.0f) && (((((struct o6C_float *)(a4))->v)) > u1)) {
-        u0 = iaFsrra(u1);
-        u3 = u1;
-        u4 = 1.0f;
-        if (u1 > ((((struct o68_float *)(a4))->v))) {
-            u5 = ((((struct o7C_float *)(a4))->v));
-            u5 = u5 + (-((((struct o78_float *)(a4))->v))) * _builtin_sqrtf(u1);
-            u3 = _builtin_sqrtf(u1);
-            u4 = u5;
-        }
-        u1 = (u6 * u0);
-        t0 = (((struct o0_int *)0x8C330B60)->v);
-        u3 = (u1 * u4);
-        u5 = ((((struct o4_float *)(t0))->v));
-        u5 = u5 + u3 * ((((struct o108_float *)(a4))->v));
-        u3 = (u1 * u4);
-        u7 = ((((struct o4_float *)((t0 + 0x4)))->v));
-        u7 = u7 + u3 * ((((struct o4_float *)((0x108 + a4)))->v));
-        u3 = (u1 * u4);
-        u8 = ((((struct o4_float *)(((t0 + 0x4) + 0x4)))->v));
-        u8 = u8 + u3 * ((((struct o4_float *)(((0x108 + a4) + 0x4)))->v));
-        *(float *)(((((((t0 + 0x4) + 0x4) + 0x4) + 0x4) - 0x4) + 0x0)) = u8;
-        t1 = *(int *)0x8C2AF1E8;
-        *(float *)((((((((t0 + 0x4) + 0x4) + 0x4) + 0x4) - 0x4) - 0x4) + 0x0)) = u7;
-        *(float *)(((((((((t0 + 0x4) + 0x4) + 0x4) + 0x4) - 0x4) - 0x4) - 0x4) + 0x0)) = u5;
-        u3 = (u1 * u4);
-        if (t1 == 0x0) {
-            u1 = (u6 * u0);
-            u5 = (u6 * u0);
-            u0 = FUN_8c279b70(((((struct o88_int *)(a4))->v)), t1, (u1 * u5));
-            t0 = (((struct o0_int *)0x8C330B60)->v);
-            u1 = (u0 * u4);
-            u5 = (*(float *)((t0 + 0x0)));
-            u5 = u5 + u1 * ((((struct o114_float *)(a4))->v));
-            u1 = (u0 * u4);
-            u6 = ((((struct o14_float *)(t0))->v));
-            u6 = u6 + u1 * ((((struct o4_float *)((0x114 + a4)))->v));
-            u1 = (u0 * u4);
-            u7 = ((((struct o4_float *)((t0 + 0x14)))->v));
-            u7 = u7 + u1 * ((((struct o4_float *)(((0x114 + a4) + 0x4)))->v));
-            u1 = (u0 * u4);
-            u8 = ((((struct o4_float *)(((t0 + 0x14) + 0x4)))->v));
-            u8 = u8 + u1 * ((((struct o4_float *)((((0x114 + a4) + 0x4) + 0x4)))->v));
-            *(float *)((((t0 + 0x4) - 0x4) + 0x0)) = u5;
-            *(float *)(((((((t0 + 0x14) + 0x4) + 0x4) + 0x4) - 0x4) + 0x0)) = u8;
-            *(float *)((((((((t0 + 0x14) + 0x4) + 0x4) + 0x4) - 0x4) - 0x4) + 0x0)) = u7;
-            *(float *)(((((((((t0 + 0x14) + 0x4) + 0x4) + 0x4) - 0x4) - 0x4) - 0x4) + 0x0)) = u6;
-            u3 = (u0 * u4);
-        }
-        u2 = u3;
-    }
-    return u2;
-}
 
 int FUN_8c0fcea8(int a4)
 {

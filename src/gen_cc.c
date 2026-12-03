@@ -415,51 +415,6 @@ int FUN_8c08ece8(int a4)
     return t2;
 }
 
-int sdMemBlkInit(int a4, int a5)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-
-    t0 = _builtin_get_imask();
-    _builtin_set_imask(0xF);
-    t1 = *(int *)0x8C2AFD50;
-    t2 = 0xD000001;
-    if (t1 == 0) {
-    } else {
-        (((struct o4C_uint *)(t1))->v) = a4;
-        (((struct o50_uint *)((*(int *)0x8C2AFD50)))->v) = a5;
-        (((struct o54_uint *)((*(int *)0x8C2AFD50)))->v) = 0x0;
-        (((struct o58_uint *)((*(int *)0x8C2AFD50)))->v) = 0x0;
-        (((struct o5C_uint *)((*(int *)0x8C2AFD50)))->v) = 0x0;
-        (((struct o64_uint *)((*(int *)0x8C2AFD50)))->v) = 0x0;
-        *(unsigned int *)0x8C35C240 = ((*(int *)0x8C2AFD50) + 0x4C);
-        memset(((((struct o4C_int *)((*(int *)0x8C2AFD50)))->v)), 0xFF, (((a5 << 2) << 2) << 2));
-        if ((int)a5 > 0) {
-            t1 = 0x0;
-            t3 = 0x0;
-            for (;;) {
-                t3 = (t3 + 0x1);
-                *(unsigned int *)(((((((struct o4C_int *)((*(int *)0x8C2AFD50)))->v)) + t1) + 0x0)) = 0x6B6C626D;
-                *(unsigned int *)(((((((struct o4C_int *)((*(int *)0x8C2AFD50)))->v)) + t1) + 0x4)) = 0x0;
-                *(unsigned int *)(((((((struct o4C_int *)((*(int *)0x8C2AFD50)))->v)) + t1) + 0x2C)) = 0xFFFFFFFF;
-                *(unsigned int *)(((((((struct o4C_int *)((*(int *)0x8C2AFD50)))->v)) + t1) + 0x30)) = 0x0;
-                t1 = (t1 + 0x40);
-                if ((int)t3 >= (int)a5) {
-                    break;
-                }
-            }
-        }
-        syG2DmaOpen(((*(int *)0x8C2AFD50) + 0x60), 0x0);
-        t2 = 0x0;
-    }
-    _builtin_set_imask(((unsigned int)(((t0 & 0xF) << 2) << 2) >> 4));
-    if (t2 != 0) {
-        sdSysErrTrap(0x8C2A00D4, t2);
-    }
-    return t2;
-}
 
 int FUN_8c01da84(int a4)
 {
@@ -855,87 +810,6 @@ int FUN_8c0f2d18(int a4)
     goto L_8C0F2DEC;
 }
 
-void SJUNI_UngetChunk(int a4, int a5, int a6, int a7)
-{
-    int t0;
-    int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-
-    if (((int)a5 >= 0) && ((int)a5 < (int)0x4)) {
-        if (((int)(*(int *)((a6 + 0x4))) > 0) && (t0 = *(int *)((a6 + 0x0)), t0 != 0)) {
-            t0 = FUN_8c220edc();
-            t4 = *(int *)((((a5 << 2) + (a4 + 0x18)) + 0x0));
-            if (((*(signed char *)((a4 + 0x5))) == 1) && ((t4 != 0) && (t1 = *(int *)((a6 + 0x0)), t2 = *(int *)((a6 + 0x4)), t3 = *(int *)((t4 + 0x8)), (t1 + t2) == t3))) {
-                *(unsigned int *)((t4 + 0x8)) = (*(int *)((a6 + 0x0)));
-                *(unsigned int *)((t4 + 0xC)) = ((*(int *)((t4 + 0xC))) + (*(int *)((a6 + 0x4))));
-            } else {
-                t1 = *(int *)((a4 + 0x14));
-                if (t1 == 0) {
-                    if ((*(int *)((a4 + 0x28))) != 0) {
-                        t2 = ((int (*)(int, int, int, int))((*(int *)((a4 + 0x28)))))((*(int *)((a4 + 0x2C))), 0xFFFFFFFD, a6, a7);
-                    }
-                } else {
-                    *(unsigned int *)((a4 + 0x14)) = (*(int *)((t1 + 0x0)));
-                    *(unsigned int *)((t1 + 0x0)) = 0x0;
-                    { struct mv2 { int w[2]; }; *(struct mv2 *)((t1 + 0x8)) = *(struct mv2 *)(a6); }
-                    *(unsigned int *)((t1 + 0x0)) = (*(int *)((((a4 + 0x18) + (a5 << 2)) + 0x0)));
-                    *(unsigned int *)((((a4 + 0x18) + (a5 << 2)) + 0x0)) = t1;
-                }
-            }
-            FUN_8c220ef4(a4, t0);
-    return;
-        }
-        return;
-    }
-    if ((*(int *)((a4 + 0x28))) != 0) {
-        ((int (*)(int, int, int, int))((*(int *)((a4 + 0x28)))))((*(int *)((a4 + 0x2C))), 0xFFFFFFFD, a6, a7);
-    return;
-    }
-}
-
-int buFbrCreateFiber(int a4, int a5, int a6, int a7)
-{
-    int stk[40];
-    register int t14;
-    register int t3;
-    register int t4;
-    register int t5;
-
-    *(unsigned int *)(((int)stk + 4)) = a5;
-    *(unsigned int *)(((int)stk + 0)) = a6;
-    memset((((int)stk + 0) + 0x8), 0x0, 0x98);
-    t3 = (((struct o208_int *)(a4))->v);
-    t14 = 0xFFFFFFFF;
-    if (((((struct o20C_int *)(a4))->v)) != t3) {
-        t4 = 0x0;
-        t5 = (0x210 + a4);
-        for (;;) {
-            if ((*(int *)((t5 + 0xC))) == 0) {
-                break;
-            }
-            t3 = 0x124;
-            t4 = (t4 + 0x1);
-            t5 = (t5 + t3);
-        }
-        *(unsigned int *)((t5 + 0x8)) = 0x0;
-        *(unsigned int *)((t5 + 0xC)) = 0x1;
-        *(unsigned int *)((t5 + 0x14)) = ((((struct o204_int *)(a4))->v));
-        *(unsigned int *)((t5 + 0x0)) = (*(int *)(((int)stk + 0)));
-        *(unsigned int *)((t5 + 0x4)) = ((unsigned int)a7 >> 2);
-        (((struct o118_uint *)(t5))->v) = 0x0;
-        *(unsigned int *)((t5 + 0x10)) = 0x0;
-        (((struct o11C_uint *)(t5))->v) = 0x0;
-        memcpy((t5 + 0x18), (0x104 + a4), 0x100);
-        setjmp((((int)stk + 0) + 0x8));
-        memcpy((t5 + 0x18), (((int)stk + 0) + 0x8), 0x100);
-        *(unsigned int *)((t5 + 0x18)) = (((((unsigned int)a7 >> 2) - 1) << 2) + (*(int *)(((int)stk + 0))));
-        *(unsigned int *)((t5 + 0x20)) = (*(int *)(((int)stk + 4)));
-        t14 = t4;
-    }
-    return t14;
-}
 
 int FUN_8c04009c(int a4)
 {

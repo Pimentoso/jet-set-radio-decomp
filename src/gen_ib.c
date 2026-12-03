@@ -309,9 +309,6 @@ float FUN_8c0476a4(int a4, int a5)
 }
 
 
-
-
-
 int FUN_8c08a9f8(int a4, int a5)
 {
     (((struct o4C_uint *)(a5))->v) = ((((struct oD4_int *)(a4))->v));
@@ -320,9 +317,6 @@ int FUN_8c08a9f8(int a4, int a5)
     (((struct o58_uint *)(a5))->v) = ((((struct oE4_int *)(a4))->v));
     return 0x58;
 }
-
-
-
 
 
 int FUN_8c0e9f74(int a4)
@@ -443,22 +437,6 @@ float FUN_8c04731c(int a4, int a5)
     return u2;
 }
 
-void FUN_8c28e626(void)
-{
-    register int t0;
-
-    *(volatile unsigned int *)0xFF00001C = 0x0;
-    t0 = 0xF4000000;
-    for (;;) {
-        *(unsigned int *)((t0 + 0x0)) = 0x0;
-        t0 = (t0 + 0x20);
-        if ((int)t0 >= (int)0xF4004000) {
-            break;
-        }
-    }
-    *(volatile unsigned int *)0xFF00001C = 0x800;
-    *(volatile unsigned int *)0xFF00001C = 0x0;
-}
 
 int FUN_8c03dc90(int a4)
 {
@@ -495,13 +473,6 @@ int FUN_8c06dacc(int a4)
     return 0x80;
 }
 
-int FUN_8c2845ac(int a4, int a5)
-{
-    register int t0;
-
-    t0 = *(int *)0x8C0000BC;
-    return ((int (*)(int, int, int, int))(t0))(a4, a5, 0x0, 0x5);
-}
 
 int FUN_8c0469a0(int a4)
 {
@@ -544,7 +515,3 @@ void FUN_8c0fd5d0(void)
     
 }
 
-int FUN_8c298700(int a4)
-{
-    return (*(int *)((a4 + 0x3C)));
-}

@@ -31,67 +31,6 @@ int sdSysErrTrap(int, int, int);
 int sdPstmGetFlg(int a4, int a5, int a6);
 int FUN_8c078c84(int a4);
 
-int sdPstmGetFlg(int a4, int a5, int a6)
-{
-    int stk[1];
-    register int t0;
-    register int t68;
-    register int t73;
-    register int t1;
-    register int t2;
-    int t3;
-
-    t0 = *(int *)0x8C2AFD50;
-    t68 = 0xD000001;
-    t73 = a6;
-    if (t0 == 0) {
-    } else {
-        t68 = 0x7000103;
-        t73 = a6;
-        if (a4 == 0) {
-        } else {
-            t68 = 0x7000203;
-            t73 = a6;
-            if (a6 == 0) {
-            } else {
-                t1 = *(signed char *)((a4 + 0x0));
-                t2 = *(int *)((t0 + 0x4));
-                t68 = 0x3000001;
-                if (((int)(signed char)a5 >= 0) && (t3 = *(signed char *)((((t1 * 0x2A0) + t2) + 0x9)), (int)t3 > (int)(signed char)a5)) {
-                    FUN_8c2a4f84(((((((struct o88_int *)(t0))->v)) + 0x1200) + ((((*(signed char *)((((signed char)a5 + (0x21C + ((t1 * 0x2A0) + t2))) + 0x0))) << 2) << 2) << 2)), ((int)stk + 0));
-                    *(unsigned int *)((a6 + 0x0)) = (unsigned char)(*(signed char *)(((int)stk + 0)));
-                    if ((*(int *)((((0x18C + ((t1 * 0x2A0) + t2)) + ((((signed char)a5 << 2) << 2) << 1)) + 0x0))) != 0) {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) | 0x4);
-                    } else {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) & 0xFFFFFFFB);
-                    }
-                    if ((*(int *)((((0x18C + ((t1 * 0x2A0) + t2)) + ((((signed char)a5 << 2) << 2) << 1)) + 0x4))) != 0) {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) | 0x10);
-                    } else {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) & 0xFFFFFFEF);
-                    }
-                    if ((*(int *)((((0x18C + ((t1 * 0x2A0) + t2)) + ((((signed char)a5 << 2) << 2) << 1)) + 0x1C))) != 0) {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) | 0x8);
-                    } else {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) & 0xFFFFFFF7);
-                    }
-                    if ((*(int *)(((((((signed char)a5 << 2) << 2) << 1) + (0x18C + ((t1 * 0x2A0) + t2))) + 0x18))) != 0) {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) | 0x20);
-                    } else {
-                        *(unsigned int *)((a6 + 0x0)) = ((*(int *)((a6 + 0x0))) & 0xFFFFFFDF);
-                    }
-                    t68 = 0x0;
-                } else {
-                    t73 = a6;
-                }
-            }
-        }
-    }
-    if (t68 != 0) {
-        sdSysErrTrap(0x8C2A2084, t68, t73);
-    }
-    return t68;
-}
 
 int FUN_8c078c84(int a4)
 {

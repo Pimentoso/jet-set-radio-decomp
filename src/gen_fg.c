@@ -160,50 +160,6 @@ int FUN_8c0d960c(int a4, int a5)
     return t69;
 }
 
-int FUN_8c29c82c(void)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-    register int t5;
-
-    t0 = syTmrGetCount();
-    FUN_8c29b864();
-    t1 = syTmrGetCount();
-    (((struct o4_uint *)0x8C2AFCF0)->v) = (syTmrDiffCount(t0, t1));
-    thunk_mwRnaExecServer();
-    t2 = syTmrGetCount();
-    (((struct o8_uint *)0x8C2AFCF0)->v) = (syTmrDiffCount(t1, t2));
-    ADXF_ExecServer();
-    t1 = syTmrGetCount();
-    (((struct oC_uint *)0x8C2AFCF0)->v) = (syTmrDiffCount(t2, t1));
-    ADXAMP_ExecServer();
-    t2 = syTmrGetCount();
-    (((struct o10_uint *)0x8C2AFCF0)->v) = (syTmrDiffCount(t1, t2));
-    t1 = 0x8C2AFD00;
-    t3 = 0x8C2AF7F8;
-    for (;;) {
-        if ((*(signed char *)((t3 + 0x0))) == 1) {
-            FUN_8c29d954(t3);
-        } else {
-            t5 = t1;
-            t4 = t3;
-        }
-        t3 = (t3 + 0x9C);
-        t1 = t5;
-        if ((unsigned int)t3 >= (unsigned int)0x8C2AFCD8) {
-            break;
-        }
-    }
-    FUN_8c29de88();
-    t1 = syTmrGetCount();
-    (((struct o14_uint *)0x8C2AFCF0)->v) = (syTmrDiffCount(t2, t1));
-    t2 = syTmrDiffCount(t0, t1);
-    (((struct o0_uint *)0x8C2AFCF0)->v) = t2;
-    return t2;
-}
 
 int FUN_8c0c4f3c(int a4)
 {

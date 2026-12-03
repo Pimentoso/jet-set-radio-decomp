@@ -131,16 +131,6 @@ float FUN_8c078010(int a4)
     return u1;
 }
 
-int kdSetBlockRead(Stk4 s)
-{
-    register int t0;
-
-    t0 = mpdrv_set_bread(s.w[0]);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
 
 int FUN_8c07e8a4(int a4)
 {
@@ -170,16 +160,6 @@ int FUN_8c09cbac(int a4)
     return t3;
 }
 
-int kdSetGetMediaInfo(int a4, int a5, int a6)
-{
-    register int t0;
-
-    t0 = mpdrv_set_getminfo(a4, a5, a6);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
 
 int FUN_8c07ee54(int a4)
 {
@@ -222,19 +202,6 @@ int FUN_8c06d600(int a4)
     return (FUN_8c03cad8(a4));
 }
 
-int gdFsFinish(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = ((int (*)(void))((*(int *)((t0 + 0x14)))))();
-        *(unsigned int *)0x8C2AF3D8 = 0x0;
-        return t1;
-    }
-    return t0;
-}
 
 int FUN_8c0a4064(int a4)
 {
@@ -267,35 +234,6 @@ int FUN_8c0fe96c(int a4)
     return 0x70;
 }
 
-int mpdrv_set_dkill_ns(int a4)
-{
-    return (mpdrv_setcmd(a4, 0x4, 0x0, 0x0, 0x0, 0x0));
-}
-
-int gdFsOpen(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x3C));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
-
-int syRtcDbgSetLogAddr(int a4, int a5)
-{
-    register int t0;
-
-    t0 = (((struct o0_int *)0x8C33CE6C)->v);
-    if ((t0 & 8) != 0) {
-        (((struct oC_uint *)0x8C33CE6C)->v) = a4;
-        (((struct o10_uint *)0x8C33CE6C)->v) = a5;
-    }
-    return t0;
-}
 
 int FUN_8c073bc0(int a4)
 {
@@ -305,27 +243,6 @@ int FUN_8c073bc0(int a4)
     return 0x8C;
 }
 
-int mpdrv_swapmode(int a4)
-{
-    (((struct o10C4_uint *)((*(int *)0x8C33AB34)))->v) = (a4 & 0x1);
-    return 0x10C4;
-}
-
-int pdGunSetFlashColor(int a4)
-{
-    return kdSetDriverMode(0x9, a4);
-}
-
-int gdFsSetGlobalErrG(int a4)
-{
-    *(unsigned int *)(((*(int *)0x8C2AF3C8) + 0x30)) = a4;
-    return 0x1;
-}
-
-int mpdrv_get_autoflash(void)
-{
-    return ((((struct oFBC_int *)((*(int *)0x8C33AB34)))->v));
-}
 
 int FUN_8c0f453c(int a4)
 {
@@ -342,10 +259,6 @@ int FUN_8c0f5150(void)
     return _jtActionGet(0x62);
 }
 
-int kdGetVersion(int a4, int a5)
-{
-    return mpdrv_get_version(a4, a5);
-}
 
 void FUN_8c031d60(void)
 {
@@ -357,7 +270,3 @@ void FUN_8c0ec208(void)
     
 }
 
-int buFbrSleepVFiber(void)
-{
-    return buFbrSleepFiber(0x1);
-}

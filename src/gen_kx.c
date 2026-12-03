@@ -169,28 +169,6 @@ int FUN_8c0948f4(int a4)
     return t6;
 }
 
-int fmMngWrite(int a4, int a5)
-{
-    register int t0;
-    int t5;
-
-    t0 = *(int *)0x8C2AF3C0;
-    if (t0 == 0) {
-        return 0xFFFFFFF5;
-    }
-    if ((*(int *)((t0 + 0x1C))) != 0) {
-        return 0xFFFFFFF7;
-    }
-    if (((int)a4 >= 0) && (t5 = *(int *)((t0 + 0x14)), (int)a4 < (int)t5)) {
-        *(unsigned int *)((t0 + 0x1C)) = 0x2;
-        *(unsigned int *)(((*(int *)0x8C2AF3C0) + 0x20)) = 0x2;
-        *(unsigned int *)(((*(int *)0x8C2AF3C0) + 0x28)) = a4;
-        *(unsigned int *)(((*(int *)0x8C2AF3C0) + 0x30)) = a5;
-        *(unsigned int *)(((*(int *)0x8C2AF3C0) + 0x24)) = 0x0;
-        return 0x0;
-    }
-    return 0xFFFFFFFB;
-}
 
 int FUN_8c08ab8c(int a4)
 {
@@ -210,23 +188,6 @@ int FUN_8c08ab8c(int a4)
     return (t0 & 0x1);
 }
 
-int FUN_8c27eace(int a4)
-{
-    register int t1;
-
-    *(unsigned int *)(((*(int *)0x8C3304AC) + 0x0)) = 0x8000;
-    t1 = *(int *)0x8C3304AC;
-    if (a4 != 1) {
-        if (a4 != 0) {
-        } else {
-            (((struct o58_uint *)(t1))->v) = 0x0;
-        }
-    } else {
-        (((struct o58_uint *)(t1))->v) = 0x1;
-    }
-    kmProcessVertexRenderState((*(int *)0x8C3304AC));
-    return kmSetVertexRenderState((*(int *)0x8C3304AC));
-}
 
 int FUN_8c0d8d24(void)
 {
@@ -258,21 +219,6 @@ int FUN_8c0f4ab0(int a4, int a5)
     return (FUN_8c0c47b4(a4, 0x19));
 }
 
-int syBtExit(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-
-    if ((unsigned char)(*(signed char *)0x8C0080FC) == 1) {
-        if ((unsigned char)(*(signed char *)0x8C0080FE) == 1) {
-            return ((int (*)(void))(0x8C008300))();
-        }
-        *(unsigned int *)0x8C000064 = 0x8C008000;
-        t0 = *(int *)0x8C0000E0;
-        return ((int (*)(int, int, int, int))(t0))(0x3, a5, a6, a7);
-    }
-    t0 = *(int *)0x8C0000E0;
-    return ((int (*)(int, int, int, int))(t0))(0x1, a5, a6, a7);
-}
 
 int FUN_8c0f49a0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
@@ -284,18 +230,6 @@ int FUN_8c0f49a0(int a4, float f4, float f5, float f6, float f7, float f8, float
     return (FUN_8c0c3fa4());
 }
 
-int mpdrv_set_dreq(int a4)
-{
-    register int t2;
-
-    if (_builtin_tas((char *)(*(int *)0x8C28AA1C)) == 0) {
-        mpdrv_dpf(0x8C2A729C);
-        return 0xFFFFFFFE;
-    }
-    t2 = mpdrv_set_dreq_ns(a4);
-    *(unsigned char *)(((*(int *)0x8C28AA1C) + 0x0)) = 0x0;
-    return t2;
-}
 
 float FUN_8c0ec178(int a4)
 {
@@ -312,32 +246,6 @@ float FUN_8c0ec178(int a4)
     return u2;
 }
 
-int gdFsCheckEof(int a4, int a5)
-{
-    if (a4 != 0) {
-        if (((((struct o4C_short *)(a4))->v)) == 0) {
-            return 0xFFFFFFF6;
-        }
-        if ((int)(*(int *)((a4 + 0x14))) >= (int)(*(int *)((a4 + 0x10)))) {
-            *(unsigned int *)((a5 + 0x0)) = 0x1;
-        } else {
-            *(unsigned int *)((a5 + 0x0)) = 0x0;
-        }
-        return 0x0;
-    }
-    return 0xFFFFFFF6;
-}
-
-int kdSetSetCondition(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-
-    t0 = mpdrv_set_setcond(a4, a5, a6, a7);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
 
 int FUN_8c0a0c48(int a4)
 {
@@ -359,15 +267,6 @@ int FUN_8c0cb6dc(int a4)
     return t0;
 }
 
-int FUN_8c23a6b2(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-
-    t0 = ((int (*)(int, int, int, int))(((((struct o0_int *)0x8C32FC34)->v))))(a4, a5, a6, a7);
-    t0 = ((int (*)(int, int, int, int))(((((struct o4_int *)0x8C32FC34)->v))))(a4, a5, a6, a7);
-    t0 = (((struct oC_int *)0x8C32FC34)->v);
-    return ((int (*)(int, int, int, int))(t0))(a4, a5, a6, a7);
-}
 
 int FUN_8c0741d8(int a4)
 {
@@ -406,32 +305,6 @@ int FUN_8c0ec1b0(int a4)
     return t1;
 }
 
-int gdFsGetErrStat(int a4)
-{
-    if (a4 != 0) {
-        if (((((struct o4C_short *)(a4))->v)) == 0) {
-            return 0x0;
-        }
-        return ((((struct o52_short *)(a4))->v));
-    }
-    return 0x0;
-}
-
-int mpdrv_set_transagain_ns(int a4)
-{
-    return (mpdrv_setcmd(a4, 0xFC, 0x0, 0x0, 0x0, 0x0));
-}
-
-void gdFsExecServer(void)
-{
-    register int t0;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        ((int (*)(void))(((((struct o48_int *)(t0))->v))))();
-    return;
-    }
-}
 
 int FUN_8c07ee84(int a4)
 {
@@ -439,52 +312,12 @@ int FUN_8c07ee84(int a4)
     return 0x7C;
 }
 
-int mpdrv_get_device(int a4)
-{
-    return (((*(int *)0x8C33AB34) + 0x28) + (a4 * 0x2C));
-}
-
-int syRtcFinish(void)
-{
-    (((struct o0_uint *)0x8C33CE68)->v) = 0x0;
-    return syChainDeleteHandler(((((struct o8_int *)0x8C33CE68)->v)));
-}
-
-int FUN_8c29b92a(int a4)
-{
-    return FUN_8c29875e((*(int *)((a4 + 0x4))));
-}
-
-int mpdrv_get_nopcount(void)
-{
-    return ((((struct o10CC_int *)((*(int *)0x8C33AB34)))->v));
-}
-
-int pdGetPeripheralInfo(int a4)
-{
-    return kdGetDeviceInfo(a4);
-}
-
-void fmMngFinish(void)
-{
-    *(unsigned int *)0x8C2AF3C0 = 0x0;
-}
 
 int FUN_8c030070(void)
 {
     return _jtActionGet(0x62);
 }
 
-void FUN_8c220cbc(int a4, int a5, int a6)
-{
-    *(unsigned int *)((a4 + 0x1C)) = a5;
-    *(unsigned int *)((a4 + 0x20)) = a6;
-}
-
-int kdGetSystemInfo(void)
-{
-    return 0x8C339038;
-}
 
 void FUN_8c03b008(void)
 {
@@ -496,7 +329,3 @@ int FUN_8c0fe3b0(void)
     return 0xFFFFFFFF;
 }
 
-int FUN_8c29875e(int a4)
-{
-    return (*(short *)((a4 + 0x1C)));
-}

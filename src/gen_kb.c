@@ -949,57 +949,6 @@ int FUN_8c020d68(int a4)
     return t0;
 }
 
-int pdExecPeripheralServerUser(void)
-{
-    register int t2;
-    int t1;
-    register int t8;
-    register int t5;
-    int t4;
-    register int t3;
-    register int t6;
-    register int t9;
-    register int t0;
-
-    t2 = 0x0;
-    for (;;) {
-        t4 = kdGetDevice(t2);
-        t5 = kdGetDeviceInfo(t2);
-        *(unsigned int *)((((t2 * 0x34) + 0x8C33AB44) + 0x30)) = t5;
-        *(unsigned int *)((((t2 * 0x34) + 0x8C33AB44) + 0x2C)) = (*(int *)((((t2 * 0x34) + 0x8C33AB44) + 0x8)));
-        *(unsigned int *)(((0x8C33B024 + (t2 << 2)) + 0x0)) = (_pd_peripheral_error(((t2 * 0x34) + 0x8C33AB44), t5, t4));
-        t6 = (int)((int)t2 % (int)0x6);
-        if (t6 == 0) {
-            if ((((*(int *)((t5 + 0x0))) & 33) != 0) && ((t0 = *(signed char *)((t4 + 0x2)), t0 == 0) && (t1 = *(signed char *)((t4 + 0x4)), (unsigned char)t1 == 8))) {
-                _pd_peripheral_set_id(((t2 * 0x34) + 0x8C33AB44), t5);
-                t3 = (FUN_8c28af1c(((t2 * 0x34) + 0x8C33AB44), t4, t2));
-            } else {
-                t3 = (_pd_peripheral_set_null(((t2 * 0x34) + 0x8C33AB44)));
-            }
-            *(unsigned int *)((((t2 * 0x34) + 0x8C33AB44) + 0xC)) = (~(*(int *)((((t2 * 0x34) + 0x8C33AB44) + 0x8))));
-            if ((*(int *)0x8C33B084) == 0) {
-                t4 = *(int *)((((t2 * 0x34) + 0x8C33AB44) + 0x2C));
-                t8 = *(int *)((((t2 * 0x34) + 0x8C33AB44) + 0x8));
-                *(unsigned int *)((((t2 * 0x34) + 0x8C33AB44) + 0x10)) = (t8 & (t4 ^ t8));
-                t9 = ((t4 ^ t8) & (*(int *)((((t2 * 0x34) + 0x8C33AB44) + 0xC))));
-            } else {
-                t4 = *(int *)((((t2 * 0x34) + 0x8C33AB44) + 0x2C));
-                t8 = *(int *)((((t2 * 0x34) + 0x8C33AB44) + 0x8));
-                *(unsigned int *)((((t2 * 0x34) + 0x8C33AB44) + 0x10)) = (t8 | ((t4 ^ t8) ^ 0xFFFFFFFF));
-                t9 = (((t4 ^ t8) ^ 0xFFFFFFFF) | (*(int *)((((t2 * 0x34) + 0x8C33AB44) + 0xC))));
-            }
-            *(unsigned int *)((((t2 * 0x34) + 0x8C33AB44) + 0x14)) = t9;
-        } else {
-            *(unsigned int *)((((t2 * 0x34) + 0x8C33AB44) + 0x24)) = (t5 + 0x14);
-            t3 = t6;
-        }
-        t2 = (t2 + 0x1);
-        if ((int)t2 >= (int)0x18) {
-            break;
-        }
-    }
-    return t3;
-}
 
 int FUN_8c081d78(int a4)
 {
@@ -1252,35 +1201,6 @@ int FUN_8c09c04c(int a4)
     return t21;
 }
 
-int pdInitPeripheralEx(int a4, int a5, int a6, int a7, int a8)
-{
-    register int t4;
-
-    (((struct o0_uint *)0x8C33B084)->v) = a4;
-    (((struct o4_uint *)0x8C33AB38)->v) = 0x0;
-    (((struct o0_uint *)0x8C33AB38)->v) = 0x1;
-    (((struct o8_uint *)0x8C33AB38)->v) = 0x0;
-    memset(0x8C33AB44, 0x0, 0x4E0);
-    if ((a7 != 0) && (a6 != 0)) {
-        (((struct o4_uint *)0x8C33AB38)->v) = 0x1;
-        kdInitSystemEx(a5, a6, a7, a8);
-    }
-    t4 = 0x0;
-    for (;;) {
-        *(unsigned int *)((((t4 * 0x34) + 0x8C33AB44) + 0x30)) = (kdGetDeviceInfo(t4));
-        _pd_peripheral_set_null(((t4 * 0x34) + 0x8C33AB44));
-        *(unsigned int *)(((t4 << 2) + 0x8C33B024)) = 0x0;
-        *(unsigned char *)((0x8C33B08A + t4)) = 0x0;
-        *(unsigned char *)((t4 + 0x8C33B0A2)) = 0x0;
-        t4 = (t4 + 0x1);
-        if ((int)t4 >= (int)0x18) {
-            break;
-        }
-    }
-    (((struct o4_uchar *)0x8C33B084)->v) = 0xC0;
-    (((struct o5_uchar *)0x8C33B084)->v) = 0xA0;
-    return 0x8C33B089;
-}
 
 float FUN_8c0842e0(int a4, int a5, int a6, int a7)
 {
@@ -1461,32 +1381,6 @@ int FUN_8c014d60(int a4)
     return 0xA8;
 }
 
-int gdFsGetTocG(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-
-    t0 = gdFsReopenHn((*(int *)(((*(int *)0x8C2AF3C8) + 0x14))), 0x0, 0x0, 0x0);
-    if (t0 == 0) {
-        return 0xFFFFFFF3;
-    }
-    t1 = _builtin_get_imask();
-    _builtin_set_imask(0xF);
-    t2 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)(((*(int *)0x8C2AF3C8) + 0xC))) + 0x38)))))(a4, a5, a6, a7);
-    if (t2 != 0) {
-        *(unsigned int *)((t0 + 0x3C)) = t2;
-        (((struct o50_ushort *)(t0))->v) = 0x4;
-        *(unsigned int *)(((*(int *)((t0 + 0x0))) + 0x1C)) = t0;
-    }
-    _builtin_set_imask(t1);
-    t1 = 0xFFFFFFF3;
-    if (t2 == 0) {
-    } else {
-        return (gdFsWaitCompleteReq(t0));
-    }
-    return t1;
-}
 
 int FUN_8c042ce8(int a4, int a5, int a6, int a7, float f4)
 {
@@ -1517,68 +1411,6 @@ int FUN_8c042ce8(int a4, int a5, int a6, int a7, float f4)
     return (((int (*)(int, int, int, int))(t1))(a4, a5, a6, a7));
 }
 
-int mpdrv_frame_recv_main(int a4)
-{
-    register int t0;
-    register int t2;
-    register int t1;
-    register int t4;
-    register int t3;
-    register int t5;
-    register int t6;
-    register int t7;
-    register int t8;
-    register int t9;
-
-    t0 = a4;
-    t1 = 0x0;
-    for (;;) {
-        if ((int)t1 >= (int)0x4) {
-            break;
-        }
-        t2 = 0x8C2A72E0;
-        t3 = 0xF90;
-        t4 = (*(int *)(((t1 << 2) + t2)));
-        t2 = (*(int *)0x8C33AB34);
-        t3 = (t3 + t2);
-        t4 = (t4 + t3);
-        if ((*(signed char *)((t4 + 0x0))) != 0) {
-            t4 = 0x8C289F76;
-            t0 = t1;
-            t2 = (mpdrv_check_port(t0));
-            t0 = t1;
-            t5 = 0x0;
-            t0 = (t0 << 1);
-            t0 = (t0 + (t1 << 2));
-            t6 = t0;
-            t7 = t0;
-            for (;;) {
-                t2 = (*(int *)0x8C33AB34);
-                t4 = (*(signed char *)((((0xF90 + t2) + t6) + 0x0)));
-                if (t4 != 0) {
-                    t0 = t7;
-                    t2 = (mpdrv_make_devicedata(t0, t1));
-                } else {
-                    t8 = t4;
-                    t9 = t0;
-                }
-                t5 = (t5 + 0x1);
-                t4 = t8;
-                t0 = t9;
-                t7 = (t7 + 0x1);
-                t6 = (t6 + 0x1);
-                if ((int)t5 >= (int)0x6) {
-                    break;
-                }
-            }
-        } else {
-            t2 = t3;
-        }
-        t3 = t2;
-        t1 = (t1 + 0x1);
-    }
-    return 0x0;
-}
 
 int FUN_8c0871c0(int a4, int a5)
 {
@@ -1693,22 +1525,6 @@ int FUN_8c03d334(int a4)
     return 0x78;
 }
 
-float FUN_8c29c770(int a4, int a5, int a6, int a7)
-{
-    int t0;
-    register int t1;
-    register float u0;
-
-    t1 = FUN_8c29c522(a4);
-    u0 = 0.0f;
-    if (((int)t1 >= (int)0x2) && (t0 = *(int *)((a4 + 0x14)), t0 != 0)) {
-        t0 = *(int *)((a4 + 0x14));
-        t1 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x24)))))(t0, 0x1, a6, a7);
-        t0 = FUN_8c29c5fe(a4);
-        u0 = ((float)(((((int)((int)t1 / (int)((((t0 << 2) << 1) + t0) << 1))) << 2) << 2) << 1) / (float)(FUN_8c29c5e0(a4)));
-    }
-    return u0;
-}
 
 int FUN_8c09bfd0(int a4)
 {
@@ -1735,54 +1551,6 @@ int FUN_8c09bfd0(int a4)
     return t13;
 }
 
-int FUN_8c29dfec(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-
-    if (a4 == 0) {
-        t0 = ((int (*)(int, int, int, int, int))(FUN_8c29e4d4))(a4, a5, a6, a7, 0x8C2A8F14);
-        return 0xFFFFFFFF;
-    }
-    t0 = 0x0;
-    for (;;) {
-        if ((*(int *)((((t0 * 0x2C) + (a4 + 0x34)) + 0x0))) != a5) {
-            t0 = (t0 + 0x1);
-            if ((int)t0 >= (int)0x10) {
-                break;
-            }
-            continue;
-        }
-        break;
-    }
-    if (t0 == 16) {
-        t1 = ((int (*)(int, int, int, int, int, int))(FUN_8c29e4d4))(a4, t0, 0x2C, 0x10, 0x8C2A8F7C, a5);
-        return 0xFFFFFFFF;
-    }
-    return (*(int *)((((t0 * 0x2C) + (a4 + 0x34)) + 0x24)));
-}
-
-int syRtcAicaGetCount(int a4)
-{
-    int stk[5];
-    register int t0;
-    register int t1;
-    register int t2;
-
-    *(unsigned int *)(((int)stk + 0)) = a4;
-    t0 = syG2Read(0xA0710000, (((int)stk + 0) + 0xC), 0x4, 0x2, 0x1, 0x1);
-    if (t0 != 0) {
-        return 0xFFFFFFFF;
-    }
-    t1 = *(int *)(((int)stk + 0));
-    *(unsigned int *)(((int)stk + 8)) = (((int)stk + 0) + 0xC);
-    t2 = *(int *)(((((int)stk + 0) + 0xC) + 0x0));
-    *(unsigned int *)(((int)stk + 4)) = ((((int)stk + 0) + 0xC) + 0x4);
-    *(unsigned int *)((t1 + 0x0)) = (((t2 << 16) & 0xFFFF0000) | (unsigned short)(*(int *)((((((int)stk + 0) + 0xC) + 0x4) + 0x0))));
-    syRtcDbgWriteLog((*(int *)(((*(int *)(((int)stk + 8))) + 0x0))));
-    syRtcDbgWriteLog((*(int *)(((*(int *)(((int)stk + 4))) + 0x0))));
-    return 0x0;
-}
 
 int FUN_8c0994e8(int a4)
 {
@@ -1806,25 +1574,6 @@ int FUN_8c0994e8(int a4)
     return t9;
 }
 
-int FUN_8c28c9a2(int a4, int a5)
-{
-    register int t6;
-
-    t6 = 0x8;
-    if ((unsigned short)a5 != 0) {
-        t6 = 0x20;
-        if ((unsigned short)a5 != 1) {
-            t6 = 0x200;
-            if ((unsigned short)a5 != 3) {
-                t6 = 0x800;
-                if ((unsigned short)a5 != 4) {
-                    t6 = 0x80;
-                }
-            }
-        }
-    }
-    return ((((int)((unsigned int)a4 / (unsigned int)0x64)) * t6) + ((int)((unsigned int)(((int)((unsigned int)a4 % (unsigned int)0x64)) * t6) / (unsigned int)0x64)));
-}
 
 int FUN_8c0e5de0(int a4)
 {

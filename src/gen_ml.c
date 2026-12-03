@@ -155,26 +155,6 @@ int FUN_8c28d800(void);
 void FUN_8c0ae6dc(void);
 int gdFsLoadDirFastG(int a4, int a5);
 
-int pdVmsLcdIsReady(int a4)
-{
-    int stk[5];
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-    register int t4;
-    register int t5;
-    register int t6;
-    int t7;
-
-    *(unsigned int *)(((int)stk + 0)) = a4;
-    t0 = kdGetDeviceInfo(a4);
-    t1 = kdDevGetLCDInfo((((int)stk + 0) + 0x4), t0);
-    if (((int)t1 >= 0) && ((t2 = *(int *)((t0 + 0x0)), t2 == 14) && ((t3 = *(short *)(((int)stk + 4)), (unsigned short)t3 == 1) && ((t4 = *(short *)(((int)stk + 6)), (unsigned short)t4 == 0xC0) && ((t5 = *(short *)(((int)stk + 8)), (unsigned short)t5 == 1) && ((t6 = *(signed char *)(((int)stk + 10)), t6 == 0) && (t7 = *(signed char *)(((int)stk + 11)), t7 == 0))))))) {
-        return 0x1;
-    }
-    return 0x0;
-}
 
 int FUN_8c099218(int a4)
 {
@@ -297,76 +277,6 @@ int FUN_8c0fef8c(int a4)
     return t8;
 }
 
-int gdFsSeek(int a4, int a5, int a6)
-{
-    register int t6;
-    register int t4;
-
-    if (a4 != 0) {
-        if (((((struct o4C_short *)(a4))->v)) == 0) {
-            return 0xFFFFFFF6;
-        }
-        t4 = *(int *)((a4 + 0x10));
-        switch (a6) {
-        case 0:
-            t6 = a5;
-            break;
-        case 1:
-            t6 = ((*(int *)((a4 + 0x14))) + a5);
-            break;
-        case 2:
-            t6 = (a5 + t4);
-            break;
-        default:
-            return 0xFFFFFFF0;
-        }
-        if (((int)t6 >= 0) && ((int)t6 <= (int)t4)) {
-            *(unsigned int *)((a4 + 0x14)) = t6;
-            return 0x0;
-        }
-        return 0xFFFFFFEF;
-    }
-    return 0xFFFFFFF6;
-}
-
-int pdVmsLcdWrite1(int a4, int a5)
-{
-    register int t0;
-
-    t0 = pdVmsLcdIsReady(a4);
-    if (t0 == 0) {
-        return 0xFFFFFFFE;
-    }
-    t0 = kdSetBlockWrite(a4, 0x4, 0x0, 0x0, 0x0, a5, 0x30);
-    if ((int)t0 < 0) {
-        return 0xFFFFFFFF;
-    }
-    return 0x0;
-}
-
-int pdExitPeripheral(void)
-{
-    register int t8;
-    register int t7;
-    register int t9;
-
-    if ((*(int *)0x8C33AB3C) != 0) {
-        kdExitSystem();
-    }
-    memset(0x8C33AB44, 0x0, 0x4E0);
-    t7 = 0x8C33B024;
-    t8 = 0x8C33AB44;
-    for (;;) {
-        t9 = _pd_peripheral_set_null(t8);
-        t8 = (t8 + 0x34);
-        *(unsigned int *)((t7 + 0x0)) = 0x0;
-        t7 = (t7 + 0x4);
-        if ((unsigned int)t8 >= (unsigned int)0x8C33B024) {
-            break;
-        }
-    }
-    return t9;
-}
 
 int FUN_8c0996f8(int a4)
 {
@@ -427,43 +337,6 @@ int FUN_8c093af4(int a4, float f4)
     return (FUN_8c093e3c(a4, f4));
 }
 
-int pdVibGetInfo(int a4, int a5)
-{
-    int stk[4];
-    register int t1;
-    register int t2;
-
-    *(unsigned int *)(((int)stk + 4)) = a4;
-    *(unsigned int *)(((int)stk + 0)) = a5;
-    t1 = kdGetDeviceInfo((*(int *)(((int)stk + 4))));
-    t2 = kdDevGetVibrationInfo((((int)stk + 0) + 0x8), t1);
-    if ((int)t2 < 0) {
-        return 0xFFFFFFFE;
-    }
-    *(unsigned char *)(((*(int *)(((int)stk + 0))) + 0x0)) = (*(int *)(((int)stk + 8)));
-    *(unsigned char *)(((*(int *)(((int)stk + 0))) + 0x1)) = (*(signed char *)(((int)stk + 12)));
-    return 0x0;
-}
-
-int syCblCheckBroadcast(int a4, int a5, int a6)
-{
-    register int t2;
-    register int t8;
-
-    FUN_8c287728(0x0, a5, a6);
-    t2 = *(signed char *)(((FUN_8c287750()) + 0xC));
-    t8 = 0x1;
-    if (t2 != 49) {
-        t8 = 0x2;
-        if (t2 != 50) {
-            t8 = 0x3;
-            if (t2 != 51) {
-                return 0x0;
-            }
-        }
-    }
-    return t8;
-}
 
 int FUN_8c0a7c04(int a4)
 {
@@ -482,33 +355,6 @@ int FUN_8c0a7c04(int a4)
     return t3;
 }
 
-int FUN_8c28b3e0(int a4)
-{
-    register int t0;
-    register int t1;
-
-    if (a4 != 0) {
-        if (a4 != 6) {
-            if (a4 != 12) {
-                t0 = a4;
-                if (a4 != 18) {
-                } else {
-                    t0 = (kdSetGunTrigger(0x3));
-                }
-                t1 = t0;
-            } else {
-                t1 = (kdSetGunTrigger(0x2));
-            }
-            t0 = t1;
-        } else {
-            t0 = (kdSetGunTrigger(0x1));
-        }
-        return t0;
-    } else {
-        return (kdSetGunTrigger(0x0));
-    }
-    return t1;
-}
 
 int FUN_8c08db20(int a4)
 {
@@ -549,65 +395,6 @@ int FUN_8c03da68(int a4, float f4, float f5, float f6, float f7, float f8, float
     return FUN_8c052acc(a4, 0x0, f4, f5, f6, f7, f8, f9, f10, f11);
 }
 
-int mpdrv_set_end(void)
-{
-    register int t2;
-
-    if (_builtin_tas((char *)(*(int *)0x8C28AA1C)) == 0) {
-        mpdrv_dpf(0x8C2A729C);
-        return 0xFFFFFFFE;
-    }
-    t2 = mpdrv_set_end_ns();
-    *(unsigned char *)(((*(int *)0x8C28AA1C) + 0x0)) = 0x0;
-    return t2;
-}
-
-int FUN_8c29b0c2(int a4, int a5, int a6, int a7)
-{
-    FUN_8c29dde0(((((struct o94_int *)(a4))->v)), a5, a6, a7);
-    FUN_8c29aff8(a4, a5);
-    FUN_8c29c910(a4, 0x1);
-    return FUN_8c29b01e(a4);
-}
-
-int kdSetDeviceRequest(int a4)
-{
-    register int t0;
-
-    t0 = mpdrv_set_dreq(a4);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
-
-int syTmrInit(void)
-{
-    register int t0;
-
-    *(volatile unsigned char *)0xFFD80000 = 0x0;
-    t0 = *(volatile signed char *)0xFFD80004;
-    *(volatile unsigned char *)0xFFD80004 = (t0 & 0xFE);
-    *(volatile unsigned short *)0xFFD80010 = 0x2;
-    *(volatile unsigned int *)0xFFD80008 = 0xFFFFFFFF;
-    *(volatile unsigned int *)0xFFD8000C = 0xFFFFFFFF;
-    t0 = *(volatile signed char *)0xFFD80004;
-    *(volatile unsigned char *)0xFFD80004 = (t0 | 0x1);
-    return (t0 | 0x1);
-}
-
-int mpdrv_set_ft4ctrl_ns(int a4, int a5)
-{
-    int stk[4];
-    register int t1;
-
-    *(unsigned int *)(((int)stk + 12)) = a5;
-    *(unsigned int *)(((int)stk + 8)) = 0x10;
-    *(int *)((int)stk + 4) = 0x1;
-    t1 = (*(int *)(((int)stk + 12)));
-    *(int *)((int)stk + 0) = t1;
-    return (mpdrv_setcmd(a4, 0xF, (((int)stk + 0) + 0x8), 0x1, t1, 0x1));
-}
 
 int FUN_8c0433e4(int a4)
 {
@@ -625,16 +412,6 @@ int FUN_8c06cf6c(int a4)
     return 0x218;
 }
 
-void FUN_8c24cc9c(int a4, int a5, int a6, int a7)
-{
-    if ((*(int *)((a4 + 0x4))) != 0) {
-        if (((*(int *)((a4 + 0x0))) & 8) == 0) {
-            ((int (*)(int, int, int, int))((*(int *)0x8C32FC50)))((*(int *)((a4 + 0x4))), a5, a6, a7);
-    return;
-        }
-        return;
-    }
-}
 
 int FUN_8c08dba0(int a4)
 {
@@ -657,31 +434,6 @@ int FUN_8c014e10(int a4)
     return 0xA8;
 }
 
-int gdFsDaStop(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o64_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
-
-int gdFsCreateHn(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x38));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 int FUN_8c09a6a0(int a4)
 {
@@ -697,13 +449,6 @@ int FUN_8c09a6a0(int a4)
     return t1;
 }
 
-int syCblCheckCable(void)
-{
-    register int t0;
-
-    t0 = syCblCheckCableType();
-    return (0x3 & ((unsigned int)t0 >> 8));
-}
 
 int FUN_8c09a548(int a4)
 {
@@ -712,11 +457,6 @@ int FUN_8c09a548(int a4)
     return 0x116;
 }
 
-void kdGetGunPosition(int a4, int a5)
-{
-    *(unsigned int *)((a4 + 0x0)) = ((((struct o0_int *)0x8C3392D4)->v));
-    *(unsigned int *)((a5 + 0x0)) = ((((struct o4_int *)0x8C3392D4)->v));
-}
 
 int FUN_8c0edc1c(int a4)
 {
@@ -724,11 +464,6 @@ int FUN_8c0edc1c(int a4)
     return 0x90;
 }
 
-int mpdrv_rootplay(int a4)
-{
-    (((struct o10DC_uint *)((*(int *)0x8C33AB34)))->v) = a4;
-    return 0x10DC;
-}
 
 int FUN_8c08da14(int a4, int a5, int a6, int a7)
 {
@@ -745,25 +480,9 @@ int FUN_8c0743bc(int a4)
     return FUN_8c06dbec((*(int *)((a4 + 0x4))));
 }
 
-int FUN_8c284fa4(int a4, int a5)
-{
-    return FUN_8c2845e8(a4, a5);
-}
-
-int FUN_8c28d800(void)
-{
-    register int t0;
-
-    t0 = *(volatile int *)0xFF00001C;
-    return t0;
-}
 
 void FUN_8c0ae6dc(void)
 {
     
 }
 
-int gdFsLoadDirFastG(int a4, int a5)
-{
-    return gdFsLoadDirG(a4, a5);
-}

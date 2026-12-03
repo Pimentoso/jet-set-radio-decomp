@@ -80,20 +80,3 @@ int FUN_8c08eb38(int a4)
     return t1;
 }
 
-int sdMidiOpenPort(int a4)
-{
-    register int t9;
-
-    t9 = 0xD000001;
-    if ((*(int *)0x8C2AFD50) == 0) {
-    } else {
-        t9 = 0x0;
-        if (a4 != 0) {
-            t9 = (sdModuleOpenPort(a4, 0x4944494D));
-        }
-    }
-    if (t9 != 0) {
-        sdSysErrTrap(0x8C2A1174, t9);
-    }
-    return t9;
-}

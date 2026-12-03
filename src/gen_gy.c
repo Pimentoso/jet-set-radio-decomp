@@ -561,7 +561,6 @@ int FUN_8c0ed94c(int a4)
 }
 
 
-
 int FUN_8c018fc4(int a4)
 {
     (((struct o6C_uint *)(a4))->v) = 0x4A;
@@ -621,19 +620,12 @@ int FUN_8c0ed910(int a4)
     return (FUN_8c0ed990(a4));
 }
 
-int FUN_8c2a3d22(int a4, int a5, int a6, int a7)
-{
-    sdMemBlkSetRealUseCallback((*(int *)((a4 + 0x8))), (*(int *)(((*(int *)((a4 + 0x8))) + 0x14))), (*(int *)(((*(int *)((a4 + 0x8))) + 0x18))), a7);
-    return (sdMemBlkExecuteCallback((*(int *)((a4 + 0x8)))));
-}
 
 int FUN_8c05d85c(int a4, int a5)
 {
     (((struct o6C_uint *)(a4))->v) = (_jtSndActSeSet(0x0, a4, ((*(int *)((a4 + 0x18))) + 0x74C), 0x10, a5, 0xFFFFFFFF));
     return 0x6C;
 }
-
-
 
 
 int FUN_8c0b0e28(int a4)
@@ -985,16 +977,12 @@ int FUN_8c0fd16c(int a4)
 }
 
 
-
-
-
 int FUN_8c0dff7c(int a4)
 {
     njControl3D(0x0);
     njSetTexture(((((struct oB0_int *)(a4))->v)));
     return (FUN_8c296076(((((struct oAC_int *)(a4))->v))));
 }
-
 
 
 int FUN_8c04e3b0(int a4)
@@ -1017,15 +1005,6 @@ int FUN_8c051288(int a4, int a5, int a6, int a7)
     }
     return ((int (*)(int, int, int, int))(0x8C051344))(a4, a5, a6, a7);
 }
-
-
-
-
-
-
-
-
-
 
 
 int FUN_8c06dae4(int a4)
@@ -1063,20 +1042,6 @@ int FUN_8c0dd7a0(int a4)
     return (FUN_8c06fef8((unsigned short)((((struct o7A_short *)(a4))->v))));
 }
 
-int FUN_8c27d8aa(void)
-{
-    register int t0;
-    register int t2;
-
-    (((struct o0_uint *)0x8C32FFC4)->v) = 0x0;
-    (((struct o8_uint *)0x8C32FFC4)->v) = 0x1;
-    t0 = *(int *)0x8C2AF194;
-    t2 = 0x8C32FFCC;
-    if (t0 != 0) {
-        t2 = (((int (*)(void))(t0))());
-    }
-    return t2;
-}
 
 int FUN_8c02112c(int a4)
 {
@@ -1130,11 +1095,6 @@ int FUN_8c0468ec(int a4)
     FUN_8c0da66c(((((struct o70_int *)(a4))->v)));
     return (FUN_8c0da66c(((((struct o74_int *)(a4))->v))));
 }
-
-
-
-
-
 
 
 int FUN_8c0e79a8(int a4, int a5, int a6, int a7)
@@ -1258,13 +1218,6 @@ int FUN_8c0f00cc(int a4)
     return 0x70;
 }
 
-int FUN_8c2983e4(int a4, int a5, int a6, int a7)
-{
-    *(unsigned int *)((a5 + 0x0)) = ((((struct o9C_int *)(a4))->v));
-    *(unsigned int *)((a6 + 0x0)) = (((((struct o40_int *)(a4))->v)) - ((((struct o9C_int *)(a4))->v)));
-    *(unsigned int *)((a7 + 0x0)) = ((*(int *)((a4 + 0x18))) - ((((struct o98_int *)(a4))->v)));
-    return (*(int *)((a4 + 0x3C)));
-}
 
 int FUN_8c0174d0(void)
 {
@@ -1386,23 +1339,6 @@ int FUN_8c1008a4(int a4)
     FUN_8c0c2c34((*(int *)((a4 + 0x4))));
     *(unsigned int *)((((((struct oB0_int *)(a4))->v)) + 0x30)) = 0x0;
     return 0x0;
-}
-
-int FUN_8c285636(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t5;
-    register int t6;
-    int t1;
-
-    t0 = *(int *)((a4 + 0x1C));
-    t5 = 0x0;
-    t6 = 0x0;
-    if ((t0 != 0) && (t1 = *(int *)((t0 + 0x2C)), t1 != 0)) {
-        t5 = (*(int *)((t0 + 0x2C)));
-        t6 = (*(int *)((t0 + 0x30)));
-    }
-    return ((int (*)(int, int, int, int))(0x8C2845AC))(t5, t6, t0, a7);
 }
 
 
@@ -1635,17 +1571,6 @@ int FUN_8c0ff8f0(int a4)
     return 0x74;
 }
 
-int FUN_8c23a696(int a4)
-{
-    return FUN_8c27bdb0((a4 + 0x14), ((*(int *)((a4 + 0x0))) & 0x20));
-}
-
-int FUN_8c298402(int a4, int a5, int a6)
-{
-    (((struct o9C_uint *)(a4))->v) = (((((struct o9C_int *)(a4))->v)) + a6);
-    (((struct o98_uint *)(a4))->v) = (((((struct o98_int *)(a4))->v)) + a6);
-    return 0x98;
-}
 
 int FUN_8c03bac4(int a4, int a5)
 {
@@ -1709,16 +1634,6 @@ int FUN_8c0d0918(void)
     return FUN_8c0badd0(30.0f, 10.0f, 30.0f);
 }
 
-int FUN_8c285650(int a4)
-{
-    register int t0;
-
-    t0 = *(int *)((a4 + 0x20));
-    if (t0 != 1) {
-        return gdFsExecServerG();
-    }
-    return t0;
-}
 
 int FUN_8c07061c(int a4)
 {
@@ -1740,38 +1655,12 @@ int FUN_8c0fde60(int a4, int a5, int a6, int a7)
     return FUN_8c27f20e(0xFFFFFFFF, 0x0, a6, a7);
 }
 
-int FUN_8c23a67e(int a4)
-{
-    return FUN_8c27bdb0((a4 + 0x14), 0x0);
-}
-
-int FUN_8c23a68a(int a4)
-{
-    return FUN_8c27bdb0((a4 + 0x14), 0x1);
-}
 
 int FUN_8c042268(int a4)
 {
     return FUN_8c0361dc(((((struct o94_int *)(a4))->v)));
 }
 
-int FUN_8c23a674(int a4)
-{
-    return njTranslateEx((a4 + 0x8));
-}
-
-int FUN_8c23a6a8(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
-{
-    return FUN_8c27c48c((a4 + 0x20));
-}
-
-int FUN_8c290878(int a4, int a5)
-{
-    register int t0;
-
-    t0 = *(short *)(((a4 + a5) + 0x0));
-    return (unsigned short)((((unsigned int)t0) & 0xFFFF0000) | ((((unsigned int)t0) & 0xFF) << 8) | ((((unsigned int)t0) >> 8) & 0xFF));
-}
 
 int FUN_8c0160c0(int a4, int a5, int a6, int a7)
 {
@@ -1869,25 +1758,6 @@ int FUN_8c102600(int a4)
     return 0x6C;
 }
 
-void FUN_8c27d8cc(void)
-{
-    *(unsigned int *)0x8C32FFC8 = 0x0;
-}
-
-void FUN_8c27da66(int a4)
-{
-    *(unsigned int *)((a4 + 0x4)) = (*(int *)0x8C32FFD0);
-}
-
-int FUN_8c290882(int a4, int a5)
-{
-    return (unsigned short)(*(short *)(((a4 + a5) + 0x0)));
-}
-
-void FUN_8c29088a(int a4, int a5, int a6)
-{
-    *(unsigned short *)(((a4 + a5) + 0x0)) = ((((unsigned int)a6) & 0xFFFF0000) | ((((unsigned int)a6) & 0xFF) << 8) | ((((unsigned int)a6) >> 8) & 0xFF));
-}
 
 int FUN_8c016794(int a4)
 {
@@ -2022,20 +1892,6 @@ int FUN_8c0eed28(int a4)
     return FUN_8c0c2c34((*(int *)((a4 + 0x4))));
 }
 
-void FUN_8c226032(int a4)
-{
-    *(unsigned int *)((a4 + 0x4)) = 0x1;
-}
-
-void FUN_8c27d8d4(int a4)
-{
-    *(unsigned int *)0x8C32FE48 = a4;
-}
-
-void FUN_8c290892(int a4, int a5, int a6)
-{
-    *(unsigned short *)(((a4 + a5) + 0x0)) = a6;
-}
 
 void FUN_8c017108(void)
 {
@@ -2587,53 +2443,4 @@ void FUN_8c102608(void)
     
 }
 
-void FUN_8c21deee(void)
-{
-    for (;;) {
-    }
-}
 
-void FUN_8c225fb2(void)
-{
-    
-}
-
-void FUN_8c225fb6(void)
-{
-    
-}
-
-void FUN_8c225fba(void)
-{
-    
-}
-
-void FUN_8c225fe0(void)
-{
-    
-}
-
-void FUN_8c225fe4(void)
-{
-    
-}
-
-void FUN_8c225fe8(void)
-{
-    
-}
-
-void FUN_8c225fec(void)
-{
-    
-}
-
-void FUN_8c225ff0(void)
-{
-    
-}
-
-void FUN_8c279c94(void)
-{
-    
-}

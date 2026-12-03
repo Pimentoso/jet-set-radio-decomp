@@ -372,19 +372,3 @@ int FUN_8c0b84fc(int a4, int a5)
     return t0;
 }
 
-int syG2FifoWaitEmpty(void)
-{
-    int stk[1];
-    register int t2;
-
-    for (;;) {
-        FUN_8c28d0c4(((int)stk + 0));
-        if ((*(int *)(((int)stk + 0))) != 1) continue;
-        t2 = *(int *)0x8C2AF408;
-        (((struct o10C_uint *)(t2))->v) = (((((struct o10C_int *)(t2))->v)) + 0x1);
-        if ((*(int *)(((int)stk + 0))) == 1) {
-            break;
-        }
-    }
-    return 0x0;
-}

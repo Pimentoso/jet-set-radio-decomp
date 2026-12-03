@@ -260,33 +260,6 @@ int FUN_8c0ecfec(int a4)
     return (FUN_8c0ed4d4(a4));
 }
 
-void syHwFinish(void)
-{
-    register int t0;
-
-    t0 = _builtin_get_imask();
-    _builtin_set_imask(0xF);
-    FUN_8c28f8ba();
-    syHwCacheFinish();
-    _builtin_set_imask(t0);
-}
-
-int FUN_8c29c71c(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-
-    if ((*(int *)((a4 + 0x14))) != 0) {
-        t0 = *(int *)((a4 + 0x14));
-        t1 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x24)))))(t0, 0x1, a6, a7);
-        t0 = t1;
-        if ((int)t1 < 0) {
-            t0 = (t1 + 0x7FF);
-        }
-        return ((int)t0 >> 11);
-    }
-    return 0x0;
-}
 
 int FUN_8c0e0d60(int a4)
 {
@@ -304,10 +277,6 @@ int FUN_8c0e0d60(int a4)
     return t0;
 }
 
-int syTmrCountToMicro(int a4)
-{
-    return (((((((int)((unsigned int)a4 / (unsigned int)0x64)) << 2) << 2) << 2) << 1) + ((int)((unsigned int)((((((int)((unsigned int)a4 % (unsigned int)0x64)) << 2) << 2) << 2) << 1) / (unsigned int)0x64)));
-}
 
 int FUN_8c09a560(int a4)
 {
@@ -375,16 +344,6 @@ int FUN_8c089afc(int a4)
     return 0x6C;
 }
 
-int kdSetDeviceReset(int a4)
-{
-    register int t0;
-
-    t0 = mpdrv_set_dreset(a4);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
 
 int FUN_8c06cfbc(int a4)
 {
@@ -395,17 +354,6 @@ int FUN_8c06cfbc(int a4)
     return 0x218;
 }
 
-int pdGunEnter(int a4)
-{
-    register int t2;
-
-    if (a4 != 0) {
-        kdSetDriverMode(0x8, a4);
-        t2 = kdSetDriverMode(0x9, 0xFFFFFFFF);
-        *(unsigned int *)0x8C33AB40 = a4;
-    }
-    return t2;
-}
 
 int FUN_8c09a3b0(int a4)
 {
@@ -430,14 +378,6 @@ int FUN_8c06d01c(int a4)
     return 0x218;
 }
 
-int FUN_8c284faa(int a4)
-{
-    int stk[2];
-
-    *(unsigned int *)((((int)stk + 0) + 0x0)) = a4;
-    *(unsigned int *)((((int)stk + 0) + 0x4)) = 0x0;
-    return (FUN_8c284548(0x1B, ((int)stk + 0)));
-}
 
 int FUN_8c09a658(int a4)
 {
@@ -469,31 +409,6 @@ float FUN_8c072f38(int a4)
     return t0;
 }
 
-int gdFsDaGetInfo(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o70_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
-
-int gdFsLoadDirFast(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x24));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 int FUN_8c0ed128(int a4)
 {
@@ -507,26 +422,12 @@ int FUN_8c043378(int a4)
     return 0x1;
 }
 
-int kdGetDeviceInfo(int a4)
-{
-    return (mpdrv_get_deviceinfo(a4));
-}
-
-int pdGetPeripheral(int a4)
-{
-    return ((a4 * 0x34) + 0x8C33AB44);
-}
 
 int FUN_8c0f4480(void)
 {
     return njSetBackColor(0xFF000000, 0xFF000000, 0xFF000000);
 }
 
-int mpdrv_gunmode(int a4)
-{
-    (((struct oFAC_uint *)((*(int *)0x8C33AB34)))->v) = a4;
-    return 0xFAC;
-}
 
 int FUN_8c0edbc0(int a4)
 {
@@ -544,22 +445,9 @@ int FUN_8c089b88(int a4)
     return FUN_8c0b408c(a4);
 }
 
-int gdFsInit(int a4, int a5, int a6, int a7)
-{
-    return gdFsInitOvl(a4, a5, a6, a7);
-}
-
-void FUN_8c29ae34(int a4)
-{
-    *(unsigned int *)0x8C2AFCDC = a4;
-}
 
 void FUN_8c0b0130(void)
 {
     
 }
 
-int mpdrv_set_hreset(int a4)
-{
-    return mpdrv_set_hreset_ns(a4);
-}

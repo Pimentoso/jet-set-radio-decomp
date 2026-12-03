@@ -224,21 +224,6 @@ int FUN_8c08428c(int a4, int a5, int a6, int a7)
     return t1;
 }
 
-int syCblCheck(void)
-{
-    register int t0;
-    int t1;
-
-    t0 = syCblCheckCable();
-    t1 = syCblCheckBroadcast();
-    if (t0 == 0) {
-        return 0x1;
-    }
-    if ((t1 != 1) && (t1 != 3)) {
-        return 0x0;
-    }
-    return 0x2;
-}
 
 int FUN_8c073604(int a4)
 {
@@ -267,16 +252,6 @@ int FUN_8c095328(int a4)
     return 0xF0;
 }
 
-void gdFsEntryErrFuncAllG(int a4, int a5)
-{
-    register int t0;
-
-    t0 = _builtin_get_imask();
-    _builtin_set_imask(0xF);
-    *(unsigned int *)(((*(int *)0x8C2AF3C8) + 0x24)) = a4;
-    *(unsigned int *)(((*(int *)0x8C2AF3C8) + 0x28)) = a5;
-    _builtin_set_imask(t0);
-}
 
 int FUN_8c093488(int a4)
 {
@@ -297,23 +272,6 @@ int FUN_8c093488(int a4)
     return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
 }
 
-int FUN_8c27ecaa(int a4)
-{
-    register int t1;
-
-    *(unsigned int *)(((*(int *)0x8C3304AC) + 0x0)) = 0x200;
-    t1 = *(int *)0x8C3304AC;
-    if (a4 != 1) {
-        if (a4 != 0) {
-        } else {
-            (((struct o40_uint *)(t1))->v) = 0x0;
-        }
-    } else {
-        (((struct o40_uint *)(t1))->v) = 0x1;
-    }
-    kmProcessVertexRenderState((*(int *)0x8C3304AC));
-    return kmSetVertexRenderState((*(int *)0x8C3304AC));
-}
 
 int FUN_8c1055dc(int a4, int a5)
 {
@@ -395,40 +353,6 @@ int FUN_8c0f510c(int a4, int a5)
     return (FUN_8c0c47b4(a4, 0x19));
 }
 
-int FUN_8c29a81c(void)
-{
-    register int t0;
-    register int t3;
-    register int t5;
-    register int t2;
-    register int t1;
-    register int t4;
-    register int t6;
-
-    t0 = 0x8C3471D0;
-    t1 = 0x8C3471D0;
-    t2 = 0x8C3471D0;
-    t3 = 0x8C3471D0;
-    for (;;) {
-        t5 = *(signed char *)((t3 + 0x0));
-        t4 = t5;
-        if (t5 == 1) {
-            t0 = t2;
-            t4 = (ADXF_Close(t0));
-        } else {
-            t5 = t0;
-            t6 = t1;
-        }
-        t3 = (t3 + 0x30);
-        t0 = t5;
-        t1 = t6;
-        t2 = (t2 + 0x30);
-        if ((unsigned int)t3 >= (unsigned int)0x8C3474D0) {
-            break;
-        }
-    }
-    return t4;
-}
 
 int FUN_8c0f4ffc(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
@@ -440,18 +364,6 @@ int FUN_8c0f4ffc(int a4, float f4, float f5, float f6, float f7, float f8, float
     return (FUN_8c0c40c4());
 }
 
-int mpdrv_set_dkill(int a4)
-{
-    register int t2;
-
-    if (_builtin_tas((char *)(*(int *)0x8C28AA1C)) == 0) {
-        mpdrv_dpf(0x8C2A729C);
-        return 0xFFFFFFFE;
-    }
-    t2 = mpdrv_set_dkill_ns(a4);
-    *(unsigned char *)(((*(int *)0x8C28AA1C) + 0x0)) = 0x0;
-    return t2;
-}
 
 int FUN_8c0f4eb8(int a4, int a5, int a6, int a7)
 {
@@ -462,28 +374,6 @@ int FUN_8c0f4eb8(int a4, int a5, int a6, int a7)
     return (FUN_8c059910(a4));
 }
 
-int ovGetLibTbl(int a4)
-{
-    register int t7;
-
-    if (((((struct o0_int *)0x8C00FFF0)->v)) == 0) {
-        ovInit(0x8C00FC00, 0x78);
-    }
-    t7 = (((struct o0_int *)0x8C00FFF0)->v);
-    *(unsigned int *)((a4 + 0x0)) = ((((struct o4_int *)0x8C00FFF0)->v));
-    return t7;
-}
-
-int kdSetTransmitAgain(int a4)
-{
-    register int t0;
-
-    t0 = mpdrv_set_transagain(a4);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
 
 int FUN_8c0adae4(int a4)
 {
@@ -496,24 +386,6 @@ int FUN_8c0adae4(int a4)
     return (FUN_8c06fef8(((((struct o74_int *)(a4))->v))));
 }
 
-int FUN_8c27ea3a(int a4)
-{
-    *(unsigned int *)(((*(int *)0x8C3304AC) + 0x0)) = 0x10000;
-    (((struct o5C_uint *)((*(int *)0x8C3304AC)))->v) = a4;
-    kmProcessVertexRenderState((*(int *)0x8C3304AC));
-    return kmSetVertexRenderState((*(int *)0x8C3304AC));
-}
-
-int FUN_8c2850ea(int a4, int a5, int a6, int a7)
-{
-    int stk[4];
-
-    *(unsigned int *)((((int)stk + 0) + 0x0)) = a4;
-    *(unsigned int *)((((int)stk + 0) + 0x4)) = a5;
-    *(unsigned int *)((((int)stk + 0) + 0x8)) = a6;
-    *(unsigned int *)((((int)stk + 0) + 0xC)) = a7;
-    return (FUN_8c284548(0x24, ((int)stk + 0)));
-}
 
 int FUN_8c081ae8(int a4)
 {
@@ -529,13 +401,6 @@ int FUN_8c081ae8(int a4)
     return t3;
 }
 
-int FUN_8c29c640(int a4)
-{
-    if ((int)(*(signed char *)((a4 + 0x1))) >= (int)0x2) {
-        return FUN_8c29b97e((*(int *)((a4 + 0x4))));
-    }
-    return 0x0;
-}
 
 int FUN_8c0f4af4(int a4)
 {
@@ -545,35 +410,6 @@ int FUN_8c0f4af4(int a4)
     return (FUN_8c03c56c(t0, a4));
 }
 
-int gdFsGetGlobalErr(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o4C_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
-
-void ovLockCs(int a4)
-{
-    *(unsigned int *)((a4 + 0x0)) = (_builtin_get_imask());
-    _builtin_set_imask(0xF);
-}
-
-void gdFsEntryErrFuncAll(void)
-{
-    register int t0;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        ((int (*)(void))(((((struct o74_int *)(t0))->v))))();
-    return;
-    }
-}
 
 int FUN_8c09a788(int a4)
 {
@@ -582,60 +418,16 @@ int FUN_8c09a788(int a4)
     return FUN_8c09ad5c(a4);
 }
 
-int mpdrv_ischanged(int a4)
-{
-    return (unsigned char)(*(signed char *)(((mpdrv_get_device(a4)) + 0xC)));
-}
-
-int FUN_8c29b942(int a4)
-{
-    return FUN_8c298762((*(int *)((a4 + 0x4))));
-}
-
-int mpdrv_speed(int a4)
-{
-    (((struct o10D0_uint *)((*(int *)0x8C33AB34)))->v) = a4;
-    return 0x10D0;
-}
-
-void pdSetThreshold(int a4, int a5)
-{
-    (((struct o0_uchar *)0x8C33B088)->v) = a4;
-    (((struct o1_uchar *)0x8C33B088)->v) = a5;
-}
-
-int gdFsGetGlobalErrG(void)
-{
-    return (*(int *)(((*(int *)0x8C2AF3C8) + 0x30)));
-}
 
 int FUN_8c03a588(void)
 {
     return _jtActionGet(0x62);
 }
 
-void FUN_8c220fd8(int a4, int a5, int a6)
-{
-    *(unsigned int *)((a4 + 0x28)) = a5;
-    *(unsigned int *)((a4 + 0x2C)) = a6;
-}
-
-int kdGetGunLatchedPort(void)
-{
-    return (*(int *)0x8C3392CC);
-}
 
 void FUN_8c03b00c(void)
 {
     
 }
 
-int FUN_8c21dfb0(int a4)
-{
-    return (*(int *)((a4 + 0x8)));
-}
 
-int FUN_8c298762(int a4)
-{
-    return (*(int *)((a4 + 0x20)));
-}

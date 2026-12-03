@@ -159,30 +159,6 @@ int FUN_8c0ce228(void)
     return t24;
 }
 
-int njGetSurfacePvr(int a4, int a5, int a6)
-{
-    int stk[5];
-    register int t0;
-    register int t12;
-    int t4;
-
-    *(unsigned int *)(((int)stk + 12)) = a5;
-    *(unsigned int *)(((int)stk + 16)) = a6;
-    t0 = _njLoadPvrHeader((((int)stk + 0) + 0x4), (((int)stk + 0) + 0x8), ((int)stk + 0), a6);
-    if ((int)t0 < 0) {
-        return t0;
-    }
-    if (((*(int *)(((int)stk + 0))) == 0xE00) && (t4 = *(int *)(((int)stk + 12)), (t4 & 0x400000) != 0)) {
-        *(unsigned int *)(((int)stk + 0)) = ((unsigned char)(*(int *)(((int)stk + 0))) | 0xF00);
-    }
-    t12 = FUN_8c272fa0((a4 + 0x4), (*(int *)(((int)stk + 4))), (*(int *)(((int)stk + 8))), (*(int *)(((int)stk + 0))));
-    if (t12 != 0) {
-        *(unsigned int *)0x8C32FFA4 = 0x6;
-        return 0xFFFFFFFA;
-    }
-    *(unsigned int *)((a4 + 0x4)) = ((*(int *)((a4 + 0x4))) | ((((*(int *)(((int)stk + 0))) << 16) & 0xFFFF0000) | (unsigned short)(*(int *)((a4 + 0x4)))));
-    return 0x1;
-}
 
 int FUN_8c042f4c(int a4)
 {

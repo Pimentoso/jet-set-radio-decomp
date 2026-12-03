@@ -15,10 +15,6 @@ int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(float, float, float, float, float, float, float, float);
 extern float _builtin_fipr(float *, float *);
 extern void _builtin_ftrv(float *, float *);
-static float iaFsrra(float x)
-{
-    return _builtin_fsrra(x);
-}
 int njMultiMatrix(int, int);
 int njUnitMatrix(int);
 int syMalloc(int, int, int);
@@ -26,88 +22,6 @@ float njCalcVector(int a4, int a5, int a6, float f4, float f5, float f6, float f
 int FUN_8c0b4180(int a4, int a5, int a6);
 int FUN_8c0b3bf4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 
-float njCalcVector(int a4, int a5, int a6, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
-{
-    register float u0;
-    register float u1;
-    register float u2;
-    register float u4;
-    register float u5;
-    register float u6;
-    register float u9;
-    float u3[4];
-    float u7[4];
-    float u8[4];
-    float u13[4];
-    float u14[4];
-    float u19[4];
-    float u20[4];
-    float u37[4];
-    float u38[4];
-
-    u0 = *(float *)((a5 + 0x0));
-    u1 = (((struct o4_float *)(a5))->v);
-    u2 = (((struct o4_float *)((a5 + 0x4)))->v);
-    if (a4 == 0) {
-        u3[0] = u0;
-        u3[1] = u1;
-        u3[2] = u2;
-        u3[3] = 0.0f;
-        _builtin_ftrv(u3, u3);
-        u4 = u3[0];
-        u5 = u3[1];
-        u6 = u3[2];
-    } else {
-        u7[0] = u0;
-        u7[1] = u1;
-        u7[2] = u2;
-        u7[3] = 0.0f;
-        u8[0] = (*(float *)((a4 + 0x0)));
-        u8[1] = ((((struct o10_float *)(a4))->v));
-        u8[2] = ((((struct o20_float *)(a4))->v));
-        u8[3] = 0.0f;
-        u13[0] = u0;
-        u13[1] = u1;
-        u13[2] = u2;
-        u13[3] = 0.0f;
-        u14[0] = ((((struct o4_float *)(a4))->v));
-        u14[1] = ((((struct o14_float *)(a4))->v));
-        u14[2] = ((((struct o24_float *)(a4))->v));
-        u14[3] = 0.0f;
-        u19[0] = u0;
-        u19[1] = u1;
-        u19[2] = u2;
-        u19[3] = 0.0f;
-        u20[0] = ((((struct o8_float *)(a4))->v));
-        u20[1] = ((((struct o18_float *)(a4))->v));
-        u20[2] = ((((struct o28_float *)(a4))->v));
-        u20[3] = 0.0f;
-        u4 = (_builtin_fipr(u7, u8));
-        u5 = (_builtin_fipr(u13, u14));
-        u6 = (_builtin_fipr(u19, u20));
-    }
-    u0 = u4;
-    u1 = u5;
-    u2 = u6;
-    if ((*(int *)0x8C330A38) != 0) {
-        u37[0] = u4;
-        u37[1] = u5;
-        u37[2] = u6;
-        u37[3] = 0.0f;
-        u38[0] = u4;
-        u38[1] = u5;
-        u38[2] = u6;
-        u38[3] = 0.0f;
-        u9 = iaFsrra((_builtin_fipr(u37, u38)));
-        u0 = (u4 * u9);
-        u1 = (u5 * u9);
-        u2 = (u6 * u9);
-    }
-    *(float *)((((a6 + 0xC) - 0x4) + 0x0)) = u2;
-    *(float *)(((((a6 + 0xC) - 0x4) - 0x4) + 0x0)) = u1;
-    *(float *)((((((a6 + 0xC) - 0x4) - 0x4) - 0x4) + 0x0)) = u0;
-    return u0;
-}
 
 int FUN_8c0b4180(int a4, int a5, int a6)
 {

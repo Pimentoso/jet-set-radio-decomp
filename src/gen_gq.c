@@ -326,48 +326,6 @@ int FUN_8c102698(int a4, float f4, float f5, float f6, float f7, float f8, float
     return t31;
 }
 
-float FUN_8c239904(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-    register int t0;
-    register int t1;
-    register int t2;
-    register float u5;
-    register int t7;
-    register float u10;
-    register float u14;
-    register float u17;
-    register float u19;
-    register float u23;
-    register float u27;
-
-    { struct mv2 { int w[2]; }; *(struct mv2 *)(((int)stk + 0)) = *(struct mv2 *)(0x8C2A6648); }
-    t0 = (int)((unsigned int)(a5 + 0x1) % (unsigned int)a6);
-    t1 = *(int *)(((((a5 << 2) << 2) + a4) + 0x0));
-    t2 = *(int *)(((a4 + ((t0 << 2) << 2)) + 0x0));
-    u5 = (float)(t2 - t1);
-    if (0.0f > (float)(t2 - t1)) {
-        u5 = ((float)(t2 - t1) + 4.2949673e+09f);
-    }
-    (((struct o4_float *)(((int)stk + 0)))->v) = u5;
-    t7 = *(int *)(((((a5 << 2) << 2) + a4) + 0x0));
-    u10 = (float)t7;
-    if ((int)t7 < 0) {
-        u10 = ((float)t7 + 4.2949673e+09f);
-    }
-    u14 = *(float *)0x8C330644;
-    u17 = *(float *)((((int)stk + 0) + (((((int)((*(int *)(((a4 + ((t0 << 2) << 2)) + 0x0))) - t7) > 0)) ? 1 : 0) << 2)));
-    u19 = ((float)(*(int *)(((a4 + ((t0 << 2) << 2)) + 0x4))) * ((u14 - u10) / u17));
-    u19 = u19 + ((1.0f - ((u14 - u10) / u17))) * (float)(*(int *)(((((a5 << 2) << 2) + a4) + 0x4)));
-    *(unsigned int *)((a7 + 0x0)) = (int)u19;
-    u23 = ((float)(*(int *)(((a4 + ((t0 << 2) << 2)) + 0x8))) * ((u14 - u10) / u17));
-    u23 = u23 + ((1.0f - ((u14 - u10) / u17))) * (float)(*(int *)(((((a5 << 2) << 2) + a4) + 0x8)));
-    *(unsigned int *)((a7 + 0x4)) = (int)u23;
-    u27 = ((float)(*(int *)(((a4 + ((t0 << 2) << 2)) + 0xC))) * ((u14 - u10) / u17));
-    u27 = u27 + ((1.0f - ((u14 - u10) / u17))) * (float)(*(int *)(((((a5 << 2) << 2) + a4) + 0xC)));
-    *(unsigned int *)((a7 + 0x8)) = (int)u27;
-    return (1.0f - ((u14 - u10) / u17));
-}
 
 int FUN_8c0dc6c4(int a4)
 {
@@ -1496,48 +1454,6 @@ int FUN_8c036344(int a4)
     return 0xA0;
 }
 
-float FUN_8c239856(int a4, int a5, int a6, int a7)
-{
-    int stk[2];
-    register int t0;
-    register int t1;
-    register int t2;
-    register float u6;
-    register int t8;
-    register float u11;
-    register float u15;
-    register float u16;
-    register float u20;
-    register float u24;
-    register float u28;
-
-    { struct mv2 { int w[2]; }; *(struct mv2 *)(((int)stk + 0)) = *(struct mv2 *)(0x8C2A6640); }
-    t0 = (int)((unsigned int)(a5 + 0x1) % (unsigned int)a6);
-    t1 = *(int *)(((((a5 << 2) << 2) + a4) + 0x0));
-    t2 = *(int *)(((a4 + ((t0 << 2) << 2)) + 0x0));
-    u6 = (float)(t2 - t1);
-    if (0.0f > (float)(t2 - t1)) {
-        u6 = ((float)(t2 - t1) + (*(float *)0x8C2399D8));
-    }
-    (((struct o4_float *)(((int)stk + 0)))->v) = u6;
-    t8 = *(int *)(((((a5 << 2) << 2) + a4) + 0x0));
-    u11 = (float)t8;
-    if ((int)t8 < 0) {
-        u11 = ((float)t8 + 4.2949673e+09f);
-    }
-    u15 = *(float *)0x8C330644;
-    u16 = *(float *)((((int)stk + 0) + (((((int)((*(int *)(((a4 + ((t0 << 2) << 2)) + 0x0))) - t8) > 0)) ? 1 : 0) << 2)));
-    u20 = (((((struct o4_float *)((a4 + ((t0 << 2) << 2))))->v)) * ((u15 - u11) / u16));
-    u20 = u20 + ((1.0f - ((u15 - u11) / u16))) * ((((struct o4_float *)((((a5 << 2) << 2) + a4)))->v));
-    *(float *)((a7 + 0x0)) = u20;
-    u24 = (((((struct o8_float *)((a4 + ((t0 << 2) << 2))))->v)) * ((u15 - u11) / u16));
-    u24 = u24 + ((1.0f - ((u15 - u11) / u16))) * ((((struct o8_float *)((((a5 << 2) << 2) + a4)))->v));
-    (((struct o4_float *)(a7))->v) = u24;
-    u28 = (((((struct oC_float *)((a4 + ((t0 << 2) << 2))))->v)) * ((u15 - u11) / u16));
-    u28 = u28 + ((1.0f - ((u15 - u11) / u16))) * ((((struct oC_float *)((((a5 << 2) << 2) + a4)))->v));
-    (((struct o8_float *)(a7))->v) = u28;
-    return (1.0f - ((u15 - u11) / u16));
-}
 
 int FUN_8c051afc(int a4, float f4, float f5, float f6)
 {
@@ -1609,43 +1525,6 @@ int FUN_8c0f5328(int a4)
     return t22;
 }
 
-int FUN_8c29b504(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-
-    t0 = *(int *)((a4 + 0xC));
-    t1 = 0x0;
-    for (;;) {
-        t2 = FUN_8c29870e((*(int *)((a4 + 0x4))));
-        if ((int)t1 >= (int)t2) {
-            break;
-        }
-        t2 = t1;
-        t2 = (t2 << 2);
-        t2 = (t2 + (a4 + 0xC));
-        t2 = (*(int *)((t2 + 0x0)));
-        t3 = ((int (*)(int, int, int, int))((*(int *)(((*(int *)((t2 + 0x0))) + 0x18)))))(t2, 0x0, 0x4000, (((t1 << 2) << 1) + (a4 + 0x1C)));
-        t1 = (t1 + 0x1);
-    }
-    *(unsigned int *)((a5 + 0x0)) = ((unsigned int)((*(int *)((a4 + 0x1C))) - (FUN_8c21e31a(t0))) >> 1);
-    t0 = *(int *)((a4 + 0x20));
-    t1 = *(int *)((a4 + 0x38));
-    t2 = t1;
-    if ((int)((unsigned int)t0 >> 1) < (int)t1) {
-        t2 = ((unsigned int)t0 >> 1);
-    }
-    *(unsigned int *)((a6 + 0x0)) = t2;
-    if ((int)(*(int *)((a4 + 0x3C))) >= 0) {
-        *(unsigned int *)((a7 + 0x0)) = ((*(int *)((a4 + 0x3C))) - ((((struct o40_int *)(a4))->v)));
-    } else {
-        *(unsigned int *)((a7 + 0x0)) = 0x1FFFFFFF;
-    }
-    t0 = *(int *)((a4 + 0x4));
-    return ((int (*)(int, int, int, int))(0x8C298700))(t0, t1, a6, a7);
-}
 
 int FUN_8c0451f8(int a4, int a5)
 {

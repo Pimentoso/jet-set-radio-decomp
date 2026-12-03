@@ -234,24 +234,6 @@ int FUN_8c0fb214(int a4)
     return 0x188;
 }
 
-int FUN_8c288b48(int a4, int a5, int a6, int a7, int a8)
-{
-    register int t2;
-
-    if (_builtin_tas((char *)(*(int *)0x8C28AA1C)) == 0) {
-        mpdrv_dpf(a4, a5, a6, a7, 0x8C2A71A8);
-        return 0xFFFFFFFE;
-    }
-    t2 = mpdrv_set_setcond_ns(a4, a5, a6, a7);
-    if ((int)t2 > 0) {
-        kdSetCallback(a4, a8, t2);
-    }
-    *(unsigned char *)(((*(int *)0x8C28AA1C) + 0x0)) = 0x0;
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t2;
-}
 
 int FUN_8c0a1a68(int a4)
 {
@@ -498,26 +480,6 @@ int FUN_8c0998bc(int a4)
     return t5;
 }
 
-int ovSearchLib(int a4)
-{
-    int stk[2];
-    register int t1;
-    register int t0;
-
-    *(unsigned int *)(((int)stk + 0)) = a4;
-    t0 = ovGetLibTbl((((int)stk + 0) + 0x4));
-    t1 = 0x0;
-    for (;;) {
-        if ((int)t1 >= (int)(*(int *)((t0 + 0x0)))) {
-            return 0xFFFFFFFD;
-        }
-        if ((*(int *)(((int)stk + 0))) == (*(int *)(((((t1 << 2) << 1) + (t0 + 0x8)) + 0x0)))) {
-            break;
-        }
-        t1 = (t1 + 0x1);
-    }
-    return t1;
-}
 
 int FUN_8c09a5c4(int a4)
 {
@@ -542,38 +504,6 @@ int FUN_8c09a5c4(int a4)
     return t1;
 }
 
-int FUN_8c27ed30(int a4)
-{
-    register int t1;
-
-    *(unsigned int *)(((*(int *)0x8C3304AC) + 0x0)) = 0x800;
-    t1 = *(int *)0x8C3304AC;
-    if (a4 != 1) {
-        if (a4 != 0) {
-        } else {
-            (((struct o48_uint *)(t1))->v) = 0x0;
-        }
-    } else {
-        (((struct o48_uint *)(t1))->v) = 0x1;
-    }
-    kmProcessVertexRenderState((*(int *)0x8C3304AC));
-    return kmSetVertexRenderState((*(int *)0x8C3304AC));
-}
-
-void gdFsEntryTrEndFunc(int a4, int a5, int a6, int a7)
-{
-    register int t2;
-
-    if (a4 != 0) {
-        if (((((struct o4C_short *)(a4))->v)) != 0) {
-            t2 = _builtin_get_imask();
-            _builtin_set_imask(0xF);
-            *(unsigned int *)((a4 + 0x2C)) = a5;
-            *(unsigned int *)((a4 + 0x30)) = a6;
-            _builtin_set_imask(t2);
-        }
-    }
-}
 
 int FUN_8c0a5eec(int a4, int a5)
 {
@@ -600,62 +530,6 @@ int FUN_8c02fe80(int a4, float f4, float f5, float f6, float f7, float f8, float
     return (FUN_8c0c3fa4());
 }
 
-int mpdrv_set_getlerr_ns(int a4, int a5, int a6, int a7, int a8)
-{
-    int stk[4];
-
-    *(unsigned int *)((((int)stk + 8) + 0x0)) = a5;
-    *(unsigned int *)((((int)stk + 8) + 0x4)) = ((((a6 << 16) << 8) | (a7 << 16)) | a8);
-    *(int *)((int)stk + 4) = 0x0;
-    *(int *)((int)stk + 0) = 0x0;
-    return (mpdrv_setcmd(a4, 0xD, ((int)stk + 8), 0x2, 0x0, 0x0));
-}
-
-int FUN_8c24cce4(void)
-{
-    register int t0;
-    register int t2;
-
-    t0 = (((struct o0_int *)0x8C330654)->v);
-    (((struct o4_uint *)0x8C330654)->v) = t0;
-    (((struct o8_uint *)0x8C330654)->v) = (t0 + 0x8);
-    (((struct o14_uint *)0x8C330654)->v) = 0x0;
-    t2 = ((int (*)(void))((*(int *)0x8C32FC58)))();
-    (((struct o0_uint *)0x8C330654)->v) = (t0 + 0x10);
-    return t2;
-}
-
-int FUN_8c29db86(float f4, float f5, float f6, float f7, float f8, float f9, float f10)
-{
-    register int t0;
-    register int t1;
-    register int t3;
-
-    t0 = 0x8C34DB58;
-    for (;;) {
-        t1 = *(int *)((t0 + 0x0));
-        t3 = t1;
-        if (t1 == 1) {
-            t3 = (ADXPD_ExecHndl(t0));
-        }
-        t0 = (t0 + 0x34);
-        if ((unsigned int)t0 >= (unsigned int)0x8C34DCF8) {
-            break;
-        }
-    }
-    return t3;
-}
-
-int mpdrv_set_getminfo_ns(int a4, int a5, int a6)
-{
-    int stk[4];
-
-    *(unsigned int *)((((int)stk + 8) + 0x0)) = a5;
-    *(unsigned int *)((((int)stk + 8) + 0x4)) = ((a6 << 16) << 8);
-    *(int *)((int)stk + 4) = 0x0;
-    *(int *)((int)stk + 0) = 0x0;
-    return (mpdrv_setcmd(a4, 0xA, ((int)stk + 8), 0x2, 0x0, 0x0));
-}
 
 int FUN_8c0ed0f8(int a4)
 {
@@ -672,16 +546,6 @@ int FUN_8c0ed0f8(int a4)
     return FUN_8c0ed140(a4);
 }
 
-int FUN_8c285048(int a4, int a5, int a6)
-{
-    int stk[4];
-
-    *(unsigned int *)((((int)stk + 0) + 0x0)) = a4;
-    *(unsigned int *)((((int)stk + 0) + 0x4)) = a5;
-    *(unsigned int *)((((int)stk + 0) + 0x8)) = a6;
-    *(unsigned int *)((((int)stk + 0) + 0xC)) = 0x0;
-    return (FUN_8c284548(0x15, ((int)stk + 0)));
-}
 
 int FUN_8c01d76c(int a4)
 {
@@ -719,39 +583,6 @@ int FUN_8c014e80(int a4)
     return t1;
 }
 
-int FUN_8c284e76(int a4, int a5)
-{
-    int stk[2];
-
-    *(unsigned int *)((((int)stk + 0) + 0x0)) = a4;
-    *(unsigned int *)((((int)stk + 0) + 0x4)) = a5;
-    return (FUN_8c284548(0x1C, ((int)stk + 0)));
-}
-
-int gdFsGetFileSctSize(int a4, int a5)
-{
-    if (a4 != 0) {
-        if (((((struct o4C_short *)(a4))->v)) == 0) {
-            return 0x0;
-        }
-        *(unsigned int *)((a5 + 0x0)) = (*(int *)((a4 + 0x10)));
-        return 0x1;
-    }
-    return 0x0;
-}
-
-int gdFsOpenRange(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o44_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 int FUN_8c09a5a8(int a4)
 {
@@ -767,25 +598,6 @@ int FUN_8c09a5a8(int a4)
     return t1;
 }
 
-int mpdrv_memset_l(int a4, int a5, int a6)
-{
-    register int t0;
-    register int t1;
-
-    if ((int)a6 > 0) {
-        t0 = a4;
-        t1 = 0x0;
-        for (;;) {
-            t1 = (t1 + 0x1);
-            *(unsigned int *)((t0 + 0x0)) = a5;
-            t0 = (t0 + 0x4);
-            if ((int)t1 >= (int)a6) {
-                break;
-            }
-        }
-    }
-    return a6;
-}
 
 int FUN_8c0e3fbc(int a4)
 {
@@ -793,10 +605,6 @@ int FUN_8c0e3fbc(int a4)
     return 0x7C;
 }
 
-int mpdrv_get_timeout(void)
-{
-    return (unsigned short)(short)((unsigned int)((((struct o10C0_int *)((*(int *)0x8C33AB34)))->v)) >> 16);
-}
 
 int FUN_8c07354c(int a4)
 {
@@ -810,47 +618,15 @@ int FUN_8c028ffc(void)
     return ((*(int *)0x8C110734) + 0x280);
 }
 
-int mpdrv_debugmode(int a4)
-{
-    (((struct o10C8_uint *)((*(int *)0x8C33AB34)))->v) = a4;
-    return 0x10C8;
-}
-
-int syMalloc(void)
-{
-    register int t1;
-
-    t1 = *(int *)(((*(int *)0x8C33E2F8) + 0x0));
-    return ((int (*)(void))(t1))();
-}
-
-int gdFsGetSysHnG(void)
-{
-    return (*(int *)(((*(int *)0x8C2AF3C8) + 0x14)));
-}
 
 int FUN_8c06d5bc(int a4)
 {
     return FUN_8c01d81c(a4);
 }
 
-void FUN_8c278572(int a4)
-{
-    *(unsigned int *)0x8C32FE2C = a4;
-}
-
-int pdGunCheck(void)
-{
-    return kdGetDriverMode(0x8);
-}
 
 int FUN_8c043480(void)
 {
     return 0x0;
 }
 
-void FUN_8c220f0a(void)
-{
-    for (;;) {
-    }
-}

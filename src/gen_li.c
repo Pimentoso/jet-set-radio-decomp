@@ -227,11 +227,6 @@ int _jtActionGet(int);
 int _jtActionSet(int, int, int, int, int, int, int, int);
 int gdFsGet1DirEnt(int, int);
 int gdFsReadWG(int, int, int);
-#pragma inline_asm(iaOcbi)
-static void iaOcbi(void *p)
-{
-    .DATA.W H'0493
-}
 int jtColiMoveGroundMalloc(int);
 int jtColiObjectMalloc(int, int, int, int);
 int jtZeroMemory(int, int);
@@ -1064,88 +1059,6 @@ int FUN_8c088ddc(int a4)
     return t27;
 }
 
-int gdFsGetDirEnt(int a4, int a5, int a6, int a7)
-{
-    int stk[3];
-    register int t7;
-    register int t4;
-    register int t6;
-    register int t3;
-    register int t5;
-    register int t12;
-    register int t15;
-    register int t27;
-    register int t8;
-    int t9;
-    int t17;
-    register int t23;
-    int t24;
-    register int t25;
-    int t26;
-
-    *(unsigned int *)(((int)stk + 4)) = a4;
-    *(unsigned int *)(((int)stk + 0)) = a5;
-    t27 = 0x0;
-    if ((*(int *)((a6 + 0x8))) != a5) {
-        *(unsigned int *)((a6 + 0x8)) = (*(int *)(((int)stk + 0)));
-        t3 = *(int *)((a6 + 0x4));
-        *(unsigned int *)(((int)stk + 8)) = ((*(int *)(((int)stk + 4))) + 0x800);
-        t4 = a7;
-        t5 = (a6 + 0x10);
-        t7 = 0x0;
-        for (;;) {
-            if ((int)t4 <= 0) {
-                *(unsigned int *)((a6 + 0x0)) = t7;
-                if ((t7 == t3) && ((t4 != 0) && ((t4 != 0x800) || ((t8 = *(int *)(((int)stk + 8)), (unsigned int)t6 < (unsigned int)t8) && (t9 = *(signed char *)((t6 + 0x0)), t9 != 0))))) {
-                    *(unsigned int *)((a6 + 0x8)) = 0x0;
-                    return 0xFFFFFFF4;
-                }
-                return 0x0;
-            }
-            t12 = gdFsReadWG((*(int *)(((int)stk + 0))), 0x1, (*(int *)(((int)stk + 4))));
-            if (t12 != 0) {
-                break;
-            }
-            t6 = (*(int *)(((int)stk + 4)));
-            if ((int)t7 < (int)t3) {
-                for (;;) {
-                    t15 = gdFsGet1DirEnt(t6, t5);
-                    if (t15 != 0) {
-                        if ((t7 == 0) && (t17 = *(int *)((t5 + 0x4)), t17 != t4)) {
-                            t4 = (*(int *)((t5 + 0x4)));
-                        }
-                        t6 = (t6 + t15);
-                        t5 = (t5 + 0x2C);
-                        t7 = (t7 + 0x1);
-                        if (((unsigned int)t6 < (unsigned int)(*(int *)(((int)stk + 8)))) && ((int)t7 < (int)t3)) continue;
-                        break;
-                    }
-                    break;
-                }
-                if ((int)t7 < (int)t3) {
-                    t4 = (t4 - 0x800);
-                    *(unsigned int *)(((int)stk + 0)) = ((*(int *)(((int)stk + 0))) + 0x1);
-                    continue;
-                }
-                *(unsigned int *)((a6 + 0x0)) = t7;
-                if ((t7 == t3) && ((t4 != 0) && ((t4 != 0x800) || ((t23 = *(int *)(((int)stk + 8)), (unsigned int)t6 < (unsigned int)t23) && (t24 = *(signed char *)((t6 + 0x0)), t24 != 0))))) {
-                    *(unsigned int *)((a6 + 0x8)) = 0x0;
-                    return 0xFFFFFFF4;
-                }
-                return 0x0;
-            }
-            *(unsigned int *)((a6 + 0x0)) = t7;
-            if ((t7 == t3) && ((t4 != 0) && ((t4 != 0x800) || ((t25 = *(int *)(((int)stk + 8)), (unsigned int)t6 < (unsigned int)t25) && (t26 = *(signed char *)((t6 + 0x0)), t26 != 0))))) {
-                *(unsigned int *)((a6 + 0x8)) = 0x0;
-                return 0xFFFFFFF4;
-            }
-            return 0x0;
-        }
-        *(unsigned int *)((a6 + 0x8)) = 0x0;
-        return t12;
-    }
-    return t27;
-}
 
 int FUN_8c0e00b4(int a4)
 {
@@ -1502,108 +1415,6 @@ int FUN_8c0b0434(int a4, int a5)
     return t3;
 }
 
-int FUN_8c270098(int a4)
-{
-    register int t0;
-    register int t1;
-    register int t3;
-    register float u4;
-    register float u5;
-    register float u6;
-    register int t4;
-    register int t5;
-    register int t6;
-    register int t2;
-    register float u0;
-    register float u1;
-    register float u2;
-    register float u3;
-    register float u7;
-    float u18[4];
-
-    t0 = *(int *)((a4 + 0x0));
-    t1 = *(int *)(((a4 + 0x4) + 0x0));
-    t2 = *(int *)((((a4 + 0x4) + 0x4) + 0x0));
-    _builtin_prefetch((void *)t1);
-    t3 = *(int *)(((((a4 + 0x4) + 0x4) + 0x4) + 0x0));
-    u0 = (((struct o4_float *)((((a4 + 0x4) + 0x4) + 0x4)))->v);
-    u1 = (((struct o4_float *)(((((a4 + 0x4) + 0x4) + 0x4) + 0x4)))->v);
-    u2 = (((struct o4_float *)((((((a4 + 0x4) + 0x4) + 0x4) + 0x4) + 0x4)))->v);
-    u3 = (((struct o4_float *)(((((((a4 + 0x4) + 0x4) + 0x4) + 0x4) + 0x4) + 0x4)))->v);
-    _builtin_prefetch((void *)(t1 + 0x10));
-    t4 = 0x0;
-    t5 = t0;
-    t0 = t3;
-    t3 = t1;
-    t6 = (t1 + 0x10);
-    t1 = t2;
-    for (;;) {
-        u4 = *(float *)((t3 + 0x0));
-        u5 = *(float *)(((t3 + 0x0) + 4));
-        t3 = (t3 + 0x8);
-        u6 = *(float *)((t3 + 0x0));
-        u7 = *(float *)(((t3 + 0x0) + 4));
-        t3 = (t3 + 0x8);
-        u18[0] = u4;
-        u18[1] = u5;
-        u18[2] = u6;
-        u18[3] = u7;
-        _builtin_ftrv(u18, u18);
-        t6 = (t6 + 0x10);
-        _builtin_prefetch((void *)t6);
-        t0 = (t0 + 0x40);
-        *(unsigned int *)(((t0 - 0x4) + 0x0)) = 0x0;
-        t0 = (t0 - 0x4);
-        *(unsigned int *)(((t0 - 0x4) + 0x0)) = 0x0;
-        t0 = (t0 - 0x4);
-        *(unsigned int *)(((t0 - 0x4) + 0x0)) = 0x0;
-        t0 = (t0 - 0x4);
-        *(unsigned int *)(((t0 - 0x4) + 0x0)) = 0x0;
-        t0 = (t0 - 0x4);
-        *(float *)(((t0 - 0x4) + 0x0)) = u6;
-        t0 = (t0 - 0x4);
-        *(float *)(((t0 - 0x4) + 0x0)) = u5;
-        t0 = (t0 - 0x4);
-        *(float *)(((t0 - 0x4) + 0x0)) = u4;
-        t0 = (t0 - 0x4);
-        *(unsigned int *)(((t0 - 0x4) + 0x0)) = 0x0;
-        t0 = (t0 - 0x4);
-        _builtin_prefetch((void *)t0);
-        t0 = (t0 - 4);
-        *(float *)(((t0 - 0x4) + 0x0)) = u18[2];
-        t0 = (t0 - 0x4);
-        *(float *)(((t0 - 0x4) + 0x0)) = u18[1];
-        t0 = (t0 - 0x4);
-        *(float *)(((t0 - 0x4) + 0x0)) = u18[0];
-        t0 = (t0 - 0x4);
-        *(float *)(((t0 - 0x4) + 0x0)) = (1.0f / u18[2]);
-        t0 = (t0 - 0x4);
-        u4 = (u18[1] * u1);
-        u5 = u3;
-        u5 = u5 + ((1.0f / u18[2])) * u4;
-        u4 = (u18[0] * u0);
-        u6 = u2;
-        u6 = u6 + ((1.0f / u18[2])) * u4;
-        *(float *)(((t0 - 0x4) + 0x0)) = u5;
-        t0 = (t0 - 0x4);
-        *(float *)(((t0 - 0x4) + 0x0)) = u6;
-        t0 = (t0 - 0x4);
-        t4 = (t4 + (((1.0f > u18[2])) ? 1 : 0));
-        *(unsigned int *)(((t0 - 0x4) + 0x0)) = (((1.0f > u18[2])) ? 1 : 0);
-        t0 = (t0 - 0x4);
-        iaOcbi((void *)t1);
-        t1 = (t1 + 0x20);
-        iaOcbi((void *)t1);
-        t1 = (t1 + 0x20);
-        t5 = (t5 - 0x1);
-        _builtin_prefetch((void *)t0);
-        t0 = (t0 + 0x40);
-        if (t5 == 0) {
-            break;
-        }
-    }
-    return t4;
-}
 
 int FUN_8c07e320(int a4)
 {
@@ -1679,26 +1490,6 @@ int FUN_8c099338(int a4)
     return t0;
 }
 
-int FUN_8c28898c(int a4, int a5, int a6, int a7, int a8, int a9, int a10, int a11)
-{
-    int stk[1];
-    register int t3;
-
-    *(unsigned int *)(((int)stk + 0)) = a4;
-    if (_builtin_tas((char *)(*(int *)0x8C28AA1C)) == 0) {
-        mpdrv_dpf(a4, a5, a6, a7, 0x8C2A71A8);
-        return 0xFFFFFFFE;
-    }
-    t3 = mpdrv_set_bwrite_ns((*(int *)(((int)stk + 0))), a5, a6, a7, a8, a9, a10);
-    if ((int)t3 > 0) {
-        kdSetCallback((*(int *)(((int)stk + 0))), a11, t3);
-    }
-    *(unsigned char *)(((*(int *)0x8C28AA1C) + 0x0)) = 0x0;
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t3;
-}
 
 int FUN_8c0fb66c(int a4)
 {
@@ -1724,20 +1515,6 @@ int FUN_8c0fb66c(int a4)
     return t1;
 }
 
-int FUN_8c2808b6(int a4)
-{
-    register int t2;
-    register int t3;
-
-    t2 = FUN_8c27fd4a(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
-    if ((int)t2 >= 0) {
-        t3 = (((struct o0_int *)0x8C2AF1B0)->v);
-        kmSetPixelClipping(0x0, 0x0, ((*(int *)(((((((t2 << 2) << 2) + t2) << 2) + t3) + 0x24))) - 1), ((*(int *)(((((((t2 << 2) << 2) + t2) << 2) + t3) + 0x28))) - 1));
-        kmRenderTexture(((((((t2 << 2) << 2) + t2) << 2) + ((((struct o0_int *)0x8C2AF1B0)->v))) + 0x18));
-        return kmSetPixelClipping(0x0, 0x0, (((((struct o0_int *)0x8C32FDF8)->v)) - 1), (((((struct o4_int *)0x8C32FDF8)->v)) - 1));
-    }
-    return t2;
-}
 
 int FUN_8c074158(int a4)
 {
@@ -1782,40 +1559,6 @@ int FUN_8c074158(int a4)
     return t1;
 }
 
-int kdGetDriverMode(int a4)
-{
-    if (a4 != 1) {
-        if (a4 != 2) {
-            if (a4 != 4) {
-                if (a4 != 3) {
-                    if (a4 != 6) {
-                        if (a4 != 5) {
-                            if (a4 != 0) {
-                                if (a4 != 7) {
-                                    if (a4 != 8) {
-                                        if (a4 != 9) {
-                                            return 0xFFFFFFFF;
-                                        }
-                                        return mpdrv_get_autoflash();
-                                    }
-                                    return mpdrv_get_gunmode();
-                                }
-                                return mpdrv_get_rootplay();
-                            }
-                            return mpdrv_get_optimize();
-                        }
-                        return mpdrv_get_swapmode();
-                    }
-                    return mpdrv_get_debugmode();
-                }
-                return mpdrv_get_speed();
-            }
-            return mpdrv_get_dreqcount();
-        }
-        return mpdrv_get_timeout();
-    }
-    return mpdrv_get_nopcount();
-}
 
 int FUN_8c08c390(int a4, int a5, int a6)
 {
@@ -1851,18 +1594,3 @@ int FUN_8c0e02e4(int a4, int a5)
     return (FUN_8c0c7b20((*(int *)0x8C1B7C30), 0x8C1B7CA0, a4, a5));
 }
 
-int kdDevGetStorageInfo(int a4, int a5)
-{
-    register int t0;
-
-    t0 = kdDevGetFD(a5, 0x2);
-    if (t0 == 0) {
-        return 0xFFFFFFFF;
-    }
-    *(unsigned short *)((a4 + 0x0)) = ((unsigned char)(*(signed char *)((t0 + 0x0))) + 0x1);
-    *(unsigned short *)((a4 + 0x2)) = (((((unsigned char)(*(signed char *)((t0 + 0x1))) + 0x1) << 2) << 2) << 1);
-    *(unsigned short *)((a4 + 0x4)) = (((unsigned int)((unsigned int)(unsigned char)(*(signed char *)(((t0 + 0x2) + 0x0))) >> 2) >> 2) & 0xF);
-    *(unsigned short *)((a4 + 0x6)) = ((unsigned char)(*(signed char *)(((t0 + 0x2) + 0x0))) & 0xF);
-    *(unsigned short *)((a4 + 0x8)) = (((unsigned int)(unsigned char)(*(signed char *)((t0 + 0x3))) >> 7) & 0x1);
-    return 0x0;
-}

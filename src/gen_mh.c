@@ -110,30 +110,6 @@ int syTmrDiffCount(int a4, int a5);
 void FUN_8c088cd8(void);
 int FUN_8c230f4e(void);
 
-int mpdrv_dpf(int a4, int a5, int a6, int a7, int a8, int a9, int a10)
-{
-    int stk[14];
-    register int t10;
-    register int t2;
-    register int t5;
-
-    stk[3] = a8;
-    stk[4] = a9;
-    stk[5] = a10;
-    t10 = 0x10C8;
-    if (((((struct o10C8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        t2 = ((((int)stk + 4) + 0x8) + 0x4);
-        if ((0x3 & ((((int)stk + 4) + 0x8) + 0x4)) != 0) {
-            t2 = ((((int)stk + 4) + 0x8) + 0x8);
-        }
-        t5 = *(int *)0x8C2AF3E0;
-        t10 = (vsprintf(0x8C339938, a8, t2));
-        if (t5 != 0) {
-            return (((int (*)(int, int, int, int, int, int, int, int, int, int, int))(t5))(0x8C339938, a5, a6, a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24)));
-        }
-    }
-    return t10;
-}
 
 int FUN_8c0996a0(int a4)
 {
@@ -201,27 +177,6 @@ int FUN_8c08abd8(int a4)
     return t1;
 }
 
-int fmMngRead(int a4, int a5)
-{
-    register int t0;
-    int t5;
-
-    t0 = *(int *)0x8C2AF3C0;
-    if (t0 == 0) {
-        return 0xFFFFFFF5;
-    }
-    if ((*(int *)((t0 + 0x1C))) != 0) {
-        return 0xFFFFFFF7;
-    }
-    if (((int)a4 >= 0) && (t5 = *(int *)((t0 + 0x14)), (int)a4 < (int)t5)) {
-        *(unsigned int *)((t0 + 0x1C)) = 0x1;
-        *(unsigned int *)(((*(int *)0x8C2AF3C0) + 0x20)) = 0x2;
-        *(unsigned int *)(((*(int *)0x8C2AF3C0) + 0x28)) = a4;
-        *(unsigned int *)(((*(int *)0x8C2AF3C0) + 0x30)) = a5;
-        return 0x0;
-    }
-    return 0xFFFFFFFB;
-}
 
 int FUN_8c0a445c(int a4)
 {
@@ -244,16 +199,6 @@ int FUN_8c0a445c(int a4)
     return t0;
 }
 
-int kdSetBlockWrite(Stk4 s)
-{
-    register int t0;
-
-    t0 = mpdrv_set_bwrite(s.w[0], s.w[1], s.w[2]);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
 
 void FUN_8c08806c(int a4, float f4)
 {
@@ -295,41 +240,6 @@ int FUN_8c03a314(int a4, float f4, float f5, float f6, float f7, float f8, float
     return (FUN_8c0c3fa4());
 }
 
-int syHwInit(void)
-{
-    hwInit();
-    syIntInit(((((struct o4_int *)0x8C2A7644)->v)), (*(int *)0x8C2AF418));
-    sySqInit();
-    syCacheInit_P2_(((((struct o0_int *)0x8C2A7644)->v)));
-    return syTmrInit();
-}
-
-int gdFsGetLE4(int a4)
-{
-    return (((((unsigned char)(*(signed char *)((a4 + 0x1))) << 8) | ((unsigned char)(*(signed char *)((a4 + 0x2))) << 16)) | (((unsigned char)(*(signed char *)((a4 + 0x3))) << 16) << 8)) | (unsigned char)(*(signed char *)((a4 + 0x0))));
-}
-
-int syRtcAicaSetDateHi(int a4)
-{
-    int stk[3];
-
-    *(unsigned int *)(((int)stk + 8)) = a4;
-    syG2Write((((int)stk + 0) + 0x8), 0xA0710000, 0x4, 0x1, 0x0, 0x0);
-    return 0x0;
-}
-
-int mpdrv_set_arctrl_ns(int a4, int a5)
-{
-    int stk[4];
-    register int t1;
-
-    *(unsigned int *)(((int)stk + 12)) = a5;
-    *(unsigned int *)(((int)stk + 8)) = 0x20;
-    *(int *)((int)stk + 4) = 0x1;
-    t1 = (*(int *)(((int)stk + 12)));
-    *(int *)((int)stk + 0) = t1;
-    return (mpdrv_setcmd(a4, 0x10, (((int)stk + 0) + 0x8), 0x1, t1, 0x1));
-}
 
 int FUN_8c0433b8(int a4)
 {
@@ -347,17 +257,6 @@ int FUN_8c06cf44(int a4)
     return 0x218;
 }
 
-int FUN_8c220fb6(int a4)
-{
-    register int t1;
-
-    if (a4 != 0) {
-        memset(a4, 0x0, 0x30);
-        *(unsigned char *)((a4 + 0x4)) = 0x0;
-        return 0x0;
-    }
-    return t1;
-}
 
 int FUN_8c08bc64(int a4)
 {
@@ -365,45 +264,6 @@ int FUN_8c08bc64(int a4)
     return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
 }
 
-int FUN_8c29bf56(int a4, int a5)
-{
-    register int t1;
-
-    t1 = gdFsGetStat((*(int *)((a4 + 0x8))));
-    *(unsigned int *)((a5 + 0x0)) = t1;
-    return t1;
-}
-
-int syTmrMicroToCount(int a4)
-{
-    return (((unsigned int)((0x7F & a4) * 0x64) >> 7) + (((unsigned int)a4 >> 7) * 0x64));
-}
-
-int gdFsDaPlaySct(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o60_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
-
-int gdFsReinit(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x10));
-        return ((int (*)(void))(t1))();
-    }
-    return 0xFFFFFFFF;
-}
 
 int FUN_8c09a614(int a4)
 {
@@ -419,35 +279,18 @@ int FUN_8c09a614(int a4)
     return t1;
 }
 
-int FUN_8c28be38(int a4, int a5, int a6, int a7)
-{
-    register int t1;
-
-    FUN_8c28dfac();
-    t1 = *(int *)0x8C0000E0;
-    return ((int (*)(int, int, int, int))(t1))(0x2, a5, a6, a7);
-}
 
 int FUN_8c08ac48(int a4)
 {
     return FUN_8c08b8f4(((((struct oE0_int *)(a4))->v)), (a4 + 0xE4));
 }
 
-int kdVbInHandler(void)
-{
-    *(unsigned int *)0x8C339040 = ((*(int *)0x8C339040) + 0x1);
-    return kdSendFrame();
-}
 
 int FUN_8c0e5dcc(void)
 {
     return njSetBackColor(0xFF000000, 0xFF000000, 0xFF000000);
 }
 
-int mpdrv_get_lastsendaddr(void)
-{
-    return ((((struct o10B0_int *)((*(int *)0x8C33AB34)))->v));
-}
 
 int FUN_8c083aec(int a4, int a5, int a6, int a7)
 {
@@ -464,22 +307,9 @@ int FUN_8c074054(int a4)
     return FUN_8c06dbec((*(int *)((a4 + 0x4))));
 }
 
-int FUN_8c280dda(void)
-{
-    return 0x8C32FF9C;
-}
-
-int syTmrDiffCount(int a4, int a5)
-{
-    return (a5 - a4);
-}
 
 void FUN_8c088cd8(void)
 {
     
 }
 
-int FUN_8c230f4e(void)
-{
-    return 0xA;
-}

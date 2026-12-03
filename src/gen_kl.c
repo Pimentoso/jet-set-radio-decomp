@@ -138,29 +138,6 @@ void FUN_8c0301f8(void);
 void FUN_8c0e6550(void);
 void ovFinish(void);
 
-int FUN_8c27ed6a(int a4)
-{
-    register int t1;
-
-    *(unsigned int *)(((*(int *)0x8C3304AC) + 0x0)) = 0x20000;
-    t1 = *(int *)0x8C3304AC;
-    switch (a4) {
-    case 3:
-        (((struct o60_uint *)(t1))->v) = 0x0;
-        break;
-    case 0:
-        (((struct o60_uint *)(t1))->v) = 0x1;
-        break;
-    case 1:
-        (((struct o60_uint *)(t1))->v) = 0x2;
-        break;
-    case 2:
-        (((struct o60_uint *)(t1))->v) = 0x3;
-        break;
-    }
-    kmProcessVertexRenderState((*(int *)0x8C3304AC));
-    return kmSetVertexRenderState((*(int *)0x8C3304AC));
-}
 
 int FUN_8c0428fc(int a4, int a5, int a6, int a7)
 {
@@ -209,32 +186,6 @@ int FUN_8c094650(int a4)
     return t6;
 }
 
-int FUN_8c23a6d2(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-
-    t0 = (((struct o0_int *)0x8C330638)->v);
-    (((struct o4_uint *)0x8C330638)->v) = t0;
-    (((struct o8_uint *)0x8C330638)->v) = (t0 + 0x4);
-    (((struct o14_uint *)0x8C330638)->v) = 0x0;
-    t1 = ((int (*)(int, int, int, int))(((((struct o0_int *)0x8C32FC34)->v))))(a4, a5, a6, a7);
-    t1 = ((int (*)(int, int, int, int))(((((struct o4_int *)0x8C32FC34)->v))))(a4, a5, a6, a7);
-    t1 = ((int (*)(int, int, int, int))(((((struct oC_int *)0x8C32FC34)->v))))(a4, a5, a6, a7);
-    (((struct o0_uint *)0x8C330638)->v) = (t0 + 0x8);
-    return t1;
-}
-
-int gdFsReadWG(int a4, int a5, int a6)
-{
-    register int t3;
-
-    t3 = gdFsReopenHn((*(int *)(((*(int *)0x8C2AF3C8) + 0x14))), 0x0, a4, (((a5 << 8) << 2) << 1));
-    if (t3 == 0) {
-        return 0xFFFFFFF3;
-    }
-    return (gdFsRead(t3, a5, a6));
-}
 
 int FUN_8c09a7e8(int a4)
 {
@@ -256,18 +207,6 @@ int FUN_8c09a7e8(int a4)
     return t1;
 }
 
-int kdDevGetVibrationInfo(int a4, int a5)
-{
-    register int t0;
-
-    t0 = kdDevGetFD(a5, 0x100);
-    if (t0 == 0) {
-        return 0xFFFFFFFF;
-    }
-    *(unsigned int *)((a4 + 0x0)) = (unsigned char)(*(signed char *)((t0 + 0x0)));
-    *(unsigned int *)((a4 + 0x4)) = (unsigned char)(*(signed char *)((t0 + 0x1)));
-    return 0x0;
-}
 
 int FUN_8c08aed4(int a4)
 {
@@ -337,16 +276,6 @@ int FUN_8c09a748(int a4, int a5)
     return t4;
 }
 
-int kdSetGetCondition(int a4, int a5)
-{
-    register int t0;
-
-    t0 = mpdrv_set_getcond(a4, a5);
-    if (((((struct o10E8_int *)((*(int *)0x8C33AB34)))->v)) != 0) {
-        kdRecvFrame();
-    }
-    return t0;
-}
 
 int FUN_8c07e5ac(int a4)
 {
@@ -364,21 +293,6 @@ int FUN_8c07e5ac(int a4)
     return t2;
 }
 
-int FUN_8c28c850(int a4, int a5, int a6, int a7)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(volatile signed char *)0xFFD80004;
-    *(volatile unsigned char *)0xFFD80004 = (t0 & 0xFB);
-    t0 = *(volatile short *)0xFFD80028;
-    *(volatile unsigned short *)0xFFD80028 = (t0 & 0xFFFFFFDF);
-    t0 = *(volatile short *)0xFFD80028;
-    *(volatile unsigned short *)0xFFD80028 = (t0 & 0xFFFFFEFF);
-    t0 = (((struct o0_int *)0x8C33CE88)->v);
-    t1 = (((struct o4_int *)0x8C33CE88)->v);
-    return ((int (*)(int, int, int, int))(t0))(t1, a5, a6, a7);
-}
 
 int FUN_8c0ae804(int a4)
 {
@@ -405,14 +319,6 @@ int FUN_8c06d5d4(int a4)
     return (FUN_8c03ca24(a4));
 }
 
-int FUN_8c28510a(int a4)
-{
-    int stk[2];
-
-    *(unsigned int *)((((int)stk + 0) + 0x0)) = a4;
-    *(unsigned int *)((((int)stk + 0) + 0x4)) = 0x0;
-    return (FUN_8c284548(0x28, ((int)stk + 0)));
-}
 
 int FUN_8c09a6bc(int a4)
 {
@@ -447,32 +353,6 @@ int FUN_8c0b04f8(int a4)
     return 0xDC;
 }
 
-int mpdrv_set_dreq_ns(int a4)
-{
-    return (mpdrv_setcmd(a4, 0x1, 0x0, 0x0, 0x0, 0x0));
-}
-
-int gdFsGetDirInfo(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x2C));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
-
-int mpdrv_set_end_ns(void)
-{
-    register int t1;
-
-    t1 = (((struct oFCC_int *)((*(int *)0x8C33AB34)))->v);
-    *(unsigned int *)((t1 + 0x0)) = ((*(int *)((t1 + 0x0))) | 0x80000000);
-    return 0x0;
-}
 
 int FUN_8c04346c(int a4)
 {
@@ -481,26 +361,12 @@ int FUN_8c04346c(int a4)
     return 0x0;
 }
 
-int mpdrv_get_portstatus(int a4)
-{
-    return (((*(int *)0x8C33AB34) + 0x4) + ((a4 << 2) << 1));
-}
-
-int pdSetOptimize(int a4)
-{
-    return kdSetDriverMode(0x0, a4);
-}
 
 int FUN_8c0f4ba0(void)
 {
     return njSetBackColor(0xFF000000, 0xFF000000, 0xFF000000);
 }
 
-int mpdrv_autoflash(int a4)
-{
-    (((struct oFBC_uint *)((*(int *)0x8C33AB34)))->v) = a4;
-    return 0xFBC;
-}
 
 int FUN_8c0edc14(int a4)
 {
@@ -518,10 +384,6 @@ int FUN_8c0f44c4(int a4)
     return FUN_8c059910(a4);
 }
 
-int kdGetStatus(int a4, int a5)
-{
-    return mpdrv_stat(a4, a5);
-}
 
 void FUN_8c0301f8(void)
 {
@@ -533,7 +395,3 @@ void FUN_8c0e6550(void)
     
 }
 
-void ovFinish(void)
-{
-    
-}
