@@ -180556,6 +180556,51 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 262 of 519 instructions
 - not run: 8c255ad0-8c255ae0 (9), 8c255b10-8c255c24 (139), 8c255c34-8c255d0a (108), 8c255d72 (1)
 
+### FUN_8c2564a0 (`8C2564A0`, 1600 bytes, `sdk/kamui/gen_cd.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_cd/FUN_8c2564a0.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- the cases run 371 of 770 instructions
+- not run: 8c2564c2-8c2564d6 (11), 8c256508-8c25667a (186), 8c256690-8c256820 (201), 8c256886 (1)
+
 ### FUN_8c25755c (`8C25755C`, 1234 bytes, `sdk/kamui/gen_fp_kamui.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fp_kamui/FUN_8c25755c.json`
 - case 16
