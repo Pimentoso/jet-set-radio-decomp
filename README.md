@@ -1,6 +1,6 @@
 # Jet Set Radio decomp
 
-![decomp progress](badges/progress.svg?p=99.4&b=96.5&a=70&s=8)
+![decomp progress](badges/progress.svg?p=100.0&b=100.0&a=73&s=9)
 
 **Explore this decomp project with [Shuriken Explorer](https://consolesplayingconsoles.github.io/dc-shuriken-explorer/) and see the game's models, skeletons, animations, textures, images, sounds, text and side-by-side C and assembly code directly in your browser.**
 
@@ -26,22 +26,22 @@ everything game-derived on your machine, and `.gitignore` keeps it out of git.
 
 <!-- progress -->
 ```
-TOTAL TEST COVERAGE           70.0%  the instructions the cases ran, of all instructions, over the 7226 functions that can be C; the 7184 functions that reached the check are measured, the others count 0
-FUNCTIONS LEFT  (99.4% complete) 42  of the 7226 functions that can be C (3 with no C form are counted apart)
-BYTES LEFT   (96.5% complete) 47038  of 1343038 bytes of code that can be C
+TOTAL TEST COVERAGE           73.4%  the instructions the cases ran, of all instructions, over the 7227 functions that can be C; the 7227 functions that reached the check are measured, the others count 0
+FUNCTIONS LEFT  (100.0% complete) 0  of the 7227 functions that can be C (2 with no C form are counted apart)
+BYTES LEFT      (100.0% complete) 0  of 1343422 bytes of code that can be C
 FUNCTIONS                            
   unnamed                      5778  functions still called FUN_... (5778 of 7265)
-  Not written C                   1  30 bytes
+  Not written C                   0  0 bytes
   Written C with errors           0  0 bytes
   Not drawn                       0  0 bytes
-  Drawn with errors              40  46916 bytes
-  Checked with errors             1  92 bytes
+  Drawn with errors               0  0 bytes
+  Checked with errors             0  0 bytes
   No C form                    0.0%  an instruction or a register convention with no C form
   documented                  20.1%  1457 named functions in docs/*.md
 SDK                                  
-  with C                      98.3%  2375 of 2417
+  with C                     100.0%  2417 of 2417
   object code only             0.0%  0 of 2417
-  not done                     1.7%  42 of 2417
+  not done                     0.0%  0 of 2417
   no C form                    1.1%  an instruction or a register convention with no C form
 ```
 <!-- /progress -->
@@ -58,13 +58,13 @@ This decomp follows the steps of the dc-decomp-kickoff skill: six from the disc 
 | 1 | **Decomp project setup**                | -                                              | The disc as a `.gdi`, a Katana SDK | Installs the tools (Docker, Python 3) and checks your game disc and SDK.                                                                                                                                                                                                                                                   |
 | 2 | **Signature-driven baseline**           | -                                              |                                    | Reads the disc, splits the executable into one assembly file per function, rebuilds it **byte for byte** with the SDK's own assembler and linker, and names every function it can match by signature.                                                                                                                      |
 | 3 | **Asset mapping**                       | -                                              |                                    | Writes the text map (every string with its pointers, text per disc file), the model map, the texture list and the audio map.                                                                                                                                                                                               |
-| 4 | **Opportunity-driven optional boosts**  | Varies greatly by project                      | The materials                      | Uses what you hand over to save work in every step after it, the earlier the better: a later port (Android is the strongest), a prototype or debug build, cheat codes, other regions, existing notes, the same game on another console, a sibling decomp. It never looks for these itself and never reads your other code. |
+| 4 (optional) | **Opportunity-driven optional boosts**  | Varies greatly by project                      | The materials                      | Uses what you hand over to save work in every step after it, the earlier the better: a later port (Android is the strongest), a prototype or debug build, cheat codes, other regions, existing notes, the same game on another console, a sibling decomp. It never looks for these itself and never reads your other code. |
 | 5 | **Incremental script-generated decomp** | up to 50%                                      | SDK library sources (optional)     | Proves C for what the tools can write on their own: the SDK's own library source where you have it, then generated C, then directed test cases that reach the branches the first ones missed. Generated C is reported apart from hand-written C.                                                                           |
 | 6 | **Experience-driven agentic decomp**    | 100%                                           |                                    | Takes what is left one pocket at a time, function by function: C and test cases until each function is proven. The plan is in the repo's [`AGENTS.md`](AGENTS.md).                                                                                                                                                                      |
 | 7 | **Code size reduction**                 | -                                              |                                    | Shrinks the code compiled from the proven C to the size of the original game code. A smaller version of a function replaces the old one only if it is still equivalent to the original.                                                                                                                                    |
 | 8 | **Build from C**                        | -                                              | The disc as a `.gdi`               | Builds the executable from the C and a disc image with it (`make disc GDI="your disc.gdi"`). Libraries, data and SDK stay as they are; pointers to game functions follow them.                                                                                                                                             |
 | 9 | **Runtime repairs**                     | BOOTS TO MENU, PLAYABLE, STABLE ([`status.txt`](status.txt)) | Flycast GDB, coder's cable (optional) | Runs the game using Flycast GDB or, on the console, the serial debugger, locates and tracks bugs and iterates builds until the game is stable. After a tools update, a read-only survey lists the generated functions worth generating again.                                                                                                                                                                                                                     |
-| 10 | **Native port**                         | Native column ([`status.txt`](status.txt))                   | Docker, the disc as a `.gdi`       | Builds the game from the checked C as an x86-64 Linux program and runs it outside the console (experimental). Every SDK function needs C except the hardware drivers.                                                                                                                                                      |
+| 10 (optional) | **Native port**                         | Native column ([`status.txt`](status.txt))                   | Docker, the disc as a `.gdi`       | Builds the game from the checked C as an x86-64 Linux program and runs it outside the console (experimental). Every SDK function needs C except the hardware drivers.                                                                                                                                                      |
 
 ## Build
 

@@ -169288,6 +169288,70 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 47
 - the cases run 6 of 6 instructions
 
+### FUN_8c1050a0 (`8C1050A0`, 384 bytes, `src/FUN_8c1050a0.c`)
+- equivalent on 40 development and 20 holdout cases, in `tests/FUN_8c1050a0/FUN_8c1050a0.json`
+- hand: random strips 0
+- hand: few vertices, shared edges 1
+- hand: flat mesh, exact zero normals 2
+- hand: zero view vector 3
+- hand: all 32 vertices 4
+- hand: random strips 5
+- hand: few vertices, shared edges 6
+- hand: flat mesh, exact zero normals 7
+- hand: zero view vector 8
+- hand: all 32 vertices 9
+- hand: random strips 10
+- hand: few vertices, shared edges 11
+- hand: flat mesh, exact zero normals 12
+- hand: zero view vector 13
+- hand: all 32 vertices 14
+- hand: random strips 15
+- hand: few vertices, shared edges 16
+- hand: flat mesh, exact zero normals 17
+- hand: zero view vector 18
+- hand: all 32 vertices 19
+- hand: random strips 20
+- hand: few vertices, shared edges 21
+- hand: flat mesh, exact zero normals 22
+- hand: zero view vector 23
+- hand: all 32 vertices 24
+- hand: random strips 25
+- hand: few vertices, shared edges 26
+- hand: flat mesh, exact zero normals 27
+- hand: zero view vector 28
+- hand: all 32 vertices 29
+- hand: random strips 30
+- hand: few vertices, shared edges 31
+- hand: flat mesh, exact zero normals 32
+- hand: zero view vector 33
+- hand: all 32 vertices 34
+- hand: random strips 35
+- hand: few vertices, shared edges 36
+- hand: flat mesh, exact zero normals 37
+- hand: zero view vector 38
+- hand: all 32 vertices 39
+- hand: random strips 0
+- hand: few vertices, shared edges 1
+- hand: flat mesh, exact zero normals 2
+- hand: zero view vector 3
+- hand: all 32 vertices 4
+- hand: random strips 5
+- hand: few vertices, shared edges 6
+- hand: flat mesh, exact zero normals 7
+- hand: zero view vector 8
+- hand: all 32 vertices 9
+- hand: random strips 10
+- hand: few vertices, shared edges 11
+- hand: flat mesh, exact zero normals 12
+- hand: zero view vector 13
+- hand: all 32 vertices 14
+- hand: random strips 15
+- hand: few vertices, shared edges 16
+- hand: flat mesh, exact zero normals 17
+- hand: zero view vector 18
+- hand: all 32 vertices 19
+- the cases run 192 of 192 instructions
+
 ### FUN_8c105340 (`8C105340`, 120 bytes, `src/gen_ag.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ag/FUN_8c105340.json`
 - case 17
@@ -177688,6 +177752,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C2406B2
 - the cases run 151 of 514 instructions
 
+### FUN_8c24070c (`8C24070C`, 776 bytes, `sdk/kamui/gen_qu.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qu/FUN_8c24070c.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [-4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [3]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-8]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [-3]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 1 strips, 2 extra shorts per entry, lengths [-6]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 4: 3 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- the cases run 378 of 380 instructions
+- not run: 8c24091c-8c24091e (2)
+- 82 cases compared without the values the original took from frame words it never set
+
 ### FUN_8c240a30 (`8C240A30`, 1010 bytes, `sdk/kamui/gen_km_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_km_kamui/FUN_8c240a30.json`
 - rescue: flips 8C240DEA
@@ -178181,6 +178291,139 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 132
 - the cases run 75 of 585 instructions
 
+### FUN_8c244510 (`8C244510`, 1048 bytes, `sdk/kamui/gen_pm.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pm/FUN_8c244510.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 519 of 519 instructions
+
+### FUN_8c244944 (`8C244944`, 1128 bytes, `sdk/kamui/gen_po.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_po/FUN_8c244944.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 305 of 559 instructions
+- not run: 8c244b2e-8c244c2c (128), 8c244c34-8c244cb0 (63), 8c244cf2-8c244d6e (63)
+
+### FUN_8c244dcc (`8C244DCC`, 926 bytes, `sdk/kamui/gen_pl.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pl/FUN_8c244dcc.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 458 of 458 instructions
+
 ### FUN_8c245188 (`8C245188`, 1226 bytes, `sdk/kamui/gen_lv_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lv_kamui/FUN_8c245188.json`
 - rescue: flips 8C24561C
@@ -178227,11 +178470,99 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 100
 - the cases run 388 of 388 instructions
 
+### FUN_8c2459a4 (`8C2459A4`, 1220 bytes, `sdk/kamui/gen_pn.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pn/FUN_8c2459a4.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 605 of 605 instructions
+
 ### FUN_8c245e84 (`8C245E84`, 1304 bytes, `sdk/kamui/gen_kh.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_kh/FUN_8c245e84.json`
 - rescue: flips 8C246364
 - rescue: flips 8C246364
 - the cases run 269 of 638 instructions
+
+### FUN_8c2463b8 (`8C2463B8`, 1054 bytes, `sdk/kamui/gen_pq.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pq/FUN_8c2463b8.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 522 of 522 instructions
 
 ### FUN_8c2467f4 (`8C2467F4`, 1388 bytes, `sdk/kamui/gen_ld_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ld_kamui/FUN_8c2467f4.json`
@@ -178239,11 +178570,202 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C246D28
 - the cases run 309 of 679 instructions
 
+### FUN_8c246d7c (`8C246D7C`, 1194 bytes, `sdk/kamui/gen_ps.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ps/FUN_8c246d7c.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 274 of 588 instructions
+- not run: 8c246f54-8c2470cc (189), 8c2470d2-8c24714e (63), 8c24716e-8c2471e8 (62)
+- 21 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared
+
 ### FUN_8c247248 (`8C247248`, 1298 bytes, `sdk/kamui/gen_km_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_km_kamui/FUN_8c247248.json`
 - rescue: flips 8C247724
 - rescue: flips 8C247724
 - the cases run 263 of 628 instructions
+
+### FUN_8c24776c (`8C24776C`, 1026 bytes, `sdk/kamui/gen_pp.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_pp/FUN_8c24776c.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 0: 1 strips of [-8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 1: 1 strips of [8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 3: 1 strips of [-8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 21: 2 strips of [3, -6], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 23: 1 strips of [-5], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- the cases run 503 of 503 instructions
+- 96 cases compared without the values the original took from frame words it never set
+
+### FUN_8c247b90 (`8C247B90`, 1288 bytes, `sdk/kamui/gen_pr.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pr/FUN_8c247b90.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 296 of 624 instructions
+- not run: 8c247d68-8c247d6e (4), 8c247d78-8c247efa (194), 8c247f16-8c247f98 (66), 8c247fda-8c248058 (64)
+- 15 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared
+
+### FUN_8c2480a8 (`8C2480A8`, 1024 bytes, `sdk/kamui/gen_pu.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pu/FUN_8c2480a8.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 270 of 504 instructions
+- not run: 8c248276-8c2483a2 (151), 8c2483a8-8c2483fa (42), 8c24841a-8c24846a (41)
+- 21 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared
 
 ### FUN_8c2484cc (`8C2484CC`, 1104 bytes, `sdk/kamui/gen_mj_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_mj_kamui/FUN_8c2484cc.json`
@@ -178251,11 +178773,108 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C2488E6
 - the cases run 259 of 544 instructions
 
+### FUN_8c248944 (`8C248944`, 878 bytes, `sdk/kamui/gen_pw.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_pw/FUN_8c248944.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 0: 1 strips of [-8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 1: 1 strips of [8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 3: 1 strips of [-8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 21: 2 strips of [3, -6], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 23: 1 strips of [-5], 4 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- the cases run 432 of 432 instructions
+- 97 cases compared without the values the original took from frame words it never set
+
 ### FUN_8c248cd8 (`8C248CD8`, 1094 bytes, `sdk/kamui/gen_jw_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jw_kamui/FUN_8c248cd8.json`
 - rescue: flips 8C2490E6
 - rescue: flips 8C2490E6
 - the cases run 270 of 540 instructions
+
+### FUN_8c249148 (`8C249148`, 932 bytes, `sdk/kamui/gen_pt.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pt/FUN_8c249148.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 457 of 457 instructions
 
 ### FUN_8c2494fc (`8C2494FC`, 992 bytes, `sdk/kamui/gen_lh_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lh_kamui/FUN_8c2494fc.json`
@@ -178263,17 +178882,149 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C2498A6
 - the cases run 258 of 486 instructions
 
+### FUN_8c2498f0 (`8C2498F0`, 760 bytes, `sdk/kamui/gen_pv.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pv/FUN_8c2498f0.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 370 of 370 instructions
+
 ### FUN_8c249bf8 (`8C249BF8`, 918 bytes, `sdk/kamui/gen_ky_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ky_kamui/FUN_8c249bf8.json`
 - rescue: flips 8C249F5E
 - rescue: flips 8C249F5E
 - the cases run 246 of 450 instructions
 
+### FUN_8c249fa4 (`8C249FA4`, 1168 bytes, `sdk/kamui/gen_py.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_py/FUN_8c249fa4.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 571 of 571 instructions
+
 ### FUN_8c24a444 (`8C24A444`, 1238 bytes, `sdk/kamui/gen_lh_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lh_kamui/FUN_8c24a444.json`
 - rescue: flips 8C24A8E4
 - rescue: flips 8C24A8E4
 - the cases run 269 of 600 instructions
+
+### FUN_8c24a928 (`8C24A928`, 948 bytes, `sdk/kamui/gen_qa.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qa/FUN_8c24a928.json`
+- case 0: 1 strips of [-8], 4 shorts per entry
+- case 1: 1 strips of [8], 4 shorts per entry
+- case 2: 3 strips of [-6, 3, 4], 4 shorts per entry
+- case 3: 1 strips of [-8], 4 shorts per entry
+- case 4: 2 strips of [-4, 8], 4 shorts per entry
+- case 5: 1 strips of [5], 4 shorts per entry
+- case 6: 1 strips of [-4], 4 shorts per entry
+- case 7: 2 strips of [-8, -5], 4 shorts per entry
+- case 8: 1 strips of [-3], 4 shorts per entry
+- case 9: 1 strips of [-5], 4 shorts per entry
+- case 10: 1 strips of [-8], 4 shorts per entry
+- case 11: 1 strips of [8], 4 shorts per entry
+- case 12: 3 strips of [-3, 5, 3], 4 shorts per entry
+- case 13: 1 strips of [-5], 4 shorts per entry
+- case 14: 1 strips of [5], 4 shorts per entry
+- case 15: 3 strips of [3, 4, -3], 4 shorts per entry
+- case 16: 1 strips of [8], 4 shorts per entry
+- case 17: 1 strips of [5], 4 shorts per entry
+- case 18: 1 strips of [-3], 4 shorts per entry
+- case 19: 2 strips of [-4, -3], 4 shorts per entry
+- case 20: 2 strips of [-3, -8], 4 shorts per entry
+- case 21: 2 strips of [3, -6], 4 shorts per entry
+- case 22: 3 strips of [6, 6, -5], 4 shorts per entry
+- case 23: 1 strips of [-5], 4 shorts per entry
+- case 24: 2 strips of [5, 3], 4 shorts per entry
+- case 25: 1 strips of [4], 4 shorts per entry
+- case 26: 1 strips of [3], 4 shorts per entry
+- case 27: 1 strips of [8], 4 shorts per entry
+- case 28: 1 strips of [8], 4 shorts per entry
+- case 29: 3 strips of [-4, -5, 4], 4 shorts per entry
+- case 30: 1 strips of [-4], 4 shorts per entry
+- case 31: 1 strips of [-6], 4 shorts per entry
+- case 32: 1 strips of [3], 4 shorts per entry
+- case 33: 2 strips of [4, -5], 4 shorts per entry
+- case 34: 2 strips of [5, 4], 4 shorts per entry
+- case 35: 3 strips of [6, 6, 6], 4 shorts per entry
+- case 36: 2 strips of [4, 8], 4 shorts per entry
+- case 37: 2 strips of [8, 4], 4 shorts per entry
+- case 38: 2 strips of [-4, 6], 4 shorts per entry
+- case 39: 2 strips of [6, -4], 4 shorts per entry
+- the cases run 460 of 460 instructions
 
 ### FUN_8c24acec (`8C24ACEC`, 1160 bytes, `sdk/kamui/gen_ky_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ky_kamui/FUN_8c24acec.json`
@@ -179562,6 +180313,58 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 196 of 311 instructions
 - not run: 8c24eaac-8c24eaae (2), 8c24eb06-8c24eb8e (69), 8c24eb94-8c24ebbe (22), 8c24ec2c-8c24ec56 (22)
 
+### FUN_8c24ece0 (`8C24ECE0`, 820 bytes, `sdk/kamui/gen_qt.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_qt/FUN_8c24ece0.json`
+- case 0: 1 strips of [-8], 1 shorts per entry
+- case 1: 3 strips of [4, 5, 5], 1 shorts per entry
+- case 2: 3 strips of [6, -5, -5], 1 shorts per entry
+- case 3: 2 strips of [-8, 5], 1 shorts per entry
+- case 4: 1 strips of [8], 1 shorts per entry
+- case 5: 1 strips of [-8], 1 shorts per entry
+- case 6: 2 strips of [6, 6], 1 shorts per entry
+- case 7: 3 strips of [3, -6, -5], 1 shorts per entry
+- case 8: 1 strips of [8], 1 shorts per entry
+- case 9: 1 strips of [8], 1 shorts per entry
+- case 10: 1 strips of [6], 1 shorts per entry
+- case 11: 2 strips of [-5, 4], 1 shorts per entry
+- case 12: 3 strips of [6, -6, -8], 1 shorts per entry
+- case 13: 3 strips of [-4, 3, 8], 1 shorts per entry
+- case 14: 1 strips of [-4], 1 shorts per entry
+- case 15: 2 strips of [-6, -5], 1 shorts per entry
+- case 16: 1 strips of [-4], 1 shorts per entry
+- case 17: 2 strips of [-3, 8], 1 shorts per entry
+- case 18: 1 strips of [8], 1 shorts per entry
+- case 19: 3 strips of [4, -5, 4], 1 shorts per entry
+- case 0: 1 strips of [-8], 1 shorts per entry, 0C32FDE0 = 80000000
+- case 1: 3 strips of [4, 5, 5], 1 shorts per entry, 0C32FDE0 = 80000000
+- case 2: 3 strips of [6, -5, -5], 1 shorts per entry, 0C32FDE0 = 80000000
+- case 3: 2 strips of [-8, 5], 1 shorts per entry, 0C32FDE0 = 80000000
+- case 20: 2 strips of [5, 4], 1 shorts per entry
+- case 21: 2 strips of [6, -3], 1 shorts per entry
+- case 22: 2 strips of [4, 8], 1 shorts per entry
+- case 23: 3 strips of [6, 6, -4], 1 shorts per entry
+- case 24: 2 strips of [-5, -6], 1 shorts per entry
+- case 25: 1 strips of [-6], 1 shorts per entry
+- case 26: 1 strips of [-5], 1 shorts per entry
+- case 27: 1 strips of [6], 1 shorts per entry
+- case 28: 3 strips of [-8, 6, -5], 1 shorts per entry
+- case 29: 2 strips of [6, 3], 1 shorts per entry
+- case 30: 2 strips of [5, 5], 1 shorts per entry
+- case 31: 1 strips of [-3], 1 shorts per entry
+- case 32: 1 strips of [3], 1 shorts per entry
+- case 33: 2 strips of [-4, 4], 1 shorts per entry
+- case 34: 2 strips of [8, 5], 1 shorts per entry
+- case 35: 1 strips of [4], 1 shorts per entry
+- case 36: 1 strips of [6], 1 shorts per entry
+- case 37: 2 strips of [4, 3], 1 shorts per entry
+- case 38: 2 strips of [3, 8], 1 shorts per entry
+- case 39: 1 strips of [4], 1 shorts per entry
+- case 20: 2 strips of [5, 4], 1 shorts per entry, 0C32FDE0 = 80000000
+- case 21: 2 strips of [6, -3], 1 shorts per entry, 0C32FDE0 = 80000000
+- case 22: 2 strips of [4, 8], 1 shorts per entry, 0C32FDE0 = 80000000
+- case 23: 3 strips of [6, 6, -4], 1 shorts per entry, 0C32FDE0 = 80000000
+- the cases run 410 of 410 instructions
+
 ### FUN_8c24f034 (`8C24F034`, 870 bytes, `sdk/kamui/gen_ev_kamui.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ev_kamui/FUN_8c24f034.json`
 - case 30
@@ -179647,6 +180450,51 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 256 of 509 instructions
 - not run: 8c24f3c8-8c24f3d8 (9), 8c24f408-8c24f512 (134), 8c24f524-8c24f5fa (108), 8c24f662 (1), 8c24f790 (1)
 
+### FUN_8c24f7f8 (`8C24F7F8`, 1364 bytes, `sdk/kamui/gen_pj.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pj/FUN_8c24f7f8.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [-8]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- the cases run 332 of 655 instructions
+- not run: 8c24f826-8c24f836 (9), 8c24f85e-8c24f902 (83), 8c24f920-8c24fae8 (229), 8c24fb5a (1), 8c24fcb0 (1)
+
 ### FUN_8c24fd70 (`8C24FD70`, 1574 bytes, `sdk/kamui/gen_pf.c`)
 - equivalent on 20 development and 20 holdout cases, in `tests/gen_pf/FUN_8c24fd70.json`
 - case 4: 1 strips, 0 extra shorts per entry, lengths [5]
@@ -179691,6 +180539,51 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 3: 1 strips, 1 extra shorts per entry, lengths [4]
 - the cases run 365 of 759 instructions
 - not run: 8c24fd92-8c24fda6 (11), 8c24fdd8-8c24ff44 (183), 8c24ff58-8c2500e2 (198), 8c250146 (1), 8c250316 (1)
+
+### FUN_8c2503b8 (`8C2503B8`, 2592 bytes, `sdk/kamui/gen_mo.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_mo/FUN_8c2503b8.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 2: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 5: 2 strips, 1 extra shorts per entry, lengths [-8]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-8]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [-6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [-3]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [-8]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [-5]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [-8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [5]
+- case 3: 1 strips, 2 extra shorts per entry, lengths [4]
+- case 4: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [4]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- the cases run 490 of 1267 instructions
+- not run: 8c2503e8-8c2503fc (11), 8c25043c-8c2505c0 (195), 8c2505cc-8c25082a (304), 8c250834-8c250a44 (265), 8c250aaa (1), 8c250d58 (1)
 
 ### FUN_8c250dfc (`8C250DFC`, 822 bytes, `sdk/kamui/gen_ew_kamui.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_ew_kamui/FUN_8c250dfc.json`
@@ -180471,6 +181364,58 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 227 of 345 instructions
 - not run: 8c255062-8c2550f0 (72), 8c2550f6-8c255122 (23), 8c255198-8c2551c4 (23)
 
+### FUN_8c255250 (`8C255250`, 924 bytes, `sdk/kamui/gen_qs.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_qs/FUN_8c255250.json`
+- case 0: 1 strips of [-8], 3 shorts per entry
+- case 1: 1 strips of [8], 3 shorts per entry
+- case 2: 1 strips of [-6], 3 shorts per entry
+- case 3: 1 strips of [4], 3 shorts per entry
+- case 4: 1 strips of [4], 3 shorts per entry
+- case 5: 1 strips of [3], 3 shorts per entry
+- case 6: 1 strips of [-6], 3 shorts per entry
+- case 7: 3 strips of [4, -4, -8], 3 shorts per entry
+- case 8: 1 strips of [-8], 3 shorts per entry
+- case 9: 1 strips of [5], 3 shorts per entry
+- case 10: 2 strips of [5, 3], 3 shorts per entry
+- case 11: 2 strips of [4, -6], 3 shorts per entry
+- case 12: 3 strips of [-6, -8, 8], 3 shorts per entry
+- case 13: 1 strips of [-5], 3 shorts per entry
+- case 14: 2 strips of [-6, -3], 3 shorts per entry
+- case 15: 2 strips of [8, 6], 3 shorts per entry
+- case 16: 1 strips of [6], 3 shorts per entry
+- case 17: 2 strips of [-4, 5], 3 shorts per entry
+- case 18: 1 strips of [8], 3 shorts per entry
+- case 19: 2 strips of [8, 8], 3 shorts per entry
+- case 0: 1 strips of [-8], 3 shorts per entry, 0C32FDE0 = 80000000
+- case 1: 1 strips of [8], 3 shorts per entry, 0C32FDE0 = 80000000
+- case 2: 1 strips of [-6], 3 shorts per entry, 0C32FDE0 = 80000000
+- case 3: 1 strips of [4], 3 shorts per entry, 0C32FDE0 = 80000000
+- case 20: 1 strips of [8], 3 shorts per entry
+- case 21: 1 strips of [-4], 3 shorts per entry
+- case 22: 1 strips of [3], 3 shorts per entry
+- case 23: 3 strips of [4, -3, 3], 3 shorts per entry
+- case 24: 1 strips of [3], 3 shorts per entry
+- case 25: 3 strips of [3, 3, -4], 3 shorts per entry
+- case 26: 3 strips of [5, -6, -8], 3 shorts per entry
+- case 27: 2 strips of [6, -6], 3 shorts per entry
+- case 28: 2 strips of [-4, -4], 3 shorts per entry
+- case 29: 3 strips of [4, -5, 4], 3 shorts per entry
+- case 30: 2 strips of [-3, 4], 3 shorts per entry
+- case 31: 2 strips of [4, -3], 3 shorts per entry
+- case 32: 3 strips of [6, -3, -8], 3 shorts per entry
+- case 33: 1 strips of [-3], 3 shorts per entry
+- case 34: 1 strips of [-6], 3 shorts per entry
+- case 35: 3 strips of [-5, 4, -4], 3 shorts per entry
+- case 36: 3 strips of [5, 6, 4], 3 shorts per entry
+- case 37: 1 strips of [-4], 3 shorts per entry
+- case 38: 2 strips of [8, -3], 3 shorts per entry
+- case 39: 3 strips of [-6, -5, 5], 3 shorts per entry
+- case 20: 1 strips of [8], 3 shorts per entry, 0C32FDE0 = 80000000
+- case 21: 1 strips of [-4], 3 shorts per entry, 0C32FDE0 = 80000000
+- case 22: 1 strips of [3], 3 shorts per entry, 0C32FDE0 = 80000000
+- case 23: 3 strips of [4, -3, 3], 3 shorts per entry, 0C32FDE0 = 80000000
+- the cases run 462 of 462 instructions
+
 ### FUN_8c25560c (`8C25560C`, 1174 bytes, `sdk/kamui/gen_fr_kamui.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fr_kamui/FUN_8c25560c.json`
 - case 63
@@ -180556,6 +181501,51 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - the cases run 262 of 519 instructions
 - not run: 8c255ad0-8c255ae0 (9), 8c255b10-8c255c24 (139), 8c255c34-8c255d0a (108), 8c255d72 (1)
 
+### FUN_8c255f14 (`8C255F14`, 1384 bytes, `sdk/kamui/gen_pk.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pk/FUN_8c255f14.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- the cases run 334 of 665 instructions
+- not run: 8c255f42-8c255f52 (9), 8c255f7a-8c25602e (91), 8c25604c-8c256214 (229), 8c256286 (1), 8c2563e0 (1)
+
 ### FUN_8c2564a0 (`8C2564A0`, 1600 bytes, `sdk/kamui/gen_cd.c`)
 - equivalent on 20 development and 20 holdout cases, in `tests/gen_cd/FUN_8c2564a0.json`
 - case 4: 1 strips, 0 extra shorts per entry, lengths [5]
@@ -180600,6 +181590,51 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 4: 2 strips, 1 extra shorts per entry, lengths [5]
 - the cases run 371 of 770 instructions
 - not run: 8c2564c2-8c2564d6 (11), 8c256508-8c25667a (186), 8c256690-8c256820 (201), 8c256886 (1)
+
+### FUN_8c256b00 (`8C256B00`, 2616 bytes, `sdk/kamui/gen_pi.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_pi/FUN_8c256b00.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [8]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 5: 2 strips, 2 extra shorts per entry, lengths [-6]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 1 extra shorts per entry, lengths [6]
+- case 7: 3 strips, 1 extra shorts per entry, lengths [-8]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-5]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 3 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 3 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-4]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [6]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [4]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [-5]
+- case 2: 3 strips, 1 extra shorts per entry, lengths [4]
+- case 2: 1 strips, 0 extra shorts per entry, lengths [3]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [8]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [5]
+- the cases run 492 of 1278 instructions
+- not run: 8c256b30-8c256b44 (11), 8c256b84-8c256d08 (195), 8c256d14-8c256f84 (313), 8c256f90-8c2571a0 (265), 8c257206 (1), 8c2574b8 (1)
 
 ### FUN_8c25755c (`8C25755C`, 1234 bytes, `sdk/kamui/gen_fp_kamui.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_fp_kamui/FUN_8c25755c.json`
@@ -181398,11 +182433,115 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C259ABE
 - the cases run 235 of 732 instructions
 
+### FUN_8c259b14 (`8C259B14`, 1372 bytes, `sdk/kamui/gen_px.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_px/FUN_8c259b14.json`
+- case 0: 1 strips of [-8], 5 shorts per entry
+- case 1: 2 strips of [4, -8], 5 shorts per entry
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry
+- case 3: 1 strips of [-3], 5 shorts per entry
+- case 4: 2 strips of [5, 3], 5 shorts per entry
+- case 5: 3 strips of [4, 8, -5], 5 shorts per entry
+- case 6: 1 strips of [-6], 5 shorts per entry
+- case 7: 2 strips of [8, -3], 5 shorts per entry
+- case 8: 1 strips of [4], 5 shorts per entry
+- case 9: 3 strips of [3, -6, 4], 5 shorts per entry
+- case 10: 3 strips of [-8, -8, 6], 5 shorts per entry
+- case 11: 2 strips of [-8, -6], 5 shorts per entry
+- case 12: 1 strips of [-5], 5 shorts per entry
+- case 13: 2 strips of [6, 4], 5 shorts per entry
+- case 14: 1 strips of [-6], 5 shorts per entry
+- case 15: 3 strips of [4, 6, 3], 5 shorts per entry
+- case 16: 2 strips of [-4, -3], 5 shorts per entry
+- case 17: 2 strips of [8, -6], 5 shorts per entry
+- case 18: 3 strips of [5, -3, 6], 5 shorts per entry
+- case 19: 1 strips of [5], 5 shorts per entry
+- case 0: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 1: 2 strips of [4, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 3: 1 strips of [-3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 20: 1 strips of [5], 5 shorts per entry
+- case 21: 1 strips of [-8], 5 shorts per entry
+- case 22: 2 strips of [-6, -3], 5 shorts per entry
+- case 23: 2 strips of [-3, 6], 5 shorts per entry
+- case 24: 1 strips of [-6], 5 shorts per entry
+- case 25: 3 strips of [3, 3, 4], 5 shorts per entry
+- case 26: 3 strips of [6, 5, 3], 5 shorts per entry
+- case 27: 1 strips of [3], 5 shorts per entry
+- case 28: 2 strips of [-6, -6], 5 shorts per entry
+- case 29: 2 strips of [-3, 4], 5 shorts per entry
+- case 30: 3 strips of [5, 6, 4], 5 shorts per entry
+- case 31: 2 strips of [5, 6], 5 shorts per entry
+- case 32: 2 strips of [8, 4], 5 shorts per entry
+- case 33: 2 strips of [-6, 3], 5 shorts per entry
+- case 34: 1 strips of [6], 5 shorts per entry
+- case 35: 2 strips of [4, 3], 5 shorts per entry
+- case 36: 3 strips of [-5, -5, -8], 5 shorts per entry
+- case 37: 3 strips of [5, 5, -6], 5 shorts per entry
+- case 38: 3 strips of [8, 3, 3], 5 shorts per entry
+- case 39: 3 strips of [6, -6, 8], 5 shorts per entry
+- case 20: 1 strips of [5], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 21: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 22: 2 strips of [-6, -3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 23: 2 strips of [-3, 6], 5 shorts per entry, 0DFFFF00 = 00000001
+- the cases run 657 of 657 instructions
+
 ### FUN_8c25a088 (`8C25A088`, 1512 bytes, `sdk/kamui/gen_ju.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ju/FUN_8c25a088.json`
 - rescue: flips 8C25A638
 - rescue: flips 8C25A638
 - the cases run 322 of 724 instructions
+
+### FUN_8c25a688 (`8C25A688`, 1190 bytes, `sdk/kamui/gen_pz.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_pz/FUN_8c25a688.json`
+- case 0: 1 strips of [-8], 5 shorts per entry
+- case 1: 2 strips of [4, -8], 5 shorts per entry
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry
+- case 3: 1 strips of [-3], 5 shorts per entry
+- case 4: 2 strips of [5, 3], 5 shorts per entry
+- case 5: 3 strips of [4, 8, -5], 5 shorts per entry
+- case 6: 1 strips of [-6], 5 shorts per entry
+- case 7: 2 strips of [8, -3], 5 shorts per entry
+- case 8: 1 strips of [4], 5 shorts per entry
+- case 9: 3 strips of [3, -6, 4], 5 shorts per entry
+- case 10: 3 strips of [-8, -8, 6], 5 shorts per entry
+- case 11: 2 strips of [-8, -6], 5 shorts per entry
+- case 12: 1 strips of [-5], 5 shorts per entry
+- case 13: 2 strips of [6, 4], 5 shorts per entry
+- case 14: 1 strips of [-6], 5 shorts per entry
+- case 15: 3 strips of [4, 6, 3], 5 shorts per entry
+- case 16: 2 strips of [-4, -3], 5 shorts per entry
+- case 17: 2 strips of [8, -6], 5 shorts per entry
+- case 18: 3 strips of [5, -3, 6], 5 shorts per entry
+- case 19: 1 strips of [5], 5 shorts per entry
+- case 0: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 1: 2 strips of [4, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 3: 1 strips of [-3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 20: 1 strips of [5], 5 shorts per entry
+- case 21: 1 strips of [-8], 5 shorts per entry
+- case 22: 2 strips of [-6, -3], 5 shorts per entry
+- case 23: 2 strips of [-3, 6], 5 shorts per entry
+- case 24: 1 strips of [-6], 5 shorts per entry
+- case 25: 3 strips of [3, 3, 4], 5 shorts per entry
+- case 26: 3 strips of [6, 5, 3], 5 shorts per entry
+- case 27: 1 strips of [3], 5 shorts per entry
+- case 28: 2 strips of [-6, -6], 5 shorts per entry
+- case 29: 2 strips of [-3, 4], 5 shorts per entry
+- case 30: 3 strips of [5, 6, 4], 5 shorts per entry
+- case 31: 2 strips of [5, 6], 5 shorts per entry
+- case 32: 2 strips of [8, 4], 5 shorts per entry
+- case 33: 2 strips of [-6, 3], 5 shorts per entry
+- case 34: 1 strips of [6], 5 shorts per entry
+- case 35: 2 strips of [4, 3], 5 shorts per entry
+- case 36: 3 strips of [-5, -5, -8], 5 shorts per entry
+- case 37: 3 strips of [5, 5, -6], 5 shorts per entry
+- case 38: 3 strips of [8, 3, 3], 5 shorts per entry
+- case 39: 3 strips of [6, -6, 8], 5 shorts per entry
+- case 20: 1 strips of [5], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 21: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 22: 2 strips of [-6, -3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 23: 2 strips of [-3, 6], 5 shorts per entry, 0DFFFF00 = 00000001
+- the cases run 574 of 574 instructions
 
 ### FUN_8c25ab48 (`8C25AB48`, 1576 bytes, `sdk/kamui/gen_ju.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ju/FUN_8c25ab48.json`
@@ -181450,11 +182589,115 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 60
 - the cases run 748 of 798 instructions
 
+### FUN_8c25b810 (`8C25B810`, 1204 bytes, `sdk/kamui/gen_qc.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_qc/FUN_8c25b810.json`
+- case 0: 1 strips of [-8], 5 shorts per entry
+- case 1: 2 strips of [4, -8], 5 shorts per entry
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry
+- case 3: 1 strips of [-3], 5 shorts per entry
+- case 4: 2 strips of [5, 3], 5 shorts per entry
+- case 5: 3 strips of [4, 8, -5], 5 shorts per entry
+- case 6: 1 strips of [-6], 5 shorts per entry
+- case 7: 2 strips of [8, -3], 5 shorts per entry
+- case 8: 1 strips of [4], 5 shorts per entry
+- case 9: 3 strips of [3, -6, 4], 5 shorts per entry
+- case 10: 3 strips of [-8, -8, 6], 5 shorts per entry
+- case 11: 2 strips of [-8, -6], 5 shorts per entry
+- case 12: 1 strips of [-5], 5 shorts per entry
+- case 13: 2 strips of [6, 4], 5 shorts per entry
+- case 14: 1 strips of [-6], 5 shorts per entry
+- case 15: 3 strips of [4, 6, 3], 5 shorts per entry
+- case 16: 2 strips of [-4, -3], 5 shorts per entry
+- case 17: 2 strips of [8, -6], 5 shorts per entry
+- case 18: 3 strips of [5, -3, 6], 5 shorts per entry
+- case 19: 1 strips of [5], 5 shorts per entry
+- case 0: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 1: 2 strips of [4, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 3: 1 strips of [-3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 20: 1 strips of [5], 5 shorts per entry
+- case 21: 1 strips of [-8], 5 shorts per entry
+- case 22: 2 strips of [-6, -3], 5 shorts per entry
+- case 23: 2 strips of [-3, 6], 5 shorts per entry
+- case 24: 1 strips of [-6], 5 shorts per entry
+- case 25: 3 strips of [3, 3, 4], 5 shorts per entry
+- case 26: 3 strips of [6, 5, 3], 5 shorts per entry
+- case 27: 1 strips of [3], 5 shorts per entry
+- case 28: 2 strips of [-6, -6], 5 shorts per entry
+- case 29: 2 strips of [-3, 4], 5 shorts per entry
+- case 30: 3 strips of [5, 6, 4], 5 shorts per entry
+- case 31: 2 strips of [5, 6], 5 shorts per entry
+- case 32: 2 strips of [8, 4], 5 shorts per entry
+- case 33: 2 strips of [-6, 3], 5 shorts per entry
+- case 34: 1 strips of [6], 5 shorts per entry
+- case 35: 2 strips of [4, 3], 5 shorts per entry
+- case 36: 3 strips of [-5, -5, -8], 5 shorts per entry
+- case 37: 3 strips of [5, 5, -6], 5 shorts per entry
+- case 38: 3 strips of [8, 3, 3], 5 shorts per entry
+- case 39: 3 strips of [6, -6, 8], 5 shorts per entry
+- case 20: 1 strips of [5], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 21: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 22: 2 strips of [-6, -3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 23: 2 strips of [-3, 6], 5 shorts per entry, 0DFFFF00 = 00000001
+- the cases run 582 of 582 instructions
+
 ### FUN_8c25bcdc (`8C25BCDC`, 1306 bytes, `sdk/kamui/gen_ka_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ka_kamui/FUN_8c25bcdc.json`
 - rescue: flips 8C25C1BE
 - rescue: flips 8C25C1BE
 - the cases run 228 of 622 instructions
+
+### FUN_8c25c210 (`8C25C210`, 1018 bytes, `sdk/kamui/gen_qe.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_qe/FUN_8c25c210.json`
+- case 0: 1 strips of [-8], 5 shorts per entry
+- case 1: 2 strips of [4, -8], 5 shorts per entry
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry
+- case 3: 1 strips of [-3], 5 shorts per entry
+- case 4: 2 strips of [5, 3], 5 shorts per entry
+- case 5: 3 strips of [4, 8, -5], 5 shorts per entry
+- case 6: 1 strips of [-6], 5 shorts per entry
+- case 7: 2 strips of [8, -3], 5 shorts per entry
+- case 8: 1 strips of [4], 5 shorts per entry
+- case 9: 3 strips of [3, -6, 4], 5 shorts per entry
+- case 10: 3 strips of [-8, -8, 6], 5 shorts per entry
+- case 11: 2 strips of [-8, -6], 5 shorts per entry
+- case 12: 1 strips of [-5], 5 shorts per entry
+- case 13: 2 strips of [6, 4], 5 shorts per entry
+- case 14: 1 strips of [-6], 5 shorts per entry
+- case 15: 3 strips of [4, 6, 3], 5 shorts per entry
+- case 16: 2 strips of [-4, -3], 5 shorts per entry
+- case 17: 2 strips of [8, -6], 5 shorts per entry
+- case 18: 3 strips of [5, -3, 6], 5 shorts per entry
+- case 19: 1 strips of [5], 5 shorts per entry
+- case 0: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 1: 2 strips of [4, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 2: 3 strips of [-3, 5, -8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 3: 1 strips of [-3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 20: 1 strips of [5], 5 shorts per entry
+- case 21: 1 strips of [-8], 5 shorts per entry
+- case 22: 2 strips of [-6, -3], 5 shorts per entry
+- case 23: 2 strips of [-3, 6], 5 shorts per entry
+- case 24: 1 strips of [-6], 5 shorts per entry
+- case 25: 3 strips of [3, 3, 4], 5 shorts per entry
+- case 26: 3 strips of [6, 5, 3], 5 shorts per entry
+- case 27: 1 strips of [3], 5 shorts per entry
+- case 28: 2 strips of [-6, -6], 5 shorts per entry
+- case 29: 2 strips of [-3, 4], 5 shorts per entry
+- case 30: 3 strips of [5, 6, 4], 5 shorts per entry
+- case 31: 2 strips of [5, 6], 5 shorts per entry
+- case 32: 2 strips of [8, 4], 5 shorts per entry
+- case 33: 2 strips of [-6, 3], 5 shorts per entry
+- case 34: 1 strips of [6], 5 shorts per entry
+- case 35: 2 strips of [4, 3], 5 shorts per entry
+- case 36: 3 strips of [-5, -5, -8], 5 shorts per entry
+- case 37: 3 strips of [5, 5, -6], 5 shorts per entry
+- case 38: 3 strips of [8, 3, 3], 5 shorts per entry
+- case 39: 3 strips of [6, -6, 8], 5 shorts per entry
+- case 20: 1 strips of [5], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 21: 1 strips of [-8], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 22: 2 strips of [-6, -3], 5 shorts per entry, 0DFFFF00 = 00000001
+- case 23: 2 strips of [-3, 6], 5 shorts per entry, 0DFFFF00 = 00000001
+- the cases run 489 of 489 instructions
 
 ### FUN_8c25c624 (`8C25C624`, 1390 bytes, `sdk/kamui/gen_ky_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ky_kamui/FUN_8c25c624.json`
@@ -181864,6 +183107,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C260EA2
 - the cases run 159 of 522 instructions
 
+### FUN_8c260efc (`8C260EFC`, 792 bytes, `sdk/kamui/gen_qr.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qr/FUN_8c260efc.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 386 of 388 instructions
+- not run: 8c26111c-8c26111e (2)
+- 82 cases compared without the values the original took from frame words it never set; 82 cases compared without the values the original took from r8-r14 or fr12-fr15 it never set
+
 ### FUN_8c261230 (`8C261230`, 1026 bytes, `sdk/kamui/gen_mj_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_mj_kamui/FUN_8c261230.json`
 - rescue: flips 8C2615FA
@@ -182102,6 +183391,52 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 7: 2 strips, 2 extra shorts per entry, lengths [6]
 - the cases run 240 of 571 instructions
 - not run: 8c2627be-8c2627c8 (6), 8c2627d2-8c2627f8 (20), 8c262804-8c262984 (193), 8c2629aa-8c262a16 (55), 8c262a78-8c262ae8 (57)
+
+### FUN_8c262b38 (`8C262B38`, 858 bytes, `sdk/kamui/gen_qg.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qg/FUN_8c262b38.json`
+- case 4: 1 strips, 0 extra shorts per entry, lengths [5]
+- case 2: 2 strips, 2 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 3 strips, 2 extra shorts per entry, lengths [-8]
+- case 2: 3 strips, 0 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 1 extra shorts per entry, lengths [-5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [-3]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 2: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 1 extra shorts per entry, lengths [3]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 2 strips, 2 extra shorts per entry, lengths [6]
+- case 2: 1 strips, 2 extra shorts per entry, lengths [-3]
+- case 7: 1 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 1 strips, 0 extra shorts per entry, lengths [-6]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [6]
+- case 3: 1 strips, 1 extra shorts per entry, lengths [-4]
+- case 3: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 0 extra shorts per entry, lengths [-5]
+- case 3: 1 strips, 0 extra shorts per entry, lengths [-4]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [4]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [8]
+- case 7: 1 strips, 2 extra shorts per entry, lengths [-8]
+- case 4: 3 strips, 1 extra shorts per entry, lengths [6]
+- case 4: 1 strips, 2 extra shorts per entry, lengths [5]
+- case 7: 1 strips, 1 extra shorts per entry, lengths [8]
+- case 7: 2 strips, 1 extra shorts per entry, lengths [5]
+- case 5: 2 strips, 0 extra shorts per entry, lengths [5]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [-3]
+- case 3: 3 strips, 0 extra shorts per entry, lengths [5]
+- case 4: 2 strips, 1 extra shorts per entry, lengths [3]
+- case 7: 2 strips, 2 extra shorts per entry, lengths [6]
+- the cases run 424 of 426 instructions
+- not run: 8c262d8a-8c262d8c (2)
+- 1 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared; 81 cases compared without the values the original took from frame words it never set
 
 ### FUN_8c262ebc (`8C262EBC`, 1106 bytes, `sdk/kamui/gen_ph.c`)
 - equivalent on 20 development and 20 holdout cases, in `tests/gen_ph/FUN_8c262ebc.json`
@@ -182681,11 +184016,99 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 135
 - the cases run 87 of 947 instructions
 
+### FUN_8c267d04 (`8C267D04`, 1436 bytes, `sdk/kamui/gen_qb.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qb/FUN_8c267d04.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 699 of 699 instructions
+
 ### FUN_8c2682b8 (`8C2682B8`, 1536 bytes, `sdk/kamui/gen_ju.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ju/FUN_8c2682b8.json`
 - rescue: flips 8C268880
 - rescue: flips 8C268880
 - the cases run 355 of 750 instructions
+
+### FUN_8c2688d4 (`8C2688D4`, 1236 bytes, `sdk/kamui/gen_qd.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qd/FUN_8c2688d4.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 613 of 613 instructions
 
 ### FUN_8c268dcc (`8C268DCC`, 1616 bytes, `sdk/kamui/gen_jt_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jt_kamui/FUN_8c268dcc.json`
@@ -182733,11 +184156,99 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 71
 - the cases run 602 of 603 instructions
 
+### FUN_8c269924 (`8C269924`, 1234 bytes, `sdk/kamui/gen_qh.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qh/FUN_8c269924.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 611 of 611 instructions
+
 ### FUN_8c269e18 (`8C269E18`, 1320 bytes, `sdk/kamui/gen_mk_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_mk_kamui/FUN_8c269e18.json`
 - rescue: flips 8C26A308
 - rescue: flips 8C26A308
 - the cases run 276 of 643 instructions
+
+### FUN_8c26a35c (`8C26A35C`, 1066 bytes, `sdk/kamui/gen_qj.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qj/FUN_8c26a35c.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 528 of 528 instructions
 
 ### FUN_8c26a7a8 (`8C26A7A8`, 1408 bytes, `sdk/kamui/gen_jv.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jv/FUN_8c26a7a8.json`
@@ -182745,11 +184256,109 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C26ACF0
 - the cases run 318 of 686 instructions
 
+### FUN_8c26ad44 (`8C26AD44`, 1206 bytes, `sdk/kamui/gen_qf.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qf/FUN_8c26ad44.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 596 of 596 instructions
+- 73 cases compared without the values the original took from frame words it never set
+
 ### FUN_8c26b224 (`8C26B224`, 1314 bytes, `sdk/kamui/gen_jw_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jw_kamui/FUN_8c26b224.json`
 - rescue: flips 8C26B710
 - rescue: flips 8C26B710
 - the cases run 268 of 635 instructions
+
+### FUN_8c26b758 (`8C26B758`, 1038 bytes, `sdk/kamui/gen_qi.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_qi/FUN_8c26b758.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 0: 1 strips of [-8], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 21: 2 strips of [-8, -4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 22: 1 strips of [5], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 23: 1 strips of [-5], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- the cases run 509 of 509 instructions
+- 89 cases compared without the values the original took from frame words it never set
 
 ### FUN_8c26bb88 (`8C26BB88`, 1304 bytes, `sdk/kamui/gen_ki_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ki_kamui/FUN_8c26bb88.json`
@@ -182757,11 +184366,109 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C26C068
 - the cases run 280 of 629 instructions
 
+### FUN_8c26c0b0 (`8C26C0B0`, 1356 bytes, `sdk/kamui/gen_ql.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_ql/FUN_8c26c0b0.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 654 of 654 instructions
+- 70 cases compared without the values the original took from frame words it never set
+
 ### FUN_8c26c608 (`8C26C608`, 1438 bytes, `sdk/kamui/gen_jv.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jv/FUN_8c26c608.json`
 - rescue: flips 8C26CB70
 - rescue: flips 8C26CB70
 - the cases run 338 of 696 instructions
+
+### FUN_8c26cbb8 (`8C26CBB8`, 1132 bytes, `sdk/kamui/gen_qn.c`)
+- equivalent on 24 development and 24 holdout cases, in `tests/gen_qn/FUN_8c26cbb8.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 0: 1 strips of [-8], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 21: 2 strips of [-8, -4], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 22: 1 strips of [5], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- case 23: 1 strips of [-5], 6 shorts per entry, every call to 8C2826FC writes 0000000000000000000080BF at r4
+- the cases run 560 of 560 instructions
+- 5 cases depend on the caller's stack (the original reads a word of its frame it never set): not compared; 103 cases compared without the values the original took from frame words it never set
 
 ### FUN_8c26d054 (`8C26D054`, 1410 bytes, `sdk/kamui/gen_jv.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_jv/FUN_8c26d054.json`
@@ -182769,17 +184476,238 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - rescue: flips 8C26D59E
 - the cases run 344 of 681 instructions
 
+### FUN_8c26d5e8 (`8C26D5E8`, 1266 bytes, `sdk/kamui/gen_qk.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qk/FUN_8c26d5e8.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 622 of 622 instructions
+
 ### FUN_8c26daf4 (`8C26DAF4`, 1360 bytes, `sdk/kamui/gen_lz_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_lz_kamui/FUN_8c26daf4.json`
 - rescue: flips 8C26E00C
 - rescue: flips 8C26E00C
 - the cases run 345 of 658 instructions
 
+### FUN_8c26e050 (`8C26E050`, 1042 bytes, `sdk/kamui/gen_qm.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qm/FUN_8c26e050.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 510 of 510 instructions
+
 ### FUN_8c26e47c (`8C26E47C`, 1270 bytes, `sdk/kamui/gen_kv_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_kv_kamui/FUN_8c26e47c.json`
 - rescue: flips 8C26E93C
 - rescue: flips 8C26E93C
 - the cases run 333 of 613 instructions
+
+### FUN_8c26e980 (`8C26E980`, 1178 bytes, `sdk/kamui/gen_qr.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qr/FUN_8c26e980.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 576 of 576 instructions
+
+### FUN_8c26ee30 (`8C26EE30`, 1264 bytes, `sdk/kamui/gen_qq.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qq/FUN_8c26ee30.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 292 of 612 instructions
+- not run: 8c26effe-8c26f008 (6), 8c26f010-8c26f036 (20), 8c26f042-8c26f164 (146), 8c26f16c-8c26f200 (75), 8c26f242-8c26f260 (16), 8c26f270-8c26f2e0 (57)
+
+### FUN_8c26f32c (`8C26F32C`, 958 bytes, `sdk/kamui/gen_qo.c`)
+- equivalent on 20 development and 20 holdout cases, in `tests/gen_qo/FUN_8c26f32c.json`
+- case 0: 1 strips of [-8], 6 shorts per entry
+- case 1: 3 strips of [4, 8, -4], 6 shorts per entry
+- case 2: 3 strips of [6, -5, 8], 6 shorts per entry
+- case 3: 3 strips of [6, 8, 4], 6 shorts per entry
+- case 4: 3 strips of [-4, 4, -4], 6 shorts per entry
+- case 5: 2 strips of [4, -8], 6 shorts per entry
+- case 6: 3 strips of [-5, 8, 6], 6 shorts per entry
+- case 7: 1 strips of [4], 6 shorts per entry
+- case 8: 3 strips of [3, 5, -6], 6 shorts per entry
+- case 9: 3 strips of [5, 4, 4], 6 shorts per entry
+- case 10: 1 strips of [8], 6 shorts per entry
+- case 11: 1 strips of [8], 6 shorts per entry
+- case 12: 3 strips of [6, 3, 6], 6 shorts per entry
+- case 13: 1 strips of [5], 6 shorts per entry
+- case 14: 1 strips of [5], 6 shorts per entry
+- case 15: 1 strips of [-6], 6 shorts per entry
+- case 16: 2 strips of [-4, 4], 6 shorts per entry
+- case 17: 2 strips of [8, 8], 6 shorts per entry
+- case 18: 2 strips of [-8, -5], 6 shorts per entry
+- case 19: 2 strips of [-3, 4], 6 shorts per entry
+- case 20: 2 strips of [6, 4], 6 shorts per entry
+- case 21: 2 strips of [-8, -4], 6 shorts per entry
+- case 22: 1 strips of [5], 6 shorts per entry
+- case 23: 1 strips of [-5], 6 shorts per entry
+- case 24: 1 strips of [-3], 6 shorts per entry
+- case 25: 3 strips of [8, -4, 6], 6 shorts per entry
+- case 26: 1 strips of [-3], 6 shorts per entry
+- case 27: 1 strips of [-3], 6 shorts per entry
+- case 28: 2 strips of [8, -4], 6 shorts per entry
+- case 29: 1 strips of [-6], 6 shorts per entry
+- case 30: 1 strips of [5], 6 shorts per entry
+- case 31: 2 strips of [-4, -5], 6 shorts per entry
+- case 32: 2 strips of [-6, 4], 6 shorts per entry
+- case 33: 3 strips of [5, -3, -5], 6 shorts per entry
+- case 34: 1 strips of [-4], 6 shorts per entry
+- case 35: 2 strips of [6, 3], 6 shorts per entry
+- case 36: 1 strips of [3], 6 shorts per entry
+- case 37: 1 strips of [4], 6 shorts per entry
+- case 38: 3 strips of [6, 6, 5], 6 shorts per entry
+- case 39: 3 strips of [8, -5, -3], 6 shorts per entry
+- the cases run 466 of 466 instructions
 
 ### FUN_8c26f6fc (`8C26F6FC`, 1184 bytes, `sdk/kamui/gen_ki_kamui.c`)
 - equivalent on 1 development and 1 holdout cases, in `tests/gen_ki_kamui/FUN_8c26f6fc.json`
@@ -195941,6 +197869,18 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - case 117
 - the cases run 48 of 48 instructions
 
+### FUN_8c288a70 (`8C288A70`, 92 bytes, `sdk/shinobi/FUN_8c288a70.c`)
+- equivalent on 5 development and 3 holdout cases, in `tests/FUN_8c288a70/FUN_8c288a70.json`
+- free, count 5, a frame pending
+- free, count 0, no frame
+- free, count -1, a frame pending
+- taken: the fatal message, -2
+- free, count 1, no frame
+- free, count 0x7fffffff, a frame pending
+- taken, a frame pending (not reached)
+- free, count -2, no frame
+- the cases run 46 of 46 instructions
+
 ### FUN_8c288aec (`8C288AEC`, 92 bytes, `sdk/shinobi/gen_jz_shinobi.c`)
 - equivalent on 18 development and 18 holdout cases, in `tests/gen_jz_shinobi/FUN_8c288aec.json`
 - case 1
@@ -197161,6 +199101,12 @@ Functions whose C behaves like the original on every test case (`tools/sim/equiv
 - hand: registers set
 - hand: others
 - the cases run 2 of 2 instructions
+
+### FUN_8c28ef84 (`8C28EF84`, 30 bytes, `sdk/shinobi/FUN_8c28ef84.c`)
+- equivalent on 2 development cases, in `tests/FUN_8c28ef84/FUN_8c28ef84.json`
+- the handler: calls AC004000 with 0x200, 3
+- the callee answers non-zero in r0
+- the cases run 15 of 15 instructions
 
 ### FUN_8c28f326 (`8C28F326`, 112 bytes, `sdk/shinobi/gen_kq_shinobi.c`)
 - equivalent on 9 development and 8 holdout cases, in `tests/gen_kq_shinobi/FUN_8c28f326.json`

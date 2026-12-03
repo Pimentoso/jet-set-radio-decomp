@@ -846,7 +846,7 @@ def main(names, runtime, funcs):
                 ledger.archive_cases(n, path, 'directed-before')
                 sets['dev'] += new[0::2]; sets['holdout'] += new[1::2]
                 json.dump(sets, open(path, 'w'), indent=1)
-            r = subprocess.run(['python3', 'tools/sim/equiv.py', '-q', layout.c_path(stem)], capture_output=True, text=True)
+            r = subprocess.run(['python3', 'tools/sim/equiv.py', '-q', layout.c_path(stem)] + [n for n, *_ in changed], capture_output=True, text=True)      # the functions given new cases, not the rest of the file
             out = r.stdout + r.stderr
             for n, path, sets, new in changed:
                 line = next((l for l in out.splitlines() if l.startswith(n + ' ')), '')
@@ -857,7 +857,7 @@ def main(names, runtime, funcs):
                     import gen_drv
                     src = layout.c_path(stem)
                     def check_(n=n):
-                        r_ = subprocess.run(['python3', 'tools/sim/equiv.py', src], capture_output=True, text=True)      # every line: -q leaves out a pass
+                        r_ = subprocess.run(['python3', 'tools/sim/equiv.py', src, n], capture_output=True, text=True)      # every line: -q leaves out a pass
                         return re.search(r'^%s\s+EQUIVALENT\b' % re.escape(n), r_.stdout + r_.stderr, re.M) is not None
                     kind_ = retry_returns(n, src, lambda n_, k_: gen_drv.build(n_, k_, False)[0], check_)
                     if kind_:
