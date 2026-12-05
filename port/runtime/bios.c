@@ -7,8 +7,10 @@
    The flash: 128 KB with the console's partitions; erased (0xFF) except the factory partition's region bytes, so the
    system configuration (syCfg) finds no record and takes its defaults. Writes go to the copy in memory.
 
-   The GD-ROM: the game reads its files through the port's ADXF (files.c), not through the drive. The drive answers as
-   an idle drive with a GD-ROM in it; commands complete at once. */
+   The GD-ROM: the game reads most files through the port's ADXF (files.c), not through the drive. Jet Set Radio also reads
+   through the library's own file system (gdFs: the sound driver, the loading screen's picture), which goes to the drive:
+   with PORT_GDI set to the disc's .gdi, the drive serves the disc's sectors (reads, the table of contents); without it,
+   it answers as an idle drive with a GD-ROM in it and reads give nothing. Commands complete at once. */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -117,20 +119,122 @@ int32_t bios_flash(int r4, int r5, int r6, int r7)
 
 /* --- the GD-ROM (0x8C0000BC): 0 request a command (cmd, params) -> request id, 1 its status (id, out[4]),
    2 run the drive, 3 init, 4 the drive's status (out[2]), 5 the G1 DMA end, 6 request a DMA transfer,
-   7 its check, 8 abort, 9 reset ------------------------------------------------------------------------------------ */
+   7 its check, 8 abort, 9 reset ------------------------------------------------------------------------------------
+
+   The disc: the .gdi's tracks (number, first LBA, type 4 data or 0 audio, sector size, file, offset). A frame address
+   (FAD) is the LBA plus 150; a data sector's 2048 bytes start 16 bytes into a 2352-byte raw sector. Tracks 1-2 are the
+   single-density area (session 0), track 3 on the high-density area (session 1). */
+#define GD_TRACKS 99
+struct gd_track {
+    int number, lba, type, size;
+    long sectors;
+    FILE *f;
+};
+static struct gd_track gd_track[GD_TRACKS];
+static int gd_ntracks;
 static int gd_next_id = 1;
+static uint32_t gd_done_id, gd_done_bytes;       /* the last command's id and the bytes it read */
+
+enum { GD_PIOREAD = 16, GD_DMAREAD = 17, GD_GETTOC2 = 19 };
+
+static int gd_open(const char *gdi)
+{
+    FILE *g = fopen(gdi, "r");
+    char dir[1024], line[1200], name[512];
+    const char *slash = strrchr(gdi, '/');
+    int n = 0;
+
+    gd_ntracks = 0;
+    if (!g)
+        return 0;
+    snprintf(dir, sizeof dir, "%.*s", slash ? (int)(slash - gdi) : 1, slash ? gdi : ".");
+    if (!fgets(line, sizeof line, g) || sscanf(line, "%d", &n) != 1)
+        n = 0;
+    while (gd_ntracks < n && gd_ntracks < GD_TRACKS && fgets(line, sizeof line, g)) {
+        struct gd_track *t = &gd_track[gd_ntracks];
+        char path[1600];
+        if (sscanf(line, "%d %d %d %d %511s", &t->number, &t->lba, &t->type, &t->size, name) != 5)
+            continue;
+        snprintf(path, sizeof path, "%s/%s", dir, name);
+        t->f = fopen(path, "rb");
+        if (!t->f) {
+            fprintf(stderr, PORT_NAME ": the disc's track %s could not be opened\n", path);
+            continue;
+        }
+        fseek(t->f, 0, SEEK_END);
+        t->sectors = ftell(t->f) / t->size;
+        gd_ntracks++;
+    }
+    fclose(g);
+    return gd_ntracks;
+}
+
+/* count data sectors from fad into dst; 0 when a sector is on no data track */
+static int gd_read(uint32_t fad, uint32_t count, void *dst)
+{
+    for (uint32_t i = 0; i < count; i++) {
+        long lba = (long)fad + i - 150;
+        const struct gd_track *t = 0;
+        for (int k = 0; k < gd_ntracks; k++)
+            if (gd_track[k].type == 4 && lba >= gd_track[k].lba && lba < gd_track[k].lba + gd_track[k].sectors)
+                t = &gd_track[k];
+        if (!t)
+            return 0;
+        long at = (lba - t->lba) * t->size + (t->size == 2352 ? 16 : 0);
+        if (fseek(t->f, at, SEEK_SET) || fread((char *)dst + i * 2048, 1, 2048, t->f) != 2048)
+            return 0;
+    }
+    return 1;
+}
+
+/* the table of contents of a session: entries 0-98 (ctrl << 28 | adr << 24 | FAD, 0xFFFFFFFF unused), 99 the first
+   track (ctrl, adr, number << 16), 100 the last, 101 the lead-out's FAD */
+static void gd_toc(int session, uint32_t *toc)
+{
+    int first = 0, last = 0;
+    uint32_t end = 0;
+    for (int i = 0; i < 102; i++)
+        toc[i] = 0xFFFFFFFFu;
+    for (int k = 0; k < gd_ntracks; k++) {
+        const struct gd_track *t = &gd_track[k];
+        uint32_t ctrl = t->type == 4 ? 4u : 0u;
+        if ((t->lba >= 45000) != (session == 1))
+            continue;
+        toc[t->number - 1] = ctrl << 28 | 1u << 24 | (uint32_t)(t->lba + 150);
+        if (!first)
+            toc[99] = ctrl << 28 | 1u << 24 | (uint32_t)t->number << 16, first = t->number;
+        toc[100] = ctrl << 28 | 1u << 24 | (uint32_t)t->number << 16, last = t->number;
+        end = (uint32_t)(t->lba + 150 + t->sectors);
+    }
+    if (last)
+        toc[101] = 1u << 24 | end;
+}
 
 int32_t bios_gd(int r4, int r5, int r6, int r7)
 {
     trace("gd", r4, r5, r6, r7);
     switch (r7) {
-    case 0:                                       /* the command completes at once */
+    case 0: {                                     /* the command completes at once */
+        const uint32_t *p = r5 ? (const uint32_t *)PTR(r5) : 0;
+        int id = gd_next_id++;
         if (bios_debug)
             fprintf(stderr, "bios: gd command %d\n", r4);
-        return gd_next_id++;
-    case 1:                                       /* complete: status 2, no error */
-        if (r5)
+        gd_done_id = (uint32_t)id, gd_done_bytes = 0;
+        if ((r4 == GD_PIOREAD || r4 == GD_DMAREAD) && p && gd_ntracks) {
+            if (gd_read(p[0], p[1], PTR(p[2])))
+                gd_done_bytes = p[1] * 2048;
+            else
+                fprintf(stderr, PORT_NAME ": the drive: no data at FAD %u (%u sectors)\n", p[0], p[1]);
+        } else if (r4 == GD_GETTOC2 && p && gd_ntracks)
+            gd_toc((int)p[0], (uint32_t *)PTR(p[1]));
+        return id;
+    }
+    case 1:                                       /* complete: status 2, no error, the bytes read */
+        if (r5) {
             memset(PTR(r5), 0, 16);
+            if ((uint32_t)r4 == gd_done_id)
+                U32((uint32_t)r5 + 8) = gd_done_bytes;
+        }
         return 2;
     case 4:                                       /* the drive: paused (1), a GD-ROM (0x80) */
         if (r4)
@@ -172,6 +276,8 @@ int32_t port_entry_8c000f40(int r4, int r5, int r6, int r7) { return bios_system
 void port_bios_install(void)
 {
     bios_debug = getenv("PORT_DEBUG_BIOS") != 0;
+    if (getenv("PORT_GDI") && !gd_open(getenv("PORT_GDI")))
+        fprintf(stderr, PORT_NAME ": PORT_GDI %s: no track could be opened; the drive reads nothing\n", getenv("PORT_GDI"));
     flash_init();
     sysinfo_fill();
     font_addr = 0x8C001000u;                      /* 0x8C001000-0x8C00C000: zeros stand for the ROM's font */

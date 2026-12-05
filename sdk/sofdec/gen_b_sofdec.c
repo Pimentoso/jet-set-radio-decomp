@@ -156,7 +156,7 @@ int gdFsClose(int, int, int, int);
 int gdFsGetFileSctSize(int, int);
 int gdFsGetNumRd(int);
 int gdFsGetStat(int);
-int gdFsOpen(void);
+int gdFsOpen(int, int);
 int jtArcTan(float, float);
 int kmFreeTexture(int);
 int memset(int, int, int);
@@ -624,7 +624,7 @@ int FUN_8c29c910(int a4, int a5);
 int FUN_8c29c91a(int a4, int a5);
 int FUN_8c29c920(int a4);
 int ADXAMP_Stop(int a4);
-int thunk_FUN_8c28758a(void);
+int thunk_FUN_8c28758a(int a4, int a5);
 int thunk_FUN_8c287258(int a4);
 int thunk_FUN_8c287270(int a4);
 int thunk_FUN_8c286cfa(int a4, int a5);
@@ -1083,9 +1083,9 @@ int ADXAMP_Stop(int a4)
     return 0x0;
 }
 
-int thunk_FUN_8c28758a(void)
+int thunk_FUN_8c28758a(int a4, int a5)
 {
-    return gdFsOpen();
+    return gdFsOpen(a4, a5);
 }
 
 int thunk_FUN_8c287258(int a4)

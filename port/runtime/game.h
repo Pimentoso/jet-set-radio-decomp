@@ -43,6 +43,16 @@
 /* #define GAME_MAIN_MODE         0x00000000u */
 /* #define GAME_HUD_MODE          1 */
 
+/* pvr.c: the distance from PARAM_BASE to the buffer the game fills for that render (TA_ISP_BASE at its list init), for a
+   game where the default (the nearest buffer at or above PARAM_BASE) takes a wrong one. PORT_DEBUG_PVR prints both */
+#define GAME_TA_ISP_OFFSET     0x0014C180u
+
 #define GAME_BOOT       "JET_PAL.BIN"
+
+/* CRI's file and ADX libraries (ADXF, ADXT) run as the game's own C, on the library's gdFs and the drive in bios.c: the
+   map names 9 of ADXF's functions and 4 of ADXT's, the rest are FUN_ names the host functions in files.c and adx.c
+   cannot take the place of (the loader calls FUN_8c29ac6c on the handle ADXF_OpenAfs returns), so none of them is
+   bound to a library name */
+#define GAME_LIBRARY_CRI 1
 
 #endif

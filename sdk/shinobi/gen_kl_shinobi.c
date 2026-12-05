@@ -209,18 +209,6 @@ int mpdrv_set_dreq_ns(int a4)
     return (mpdrv_setcmd(a4, 0x1, 0x0, 0x0, 0x0, 0x0));
 }
 
-int gdFsGetDirInfo(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x2C));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 int mpdrv_set_end_ns(void)
 {

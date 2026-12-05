@@ -221,18 +221,6 @@ int FUN_8c2850ea(int a4, int a5, int a6, int a7)
 }
 
 
-int gdFsGetGlobalErr(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o4C_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 void ovLockCs(int a4)
 {

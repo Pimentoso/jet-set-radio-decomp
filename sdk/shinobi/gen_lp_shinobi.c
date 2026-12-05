@@ -325,18 +325,6 @@ int gdFsGetFileFad(int a4, int a5)
     return 0x0;
 }
 
-int gdFsGetToc(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o50_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 int gdFsTell(int a4)
 {

@@ -1,0 +1,34 @@
+{
+ "dev": [
+  {
+   "about": "hand: server off",
+   "poke": {
+    "0C2A7378": "00000000"
+   }
+  },
+  {
+   "about": "hand: server on",
+   "poke": {
+    "0C2A7378": "01000000"
+   },
+   "calls": [
+    {
+     "r0": "00000000"
+    }
+   ]
+  }
+ ],
+ "holdout": [
+  {
+   "about": "hand: flag of another value",
+   "poke": {
+    "0C2A7378": "80000000"
+   },
+   "calls": [
+    {
+     "r0": "00000003"
+    }
+   ]
+  }
+ ]
+}

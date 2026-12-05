@@ -178,7 +178,7 @@ extern float _builtin_sqrtf(float);
 extern void _builtin_st_ext(float (*)[4]);
 int _jtActionDelete(int, int);
 int _jtActionGet(int);
-int _jtActionSet(int, ...);
+int _jtActionSet(int, int, int, int, int, int, int, int);
 int buMount(int);
 int check_valid(int);
 int gdFsGetDirInfo(int, int);
@@ -225,8 +225,8 @@ int FUN_8c0a525c(int a4);
 int FUN_8c0965f8(int a4, int a5, int a6, int a7);
 int FUN_8c0b304c(int a4, int a5);
 int FUN_8c0b2bc4(int a4);
-int FUN_8c0b3ca8(Stk4 s);
-int FUN_8c0b3cf4(Stk4 s);
+int FUN_8c0b3ca8(int a4, int a5, int a6, int a7, int a8, int a9);
+int FUN_8c0b3cf4(int a4, int a5, int a6, int a7, int a8, int a9);
 float FUN_8c0c323c(int a4, float f4);
 int FUN_8c0c935c(int a4, int a5);
 int FUN_8c052a40(int a4);
@@ -718,15 +718,7 @@ int FUN_8c0b2bc4(int a4)
     return t4;
 }
 
-int FUN_8c0b3ca8(Stk4 s)
-{
-    return (_jtActionSet(s.w[0], s.w[1], 0x1, 0x0));
-}
 
-int FUN_8c0b3cf4(Stk4 s)
-{
-    return (_jtActionSet(s.w[0], s.w[1], 0x2, 0x20));
-}
 
 float FUN_8c0c323c(int a4, float f4)
 {
@@ -2557,3 +2549,6 @@ int FUN_8c09d78c(void)
 {
     return ((((struct o6C_int *)((_jtActionGet((*(int *)0x8C2C7990)))))->v));
 }
+
+
+

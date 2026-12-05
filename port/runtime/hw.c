@@ -715,6 +715,12 @@ static void on_tick(int sig)
         REG(0xA0710000u) = s >> 16;
         REG(0xA0710004u) = s & 0xFFFF;
     }
+    /* G2 DMA started by a plain store: Jet Set Radio's library (syG2Dma*) reaches the channels through a base it keeps in
+       a table (0xA05F7800 at *8C2AF408), not a constant address, so its write of 1 to SB_ADST is never a port_mmio_w
+       call; a channel whose start bit is set runs here */
+    for (int ch = 0; ch < 4; ch++)
+        if (REG(0xA05F7818u + (uint32_t)ch * 0x20) & 1)
+            g2_dma(ch);
     run_due(t);
     tmu_update_flags();
     hw_deliver();

@@ -15,6 +15,12 @@
 
 #include "port.h"
 #include "sound.h"
+#include "game.h"
+
+#ifdef GAME_LIBRARY_CRI
+/* the game's own library runs (game.h): the host functions below keep their C names and take no library name */
+#define __asm__(name)
+#endif
 
 int port_data_path(const char *name, char *out, size_t size);
 int port_afs_entry(int id, int file, const char **path, uint32_t *offset, uint32_t *size);

@@ -213,31 +213,7 @@ int syTmrMicroToCount(int a4)
     return (((unsigned int)((0x7F & a4) * 0x64) >> 7) + (((unsigned int)a4 >> 7) * 0x64));
 }
 
-int gdFsDaPlaySct(void)
-{
-    register int t0;
-    register int t1;
 
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o60_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
-
-int gdFsReinit(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x10));
-        return ((int (*)(void))(t1))();
-    }
-    return 0xFFFFFFFF;
-}
 
 
 int FUN_8c28be38(int a4, int a5, int a6, int a7)

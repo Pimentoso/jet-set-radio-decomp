@@ -318,7 +318,7 @@ int _jtActionSet(int, int, int, int, int, int, int, int);
 int asmEnemyLibAngleSupple(int, int, int);
 int check_valid(int);
 int edge_plain(int, int);
-int gdFsLoadDir(void);
+int gdFsLoadDir(int, int);
 int jtCalcPoint(int, int);
 int jtColiMoveGroundMalloc(int);
 int jtColiObjectMalloc(int, int, int, int);
@@ -612,18 +612,6 @@ int mpdrv_get_version(int a4, int a5)
     return t5;
 }
 
-int gdFsSetDir(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x28));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 
 int kdGetPortStatus(int a4)
@@ -645,7 +633,7 @@ int mpdrv_get_gunmode(void)
 
 int gdFsChangeDir(int a4)
 {
-    return gdFsLoadDir();
+    return gdFsLoadDir(a4, 0x0);
 }
 
 

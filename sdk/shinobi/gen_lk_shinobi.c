@@ -274,18 +274,6 @@ int gdFsGetFileSctSize(int a4, int a5)
     return 0x0;
 }
 
-int gdFsOpenRange(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = (((struct o44_int *)(t0))->v);
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 
 int mpdrv_memset_l(int a4, int a5, int a6)
@@ -321,13 +309,6 @@ int mpdrv_debugmode(int a4)
     return 0x10C8;
 }
 
-int syMalloc(void)
-{
-    register int t1;
-
-    t1 = *(int *)(((*(int *)0x8C33E2F8) + 0x0));
-    return ((int (*)(void))(t1))();
-}
 
 int gdFsGetSysHnG(void)
 {

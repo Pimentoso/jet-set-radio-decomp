@@ -653,7 +653,6 @@ FUN_8c0337bc
 FUN_8c0338bc
 FUN_8c033ba4
 FUN_8c0342e4
-FUN_8c034434
 FUN_8c034ac0
 FUN_8c034ec0
 FUN_8c034f18
@@ -5936,6 +5935,7 @@ buExitForce
 buFbrCreateFiber
 buFbrCreateServer
 buFbrDestroyServer
+buFbrEndFiber
 buFbrExecFiberServer
 buFbrExit
 buFbrInit
@@ -6076,6 +6076,7 @@ gdFsGetWorkHn
 gdFsGetWorkHnG
 gdFsInit
 gdFsInitG
+gdFsInitOvl
 gdFsInitSub
 gdFsIsTrayOpen
 gdFsIsTrayOpenG
@@ -6466,6 +6467,7 @@ memcpy
 memset
 modff
 mpdrv_autoflash
+mpdrv_check_port
 mpdrv_clear_deviceinfo
 mpdrv_debugmode
 mpdrv_dpf
@@ -6514,6 +6516,7 @@ mpdrv_set_arctrl_ns
 mpdrv_set_bread
 mpdrv_set_bread_ns
 mpdrv_set_bwrite
+mpdrv_set_bwrite_ns
 mpdrv_set_dkill
 mpdrv_set_dkill_ns
 mpdrv_set_dreq
@@ -6533,6 +6536,7 @@ mpdrv_set_getminfo_ns
 mpdrv_set_hreset
 mpdrv_set_hreset_ns
 mpdrv_set_setcond
+mpdrv_set_setcond_ns
 mpdrv_set_transagain
 mpdrv_set_transagain_ns
 mpdrv_setcmd
@@ -6732,6 +6736,7 @@ open_file_handle
 ovFinish
 ovGetLibTbl
 ovInit
+ovLibClose
 ovLibDeleteTbl
 ovLibEntryTbl
 ovLibOpen
@@ -6739,6 +6744,7 @@ ovLockCs
 ovSearchLib
 ovSearchLibByUuid
 ovUnlockCs
+pdExecPeripheralServer
 pdExecPeripheralServerUser
 pdExitPeripheral
 pdGetMode
@@ -7029,11 +7035,13 @@ syRtcAicaSetDateLo
 syRtcAicaSetWriteFlag
 syRtcCompareDate
 syRtcCountToDate
+syRtcDateToCount
 syRtcDbgSetLogAddr
 syRtcDbgWriteLog
 syRtcExecServer
 syRtcFinish
 syRtcGetAndCheckCount
+syRtcGetCountForce
 syRtcGetDate
 syRtcGetStat
 syRtcInit
@@ -7041,6 +7049,7 @@ syRtcMakeAgeOfMoon
 syRtcMakeDayOfWeek
 syRtcSetDate
 syRtcSetServerMode
+sySqInit
 syTmrCountToMicro
 syTmrDiffCount
 syTmrGetCount

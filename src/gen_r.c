@@ -482,36 +482,6 @@ int FUN_8c065f24(int a4)
     return (FUN_8c065c44());
 }
 
-int FUN_8c09dbb8(int a4, float f4)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    register int t3;
-
-    t0 = *(int *)((a4 + 0x0));
-    if (t0 != 0) {
-        t1 = 0x1;
-        if (t0 != 0) {
-            t2 = t0;
-            t0 = a4;
-            for (;;) {
-                t3 = FUN_8c09de18(t2);
-                if (t3 == 0) {
-                    break;
-                }
-                t0 = (t0 + 0x4);
-                t2 = (*(int *)((t0 + 0x0)));
-                if (t2 == 0) {
-                    return 0x1;
-                }
-            }
-            t1 = 0x0;
-        }
-        t0 = t1;
-    }
-    return t0;
-}
 
 int FUN_8c0a4bec(int a4)
 {

@@ -51,10 +51,12 @@ int syHwInit(void)
     syTmrInit();
     return 0;
 }
+/* syG2SysInit: this game opens G2 DMA channels (syG2DmaOpen, from the sound library's init), which read the table it sets up */
+int syG2SysInit(void);
 int syHwInit2(void)
 {
     syChainInit();
-    return 0;
+    return syG2SysInit();
 }
 
 #ifdef GAME_DEFAULT_HANDLER

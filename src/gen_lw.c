@@ -248,7 +248,7 @@ int ovUnlockCs(int);
 int pdVibIsReady(int);
 int rand(void);
 int syFree(int);
-int syMalloc(void);
+int syMalloc(int);
 int thunk_syFree(int);
 int thunk_syFree_8c0b75f8(int);
 int thunk_syFree_8c0b78c4(int);
@@ -503,7 +503,7 @@ int FUN_8c0bdd9c(int a4, int a5)
         }
         t19 = t4;
     }
-    t20 = syMalloc();
+    t20 = syMalloc(t19);
     *(unsigned int *)(((int)stk + 8)) = t20;
     t62 = 0x0;
     if (t20 != 0) {

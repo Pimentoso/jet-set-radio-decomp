@@ -228,7 +228,7 @@ int check_valid(int);
 int gdFsClose(int);
 int gdFsCreateHnG(int, int, int, int);
 int gdFsInitSub(void);
-int gdFsOpen(void);
+int gdFsOpen(int, int);
 int jtTranslate(float, float, float);
 int jtZeroMemory(int, int);
 int kmuiChangePassTable(int);
@@ -293,7 +293,7 @@ int FUN_8c29bb7e(int a4, int a5, int a6, int a7)
     register int t8;
     register int t0;
 
-    t0 = gdFsOpen();
+    t0 = gdFsOpen(a4, 0x0);
     if (t0 == 0) {
         FUN_8c299c96(t0, 0x0, 0x0, 0x0, 0x8C2A8D04, a4);
         return 0x0;

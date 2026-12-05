@@ -1,0 +1,26 @@
+{
+ "dev": [
+  {
+   "about": "hand: a block to free",
+   "regs": {
+    "r4": "0C970000"
+   },
+   "poke": {
+    "0C33E2F8": "0000950c",
+    "0C950000": "00f4288c80f4288c"
+   }
+  }
+ ],
+ "holdout": [
+  {
+   "about": "hand: another interface",
+   "regs": {
+    "r4": "0C9A1230"
+   },
+   "poke": {
+    "0C33E2F8": "0010950c",
+    "0C951000": "00f5288cc0f5288c"
+   }
+  }
+ ]
+}

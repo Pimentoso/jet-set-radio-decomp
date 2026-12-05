@@ -136,18 +136,6 @@ int mpdrv_set_dkill_ns(int a4)
     return (mpdrv_setcmd(a4, 0x4, 0x0, 0x0, 0x0, 0x0));
 }
 
-int gdFsOpen(void)
-{
-    register int t0;
-    register int t1;
-
-    t0 = *(int *)0x8C2AF3D8;
-    if (t0 != 0) {
-        t1 = *(int *)((t0 + 0x3C));
-        return ((int (*)(void))(t1))();
-    }
-    return 0x0;
-}
 
 int syRtcDbgSetLogAddr(int a4, int a5)
 {

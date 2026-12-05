@@ -880,32 +880,6 @@ int FUN_8c100a8c(void)
 }
 
 
-int FUN_8c09d820(void)
-{
-    register int t0;
-    register int t1;
-    register int t2;
-    int t3;
-    register int t4;
-
-    t0 = _jtActionGet((*(int *)0x8C2C7990));
-    t1 = 0x0;
-    if (t0 != 0) {
-        t2 = 0x0;
-        for (;;) {
-            t3 = (((struct o78_int *)(t0))->v);
-            *(volatile float *)(((t0 + 0x70) + 0x0));
-            t4 = FUN_8c09df84((*(int *)((t3 + 0x0))));
-            t3 = FUN_8c09dbb8((*(int *)((((((struct o78_int *)(t0))->v)) + 0x8))), (((((struct o70_float *)(t0))->v)) + (float)t2));
-            if ((t4 != 0) && (t3 != 0)) {
-                break;
-            }
-            t2 = (t2 + 0x1);
-        }
-        t1 = t2;
-    }
-    return t1;
-}
 
 int FUN_8c0b517c(int a4)
 {

@@ -12,36 +12,58 @@
 #include <strings.h>
 
 #include "port.h"
+#include "game.h"
+
+#ifdef GAME_LIBRARY_CRI
+/* the game's own library runs (game.h): the host functions below keep their C names and take no library name */
+#define __asm__(name)
+#endif
 
 const char *port_data_dir = "data";
 
+/* base, matched without regard to case, in folder dir or a folder below it (Jet Set Radio keeps its AFS archives in
+   JETRADIO and opens them by name alone, after a gdFsChangeDir the host functions never see) */
+static int find_in(const char *dir, const char *base, char *out, size_t size, int depth)
+{
+    DIR *d = opendir(dir);
+    struct dirent *e;
+    char sub[1024];
+    int found = 0;
+    if (!d)
+        return 0;
+    while (!found && (e = readdir(d)))
+        if (!strcasecmp(e->d_name, base)) {
+            snprintf(out, size, "%s/%s", dir, e->d_name);
+            found = 1;
+        }
+    if (!found && depth < 4) {
+        rewinddir(d);
+        while (!found && (e = readdir(d)))
+            if (e->d_type == DT_DIR && e->d_name[0] != '.') {
+                snprintf(sub, sizeof sub, "%s/%s", dir, e->d_name);
+                found = find_in(sub, base, out, size, depth + 1);
+            }
+    }
+    closedir(d);
+    return found;
+}
+
 /* the path of name in the data folder, matched without regard to case (the disc's names are upper case) and without
-   the directory part (the game's are like "\\PACK0.BIN") */
+   the directory part (the game's are like "\\PACK0.BIN"); the top folder first, then the folders below it */
 int port_data_path(const char *name, char *out, size_t size)
 {
     const char *base = name;
     for (const char *p = name; *p; p++)
         if (*p == '/' || *p == '\\')
             base = p + 1;
-    DIR *d = opendir(port_data_dir);
-    struct dirent *e;
-    if (!d)
-        return 0;
-    while ((e = readdir(d)))
-        if (!strcasecmp(e->d_name, base)) {
-            snprintf(out, size, "%s/%s", port_data_dir, e->d_name);
-            closedir(d);
-            return 1;
-        }
-    closedir(d);
-    return 0;
+    return find_in(port_data_dir, base, out, size, 0);
 }
 
 static int files_debug;
 
 /* --- AFS partitions (ADXF_LoadPartition) ----------------------------------------------------------------------------- */
 
-#define PARTITIONS 32
+#define PARTITIONS 82                     /* Jet Set Radio's FileSystemInit loads ids 0 to 0x51 */
 static struct partition {
     char path[1024];
     uint32_t files;
@@ -299,19 +321,9 @@ NOOP("ADXF_Init", adxf_init)
 NOOP("ADXF_Finish", adxf_finish)
 NOOP("ADXF_ExecServer", adxf_exec_server)
 
-/* --- the GD-ROM file system: nothing to do without a drive (the game's own calls: init, the error callback, the
-   drive's state) ------------------------------------------------------------------------------------------------------ */
-
-int32_t gdfs_init(void) __asm__("gdFsInit");
-int32_t gdfs_init(void) { return 0; }
-int32_t gdfs_finish(void) __asm__("gdFsFinish");
-int32_t gdfs_finish(void) { return 0; }
-int32_t gdfs_entry_err(uint32_t fn, uint32_t obj) __asm__("gdFsEntryErrFuncAll");
-int32_t gdfs_entry_err(uint32_t fn, uint32_t obj) { (void)fn; (void)obj; return 0; }
-/* gdFsReqDrvStat: the request; gdFsGetDrvStat: 1 (paused: a disc in, idle) */
-int32_t gdfs_req_drv_stat(void) __asm__("gdFsReqDrvStat");
-int32_t gdfs_req_drv_stat(void) { return 0; }
-int32_t gdfs_get_drv_stat(void) __asm__("gdFsGetDrvStat");
-int32_t gdfs_get_drv_stat(void) { return 1; }
+/* --- the GD-ROM file system: Jet Set Radio reads through it directly (the sound driver, the loading screen's picture), so
+   the library's own gdFs runs (gdFsInit, its error callback, the drive's state among it) and asks the drive, which bios.c
+   serves from the disc's sectors (PORT_GDI). No host gdFs here: a host gdFsInit that did nothing left the library's
+   table at 8C2AF3D8 unset, and every gdFs call answered 0 ---------------------------------------------------------------- */
 
 void port_files_init(void) { files_debug = getenv("PORT_DEBUG_FILES") != 0; }
