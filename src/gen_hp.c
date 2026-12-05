@@ -166,8 +166,8 @@ int njSetView(int);
 int njTranslateEx(int);
 extern int nwEditWinPrintf();
 int pdVibMxIsReady(int);
-int rand(void);
-int strlen(int);
+int game_rand(void);
+int game_strlen(int);
 int FUN_8c08fab0(int a4);
 int FUN_8c070654(int a4, int a5, int a6, int a7);
 int FUN_8c0f1e14(int a4, int a5, int a6, int a7);
@@ -516,9 +516,9 @@ int FUN_8c05797c(int a4)
             u1 = (u0 * ((((struct o14_float *)(t0))->v)));
             (((struct oFC_float *)(a4))->v) = (u1 * 1.20000005f);
             (((struct oF8_float *)(a4))->v) = (u0 * 0.600000024f);
-            (((struct o100_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 720.0f);
-            (((struct o104_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 960.000061f);
-            (((struct o108_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 1200.0f);
+            (((struct o100_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 720.0f);
+            (((struct o104_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 960.000061f);
+            (((struct o108_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 1200.0f);
             (((struct oBC_uint *)(a4))->v) = 0x0;
             if ((((((struct oE4_int *)(a4))->v)) == 0) && ((t1 = *(int *)0x8C2AFEA0, t1 == 0) && (t2 = (((struct oEC_int *)(a4))->v), (int)t2 >= 0))) {
                 (((struct oE4_uint *)(a4))->v) = (_jtSndActSeSet(0x0, a4, (a4 + 0x78), ((((struct oF0_int *)(a4))->v)), (((((struct oEC_int *)(a4))->v))), 0xFFFFFFFF));

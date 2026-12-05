@@ -46,7 +46,7 @@ int FUN_8c0c1bd4(int);
 float FUN_8c272f90(int);
 float FUN_8c27cc70(int);
 int njControl3D(int);
-int sprintf(int, int, int, int, int, int, int, int, int, int);
+int game_sprintf(int, int, int, int, int, int, int, int, int, int);
 void FUN_8c036de8(int a4, int a5, int a6, int a7, float f4);
 int FUN_8c060614(int a4, int a5, float f4);
 

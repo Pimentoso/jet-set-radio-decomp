@@ -171,7 +171,7 @@ int njTranslateEx(int);
 int njUnitMatrix(int);
 int njUnitVector(int);
 int pdVibMxIsReady(int);
-int rand(void);
+int game_rand(void);
 int vStopPuru2Pack(void);
 int FUN_8c0f7558(int a4);
 int FUN_8c090ebc(int a4);
@@ -611,7 +611,7 @@ int FUN_8c096dd8(int a4)
                 SetObjCarFireSub(((((struct oB4_int *)(a4))->v)), (*(float *)((t18 + 0x0))), ((((struct o4_float *)(t18))->v)), ((((struct o8_float *)(t18))->v)));
             }
         }
-        t36 = rand();
+        t36 = game_rand();
         t37 = (((struct oBC_int *)(a4))->v);
         u40 = (float)t37;
         if (0.0f > (float)t37) {
@@ -623,7 +623,7 @@ int FUN_8c096dd8(int a4)
             u45 = ((u40 + u42) + -4.2949673e+09f);
         }
         (((struct oBC_uint *)(a4))->v) = (int)u45;
-        t47 = rand();
+        t47 = game_rand();
         t48 = (((struct oC0_int *)(a4))->v);
         u51 = (float)t48;
         if (0.0f > (float)t48) {

@@ -101,7 +101,7 @@ int kdGetDeviceInfo(int);
 int kdRecvFrame(void);
 int kdSetBlockWrite(int, int, int, int, int, int, int);
 int kdSetGunTrigger(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 int mpdrv_set_dreq(int);
 int mpdrv_set_end_ns(void);
@@ -233,7 +233,7 @@ int pdExitPeripheral(void)
     if ((*(int *)0x8C33AB3C) != 0) {
         kdExitSystem();
     }
-    memset(0x8C33AB44, 0x0, 0x4E0);
+    game_memset(0x8C33AB44, 0x0, 0x4E0);
     t7 = 0x8C33B024;
     t8 = 0x8C33AB44;
     for (;;) {

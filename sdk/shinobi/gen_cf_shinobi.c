@@ -123,7 +123,7 @@ int njSetTexture(int);
 int njSubVector(int, int);
 int njTranslate(int, float, float, float);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int sdMidiContinue(int);
 int sdMidiSetPan(int, int, int);
 int sdMidiSetVol(int, int, int);

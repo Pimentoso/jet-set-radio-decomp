@@ -145,8 +145,8 @@ int get_fat(int, int, int, int);
 int get_vmstime(int, int);
 int jtArcTan(float, float);
 int jtCalcPoint(int, int);
-extern int memcpy();
-int memset(int, int, int);
+extern int game_memcpy();
+int game_memset(int, int, int);
 int njCalcPoint(int, int, int);
 int njInvertMatrix(int, int, int, int, int, int, int, int, int, int, int, int);
 int njRotateY(int, int);
@@ -186,7 +186,7 @@ int FUN_8c27fb94(int a4, int a5, int a6, int a7, int a8);
 int gdDecSubcode(int a4, int a5, int a6, int a7);
 int ADXB_ExecOneAiff16(int a4, int a5, int a6, int a7);
 int FUN_8c0d63c4(int a4);
-int FUN_8c0e8404(int a4);
+int snd_object_status(int a4);
 int FUN_8c2995fe(int a4, int a5, int a6, int a7, int a8, int a9, int a10, int a11, int a12, int a13);
 int vmsfs_fwrite1(int a4, int a5);
 int vmsfs_getinfo(int a4, int a5);
@@ -226,12 +226,12 @@ int _power(int a4, int a5, int a6, int a7)
     t4 = (int)((int)t1 % (int)0x1B);
     if ((t0 == 1) && (t4 != 0)) {
         *(unsigned short *)(((int)stk + 0)) = (*(short *)0x8C102D18);
-        t6 = ((int (*)(int, int, int, int))(memcpy))((((int)stk + 0) + 0x1C), 0x8C102CC8, 0x8, a7);
+        t6 = ((int (*)(int, int, int, int))(game_memcpy))((((int)stk + 0) + 0x1C), 0x8C102CC8, 0x8, a7);
         *(unsigned char *)(((((int)stk + 0) + 0x1C) + 0x8)) = 0x0;
         t11 = 0x0;
         t10 = (0x1B - t4);
     } else {
-        memset((((int)stk + 0) + 0x1C), 0x0, 0x9);
+        game_memset((((int)stk + 0) + 0x1C), 0x0, 0x9);
         t8 = *(signed char *)(((((int)stk + 0) + 0x1C) + 0x0));
         (((struct o1C_uchar *)(((int)stk + 0)))->v) = (t8 | 0x80);
         *(unsigned short *)(((int)stk + 0)) = 0x0;
@@ -282,7 +282,7 @@ int _power(int a4, int a5, int a6, int a7)
         }
     }
     *(unsigned short *)(((*(int *)(((int)stk + 8))) + 0x0)) = (*(short *)(((int)stk + 0)));
-    return (((int (*)(int, int, int))(memcpy))((*(int *)(((int)stk + 12))), (((int)stk + 0) + 0x1C), 0x8));
+    return (((int (*)(int, int, int))(game_memcpy))((*(int *)(((int)stk + 12))), (((int)stk + 0) + 0x1C), 0x8));
 }
 
 int sbGamePlayerGetNoCmdGrfMotion(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)

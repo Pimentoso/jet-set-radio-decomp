@@ -155,7 +155,7 @@ int njControl3D(int);
 int njSetMatrix(int, int);
 int njSetTexture(int);
 int njUnitVector(int);
-int sprintf(int, int, int, int, int);
+int game_sprintf(int, int, int, int, int);
 int FUN_8c0ea3b0(int a4);
 int FUN_8c04e580(int a4);
 int FUN_8c02229c(int a4);

@@ -233,7 +233,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int njUnitVector(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c269e18(int a4, int a5, int a6, int a7, float f4, float f5);
 int FUN_8c08bc8c(int a4, int a5, int a6, int a7);
 int FUN_8c0a6a24(int a4, int a5);
@@ -1023,7 +1023,7 @@ int FUN_8c07e1f4(int a4)
             t0 = 0x274;
         } else {
             FUN_8c078b70(a4);
-            t2 = rand();
+            t2 = game_rand();
             t0 = 0x8C07E2B8;
             if (0.00200000009f > ((float)t2 / 32768.0f)) {
                 (((struct oCC_uint *)(a4))->v) = 0x14;

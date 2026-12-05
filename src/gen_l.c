@@ -48,7 +48,7 @@ int kmFreeTexture(int);
 int kmProcessVertexRenderState(int);
 int kmSetVertexRenderState(int);
 int kmiRegisterCallback(int, int, int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njSetTexture(int);
 int sdMemBlkCheck(int, int, int, int);

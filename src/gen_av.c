@@ -55,7 +55,7 @@ int njPushMatrix(int);
 int njScale(int, float, float, float);
 int njTranslate(int, float, float, float);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int sdDrvMidiSetPan(int, int);
 int sdDrvMidiSetPitch(int, int);
 int sdDrvMidiSetVol(int, int);
@@ -182,7 +182,7 @@ int FUN_8c097144(int a4)
     u0 = jtStageGetCameraDistance((a4 + 0x70));
     njPushMatrix(0x0);
     njTranslate(0x0, ((((struct o70_float *)(a4))->v)), (((((struct o74_float *)(a4))->v)) + -2.0f), ((((struct o78_float *)(a4))->v)));
-    t0 = rand();
+    t0 = game_rand();
     if (((float)t0 / 32768.0f) > 0.5f) {
         njScale(0x0, -1.0f, 1.0f, 1.0f);
     }

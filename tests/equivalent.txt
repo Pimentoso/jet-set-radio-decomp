@@ -116,7 +116,7 @@ FUN_8c013ca8
 FUN_8c013d48
 FUN_8c013de0
 FUN_8c013e94
-FUN_8c0143b8
+game_main_loop
 FUN_8c014418
 FUN_8c014434
 FUN_8c014478
@@ -653,6 +653,7 @@ FUN_8c0337bc
 FUN_8c0338bc
 FUN_8c033ba4
 FUN_8c0342e4
+map_screen_draw
 FUN_8c034ac0
 FUN_8c034ec0
 FUN_8c034f18
@@ -3070,11 +3071,11 @@ FUN_8c0b1f78
 FUN_8c0b1fdc
 FUN_8c0b2040
 FUN_8c0b208c
-FUN_8c0b2098
+game_error_exit
 FUN_8c0b2238
 FUN_8c0b2324
 FUN_8c0b234c
-FUN_8c0b23e8
+snd_slot_command
 FUN_8c0b291c
 FUN_8c0b29dc
 FUN_8c0b2a0c
@@ -3101,8 +3102,8 @@ FUN_8c0b2fec
 FUN_8c0b302c
 FUN_8c0b304c
 FUN_8c0b30a8
-FUN_8c0b3308
-FUN_8c0b35d4
+game_tick
+task_walk
 FUN_8c0b37c0
 FUN_8c0b3904
 FUN_8c0b3bf4
@@ -3260,7 +3261,7 @@ FUN_8c0baf40
 FUN_8c0bafc8
 FUN_8c0baff8
 FUN_8c0bb0bc
-FUN_8c0bb180
+motion_draw_nodes
 FUN_8c0bb2ac
 FUN_8c0bb2dc
 FUN_8c0bb310
@@ -4229,7 +4230,7 @@ FUN_8c0e7870
 FUN_8c0e7904
 FUN_8c0e7908
 FUN_8c0e79a8
-FUN_8c0e79d4
+snd_object_reacquire_slot
 FUN_8c0e7b9c
 FUN_8c0e7c04
 FUN_8c0e7c60
@@ -4240,7 +4241,7 @@ FUN_8c0e7ef0
 FUN_8c0e7f10
 FUN_8c0e83b0
 FUN_8c0e83e0
-FUN_8c0e8404
+snd_object_status
 FUN_8c0e8558
 FUN_8c0e8588
 FUN_8c0e8890
@@ -5329,9 +5330,9 @@ FUN_8c2782ca
 FUN_8c2784cc
 FUN_8c27854e
 FUN_8c278572
-FUN_8c278644
-FUN_8c27866c
-FUN_8c27946c
+tex_load_entry
+tex_load_entry_file
+tex_load_entry_memory
 FUN_8c279b48
 FUN_8c279b70
 FUN_8c279be0
@@ -5404,7 +5405,7 @@ FUN_8c27e61e
 FUN_8c27e624
 FUN_8c27e664
 FUN_8c27e67a
-FUN_8c27e730
+frame_end
 FUN_8c27e74e
 FUN_8c27e8ca
 FUN_8c27e9ac
@@ -5433,7 +5434,7 @@ FUN_8c27fa2a
 FUN_8c27fb50
 FUN_8c27fb94
 FUN_8c27fcb2
-FUN_8c27fd4a
+tex_cache_find_gbix
 FUN_8c27fd7a
 FUN_8c27fe1c
 FUN_8c27fe88
@@ -5448,7 +5449,7 @@ FUN_8c2801e0
 FUN_8c280294
 FUN_8c280316
 FUN_8c280388
-FUN_8c280404
+tex_read_header
 FUN_8c28046a
 FUN_8c2804a8
 FUN_8c2804d0
@@ -5824,7 +5825,7 @@ FUN_8c2a5826
 FileSystemInit
 LSC_Finish
 ModelObject_DrawFrame
-NeonuLoadTexture
+tex_load_list
 SAN_EntryErrFunc
 SJMEM_Create
 SJMEM_Error
@@ -6019,7 +6020,7 @@ fmMngRefresh
 fmMngSctRefresh
 fmMngWrite
 fmcalccrc
-free
+game_free
 gdDecSubcode
 gdFsChangeDir
 gdFsCheckEof
@@ -6462,10 +6463,10 @@ lsc_StatRead
 lsc_StatWait
 mainInit
 make_header
-malloc
-memcpy
-memset
-modff
+game_malloc
+game_memcpy
+game_memset
+game_modff
 mpdrv_autoflash
 mpdrv_check_port
 mpdrv_clear_deviceinfo
@@ -6785,7 +6786,7 @@ pdVmsLcdIsReady
 pdVmsLcdWrite1
 polygon_strip_plain
 polygon_strip_textured
-rand
+game_rand
 read_dir
 read_fat
 save_net_info
@@ -6962,11 +6963,11 @@ send_message_in_current_mode
 set_fat
 set_file_info
 set_vmstime
-sprintf
-strcat
-strlen
-strncmp
-strncpy
+game_sprintf
+game_strcat
+game_strlen
+game_strncmp
+game_strncpy
 strupr
 syBtCfgSet
 syBtExit

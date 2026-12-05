@@ -125,7 +125,7 @@ float njDistanceP2P(float);
 int njSetMatrix(int, int);
 int njSetTexture(int);
 int njUnitVector(int);
-int sprintf(int, int, int, int, int);
+int game_sprintf(int, int, int, int, int);
 float FUN_8c0c6fb4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7);
 int FUN_8c02edf0(int a4);
 float FUN_8c02c284(int a4, int a5, int a6, int a7);

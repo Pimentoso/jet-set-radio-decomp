@@ -100,7 +100,7 @@ int mpdrv_get_device(int);
 int mpdrv_set_dkill_ns(int);
 int mpdrv_set_transagain(int);
 int ovInit(int, int);
-int rand(void);
+int game_rand(void);
 int syCblCheckBroadcast(void);
 int syCblCheckCable(void);
 int thunk_syFree_8c0b75f8(int);
@@ -153,7 +153,7 @@ int FUN_8c0b02a0(int a4)
     (((struct oDC_uint *)(a4))->v) = 0x1;
     (((struct oE4_uint *)(a4))->v) = (*(int *)((((((struct o80_int *)(((((struct o160_int *)(a4))->v))))->v)) + 0xC)));
     (((struct oCC_uint *)(a4))->v) = 0x4;
-    t3 = rand();
+    t3 = game_rand();
     u7 = (((float)t3 / 32768.0f) * 3.0f);
     if ((((float)t3 / 32768.0f) * 3.0f) > 2.14748365e+09f) {
         u7 = (((((float)t3 / 32768.0f) * 3.0f)) + -4.2949673e+09f);

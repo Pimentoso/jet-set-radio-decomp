@@ -152,7 +152,7 @@ int FUN_8c29b8fa(int);
 int FUN_8c29b91e(int);
 int FUN_8c29dc6e(int);
 int FUN_8c29e578(void);
-int NeonuLoadTexture(int);
+int tex_load_list(int);
 int SAN_EntryErrFunc(int, int);
 extern void _builtin_ftrv(float *, float *);
 extern void _builtin_ld_ext(float (*)[4]);
@@ -175,7 +175,7 @@ int kmiCopyToFrameBuffer(int, int, int);
 int kmiDiscardRenderPipeline(int, int, int, int);
 int kmiResetBoard(void);
 int kmiWriteRegister(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetTime(int, int, int, int);
 int thunk_mwRnaGetTime(int, int, int, int);
@@ -197,7 +197,7 @@ int njSetTexture(int);
 int njSubVector(int, int);
 int njTranslateEx(int);
 int set_file_info(int, int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syMalloc(int);
 int vmsfs_fread1(int, int);
 int FUN_8c0e3968(int a4, int a5);
@@ -344,7 +344,7 @@ int ADXSTM_OpenFname(int a4, int a5)
         } else {
             t14 = ADXSTMF_Create(t0, 0x0, (*(int *)(((int)stk + 8))), (*(int *)(((int)stk + 12))));
             if (t14 != 0) {
-                strncpy((t14 + 0x40), a4, 0x20);
+                game_strncpy((t14 + 0x40), a4, 0x20);
             }
         }
     }
@@ -396,7 +396,7 @@ int LSC_Finish(void)
                 break;
             }
         }
-        memset(0x8C34DF78, 0x0, 0x17A0);
+        game_memset(0x8C34DF78, 0x0, 0x17A0);
         FUN_8c29e578();
         SAN_EntryErrFunc(0x0, 0x0);
     }

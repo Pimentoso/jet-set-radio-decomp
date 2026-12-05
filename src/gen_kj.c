@@ -287,15 +287,15 @@ int check_valid(int);
 int jtCalcPoint(int, int);
 int jtZeroMemory(int, int);
 int kmfGetInternalSystemMetrics(int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int njControl3D(int);
 int njGetMatrix(int, int);
 int njSetBackColor(int, int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
-int strncpy(int, int, int);
+int game_rand(void);
+int game_strncpy(int, int, int);
 int syFree(int);
 int syMalloc(int);
 int thunk_FUN_8c03de18(int);
@@ -1451,7 +1451,7 @@ int FUN_8c0fa154(int a4)
         t1 = FUN_8c0be7d8(((((struct o10C_int *)(a4))->v)), (a4 + 0x124), 0x1, 1.0f);
         t0 = t1;
         if (t1 != 0) {
-            t1 = rand();
+            t1 = game_rand();
             if (0.100000001f > ((float)t1 / 32768.0f)) {
                 (((struct o140_uint *)(a4))->v) = 0x6;
                 t1 = 0x140;
@@ -1536,7 +1536,7 @@ int FUN_8c0cb7a2(int a4, int a5)
         if (t2 == 1) {
             t3 = (t1 + 0x34);
         }
-        memcpy(a5, t3, 0x78);
+        game_memcpy(a5, t3, 0x78);
     }
     return t0;
 }
@@ -1644,7 +1644,7 @@ int FUN_8c0cb750(int a4, int a5)
         if (t2 == 1) {
             t3 = (t1 + 0x24);
         }
-        strncpy(a5, t3, 0x10);
+        game_strncpy(a5, t3, 0x10);
     }
     return t0;
 }

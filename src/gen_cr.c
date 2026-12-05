@@ -157,14 +157,14 @@ int FUN_8c27bdb0(int, int);
 int FUN_8c27c48c(int);
 int FUN_8c27c894(int);
 int FUN_8c27c8ba(int, int, int, int);
-int FUN_8c27e730(void);
+int frame_end(void);
 int FUN_8c27e74e(void);
 int FUN_8c280b60(int, int);
 int FUN_8c29444e(int, int, int);
 int FUN_8c29496c(int, int);
 int FUN_8c2949d4(void);
 int FUN_8c29da52(int);
-int NeonuLoadTexture(int);
+int tex_load_list(int);
 int SJ_SplitChunk(int, int, int, int);
 int _jtSndActSeSet(int, int, int, int, int, int);
 int buCalcBackupFileSize(int, int, int);
@@ -182,7 +182,7 @@ int jtZeroMemory(int, int, int);
 int kmiWaitVlank(void);
 int kmiWriteRegister(int, int);
 int late_DrawSprite2D(int, int, int, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_insertnop(int);
 int mpdrv_set_allstatreq_ns(int);
 int mpdrv_set_dkill_ns(int);
@@ -199,7 +199,7 @@ int njReleaseTexture(int);
 int njRotateXYZ(int, int, int, int);
 int njTranslateEx(int);
 int njUnitVector(int);
-int rand(void);
+int game_rand(void);
 extern int sdMemBlkDestroy();
 int sdPstmResetPrmMw(int, int);
 int syFree(int);
@@ -785,7 +785,7 @@ int FUN_8c014478(void)
     t8 = syMalloc(0x20800, t6, 0x8C105780, (((int)stk + 0) + 0x3C));
     FUN_8c280b60(t8, 0x20800);
     FUN_8c27c8ba((((int)stk + 0) + 0x54), (*(int *)((((*(int *)0x8C2EB97C) << 2) + (((int)stk + 0) + 0x3C)))), 0x0, 0x800000);
-    t13 = NeonuLoadTexture(((int)stk + 0));
+    t13 = tex_load_list(((int)stk + 0));
     if (t13 == 1) {
         *(unsigned short *)(((((int)stk + 0) + 0x8) + 0x0)) = ((((struct o20_short *)0x8C105778)->v));
         *(unsigned short *)(((((int)stk + 0) + 0x8) + 0x2)) = ((((struct o22_short *)0x8C105778)->v));
@@ -805,7 +805,7 @@ int FUN_8c014478(void)
         (((struct o1C_float *)(((int)stk + 0)))->v) = 480.0f;
         (((struct o20_float *)(((int)stk + 0)))->v) = 288.0f;
         late_DrawSprite2D((((int)stk + 0) + 0x1C), 0x0, 0x0, -150.0f);
-        FUN_8c27e730();
+        frame_end();
         FUN_8c27e74e();
         FUN_8c27e74e();
     }
@@ -1124,7 +1124,7 @@ int FUN_8c02c054(int a4, int a5, int a6)
     register int t1;
     register int t2;
 
-    memset(0x8C110744, 0x0, 0x60);
+    game_memset(0x8C110744, 0x0, 0x60);
     if (a4 != 0) {
         if (a4 != 1) {
             if (a4 != 2) {
@@ -1466,7 +1466,7 @@ int FUN_8c0ee1b4(int a4)
         t0 = 0x80;
         if ((int)t1 <= 0) {
             (((struct o80_uint *)(a4))->v) = (int)(175.0f - (((float)(*(int *)0x8C2FE7F8) * 17.5f)));
-            t1 = rand();
+            t1 = game_rand();
             t3 = *(int *)0x8C2FE7F8;
             if (t3 != 0) {
                 if (t3 != 1) {

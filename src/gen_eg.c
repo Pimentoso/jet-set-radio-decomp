@@ -138,7 +138,7 @@ int FUN_8c06b4e0(int);
 int FUN_8c06e4b0(int);
 float FUN_8c0b2f50(int, int);
 int FUN_8c0b2f70(int, int, int);
-int FUN_8c0b35d4(int, int);
+int task_walk(int, int);
 extern int FUN_8c0b3fb4();
 int FUN_8c0b4484(int, int, int, int);
 int FUN_8c0b44d4(void);
@@ -210,7 +210,7 @@ int FBCompQueue(int a4, int a5, int a6, int a7);
 int FUN_8c27e33a(int a4, int a5, int a6, int a7, int a8);
 int adxb_DecodeInfoAuSub(int a4, int a5, int a6, int a7, int a8, int a9, int a10);
 int FUN_8c01f620(int a4, int a5);
-int FUN_8c0b3308(void);
+int game_tick(void);
 int FUN_8c224dea(void);
 int FUN_8c04cb88(int a4, int a5, int a6, int a7, int a8, int a9);
 int FUN_8c06b218(int a4, int a5, int a6, int a7, int a8, int a9, int a10, int a11, int a12, int a13, int a14, float f4);
@@ -305,7 +305,7 @@ int FUN_8c01f620(int a4, int a5)
     return 0xC8;
 }
 
-int FUN_8c0b3308(void)
+int game_tick(void)
 {
     int t0;
     register int t1;
@@ -434,7 +434,7 @@ int FUN_8c0b3308(void)
     (((struct o4_uint *)0x8C2EB8FC)->v) = 0x0;
     t0 = (((struct o28_int *)0x8C2EB8FC)->v);
     if (t0 != 0) {
-        FUN_8c0b35d4(t0, 0x0);
+        task_walk(t0, 0x0);
     }
     if ((((((struct o18_int *)0x8C2EB67C)->v)) == 0) && ((t4 = (((struct o20_int *)0x8C2EB67C)->v), t4 == 0) && (t5 = (((struct o1C_int *)0x8C2EB67C)->v), t5 == 0))) {
         t0 = syTmrGetCount();

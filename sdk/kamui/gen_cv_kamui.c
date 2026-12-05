@@ -20,7 +20,7 @@ int FUN_8c0b1cd8(int);
 int FUN_8c0b1d74(void);
 int FUN_8c0b1e54(void);
 int FUN_8c0b1eb8(void);
-int FUN_8c0b2098(void);
+int game_error_exit(void);
 int FUN_8c0bb80c(int, int, int, int, int, float, float);
 int FUN_8c233068(int, int);
 int FUN_8c29ae54(void);

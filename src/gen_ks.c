@@ -178,7 +178,7 @@ int njGetkmPointer(void);
 int njSetkmPointer(void);
 int njSubVector(int, int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c23cf28(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
 int FUN_8c25f5e0(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
 void FUN_8c2394a6(int a4, int a5, int a6, float f4);
@@ -707,7 +707,7 @@ float FUN_8c0ab890(int a4)
     (((struct oE4_uint *)(a4))->v) = ((((struct o0_int *)0x8C1B7B24)->v));
     (((struct oFC_float *)(a4))->v) = 0.0f;
     (((struct oEC_uint *)(a4))->v) = ((((struct oC_int *)0x8C1B7B24)->v));
-    (((struct o104_float *)(a4))->v) = ((float)(unsigned short)(*(short *)((((((struct oEC_int *)(a4))->v)) + 0x2))) * ((float)(rand()) / 32768.0f));
+    (((struct o104_float *)(a4))->v) = ((float)(unsigned short)(*(short *)((((((struct oEC_int *)(a4))->v)) + 0x2))) * ((float)(game_rand()) / 32768.0f));
     (((struct o10C_float *)(a4))->v) = 0.0f;
     (((struct oE8_uint *)(a4))->v) = 0x0;
     (((struct o98_uint *)(a4))->v) = 0x1;

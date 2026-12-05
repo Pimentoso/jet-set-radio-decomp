@@ -88,7 +88,7 @@ int _jtActionGet(int);
 int _jtActionSet(int, int, int, int, int, int, int, int);
 int asmEnemyLibAngleSupple(int, int, int);
 int check_valid(int);
-int free(int);
+int game_free(int);
 int gdFsGetDrvStatG(void);
 int gdFsReqDrvStatG(void);
 int kdGetDriverMode(int);
@@ -101,7 +101,7 @@ int mpdrv_set_dreset_ns(int);
 int mpdrv_set_hreset(int);
 int mpdrv_setcmd(int, int, int, int, int, int);
 int mwRnaGetDrctLvl(int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syFree(int);
 int syG2Write(int, int, int, int, int, int);
 int syMallocChangeIF(int);
@@ -167,7 +167,7 @@ int syMallocInit(int a4, int a5)
     syMallocChangeIF(0x0);
     t1 = (((struct o24_int *)0x8C33E2FC)->v);
     *(unsigned int *)((t1 + 0x4)) = ((unsigned int)((unsigned int)((unsigned int)(a5 & 0xFFFFFFE0) >> 2) >> 2) >> 1);
-    return free((t1 + 0x20));
+    return game_free((t1 + 0x20));
 }
 
 

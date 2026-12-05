@@ -297,13 +297,13 @@ int jtStageGetPlayerDistance(int, int, int);
 int kdGetDevice(int);
 int kdGetDeviceInfo(int);
 int kdInitSystemEx(int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_check_port(int);
 int mpdrv_make_devicedata(int, int);
 int njSetBackColor(int, int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int syG2Read(int, int, int, int, int, int);
 int syRtcDbgWriteLog(int);
@@ -496,7 +496,7 @@ int FUN_8c0fe9f4(int a4)
             *(unsigned int *)((((a4 + 0xAC) + t0) + 0x0)) = (t2 - 1);
             if ((int)(-((((struct oA8_int *)(a4))->v))) > (int)(t2 - 1)) {
                 *(unsigned int *)(((a4 + 0xAC) + t0)) = 0x9;
-                u0 = (float)(rand());
+                u0 = (float)(game_rand());
                 u0 = (u0 / (32768.0f));
                 u0 = (u0 * 65536.0f);
                 *(unsigned int *)(((a4 + 0xB8) + t0)) = (int)u0;
@@ -1104,7 +1104,7 @@ int FUN_8c076440(int a4, int a5)
         switch ((a4 << 2)) {
             case 0:
             {
-                t1 = rand();
+                t1 = game_rand();
                 t2 = 0x0;
                 if (!(((float)t1 / 32768.0f) > 0.330000013f)) {
                 } else {
@@ -1263,7 +1263,7 @@ int FUN_8c077070(int a4)
         FUN_8c0be7d8(((((struct o1CC_int *)(a4))->v)), (a4 + 0x1E4), 0x0, 1.0f);
         t1 = (((struct o1D4_int *)(a4))->v);
         if (t1 == 0) {
-            t0 = rand();
+            t0 = game_rand();
             t3 = 0x8C077130;
             if (0.00999999978f > ((float)t0 / 32768.0f)) {
                 (((struct o1D4_uint *)(a4))->v) = (*(int *)((((((struct o1C8_int *)(a4))->v)) + 0x28)));
@@ -1490,7 +1490,7 @@ int FUN_8c088cdc(int a4)
         t1 = FUN_8c0be7d8(((((struct o10C_int *)(a4))->v)), (a4 + 0x124), 0x1, 1.0f);
         t0 = t1;
         if (t1 != 0) {
-            t1 = rand();
+            t1 = game_rand();
             if (0.100000001f > ((float)t1 / 32768.0f)) {
                 (((struct o140_uint *)(a4))->v) = 0xA;
                 t1 = 0x140;

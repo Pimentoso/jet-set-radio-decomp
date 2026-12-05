@@ -163,8 +163,8 @@ int jtArcTan(float, float);
 float jtStageGetCameraDistance(int);
 extern int jtZeroMemory();
 int kmProcessVertexRenderState(int);
-int memcpy(int, int, int);
-int memset(int, int, int);
+int game_memcpy(int, int, int);
+int game_memset(int, int, int);
 int njControl3D(int);
 float njDistanceP2P(float);
 int njPopMatrix(int);
@@ -1188,7 +1188,7 @@ int _pow10(int a4, int a5, int a6)
     *(unsigned int *)(((int)stk + 0)) = a6;
     *(unsigned short *)((a5 + 0x0)) = (a4 + 0x3F);
     _pow5(a4, (((int)stk + 0) + 0x8));
-    memset((*(int *)(((int)stk + 0))), 0x0, 0x8);
+    game_memset((*(int *)(((int)stk + 0))), 0x0, 0x8);
     t4 = 0x0;
     t5 = (((int)stk + 0) + 0x8);
     for (;;) {
@@ -1214,7 +1214,7 @@ int _pow10(int a4, int a5, int a6)
     *(unsigned int *)(((int)stk + 4)) = (0x8 - t4);
     _lsfts(t5, (0x8 - t4), t9);
     *(unsigned short *)((a5 + 0x0)) = ((*(short *)((a5 + 0x0))) - t9);
-    return (memcpy((*(int *)(((int)stk + 0))), t5, (*(int *)(((int)stk + 4)))));
+    return (game_memcpy((*(int *)(((int)stk + 0))), t5, (*(int *)(((int)stk + 4)))));
 }
 
 int FUN_8c070fa0(int a4, int a5)

@@ -101,7 +101,7 @@ int FUN_8c06bf04(int, int, float, float, float, float, float, float, float, floa
 int FUN_8c06f830(int, int, int, int);
 int FUN_8c0b0b38(int, float);
 int FUN_8c0b2324(int, int, int, int);
-int FUN_8c0b23e8(int, int, int, int);
+int snd_slot_command(int, int, int, int);
 int FUN_8c0c179c(int, int, int, int, float, float, float);
 int FUN_8c0c1bec(int, int, int, float);
 int FUN_8c0c1c68(int, int, int, int, float);
@@ -159,8 +159,8 @@ int gdFsGetStat(int);
 int gdFsOpen(void);
 int jtArcTan(float, float);
 int kmFreeTexture(int);
-int memset(int, int, int);
-int modff(int, float);
+int game_memset(int, int, int);
+int game_modff(int, float);
 int mwRnaErrEntryFunc(int, int);
 int mwRnaGetNumData(int);
 int njSetkmPointer(void);
@@ -2376,7 +2376,7 @@ int FUN_8c0ed774(int a4)
 
 int thunk_FUN_8c0b23e8(int a4, int a5, int a6, int a7)
 {
-    return FUN_8c0b23e8(a4, a5, a6, a7);
+    return snd_slot_command(a4, a5, a6, a7);
 }
 
 int FUN_8c0e5340(int a4, int a5, int a6, int a7, float f4, float f5)

@@ -105,7 +105,7 @@ int kdGetGunLatchedPort(void);
 int kdRecvFrame(void);
 int kmProcessVertexRenderState(int);
 int kmSetVertexRenderState(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_get_device(int);
 int mpdrv_set_dkill_ns(int);

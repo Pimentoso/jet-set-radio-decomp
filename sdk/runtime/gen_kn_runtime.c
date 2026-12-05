@@ -304,7 +304,7 @@ int _jtActionGet(int);
 int asmEnemyLibAngleSupple(int, int, int);
 int check_valid(int);
 int fmMngSctRefresh(int);
-int free(int);
+int game_free(int);
 int gdFsGetSearchID(int);
 int gdFsGetStat(int);
 int gdFsStrcmpi(int, int);
@@ -312,13 +312,13 @@ int jtClippingVisibleBall(int, int, float, float);
 int jtColiMoveGroundMalloc(int);
 int jtColiObjectMalloc(int, int, int, int);
 int kmLoadTexturePart(int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njControl3D(int);
 int njGetMatrix(int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
-int strncpy(int, int, int);
+int game_rand(void);
+int game_strncpy(int, int, int);
 int syTmrDiffCount(int, int);
 int syTmrGetCount(void);
 int thunk_FUN_8c03de18(int);
@@ -396,7 +396,7 @@ int FUN_8c28f530(int a4, int a5)
     } else {
         t1 = (*(int *)(((a4 - 32) + 0x4)));
     }
-    free(a4);
+    game_free(a4);
     t2 = *(int *)0x8C33E31C;
     t3 = (*(int *)((t2 + 0x0)));
     t4 = t2;

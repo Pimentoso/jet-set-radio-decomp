@@ -194,7 +194,7 @@ int kmiFBfree(int);
 int kmiPurgeMemory(int, int);
 int kmiWaitForFinishDMA(int);
 int kmytex_VQFreeEntry(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njGetMatrix(int, int);
 int njRotateXYZ(int, int, int, int);
 int vmsfs_unmount(int);

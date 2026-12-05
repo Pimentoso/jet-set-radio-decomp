@@ -246,7 +246,7 @@ int ovLockCs(int);
 int ovSearchLibByUuid(int);
 int ovUnlockCs(int);
 int pdVibIsReady(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int syMalloc(int);
 int thunk_syFree(int);
@@ -1000,7 +1000,7 @@ int FUN_8c086934(int a4)
         (((struct o98_uint *)(((((struct o6C_int *)(a4))->v))))->v) = 0x1;
         (((struct oA8_uint *)(a4))->v) = ((((struct oC_int *)0x8C1BA8DC)->v));
         (((struct o140_uint *)(a4))->v) = 0x5;
-        t0 = rand();
+        t0 = game_rand();
         u0 = (((float)t0 / 32768.0f) + 0.5f);
         if ((((float)t0 / 32768.0f) + 0.5f) > 2.14748365e+09f) {
             u0 = ((((float)t0 / 32768.0f) + 0.5f) + -4.2949673e+09f);

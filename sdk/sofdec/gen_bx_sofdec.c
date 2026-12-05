@@ -54,7 +54,7 @@ int kmSetCheapShadowMode(int, int, int, int);
 int kmiDiscardRenderPipeline(void);
 int kmiResetBoard(void);
 int kmiWriteRegister(int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mwRnaCreate(int, int, int, int);
 int mwRnaDiscardData(int, int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
@@ -163,7 +163,7 @@ void lsc_StatEnd(int a4, int a5, int a6, int a7)
         thunk_gdFsClose((*(int *)((a4 + 0x28))), a5, a6, a7);
         *(unsigned int *)((a4 + 0x28)) = 0x0;
         if ((*(signed char *)((a4 + 0x3))) == 1) {
-            memcpy(0x8C34F718, ((((*(int *)((a4 + 0x20))) * 0x2C) + (a4 + 0x34)) + 0x4), 0x1F);
+            game_memcpy(0x8C34F718, ((((*(int *)((a4 + 0x20))) * 0x2C) + (a4 + 0x34)) + 0x4), 0x1F);
         }
         *(unsigned int *)((a4 + 0x24)) = ((*(int *)((a4 + 0x24))) - 1);
         t10 = *(int *)((a4 + 0x20));

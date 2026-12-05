@@ -254,7 +254,7 @@ int mpdrv_set_end_ns(void);
 int njSubVector(int, int);
 int njTranslateEx(int);
 int pdVibMxIsReady(int);
-int rand(void);
+int game_rand(void);
 int syRtcAicaGetCount(int);
 int FUN_8c242244(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
 int FUN_8c094f74(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);

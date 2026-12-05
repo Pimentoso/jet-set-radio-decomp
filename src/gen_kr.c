@@ -167,7 +167,7 @@ int mpdrv_set_getlerr(int, ...);
 int mpdrv_setcmd(int, int, int, int, int, int);
 int njSetBackColor(int, int, int);
 int njUnitMatrix(int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syRtcAicaSetDateHi(int);
 int syRtcAicaSetDateLo(int);
 int syRtcAicaSetWriteFlag(void);
@@ -337,7 +337,7 @@ int FUN_8c0cb8e0(int a4, int a5)
         if (t2 == 1) {
             t3 = 0xE4;
         }
-        strncpy(a5, (t3 + t1), 0x20);
+        game_strncpy(a5, (t3 + t1), 0x20);
     }
     return t0;
 }

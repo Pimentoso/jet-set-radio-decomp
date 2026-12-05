@@ -122,7 +122,7 @@ int FUN_8c0db384(int, int);
 int FUN_8c0db62c(int, int);
 int FUN_8c0db76c(int, int);
 int FUN_8c0e83e0(int);
-int FUN_8c0e8404(int);
+int snd_object_status(int);
 int FUN_8c0e8558(int);
 float FUN_8c104fac(float);
 int FUN_8c104fd4(int, int, int);
@@ -173,7 +173,7 @@ int FUN_8c0dbccc(int a4, int a5, int a6);
 int FUN_8c0f792c(int a4, int a5, int a6, int a7);
 int FUN_8c04104c(int a4);
 int FUN_8c0c8344(int a4);
-int FUN_8c0e79d4(int a4, int a5);
+int snd_object_reacquire_slot(int a4, int a5);
 int FUN_8c29bd3c(int a4, int a5, int a6, int a7);
 int ADXAMP_ExecHndl(int a4);
 int sdSndMemAllocateBank(int a4, int a5, int a6, int a7);
@@ -930,7 +930,7 @@ int FUN_8c0c8344(int a4)
     goto L_8C0C84A6;
 }
 
-int FUN_8c0e79d4(int a4, int a5)
+int snd_object_reacquire_slot(int a4, int a5)
 {
 
     register int T_;
@@ -945,7 +945,7 @@ int FUN_8c0e79d4(int a4, int a5)
     v0_0 = a4;
     v0_2 = a5;
     v0_1 = _jtActionGet(0x232);
-    v0_4 = FUN_8c0e8404(v0_0);
+    v0_4 = snd_object_status(v0_0);
     v0_3 = FUN_8c0e83e0(v0_0);
     v0_5 = FUN_8c0e8558(v0_0);
     (((struct o9C_uint *)(v0_0))->v) = v0_4;

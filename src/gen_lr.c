@@ -302,7 +302,7 @@ int njControl3D(int);
 float njDistanceP2P(float);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int sdMemBlkGetTransferMode(int);
 int sdMemBlkSetTransferMode(int);
 int syFree(int);
@@ -429,7 +429,7 @@ int FUN_8c07e5dc(int a4)
     }
     (((struct o274_uint *)(a4))->v) = 0x0;
     if ((signed char)(*(signed char *)((a4 + 0x285))) == 0) {
-        (((struct o286_uchar *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 3.0f);
+        (((struct o286_uchar *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 3.0f);
     } else {
         t14 = *(signed char *)(((a4 + 0x286) + 0x0));
         (((struct o286_uchar *)(a4))->v) = (t14 + 0x1);
@@ -1041,7 +1041,7 @@ int FUN_8c07c710(int a4, int a5)
         switch ((a4 << 2)) {
             case 0:
             {
-                t1 = rand();
+                t1 = game_rand();
                 t2 = 0x70001;
                 if (0.5f > ((float)t1 / 32768.0f)) {
                     t2 = 0x70000;

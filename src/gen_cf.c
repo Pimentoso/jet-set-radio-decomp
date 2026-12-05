@@ -123,7 +123,7 @@ int njSetTexture(int);
 int njSubVector(int, int);
 int njTranslate(int, float, float, float);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int sdMidiContinue(int);
 int sdMidiSetPan(int, int, int);
 int sdMidiSetVol(int, int, int);
@@ -269,7 +269,7 @@ int FUN_8c08b6c0(int a4, int a5)
 
     t0 = *(signed char *)((((((struct oCC_int *)(a4))->v)) + 0x0));
     if (((unsigned char)(unsigned char)t0 != 43) && ((unsigned char)(unsigned char)t0 != 44)) {
-        t0 = rand();
+        t0 = game_rand();
         if (0.5f > ((float)t0 / 32768.0f)) {
             (((struct o88_uint *)(a4))->v) = (a5 - 16384);
             t0 = *(signed char *)((((((struct oCC_int *)(a4))->v)) + 0x0));
@@ -322,7 +322,7 @@ float FUN_8c09d0f8(int a4)
         }
     }
     if ((((((struct oD0_int *)(((((struct o6C_int *)(a4))->v))))->v)) & 0x200) != 0) {
-        (((struct oB0_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) + 0.5f);
+        (((struct oB0_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) + 0.5f);
         FUN_8c06e19c((a4 + 0x8C), (((((struct o6C_int *)(a4))->v)) + 0x78), ((((struct oB0_int *)(a4))->v)));
     }
     FUN_8c105520((((((struct o6C_int *)(a4))->v)) + 0x78), ((int)stk + 0));

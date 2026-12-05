@@ -66,7 +66,7 @@ int FUN_8c27a488(int, int, int);
 int FUN_8c27bdb0(int, int);
 int FUN_8c27c50c(int);
 int FUN_8c27f45c(int, int);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c285128(void);
 int FUN_8c29422e(int);
 int FUN_8c2949d4(void);

@@ -94,7 +94,7 @@ float FUN_8c27d824(float);
 int late_DrawSprite2D(int, int, int, float);
 int njControl3D(int);
 int njTextureFilterMode(int);
-int sprintf(int, int, int, int, int);
+int game_sprintf(int, int, int, int, int);
 int drSoundEx(int a4, int a5, int a6, int a7);
 int FUN_8c067264(int a4);
 int FUN_8c2711ec(int a4, int a5);

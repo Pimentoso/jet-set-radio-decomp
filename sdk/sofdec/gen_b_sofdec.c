@@ -101,7 +101,7 @@ int FUN_8c06bf04(int, int, float, float, float, float, float, float, float, floa
 int FUN_8c06f830(int, int, int, int);
 int FUN_8c0b0b38(int, float);
 int FUN_8c0b2324(int, int, int, int);
-int FUN_8c0b23e8(int, int, int, int);
+int snd_slot_command(int, int, int, int);
 int FUN_8c0c179c(int, int, int, int, float, float, float);
 int FUN_8c0c1bec(int, int, int, float);
 int FUN_8c0c1c68(int, int, int, int, float);
@@ -159,8 +159,8 @@ int gdFsGetStat(int);
 int gdFsOpen(int, int);
 int jtArcTan(float, float);
 int kmFreeTexture(int);
-int memset(int, int, int);
-int modff(int, float);
+int game_memset(int, int, int);
+int game_modff(int, float);
 int mwRnaErrEntryFunc(int, int);
 int mwRnaGetNumData(int);
 int njSetkmPointer(void);
@@ -856,7 +856,7 @@ void mwRnaSetupSnd(int a4, int a5)
 
 int mwSbFinish(void)
 {
-    return memset(0x8C302CE8, 0x0, 0x340);
+    return game_memset(0x8C302CE8, 0x0, 0x340);
 }
 
 void SJMEM_Reset(int a4)
@@ -893,7 +893,7 @@ int ADXF_GetPtinfoSize(int a4)
 
 int FUN_8c29b270(void)
 {
-    return memset(0x8C34C9F8, 0x0, 0x4E0);
+    return game_memset(0x8C34C9F8, 0x0, 0x4E0);
 }
 
 int FUN_8c29b8ac(int a4, int a5, int a6)
@@ -910,7 +910,7 @@ void FUN_8c29bd32(void)
 
 int FUN_8c29d9a0(void)
 {
-    return memset(0x8C34DB58, 0x0, 0x1A0);
+    return game_memset(0x8C34DB58, 0x0, 0x1A0);
 }
 
 void FUN_8c29ff16(void)
@@ -937,7 +937,7 @@ void FUN_8c2994dc(void)
 
 int FUN_8c29ba7a(int a4)
 {
-    return memset(a4, 0x0, 0x64);
+    return game_memset(a4, 0x0, 0x64);
 }
 
 int FUN_8c29bf40(int a4, int a5, int a6)

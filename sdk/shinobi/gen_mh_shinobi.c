@@ -61,7 +61,7 @@ int gdFsGetStat(int);
 int hwInit(void);
 int kdRecvFrame(void);
 int kdSendFrame(void);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_set_bwrite(int, ...);
 int mpdrv_setcmd(int, int, int, int, int, int);
 int njGetMatrix(int, int);

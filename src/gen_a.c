@@ -3,7 +3,7 @@
 
 int FUN_8c0275b4(int);
 int _c_strcmp1(int, int);
-int strlen(int a4);
+int game_strlen(int a4);
 int FUN_8c01143e(int a4);
 void FUN_8c013c98(int a4, int a5);
 int FUN_8c013b38(int a4, int a5);
@@ -13,7 +13,7 @@ int FUN_8c018764(int a4);
 int FUN_8c018758(int a4);
 int thunk_FUN_8c0275b4(int a4);
 
-int strlen(int a4)
+int game_strlen(int a4)
 {
     register int t0;
     register int t1;

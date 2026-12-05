@@ -202,7 +202,7 @@ int kmiAllocSysConfig(int);
 int kmiGetSysConfigFlag(void);
 int kmiSetSysConfigFlag(int);
 int kmiWriteRegister(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_frame_recv_main(void);
 int mpdrv_frame_recv_post(void);
 int mpdrv_frame_recv_pre(void);
@@ -242,8 +242,8 @@ int sdModuleRefInit(void)
     register int t1;
     register int t2;
 
-    memset(0x8C34F738, 0xFF, 0x2760);
-    memset(0x8C351E98, 0xFF, 0x2A00);
+    game_memset(0x8C34F738, 0xFF, 0x2760);
+    game_memset(0x8C351E98, 0xFF, 0x2A00);
     *(unsigned int *)(((*(int *)0x8C2AFD50) + 0x0)) = 0x8C34F738;
     *(unsigned int *)(((*(int *)0x8C2AFD50) + 0x4)) = 0x8C351E98;
     (((struct o37_uchar *)((*(int *)0x8C2AFD50)))->v) = 0x0;

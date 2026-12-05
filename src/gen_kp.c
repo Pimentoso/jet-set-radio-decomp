@@ -192,7 +192,7 @@ int kmiBGPlanePutColor(int, int, int);
 int kmiBGPlaneSetPCW(int, int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syMalloc(int);
 int FUN_8c24b788(int a4, int a5, int a6, int a7, float f4, float f5);
 int FUN_8c2426bc(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
@@ -614,7 +614,7 @@ float FUN_8c08195c(int a4)
     (((struct oE8_uint *)(a4))->v) = ((((struct o0_int *)0x8C1B7928)->v));
     (((struct o100_float *)(a4))->v) = 0.0f;
     (((struct oF0_uint *)(a4))->v) = ((((struct oC_int *)0x8C1B7928)->v));
-    (((struct o108_float *)(a4))->v) = ((float)(unsigned short)(*(short *)((((((struct oF0_int *)(a4))->v)) + 0x2))) * ((float)(rand()) / 32768.0f));
+    (((struct o108_float *)(a4))->v) = ((float)(unsigned short)(*(short *)((((((struct oF0_int *)(a4))->v)) + 0x2))) * ((float)(game_rand()) / 32768.0f));
     (((struct o110_float *)(a4))->v) = 0.0f;
     (((struct oEC_uint *)(a4))->v) = 0x0;
     (((struct o98_uint *)(a4))->v) = 0x1;

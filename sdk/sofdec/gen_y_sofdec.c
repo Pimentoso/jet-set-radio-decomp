@@ -173,7 +173,7 @@ int adxt_start_stm(int);
 int convert_support(int);
 int fmMngFinish(void);
 int fmcalccrc(int, int);
-int free(int);
+int game_free(int);
 int jtColiMoveGroundMalloc(int);
 int jtStageGetStageObjectID(int, int);
 int kdDevGetControllerInfo(int, int);
@@ -187,7 +187,7 @@ int kmiReadRegister(int);
 int kmiTXalloc(int, int);
 int kmiVQalloc(int);
 int lsc_ExecHndl(int, int, int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_memset_l(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaLockCs(int);
@@ -364,7 +364,7 @@ int ADXF_Close(int a4)
         if ((*(signed char *)((a4 + 0x1))) == 2) {
             FUN_8c29aa4a(a4);
         }
-        memset(a4, 0x0, 0x30);
+        game_memset(a4, 0x0, 0x30);
         ADXCRS_Unlock();
         t9 = (adxf_SetCmdHstry(0x3, 0x1, a4, 0xFFFFFFFF, 0xFFFFFFFF));
     }

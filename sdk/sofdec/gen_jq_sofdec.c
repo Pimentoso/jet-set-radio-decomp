@@ -102,7 +102,7 @@ int kmiSetTAEnvironment(int, int, int, int, int, int);
 int kmtex_ReloadPalettized8MM(int, int, int, Stk2);
 int kmtex_ReloadTwiddledMM(int, int, int);
 int lsc_ReqRead(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaAdjustBuf(int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetPlaySw(int);
@@ -222,7 +222,7 @@ int ADXB_DecodeHeaderAdx(int a4, int a5, int a6)
             (((struct o80_uint *)(a4))->v) = (a4 + 0x4C);
             (((struct o9C_uint *)(a4))->v) = 0x0;
             (((struct oA8_ushort *)(a4))->v) = 0x0;
-            memset((a4 + 0x4C), 0x0, 0x4);
+            game_memset((a4 + 0x4C), 0x0, 0x4);
             return (*(short *)(((int)stk + 24)));
         }
     }
@@ -309,7 +309,7 @@ int mwSbClosePort(int a4, int a5, int a6, int a7)
         }
         *(unsigned int *)((a4 + 0x8)) = 0x0;
         *(unsigned int *)((a4 + 0xC)) = 0x0;
-        t0 = memset(a4, 0x0, 0x68);
+        t0 = game_memset(a4, 0x0, 0x68);
         *(unsigned int *)((a4 + 0x4)) = 0x0;
         return t0;
     }
@@ -557,7 +557,7 @@ int ADXB_DecodeHeaderWav(int a4, int a5, int a6)
         (((struct o9C_uint *)(a4))->v) = 0x0;
         (((struct o98_uint *)(a4))->v) = 0x0;
         (((struct oA8_ushort *)(a4))->v) = 0x1;
-        memset((a4 + 0x4C), 0x0, 0x4);
+        game_memset((a4 + 0x4C), 0x0, 0x4);
         return (*(short *)(((int)stk + 28)));
     }
     return t13;
@@ -752,7 +752,7 @@ int mwRnaDestroy(int a4, int a5, int a6, int a7)
     t10 = *(int *)((a4 + 0x38));
     *(unsigned int *)(((int)stk + 8)) = t10;
     t13 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t10 + 0x0))) + 0xC)))))(t10, 0x0, a6, a7, *(int *)((int)stk + 4), *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8), *(int *)((int)stk + 4 + 12), *(int *)((int)stk + 4 + 16), *(int *)((int)stk + 4 + 20), *(int *)((int)stk + 4 + 24));
-    memset(a4, 0x0, 0x90);
+    game_memset(a4, 0x0, 0x90);
     return (mwRnaUnlockCs(((int)stk + 4)));
 }
 

@@ -159,7 +159,7 @@ int njSetTexture(int);
 int njSubVector(int, int);
 int njTextureClampMode(int);
 int njUnitMatrix(int);
-int sprintf(int, int, int, int, int);
+int game_sprintf(int, int, int, int, int);
 int FUN_8c0aa6c4(int a4);
 int FUN_8c060b3c(int a4, int a5, int a6, int a7);
 int FUN_8c062750(int a4);
@@ -232,7 +232,7 @@ int FUN_8c090070(int a4)
     FUN_8c02f6f0((unsigned char)t8, (((int)stk + 8) + 0xC));
     *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
     *(int *)((int)stk + 0) = 0x8C1BB673;
-    sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
+    game_sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
     t11 = FUN_8c0c1bec((((int)stk + 8) + 0x3E), 0.800000012f);
     t12 = ((int (*)(int, int, int, int, float, float))(FUN_8c090028))((0x136 - t11), 0x5A, (((int)stk + 8) + 0x3E), 0xFF00A2FF, -0.200000003f, 0.800000012f);
     t222 = (((struct o70_int *)(a4))->v);
@@ -338,7 +338,7 @@ int FUN_8c090070(int a4)
                 FUN_8c02f6f0((*(int *)(((int)stk + 12))), (((int)stk + 8) + 0xC));
                 *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
                 *(int *)((int)stk + 0) = 0x8C1BB673;
-                sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
+                game_sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB673);
             } else {
                 t113 = *(int *)(((((((t107 << 2) + t107) << 2) << 1) + 0x8C110340) + t18));
                 u21 = (float)t113;
@@ -351,7 +351,7 @@ int FUN_8c090070(int a4)
                 }
                 if (u119 == 0.0f) {
                     *(int *)((int)stk + 4) = 0x8C1BB676;
-                    sprintf((((int)stk + 4) + 0x42), 0x0, 0x0, 0x0, 0x8C1BB676);
+                    game_sprintf((((int)stk + 4) + 0x42), 0x0, 0x0, 0x0, 0x8C1BB676);
                 } else {
                     u21 = (u21 / 100000.0f);
                     if ((int)0xD > (int)0x0) {
@@ -361,7 +361,7 @@ int FUN_8c090070(int a4)
                         for (;;) {
                             if (t123 == 8) {
                                 *(int *)((int)stk + 4) = 0x8C1BB679;
-                                sprintf((t123 + (((int)stk + 4) + 0x10)), 0x0, 0x0, 0x0, 0x8C1BB679);
+                                game_sprintf((t123 + (((int)stk + 4) + 0x10)), 0x0, 0x0, 0x0, 0x8C1BB679);
                                 t123 = (t123 - 1);
                             } else {
                                 if (!(1.0f > u21)) {
@@ -389,7 +389,7 @@ int FUN_8c090070(int a4)
                     }
                     *(int *)((int)stk + 4) = (((int)stk + 8) + 0xC);
                     *(int *)((int)stk + 0) = 0x8C1BB67B;
-                    sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB67B);
+                    game_sprintf((((int)stk + 0) + 0x46), 0x0, 0x0, 0x0, 0x8C1BB67B);
                 }
             }
             t149 = FUN_8c013de0(((((struct o70_int *)(a4))->v)), 0x4);

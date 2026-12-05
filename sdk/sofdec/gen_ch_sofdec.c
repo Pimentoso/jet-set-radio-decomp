@@ -36,7 +36,7 @@ int FUN_8c29b8ee(int);
 int FUN_8c29c314(int, int);
 extern int _builtin_get_imask(void);
 extern void _builtin_set_imask(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrEntryFunc(int, int);
 int mwRnaInitCs(void);
 int njCacheTextureMalloc(int);
@@ -204,8 +204,8 @@ int mwRnaInit(void)
     *(volatile int *)0x8C2A9120;
     if (t0 == 0) {
         mwRnaInitCs();
-        memset(0x8C3016E0, 0x0, 0x480);
-        memset(0x8C301B60, 0x0, 0x820);
+        game_memset(0x8C3016E0, 0x0, 0x480);
+        game_memset(0x8C301B60, 0x0, 0x820);
         t0 = 0x0;
         t1 = 0x8C302380;
         for (;;) {

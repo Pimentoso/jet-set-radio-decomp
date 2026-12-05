@@ -174,7 +174,7 @@ int ovGetLibTbl(int);
 int ovLockCs(int);
 int ovSearchLibByUuid(int);
 int ovUnlockCs(int);
-int rand(void);
+int game_rand(void);
 int sdHostCmdSet(int);
 int sdMidiOpenPort(int);
 int sdMidiStop(int);
@@ -856,7 +856,7 @@ int FUN_8c101db8(int a4, int a5, int a6, int a7)
         (((struct o10_uint *)0x8C21DD50)->v) = a7;
         (((struct o14_float *)0x8C21DD50)->v) = (*(float *)((((a4 << 2) + 0x8C21DD30) + 0x0)));
         (((struct o1C_float *)0x8C21DD50)->v) = (*(float *)((((a4 << 2) + 0x8C21DD40) + 0x0)));
-        t0 = rand();
+        t0 = game_rand();
         (((struct o20_uint *)0x8C21DD50)->v) = (int)(((float)t0 / 32768.0f) * 4.0f);
         t1 = (int)(((float)t0 / 32768.0f) * 4.0f);
     }

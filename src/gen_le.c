@@ -195,7 +195,7 @@ int mpdrv_init(int, int, int, int);
 float njDistanceP2P(float);
 int njSubVector(int, int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int thunk_FUN_8c03de18(int);
 int thunk_FUN_8c28468e(int, int, int);
@@ -312,7 +312,7 @@ int FUN_8c086554(int a4)
             if (t0 != 0) {
                 FUN_8c0b408c(t0);
             }
-            t0 = rand();
+            t0 = game_rand();
             if (0.5f > ((float)t0 / 32768.0f)) {
                 (((struct o164_uint *)(a4))->v) = (FUN_8c09643c(a4, (((((struct o6C_int *)(a4))->v)) + 0x6C), 0x110000));
             } else {
@@ -596,7 +596,7 @@ int FUN_8c079cf8(int a4, int a5)
         switch ((a4 << 2)) {
             case 0:
             {
-                t1 = rand();
+                t1 = game_rand();
                 t2 = 0x10000;
                 if (!(((float)t1 / 32768.0f) > 0.330000013f)) {
                 } else {
@@ -775,7 +775,7 @@ int FUN_8c0afb08(int a4, int a5)
         switch ((a4 << 2)) {
             case 0:
             {
-                t1 = rand();
+                t1 = game_rand();
                 t2 = 0x70001;
                 if (0.5f > ((float)t1 / 32768.0f)) {
                     t2 = 0x70000;

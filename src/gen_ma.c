@@ -297,7 +297,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int njUnitVector(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int thunk_syFree(int);
 int thunk_syFree_8c0b78c4(int);
@@ -807,7 +807,7 @@ int FUN_8c086688(int a4)
         if (t0 != 0) {
             FUN_8c0b408c(t0);
         }
-        t0 = rand();
+        t0 = game_rand();
         if (0.5f > ((float)t0 / 32768.0f)) {
             (((struct o164_uint *)(a4))->v) = (FUN_8c09643c(a4, (((((struct o6C_int *)(a4))->v)) + 0x6C), 0x110000));
         } else {
@@ -1418,7 +1418,7 @@ float FUN_8c099180(int a4)
         u14 = 0.0f;
     } else {
         FUN_8c0be7d8(((((struct o138_int *)(a4))->v)), (a4 + 0x158), 0x0, 1.0f);
-        t6 = rand();
+        t6 = game_rand();
         if (0.00100000005f > ((float)t6 / 32768.0f)) {
             (((struct o116_uchar *)(a4))->v) = 0x2;
         }

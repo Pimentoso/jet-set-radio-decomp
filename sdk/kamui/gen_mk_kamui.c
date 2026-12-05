@@ -233,7 +233,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int njUnitVector(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c269e18(int a4, int a5, int a6, int a7, float f4, float f5);
 int FUN_8c08bc8c(int a4, int a5, int a6, int a7);
 int FUN_8c0a6a24(int a4, int a5);

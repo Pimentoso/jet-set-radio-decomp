@@ -167,12 +167,12 @@ int kdGetStatus(int);
 int kdIsChanged(int);
 int kdSetBlockRead(int, int, int, int, int);
 int make_header(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_clear_deviceinfo(int);
 float njOuterProduct(int, int, int);
 int njSubVector(int, int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int sdPstmGetCurAdr(int, int, int);
 int sdSndMemGetBankStat(int, int, int, int);
 int sdSysErrTrap(int, int, int, int);
@@ -1227,7 +1227,7 @@ float FUN_8c0e125c(int a4)
         }
     }
     if ((((((struct oD0_int *)(((((struct o6C_int *)(a4))->v))))->v)) & 0x200) != 0) {
-        (((struct oAC_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) + 0.5f);
+        (((struct oAC_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) + 0.5f);
         FUN_8c06e19c((a4 + 0x88), (((((struct o6C_int *)(a4))->v)) + 0x78), ((((struct oAC_int *)(a4))->v)));
     }
     *(unsigned int *)(((int)stk + 4)) = ((((struct o7C_int *)(((((struct o6C_int *)(a4))->v))))->v));

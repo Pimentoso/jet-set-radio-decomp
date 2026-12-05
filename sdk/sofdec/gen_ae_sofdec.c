@@ -191,7 +191,7 @@ int sdSysErrTrap(int, int);
 int sdSysWrkInit(int);
 int search_fat_backward(int, int, int, int);
 int set_fat(int, int, int);
-int strlen(int);
+int game_strlen(int);
 int syChainAddHandler(int, int, int, int);
 int vmsfs_write_retry(int, int, int);
 float FUN_8c01a580(int a4, int a5, float f4);
@@ -263,7 +263,7 @@ int sdLibInit(void)
     } else {
         t8 = sdSysWrkInit(0x40);
         (((struct o434_uint *)((*(int *)0x8C2AFD50)))->v) = (syChainAddHandler(0x900, 0x8C2A55D0, 0x60, 0x0));
-        strlen((*(int *)0x8C2A9098));
+        game_strlen((*(int *)0x8C2A9098));
     }
     _builtin_set_imask(((unsigned int)(((t0 & 0xF) << 2) << 2) >> 4));
     if (t8 != 0) {

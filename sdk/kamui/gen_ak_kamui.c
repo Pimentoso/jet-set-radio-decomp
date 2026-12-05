@@ -162,7 +162,7 @@ int FUN_8c27b378(int, int, int, int);
 int FUN_8c27bdb0(int, int);
 int FUN_8c27c48c(int);
 int FUN_8c27c9f2(int);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c280de0(void);
 int FUN_8c299c96(int, int, int, int, int, int, int);
 int FUN_8c29ad50(int, int, int, int);
@@ -301,7 +301,7 @@ int FUN_8c0feefc(int a4, int a5, int a6, int a7);
 int kmSetVertex(int a4, int a5, int a6, int a7);
 int FUN_8c277adc(int a4);
 int FUN_8c27e2d4(void);
-int FUN_8c280404(int a4, int a5, int a6);
+int tex_read_header(int a4, int a5, int a6);
 void njUnitMatrix(int a4);
 int kmiCreateDummyTranslucentObject(int a4, int a5);
 
@@ -513,7 +513,7 @@ int FUN_8c27b6f0(int a4, int a5, int a6, int a7)
     register int t2;
     register int t7;
 
-    t2 = FUN_8c27fd4a(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
+    t2 = tex_cache_find_gbix(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
     if ((int)t2 < 0) {
         (((struct o0_uint *)0x8C32FFA0)->v) = a4;
         (((struct o4_uint *)0x8C32FFA0)->v) = 0x1;
@@ -672,7 +672,7 @@ int FUN_8c27e2d4(void)
     return 0x4;
 }
 
-int FUN_8c280404(int a4, int a5, int a6)
+int tex_read_header(int a4, int a5, int a6)
 {
     register int t0;
     register int t1;

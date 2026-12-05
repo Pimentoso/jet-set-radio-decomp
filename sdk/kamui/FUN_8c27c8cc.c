@@ -1,5 +1,5 @@
 /* manual: selects texture id: nothing to do when it is the current one and its entry (68 bytes at *8C2AF1B0, found by the lookup) has not changed; otherwise sets the low six bits of the context's +0x98 word and its +0x9C word from the entry, the palette bank, and applies the state. Returns -1 when the lookup fails, 1 otherwise */
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int kmSetVertexRenderState(int);
 
 int FUN_8c27c8cc(int id)
@@ -17,13 +17,13 @@ int FUN_8c27c8cc(int id)
     n = *(int *)0x8C2AF1B4;
     if (id != *(int *)0x8C2AF1B8) {
         changed = 1;
-        i = FUN_8c27fd4a((int)list, n, id);
+        i = tex_cache_find_gbix((int)list, n, id);
         if (i < 0) {
             return -1;
         }
         e = (int *)(*(char **)0x8C2AF1B0 + i * 68);
     } else {
-        i = FUN_8c27fd4a((int)list, n, id);
+        i = tex_cache_find_gbix((int)list, n, id);
         if (i < 0) {
             return -1;
         }

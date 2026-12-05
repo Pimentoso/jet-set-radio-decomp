@@ -13,9 +13,9 @@ struct oB4_int { char p[0xB4]; int v; };
 int FUN_8c29c522(int);
 int sdMidiGetStat(int, int);
 int sdShotGetStat(int, int);
-int FUN_8c0e8404(int a4);
+int snd_object_status(int a4);
 
-int FUN_8c0e8404(int a4)
+int snd_object_status(int a4)
 {
     int stk[14];
     register int t72;

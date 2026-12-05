@@ -192,7 +192,7 @@ int kmiBGPlanePutColor(int, int, int);
 int kmiBGPlaneSetPCW(int, int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syMalloc(int);
 int FUN_8c24b788(int a4, int a5, int a6, int a7, float f4, float f5);
 int FUN_8c2426bc(int a4, int a5, int a6, int a7, float f4, float f5, float f6);

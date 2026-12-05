@@ -152,7 +152,7 @@ int FUN_8c104710(int, int);
 int FUN_8c104fac(float);
 int FUN_8c2259de(int, int, int);
 int FUN_8c235968(int);
-int FUN_8c278644(int, int, int, int, int, int, int, int, int, int, int, int);
+int tex_load_entry(int, int, int, int, int, int, int, int, int, int, int, int);
 int FUN_8c27a274(void);
 int FUN_8c27a3c0(void);
 int FUN_8c27a488(int, int, int);
@@ -191,8 +191,8 @@ int kmiQueryFinishDMA(int);
 int kmiRegisterCallback(int, int, int, int, int, int);
 int kmiUnloadDevice(void);
 int kmiWriteRegister(int, int);
-int memcpy(int, int, int);
-int memset(int, int, int);
+int game_memcpy(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njGetkmPointer(void);
 int njSetkmPointer(int, ...);
@@ -270,9 +270,9 @@ int FUN_8c29e142(int a4, int a5);
 int FUN_8c235b50(int a4);
 int sdPstmPlayMw(int a4, int a5, int a6, float f4);
 int sdSysFlushHostCmd(int a4, int a5, int a6, int a7);
-int rand(void);
+int game_rand(void);
 int _allzero(int a4, int a5);
-int strcat(int a4, int a5);
+int game_strcat(int a4, int a5);
 int _mvsto2b(int a4, int a5);
 float FUN_8c0278cc(int a4);
 int FUN_8c02ec44(void);
@@ -317,7 +317,7 @@ int kmChangeContextClampUV(int a4);
 int kmChangeContextStripLength(int a4);
 int kmGetCurrentVertexOffset(int a4);
 int FUN_8c22f0aa(int a4);
-int FUN_8c27e730(void);
+int frame_end(void);
 int buExitForce(void);
 int FUN_8c29ac30(int a4);
 int FUN_8c29ac6c(int a4);
@@ -639,7 +639,7 @@ int mwRnaErrEntryFunc(int a4, int a5)
         (((struct o0_uint *)0x8C2A9138)->v) = a4;
         (((struct o4_uint *)0x8C2A9138)->v) = a5;
     }
-    return memset(0x8C302BA8, 0x0, 0x100);
+    return game_memset(0x8C302BA8, 0x0, 0x100);
 }
 
 
@@ -795,7 +795,7 @@ void FUN_8c21df14(void)
     t0 = *(int *)0x8C2A911C;
     *(unsigned int *)0x8C2A911C = (t0 - 1);
     if ((t0 - 1) == 0) {
-        memset(0x8C300AE0, 0x0, 0xC00);
+        game_memset(0x8C300AE0, 0x0, 0xC00);
     return;
     }
 }
@@ -807,7 +807,7 @@ void FUN_8c220c1c(void)
     t0 = *(int *)0x8C2A91E8;
     *(unsigned int *)0x8C2A91E8 = (t0 - 1);
     if ((t0 - 1) == 0) {
-        memset(0x8C303238, 0x0, 0x480);
+        game_memset(0x8C303238, 0x0, 0x480);
     return;
     }
 }
@@ -819,7 +819,7 @@ void FUN_8c220f30(void)
     t0 = *(int *)0x8C2A9220;
     *(unsigned int *)0x8C2A9220 = (t0 - 1);
     if ((t0 - 1) == 0) {
-        memset(0x8C3036B8, 0x0, 0xC00);
+        game_memset(0x8C3036B8, 0x0, 0xC00);
     return;
     }
 }
@@ -880,7 +880,7 @@ int FUN_8c299c58(void)
 {
     register int t0;
 
-    t0 = memset(0x8C3470D0, 0x0, 0x100);
+    t0 = game_memset(0x8C3470D0, 0x0, 0x100);
     (((struct o0_uint *)0x8C2AF7E0)->v) = 0x0;
     (((struct o4_uint *)0x8C2AF7E0)->v) = 0x0;
     return t0;
@@ -890,7 +890,7 @@ int FUN_8c299c72(void)
 {
     register int t0;
 
-    t0 = memset(0x8C3470D0, 0x0, 0x100);
+    t0 = game_memset(0x8C3470D0, 0x0, 0x100);
     (((struct o0_uint *)0x8C2AF7E0)->v) = 0x0;
     (((struct o4_uint *)0x8C2AF7E0)->v) = 0x0;
     return t0;

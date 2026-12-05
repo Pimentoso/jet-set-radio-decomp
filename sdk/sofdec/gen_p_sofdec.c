@@ -154,14 +154,14 @@ int kmSetVertexRenderState(int);
 int kmiFBfreeEx(int, int);
 int kmiFBgetfreemem(int, int, int, int);
 int kmiWriteRegister(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njColorBlendingMode(void);
 int njControl3D(int);
 int njEndRenderer(void);
 int pdExitPeripheral(void);
 int sdPstmSetBasePrm(int, int, int, int, int, int, int, int, int);
 int sdSysErrTrap(int, int, int, int);
-int strlen(int);
+int game_strlen(int);
 int syBtCfgSet(int, int, int);
 int syChainAddHandler(int, int, int, int);
 int syChainDeleteHandler(int);
@@ -358,10 +358,10 @@ void SJ_SplitChunk(int a4, int a5, int a6, int a7)
 
 int ADXF_Init(void)
 {
-    memset(0x8C3471D0, 0x0, 0x300);
-    memset(0x8C3474D0, 0x0, 0x400);
-    memset(0x8C3478D4, 0xFF, 0x1000);
-    memset(0x8C3488D4, 0x0, 0x20);
+    game_memset(0x8C3471D0, 0x0, 0x300);
+    game_memset(0x8C3474D0, 0x0, 0x400);
+    game_memset(0x8C3478D4, 0xFF, 0x1000);
+    game_memset(0x8C3488D4, 0x0, 0x20);
     *(unsigned int *)0x8C3488F4 = 0x0;
     *(unsigned int *)0x8C3478D0 = 0x0;
     return 0x8C3478D0;
@@ -416,10 +416,10 @@ int ADXF_Finish(void)
 {
     *(unsigned int *)0x8C3478D0 = 0x0;
     *(unsigned int *)0x8C3488F4 = 0x0;
-    memset(0x8C3488D4, 0x0, 0x20);
-    memset(0x8C3478D4, 0xFF, 0x1000);
-    memset(0x8C3474D0, 0x0, 0x400);
-    return (memset(0x8C3471D0, 0x0, 0x300));
+    game_memset(0x8C3488D4, 0x0, 0x20);
+    game_memset(0x8C3478D4, 0xFF, 0x1000);
+    game_memset(0x8C3474D0, 0x0, 0x400);
+    return (game_memset(0x8C3471D0, 0x0, 0x300));
 }
 
 int sdPstmSetBasePrmMw(int a4, int a5, int a6, int a7, int a8, int a9, int a10)

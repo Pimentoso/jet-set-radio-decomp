@@ -3408,8 +3408,8 @@
 8c274db8  after polygon_strip_plain             function start; pointed to from 8c2af15c
 8c274ea6  after polygon_strip_plain             function start; pointed to from 8c2af150
 8c274f7e  after polygon_strip_plain             function start; pointed to from 8c2af154
-8c27866c  after FUN_8c278644             pointed to from 8c2af1e0, inside FUN_8c278644 (merged?)
-8c27946c  after FUN_8c278644             pointed to from 8c2af1e4, inside FUN_8c278644 (merged?)
+8c27866c  after tex_load_entry             pointed to from 8c2af1e0, inside tex_load_entry (merged?)
+8c27946c  after tex_load_entry             pointed to from 8c2af1e4, inside tex_load_entry (merged?)
 8c279be0  after FUN_8c279b70             pointed to from 8c27a37c
 8c279c94  after FUN_8c279b70             pointed to from 8c27a3b0
 8c279c98  after FUN_8c279b70             pointed to from 8c27a390
@@ -3456,10 +3456,10 @@
 8c28e97c  after syIntAdrChk_dumpline             pointed to from 8c28e56c; pointed to from 8c28eed0
 8c28ef80  after syIntInit             pointed to from 8c28ee80
 8c28efb0  after syIntInit             pointed to from 8c28ef20; pointed to from 8c28ef7c
-8c28f3aa  after malloc                   function start; pointed to from 8c2a7be0
-8c28f478  after free                     pointed to from 8c2a7be4
-8c28f530  after free                     pointed to from 8c2a7bec
-8c28f662  after free                     function start; pointed to from 8c2a7be8
+8c28f3aa  after game_malloc                   function start; pointed to from 8c2a7be0
+8c28f478  after game_free                     pointed to from 8c2a7be4
+8c28f530  after game_free                     pointed to from 8c2a7bec
+8c28f662  after game_free                     function start; pointed to from 8c2a7be8
 8c290878  after FUN_8c290868             pointed to from 8c291598
 8c290882  after FUN_8c290868             pointed to from 8c2915a0
 8c29088a  after FUN_8c290868             pointed to from 8c29159c
@@ -3514,7 +3514,7 @@
 8c01374e  after FUN_8c013708             function start
 8c01379e  after FUN_8c013758             function start
 8c0137ee  after FUN_8c0137a8             function start
-8c0139ca  after modff             function start
+8c0139ca  after game_modff             function start
 8c013a32  after FUN_8c0139ec             function start
 8c057fe8  after FUN_8c057e04             function start
 8c05a7e4  after thunk_FUN_8c059d28       function start
@@ -3591,10 +3591,10 @@
 8c278116  after FUN_8c2780c4             function start
 8c27846c  after FUN_8c2782ca             function start
 8c278572  after FUN_8c27854e             leaf: pool load + rts
-8c2798b4  after FUN_8c278644             function start
-8c2798cc  after FUN_8c278644             function start
-8c279a54  after FUN_8c278644             function start
-8c279aea  after FUN_8c278644             function start
+8c2798b4  after tex_load_entry             function start
+8c2798cc  after tex_load_entry             function start
+8c279a54  after tex_load_entry             function start
+8c279aea  after tex_load_entry             function start
 8c27b2d6  after FUN_8c27b292             function start
 8c27cd40  after late_DrawSprite2D             function start
 8c27d874  after njSubVector             leaf: pool load + rts

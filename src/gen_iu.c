@@ -203,8 +203,8 @@ int njSetTexture(int);
 int njSubVector(int, int);
 int njUnitMatrix(int);
 int njUnitVector(int);
-int rand(void);
-int sprintf(int, int, int, int, int, int, int, int, int);
+int game_rand(void);
+int game_sprintf(int, int, int, int, int, int, int, int, int);
 int thunk_FUN_8c059d28(int, int);
 int FUN_8c04e580(int a4);
 int FUN_8c02229c(int a4);
@@ -319,7 +319,7 @@ int FUN_8c04e580(int a4)
                 *(int *)((int)stk + 4) = ((int)stk + 8);
                 t102 = (*(int *)(((*(int *)0x8C9801E4) + 0x30)));
                 *(int *)((int)stk + 0) = t102;
-                sprintf((((int)stk + 0) + 0x12), 0x0, 0x0, 0x0, t102, ((int)stk + 8), *(int *)((int)stk + 0 + 8), *(int *)((int)stk + 0 + 12), *(int *)((int)stk + 0 + 16));
+                game_sprintf((((int)stk + 0) + 0x12), 0x0, 0x0, 0x0, t102, ((int)stk + 8), *(int *)((int)stk + 0 + 8), *(int *)((int)stk + 0 + 12), *(int *)((int)stk + 0 + 16));
                 t104 = *(int *)0x8C2EB97C;
                 u109 = 0.5f;
                 u110 = u96;
@@ -870,7 +870,7 @@ int FUN_8c0aa280(int a4)
                 *(unsigned int *)((((int)stk + 0) + 0x0)) = ((((struct o0_int *)0x8C1CAD20)->v));
                 *(unsigned int *)((((int)stk + 0) + 0x4)) = t85;
                 *(unsigned int *)((((int)stk + 0) + 0x8)) = ((((struct o8_int *)0x8C1CAD20)->v));
-                t87 = rand();
+                t87 = game_rand();
                 (((struct o224_uint *)(a4))->v) = 0x0;
                 (((struct o228_uint *)(a4))->v) = (int)(((((float)t87 / 32768.0f) * 256.0f)) + 1024.0f);
                 FUN_8c27a9f8();

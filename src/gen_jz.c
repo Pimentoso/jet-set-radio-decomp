@@ -119,7 +119,7 @@ int kdGetDeviceInfo(int);
 int kdRecvFrame(void);
 int kdSetCallback(int, int, int);
 int kdSetGetMediaInfoEx(int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_exit(void);
 int mpdrv_set_allstatreq(int);
@@ -128,7 +128,7 @@ int njGetMatrix(int, int);
 int njSetBackColor(int, int, int);
 int pdVibGetInfo(int, int);
 int pdVibSetUnitInfo(int, int, int, int, int, int);
-int rand(void);
+int game_rand(void);
 int sbGamePlayerGraffitiCheck(int);
 int syChainDeleteHandler(int);
 int syFree(int);
@@ -291,7 +291,7 @@ int FUN_8c0fedf0(int a4)
     t1 = t0;
     if (t0 != 4) {
         (((struct o70_uint *)(a4))->v) = 0x2;
-        t0 = rand();
+        t0 = game_rand();
         t2 = (((struct o6C_int *)(a4))->v);
         t3 = *(int *)0x8C21D888;
         u0 = (float)t3;

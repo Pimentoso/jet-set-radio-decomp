@@ -114,11 +114,11 @@ int kmiGetProfileInt(int, int, int);
 int kmiInitCallback(void);
 int kmiInitRenderer(void);
 int kmiInitializeBackGroundPlane(void);
-int memset(int, int, int);
+int game_memset(int, int, int);
 float njDistanceP2PL(int, int, int);
 float njOuterProduct(int, int, int);
 int njUnitVector(int);
-int strncmp(int, int, int);
+int game_strncmp(int, int, int);
 int syChainAddHandler(int, int, int, int);
 int gdFsInitSub(int a4, int a5, int a6, int a7);
 int FUN_8c0c8f84(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
@@ -145,7 +145,7 @@ int kmiInitializeDriver(void)
 
     if ((*(int *)0x8C2AACF0) == 0) {
         *(unsigned int *)0x8C2AACF0 = 0x8C32F4D8;
-        memset((*(int *)0x8C2AACF0), 0x0, 0x4F4);
+        game_memset((*(int *)0x8C2AACF0), 0x0, 0x4F4);
     }
     (((struct o18_uint *)0x8C32F9B4)->v) = 0x3;
     (((struct o1C_uint *)0x8C32F9B4)->v) = 0x2;

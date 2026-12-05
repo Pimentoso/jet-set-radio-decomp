@@ -193,7 +193,7 @@ int jtClippingVisibleBall(int, int, float, float);
 int jtColiMoveGroundMalloc(int);
 int jtColiObjectMalloc(int, int, int, int);
 int jtTranslate(float, float, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCnkEasyDrawMotion(int, int, float);
 int njControl3D(int);
 int njRotateXYZ(int, int, int, int);
@@ -1312,7 +1312,7 @@ int FUN_8c02ce6c(int a4, int a5, int a6)
             *(unsigned int *)((((a4 * 0x4C) + 0x8C2C4B3C) + 0x8)) = 0x0;
             *(unsigned int *)((((a4 * 0x4C) + 0x8C2C4B3C) + 0xC)) = 0x0;
             *(unsigned int *)((((a4 * 0x4C) + 0x8C2C4B3C) + 0x10)) = 0x0;
-            memset((((a4 * 0x4C) + 0x8C2C4B3C) + 0x14), 0x0, 0x38);
+            game_memset((((a4 * 0x4C) + 0x8C2C4B3C) + 0x14), 0x0, 0x38);
         }
     } else {
         if (a6 == 0) {

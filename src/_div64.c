@@ -5,8 +5,8 @@ int _lsft(void *, int);
 int _rsft(void *, int);
 int _add(void *, void *, int);
 int _sub(int, void *, void *, int);
-void *memset(void *, int, unsigned int);
-void *memcpy(void *, const void *, unsigned int);
+void *game_memset(void *, int, unsigned int);
+void *game_memcpy(void *, const void *, unsigned int);
 
 int _div64(short *e, unsigned char *a, short ea, unsigned char *b)
 {
@@ -14,11 +14,11 @@ int _div64(short *e, unsigned char *a, short ea, unsigned char *b)
     int n;
     int k;
 
-    memset(s + 28, 0, 4);
-    memcpy(s + 32, b, 8);
-    memset(s + 16, 0, 4);
-    memcpy(s + 20, a, 8);
-    memset(s, 0, 16);
+    game_memset(s + 28, 0, 4);
+    game_memcpy(s + 32, b, 8);
+    game_memset(s + 16, 0, 4);
+    game_memcpy(s + 20, a, 8);
+    game_memset(s, 0, 16);
     for (n = 66; n != 0; n--) {
         _lsft(s, 12);
         if (_sub(0, s + 28, s + 16, 12) >= 0) {
@@ -43,5 +43,5 @@ int _div64(short *e, unsigned char *a, short ea, unsigned char *b)
             (*e)--;
         }
     }
-    return (int)memcpy(a, s + 4, 9);
+    return (int)game_memcpy(a, s + 4, 9);
 }

@@ -180,7 +180,7 @@ int kmiInitializeDriver(int);
 int kmiInitializeHardware(void);
 int kmtex_CopyTextureFromMem(int, int, int);
 int make_header(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_clear_deviceinfo(int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int njCacheTextureFree(int);

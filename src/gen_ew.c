@@ -132,7 +132,7 @@ int kmSetEndOfVertexCallback(int, int);
 int kmSetPALEXTCallback(int);
 int kmSetWaitVsyncCount(int);
 int kmfSetFatalErrorCallback(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCalcVector(int, int, int);
 int njCnkSetSimpleLight(float, float, float);
 int njCnkSetSimpleLightColor(float, float, float);

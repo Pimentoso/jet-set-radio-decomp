@@ -180,7 +180,7 @@ int mpdrv_optimize(int a4);
 int FUN_8c092464(int a4);
 int FUN_8c029038(void);
 int mpdrv_get_debugmode(void);
-int malloc(void);
+int game_malloc(void);
 int kdDmaEndHandler1(void);
 int FUN_8c06d5c8(int a4);
 void FUN_8c27d874(int a4);

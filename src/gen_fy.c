@@ -94,7 +94,7 @@ float FUN_8c27d824(float);
 int late_DrawSprite2D(int, int, int, float);
 int njControl3D(int);
 int njTextureFilterMode(int);
-int sprintf(int, int, int, int, int);
+int game_sprintf(int, int, int, int, int);
 int drSoundEx(int a4, int a5, int a6, int a7);
 int FUN_8c067264(int a4);
 int FUN_8c2711ec(int a4, int a5);
@@ -107,385 +107,385 @@ int drSoundEx(int a4, int a5, int a6, int a7)
 
     t0 = (((struct o78_int *)(a4))->v);
     if ((int)t0 > (int)0xC4) {
-        t1 = (sprintf(a5, a5, a6, a7, 0x8C1FB61C));
+        t1 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB61C));
     } else {
         if ((int)t0 < (int)0xFFFFFFFF) {
-            t2 = (sprintf(a5, a5, a6, a7, 0x8C1FB61C));
+            t2 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB61C));
         } else {
             switch (((t0 - 0xFFFFFFFF) << 2)) {
                 case 0:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB27F));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB27F));
                 }
                     break;
                 case 4:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB28A));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB28A));
                 }
                     break;
                 case 8:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB290));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB290));
                 }
                     break;
                 case 12:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB297));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB297));
                 }
                     break;
                 case 16:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2A0));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2A0));
                 }
                     break;
                 case 20:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2A9));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2A9));
                 }
                     break;
                 case 24:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2B0));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2B0));
                 }
                     break;
                 case 28:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2BB));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2BB));
                 }
                     break;
                 case 32:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2C6));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2C6));
                 }
                     break;
                 case 36:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2D1));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2D1));
                 }
                     break;
                 case 40:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2DC));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2DC));
                 }
                     break;
                 case 44:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2E7));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2E7));
                 }
                     break;
                 case 48:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2F2));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2F2));
                 }
                     break;
                 case 52:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB2FD));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB2FD));
                 }
                     break;
                 case 56:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB308));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB308));
                 }
                     break;
                 case 60:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB313));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB313));
                 }
                     break;
                 case 64:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB31E));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB31E));
                 }
                     break;
                 case 68:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB329));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB329));
                 }
                     break;
                 case 72:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB334));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB334));
                 }
                     break;
                 case 76:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB33F));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB33F));
                 }
                     break;
                 case 80:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB34A));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB34A));
                 }
                     break;
                 case 84:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB355));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB355));
                 }
                     break;
                 case 88:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB360));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB360));
                 }
                     break;
                 case 92:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB36B));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB36B));
                 }
                     break;
                 case 96:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB376));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB376));
                 }
                     break;
                 case 100:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB381));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB381));
                 }
                     break;
                 case 104:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB38C));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB38C));
                 }
                     break;
                 case 108:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB397));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB397));
                 }
                     break;
                 case 112:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3A2));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3A2));
                 }
                     break;
                 case 116:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3AD));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3AD));
                 }
                     break;
                 case 120:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3B8));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3B8));
                 }
                     break;
                 case 124:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3C3));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3C3));
                 }
                     break;
                 case 128:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3CE));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3CE));
                 }
                     break;
                 case 132:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3D9));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3D9));
                 }
                     break;
                 case 136:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3E2));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3E2));
                 }
                     break;
                 case 140:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3EB));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3EB));
                 }
                     break;
                 case 144:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3F4));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3F4));
                 }
                     break;
                 case 148:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB3FD));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB3FD));
                 }
                     break;
                 case 152:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB406));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB406));
                 }
                     break;
                 case 156:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB40F));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB40F));
                 }
                     break;
                 case 160:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB418));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB418));
                 }
                     break;
                 case 164:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB421));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB421));
                 }
                     break;
                 case 168:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB42A));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB42A));
                 }
                     break;
                 case 172:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB433));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB433));
                 }
                     break;
                 case 176:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB43C));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB43C));
                 }
                     break;
                 case 180:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB445));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB445));
                 }
                     break;
                 case 184:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB44E));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB44E));
                 }
                     break;
                 case 188:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB457));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB457));
                 }
                     break;
                 case 192:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB55C));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB55C));
                 }
                     break;
                 case 196:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB563));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB563));
                 }
                     break;
                 case 200:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB56A));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB56A));
                 }
                     break;
                 case 204:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB571));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB571));
                 }
                     break;
                 case 208:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB579));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB579));
                 }
                     break;
                 case 212:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB581));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB581));
                 }
                     break;
                 case 216:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB589));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB589));
                 }
                     break;
                 case 220:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB591));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB591));
                 }
                     break;
                 case 224:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB599));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB599));
                 }
                     break;
                 case 228:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5A1));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5A1));
                 }
                     break;
                 case 232:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5A8));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5A8));
                 }
                     break;
                 case 236:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5AF));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5AF));
                 }
                     break;
                 case 240:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5B6));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5B6));
                 }
                     break;
                 case 244:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5BD));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5BD));
                 }
                     break;
                 case 248:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5C4));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5C4));
                 }
                     break;
                 case 252:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5CB));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5CB));
                 }
                     break;
                 case 256:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5D1));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5D1));
                 }
                     break;
                 case 260:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5D7));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5D7));
                 }
                     break;
                 case 264:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5DD));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5DD));
                 }
                     break;
                 case 268:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5E4));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5E4));
                 }
                     break;
                 case 272:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5EB));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5EB));
                 }
                     break;
                 case 276:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5F2));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5F2));
                 }
                     break;
                 case 280:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5F8));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5F8));
                 }
                     break;
                 case 284:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB5FE));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB5FE));
                 }
                     break;
                 case 288:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB604));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB604));
                 }
                     break;
                 case 292:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB60C));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB60C));
                 }
                     break;
                 case 296:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB614));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB614));
                 }
                     break;
                 case 300:
@@ -584,147 +584,147 @@ int drSoundEx(int a4, int a5, int a6, int a7)
                 case 696:
                 case 700:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB61C));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB61C));
                 }
                     break;
                 case 656:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB460));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB460));
                 }
                     break;
                 case 660:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB469));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB469));
                 }
                     break;
                 case 664:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB472));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB472));
                 }
                     break;
                 case 668:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB47B));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB47B));
                 }
                     break;
                 case 672:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB484));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB484));
                 }
                     break;
                 case 676:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB48D));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB48D));
                 }
                     break;
                 case 704:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB496));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB496));
                 }
                     break;
                 case 708:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB49F));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB49F));
                 }
                     break;
                 case 712:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4A8));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4A8));
                 }
                     break;
                 case 716:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4B1));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4B1));
                 }
                     break;
                 case 720:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4BA));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4BA));
                 }
                     break;
                 case 724:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4C3));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4C3));
                 }
                     break;
                 case 728:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4CC));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4CC));
                 }
                     break;
                 case 732:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4D5));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4D5));
                 }
                     break;
                 case 736:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4DE));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4DE));
                 }
                     break;
                 case 740:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4E7));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4E7));
                 }
                     break;
                 case 744:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4F0));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4F0));
                 }
                     break;
                 case 748:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB4F9));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB4F9));
                 }
                     break;
                 case 752:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB502));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB502));
                 }
                     break;
                 case 756:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB50B));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB50B));
                 }
                     break;
                 case 760:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB514));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB514));
                 }
                     break;
                 case 764:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB51D));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB51D));
                 }
                     break;
                 case 768:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB526));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB526));
                 }
                     break;
                 case 772:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB52F));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB52F));
                 }
                     break;
                 case 776:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB538));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB538));
                 }
                     break;
                 case 780:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB541));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB541));
                 }
                     break;
                 case 784:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB54A));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB54A));
                 }
                     break;
                 default:
                 {
-                    t0 = (sprintf(a5, a5, a6, a7, 0x8C1FB553));
+                    t0 = (game_sprintf(a5, a5, a6, a7, 0x8C1FB553));
                 }
                     break;
             }

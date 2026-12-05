@@ -83,7 +83,7 @@ int njPopMatrix(int);
 int njPushMatrix(int);
 int ntInfExit(void);
 int ntInfInit(int, int, int);
-int rand(void);
+int game_rand(void);
 int syMalloc(int);
 int thunk_FUN_8c059d28_8c05ddb8(int, int);
 int thunk_FUN_8c059d28_8c06988c(int, int);
@@ -864,10 +864,10 @@ int FUN_8c0fd654(void)
     register int t0;
     register int t1;
 
-    t0 = rand();
+    t0 = game_rand();
     t1 = 0x8C0FD6A4;
     if (1.0f > (((float)t0 / 32768.0f) * 150.0f)) {
-        t0 = rand();
+        t0 = game_rand();
         return (FUN_8c0fcff0((int)(((float)t0 / 32768.0f) * 2.0f), 0.0f, 1.0f));
     }
     return t1;

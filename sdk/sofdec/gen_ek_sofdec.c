@@ -190,7 +190,7 @@ int kmiWriteRegister(int, int);
 int kmytex_FBAllocEntry(void);
 int kmytex_FBDeQueueEntry(int, int, int);
 int kmytex_FBEnQueueTop(int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 extern int njCnkEasyDrawMotion();
 int njCnkSetEasyLight(float, float, float);
@@ -266,7 +266,7 @@ int FUN_8c29bfec(int a4, int a5, int a6)
     if (v0_7) goto L_8C29C01A;
     L_8C29C02C:;
     if ((v0_5 == 8)) goto L_8C29C10C;
-    memset(((v0_5 * v0_3) + v0_2), 0x0, v0_3);
+    game_memset(((v0_5 * v0_3) + v0_2), 0x0, v0_3);
     *(unsigned char *)((((v0_5 * v0_3) + v0_2) + 0x3)) = v0_0;
     *(unsigned int *)((((v0_5 * v0_3) + v0_2) + 0x20)) = (((((((v0_0 << 8) + v0_0) << 2) << 2) << 1) << 1) + v0_6);
     *(unsigned int *)((((v0_5 * v0_3) + v0_2) + 0x24)) = (((((unsigned int)((unsigned int)((unsigned int)(((*(int *)(((int)stk + 4))) - ((((((v0_0 << 8) + v0_0) << 2) << 2) << 1) << 1)) - 36) >> 8) >> 2) >> 1) << 8) << 2) << 1);

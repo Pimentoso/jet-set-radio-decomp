@@ -151,7 +151,7 @@ float jtStageGetCameraDistance(int);
 int jtStageGetPlayerDistance(int, int, int);
 int jtStageGetStageObjectID(int, int);
 int jtTranslate(float, float, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCalcPoint(int, int, int);
 int njRotateXYZ(int, int, int, int);
 int njTranslateEx(int);

@@ -161,7 +161,7 @@ extern int syMalloc();
 int FUN_8c0da6d8(int a4, int a5);
 int FUN_8c0621d4(int a4);
 int FUN_8c0fc87c(int a4);
-int FUN_8c0b23e8(int a4, int a5, int a6, int a7);
+int snd_slot_command(int a4, int a5, int a6, int a7);
 int FUN_8c234c44(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c0619d8(int a4);
 int FUN_8c02e580(int a4, int a5, int a6, int a7);

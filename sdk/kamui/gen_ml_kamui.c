@@ -101,7 +101,7 @@ int kdGetDeviceInfo(int);
 int kdRecvFrame(void);
 int kdSetBlockWrite(int, int, int, int, int, int, int);
 int kdSetGunTrigger(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 int mpdrv_set_dreq(int);
 int mpdrv_set_end_ns(void);

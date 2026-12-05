@@ -20,7 +20,7 @@ int FUN_8c0b1cd8(int);
 int FUN_8c0b1d74(void);
 int FUN_8c0b1e54(void);
 int FUN_8c0b1eb8(void);
-int FUN_8c0b2098(void);
+int game_error_exit(void);
 int FUN_8c0bb80c(int, int, int, int, int, float, float);
 int FUN_8c233068(int, int);
 int FUN_8c29ae54(void);
@@ -57,24 +57,24 @@ int jtSndLibInit(void)
     t1 = gdFsLoadDir(0x8C1CE3C0, t0);
     (((struct o10_uint *)0x8C2CBA64)->v) = t1;
     if (t1 != 0) {
-        FUN_8c0b2098();
+        game_error_exit();
     }
     t0 = gdFsLoadDir(0x8C1CE3C0, (*(int *)0x8C2E49CC));
     (((struct o10_uint *)0x8C2CBA64)->v) = t0;
     if (t0 != 0) {
-        FUN_8c0b2098();
+        game_error_exit();
     }
     t0 = gdFsChangeDir(0x8C1CE3C0);
     (((struct o10_uint *)0x8C2CBA64)->v) = t0;
     if (t0 != 0) {
-        FUN_8c0b2098();
+        game_error_exit();
     }
     syCfgInit(0x8C2C7A58);
     (((struct o0_uint *)0x8C2CBA64)->v) = 0x1;
     t0 = sdLibInit();
     (((struct o14_uint *)0x8C2CBA64)->v) = t0;
     if (t0 != 0) {
-        FUN_8c0b2098();
+        game_error_exit();
     }
     (((struct o4_uint *)0x8C2CBA64)->v) = 0x1;
     FUN_8c29ae54();
@@ -84,14 +84,14 @@ int jtSndLibInit(void)
     t0 = sdMemBlkSetTransferMode(0x1);
     (((struct o14_uint *)0x8C2CBA64)->v) = t0;
     if (t0 != 0) {
-        FUN_8c0b2098();
+        game_error_exit();
     }
     njSetVSyncFunction(0x8C0B208C);
     gdFsEntryErrFuncAll(0x8C0B2040, 0x0);
     t0 = sdSysSetSlotMax(0x30, 0x8, 0x8);
     (((struct o14_uint *)0x8C2CBA64)->v) = t0;
     if (t0 != 0) {
-        FUN_8c0b2098();
+        game_error_exit();
     }
     FUN_8c0b1d74();
     FUN_8c0b1e54();

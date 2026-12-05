@@ -153,7 +153,7 @@ int FUN_8c0f1d14(int);
 float FUN_8c104fbc(int, int);
 int FUN_8c229c68(int, int, int, int);
 int FUN_8c233068(int, int);
-int FUN_8c278644(int, int, int, int, int, int, int, int, int, int, int, int);
+int tex_load_entry(int, int, int, int, int, int, int, int, int, int, int, int);
 int FUN_8c27b0d8(int, int, int, int);
 int FUN_8c27b378(int, int, int, int);
 int FUN_8c280de0(void);
@@ -194,8 +194,8 @@ int kmiInitializeDMA(void);
 int kmiTXalloc(int, int);
 int kmiVQalloc(int);
 int kmiWriteRegister(int, int);
-int memcpy(int, int, int);
-int memset(int, int, int);
+int game_memcpy(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaLockCs(int);
 int mwRnaUnlockCs(int);
@@ -235,7 +235,7 @@ int FUN_8c0f2354(int a4);
 int mwSbGetBitPerSmpl(int a4);
 int mwSbGetTrnsStat(int a4, int a5);
 int FUN_8c2774b0(void);
-int NeonuLoadTexture(int a4);
+int tex_load_list(int a4);
 int syG2DmaIsBusy(int a4, int a5);
 void syChainMasterHandlerPVR_V(int a4, int a5, int a6, int a7);
 int buWriteFile(int a4, int a5, int a6);
@@ -265,7 +265,7 @@ int njSearchTexList3(int a4, int a5, int a6, int a7);
 int get_data(int a4);
 int FUN_8c2a5088(int a4, int a5);
 int FUN_8c2a5030(int a4, int a5);
-float modff(int a4, float f4);
+float game_modff(int a4, float f4);
 int FUN_8c02d564(int a4, int a5, int a6);
 int FUN_8c02f26c(int a4);
 int FUN_8c0326c4(int a4, int a5);
@@ -386,7 +386,7 @@ int buWriteFile(int a4, int a5, int a6)
 
 int vmsfs_resetwork(int a4)
 {
-    memset(((a4 * 0x148) + 0x8C3407F8), 0x0, 0x148);
+    game_memset(((a4 * 0x148) + 0x8C3407F8), 0x0, 0x148);
     *(unsigned int *)((((a4 * 0x148) + 0x8C3407F8) + 0x1C)) = ((a4 * 0x4C) + 0x8C345258);
     return 0x0;
 }
@@ -456,7 +456,7 @@ int syCfgGetIndividualID(int a4, int a5, int a6)
     }
     FUN_8c287728(0x0, a5, a6);
     t0 = FUN_8c287750();
-    memcpy(a4, (t0 + 0x2), 0x6);
+    game_memcpy(a4, (t0 + 0x2), 0x6);
     t1 = syCfgIIDCheckSum(t0);
     t0 = 0x2;
     if (t1 != 0) {

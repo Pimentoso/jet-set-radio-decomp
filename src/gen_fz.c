@@ -193,7 +193,7 @@ int njDrawPolygon2D(int, int, int, int, float);
 int njGetMatrix(int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int sprintf(int, int, int, int, int);
+int game_sprintf(int, int, int, int, int);
 int FUN_8c063004(int a4);
 int FUN_8c03f04c(int a4);
 
@@ -658,7 +658,7 @@ int FUN_8c063004(int a4)
             FUN_8c02f6f0((((((struct o28C_int *)(a4))->v)) + 0x1), (((int)stk + 8) + 0x3));
             *(int *)((int)stk + 4) = (((int)stk + 8) + 0x3);
             *(int *)((int)stk + 0) = 0x8C1B6124;
-            sprintf((((int)stk + 0) + 0x1B), 0x0, 0x0, 0x0, 0x8C1B6124);
+            game_sprintf((((int)stk + 0) + 0x1B), 0x0, 0x0, 0x0, 0x8C1B6124);
             t387 = FUN_8c0c1bd4((((int)stk + 8) + 0x13));
             t388 = FUN_8c013ca8(t387, 0x2);
             FUN_8c0c1778((0x140 - t388), 0x190, (((int)stk + 8) + 0x13), 0xFFF0F0F0, -2.0f);

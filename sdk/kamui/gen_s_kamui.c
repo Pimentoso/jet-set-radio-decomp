@@ -174,7 +174,7 @@ int FUN_8c27a488(int, int, int);
 int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(void);
 int FUN_8c27ac10(int, int);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c280294(int, int);
 int FUN_8c280de0(void);
 int FUN_8c28bf56(int);
@@ -212,7 +212,7 @@ int jtTranslate(float, float, float);
 int kmiCopyToFrameBuffer(int, int, int);
 int kmiWriteRegister(int, int);
 int kmtex_GetTextureLevel(int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int njAddVector(int, int);
 int njCalcPoint(int, int, int);
@@ -226,7 +226,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int sdSysServer(int, int, int, int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syBtCfgSet(int, int, int);
 int syCfgGetDefaultLanguage(int, int);
 int syMalloc(int);
@@ -554,7 +554,7 @@ int FUN_8c27ac82(int a4, int a5)
     register int t2;
     register int t7;
 
-    t2 = FUN_8c27fd4a(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
+    t2 = tex_cache_find_gbix(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
     FUN_8c280de0();
     if ((int)t2 < 0) {
         (((struct o0_uint *)0x8C32FFA0)->v) = a4;

@@ -61,7 +61,7 @@ int gdFsGetStat(int);
 int hwInit(void);
 int kdRecvFrame(void);
 int kdSendFrame(void);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_set_bwrite(int, ...);
 int mpdrv_setcmd(int, int, int, int, int, int);
 int njGetMatrix(int, int);
@@ -116,7 +116,7 @@ int FUN_8c220fb6(int a4)
     register int t1;
 
     if (a4 != 0) {
-        memset(a4, 0x0, 0x30);
+        game_memset(a4, 0x0, 0x30);
         *(unsigned char *)((a4 + 0x4)) = 0x0;
         return 0x0;
     }

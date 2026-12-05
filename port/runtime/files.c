@@ -323,7 +323,7 @@ NOOP("ADXF_ExecServer", adxf_exec_server)
 
 /* --- the GD-ROM file system: Jet Set Radio reads through it directly (the sound driver, the loading screen's picture), so
    the library's own gdFs runs (gdFsInit, its error callback, the drive's state among it) and asks the drive, which bios.c
-   serves from the disc's sectors (PORT_GDI). No host gdFs here: a host gdFsInit that did nothing left the library's
+   serves from the disc's sectors (GDI). No host gdFs here: a host gdFsInit that did nothing left the library's
    table at 8C2AF3D8 unset, and every gdFs call answered 0 ---------------------------------------------------------------- */
 
 void port_files_init(void) { files_debug = getenv("PORT_DEBUG_FILES") != 0; }

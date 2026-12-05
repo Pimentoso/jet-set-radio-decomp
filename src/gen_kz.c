@@ -263,7 +263,7 @@ int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(void);
 int FUN_8c27b0d8(int, int, int, int);
 int FUN_8c27e664(void);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c280de0(void);
 extern int _builtin_get_imask(void);
 extern void _builtin_prefetch(void *);
@@ -288,8 +288,8 @@ int njSetTexture(int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int pdExecPeripheralServer(void);
-int rand(void);
-int strncpy(int, int, int);
+int game_rand(void);
+int game_strncpy(int, int, int);
 int syTmrDiffCount(int, int);
 int syTmrGetCount(void);
 int syTmrMicroToCount(int);
@@ -1374,7 +1374,7 @@ int FUN_8c0af434(int a4)
         switch ((a4 << 2)) {
             case 0:
             {
-                t1 = rand();
+                t1 = game_rand();
                 t2 = 0x30001;
                 if (0.5f > ((float)t1 / 32768.0f)) {
                     t2 = 0x30000;
@@ -1604,7 +1604,7 @@ int FUN_8c0cb9e4(int a4, int a5)
         if (t2 == 1) {
             t3 = 0x134;
         }
-        strncpy(a5, (t3 + t1), 0x10);
+        game_strncpy(a5, (t3 + t1), 0x10);
     }
     return t0;
 }

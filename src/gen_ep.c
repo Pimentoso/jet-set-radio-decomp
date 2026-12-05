@@ -62,12 +62,12 @@ int sdHostCmdSet(int, int, int);
 int sdPstmCalcHzToBaseNote(int, int, float);
 int sdSysErrTrap(int, int, int, int);
 int sdPstmPlay(int a4, int a5, int a6, int a7);
-int FUN_8c0b35d4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int task_walk(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c020068(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c01fc18(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 
 
-int FUN_8c0b35d4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int task_walk(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
     int t0;
     int t1;
@@ -85,7 +85,7 @@ int FUN_8c0b35d4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
         for (;;) {
             t5 = *(int *)((t3 + 0x24));
             if (a5 != 0) {
-                t6 = ((int (*)(int, int))(FUN_8c0b35d4))((*(int *)((t3 + 0x1C))), 0x1);
+                t6 = ((int (*)(int, int))(task_walk))((*(int *)((t3 + 0x1C))), 0x1);
                 FUN_8c0b40ac(t3);
                 FUN_8c0b40ec(t3);
                 t4 = (FUN_8c0b4228(t3));
@@ -146,7 +146,7 @@ int FUN_8c0b35d4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
                         FUN_8c0b4228(t3);
                         t8 = t6;
                     } else {
-                        t6 = ((int (*)(int, int))(FUN_8c0b35d4))((*(int *)((t3 + 0x1C))), 0x1);
+                        t6 = ((int (*)(int, int))(task_walk))((*(int *)((t3 + 0x1C))), 0x1);
                         FUN_8c0b40ac(t3);
                         FUN_8c0b40ec(t3);
                         FUN_8c0b4228(t3);
@@ -155,9 +155,9 @@ int FUN_8c0b35d4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
                     t6 = t8;
                 } else {
                     if ((t7 & 0x80) != 0) {
-                        t7 = ((int (*)(int, int))(FUN_8c0b35d4))((*(int *)((t3 + 0x1C))), 0x1);
+                        t7 = ((int (*)(int, int))(task_walk))((*(int *)((t3 + 0x1C))), 0x1);
                     } else {
-                        t7 = ((int (*)(int, int))(FUN_8c0b35d4))((*(int *)((t3 + 0x1C))), 0x0);
+                        t7 = ((int (*)(int, int))(task_walk))((*(int *)((t3 + 0x1C))), 0x0);
                     }
                     if ((*(int *)((t3 + 0x4))) == 1) {
                         (((struct o4_uint *)0x8C2EB900)->v) = t3;

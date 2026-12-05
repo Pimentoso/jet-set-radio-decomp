@@ -99,7 +99,7 @@ float jtStageGetCameraDistance(int);
 int jtStageGetStageObjectID(int, int);
 int njControl3D(int);
 int njTranslateEx(int);
-int sprintf(int, int, int, int, int, int, int, int, int, int);
+int game_sprintf(int, int, int, int, int, int, int, int, int, int);
 int vmsfb_sleep(void);
 int vmsfs_fclose(int, int, int, int);
 int vmsfs_fdelete(int, int);

@@ -20,7 +20,7 @@ struct oC_float { char p[0xC]; float v; };
 struct oC_int { char p[0xC]; int v; };
 struct oCC_uint { char p[0xCC]; unsigned int v; };
 struct oD4_int { char p[0xD4]; int v; };
-int FUN_8c0143b8(void);
+int game_main_loop(void);
 int FUN_8c014418(void);
 int FUN_8c014434(void);
 int FUN_8c0a861c(int, float);
@@ -33,7 +33,7 @@ int FUN_8c0ca8a4(int, float);
 int FUN_8c0cbb24(void);
 float FUN_8c104fac(float);
 int FUN_8c105520(int, int);
-int FUN_8c27e730(void);
+int frame_end(void);
 int FUN_8c27e74e(void);
 int FUN_8c29496c(int, int);
 int FUN_8c29b180(void);
@@ -48,7 +48,7 @@ int gdFsGetSysHn(void);
 int gdFsReqDrvStat(void);
 int get_vmstime(int, int);
 int jtTranslate(float, float, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njPopMatrix(int);
 int njPushMatrix(int);
 int njRotateXYZ(int, int, int, int);
@@ -144,13 +144,13 @@ int mainInit(int a4, int a5, int a6, int a7)
     t3 = 0x8C2EB988;
     for (;;) {
         if ((((((struct o4_int *)0x8C2EB980)->v)) == 0) && (t0 = (((struct o0_int *)0x8C2EB980)->v), t0 == 0)) {
-            t4 = FUN_8c0143b8();
+            t4 = game_main_loop();
             if ((int)t4 >= 0) {
                 t4 = FUN_8c0cbb24();
                 if (t4 == 0) {
                     t4 = FUN_8c0c5dc0();
                     if (t4 == 0) {
-                        FUN_8c27e730();
+                        frame_end();
                     }
                     if (((((struct oC_int *)0x8C2EB980)->v)) != 0) {
                         FUN_8c27e74e();

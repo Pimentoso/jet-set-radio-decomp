@@ -174,7 +174,7 @@ int FUN_8c27a488(int, int, int);
 int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(void);
 int FUN_8c27ac10(int, int);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c280294(int, int);
 int FUN_8c280de0(void);
 int FUN_8c28bf56(int);
@@ -212,7 +212,7 @@ int jtTranslate(float, float, float);
 int kmiCopyToFrameBuffer(int, int, int);
 int kmiWriteRegister(int, int);
 int kmtex_GetTextureLevel(int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int njAddVector(int, int);
 int njCalcPoint(int, int, int);
@@ -226,7 +226,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int sdSysServer(int, int, int, int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syBtCfgSet(int, int, int);
 int syCfgGetDefaultLanguage(int, int);
 int syMalloc(int);
@@ -388,7 +388,7 @@ int ADXSTM_OpenRange(int a4, int a5, int a6)
     }
     t3 = ADXSTMF_Create(t0, 0x0, (((a5 << 8) << 2) << 1), a6);
     if (t3 != 0) {
-        strncpy((t3 + 0x40), 0x8C2A8CF8, 0x20);
+        game_strncpy((t3 + 0x40), 0x8C2A8CF8, 0x20);
     }
     return t3;
 }

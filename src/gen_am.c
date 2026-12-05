@@ -134,7 +134,7 @@ extern int jtZeroMemory();
 int kmiCopyToFrameBuffer(int, int, int);
 int kmtex_ConvertSmallVQToMem(int, int, int, int);
 int kmtex_CopyTextureToMem(int, int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mwRnaSetTransSw(int, int);
 int thunk_mwRnaSetTransSw(int, int);
 int njControl3D(int);
@@ -146,7 +146,7 @@ int njTranslateEx(int);
 int sdMemBlkCheck(int, int, int, int);
 int sdSndMemReadSint8(int, int);
 int sdSysErrTrap(int, int);
-int strlen(int);
+int game_strlen(int);
 int syFree(int);
 int thunk_syFree_8c0b75f8(int);
 int syG2Read(int, int, int, int, int, int);
@@ -949,7 +949,7 @@ int FUN_8c0b2b50(int a4, int a5, int a6, int a7)
             }
             t0 = t2;
         } else {
-            t2 = strlen((a5 + 0x8));
+            t2 = game_strlen((a5 + 0x8));
             t0 = t2;
             if ((unsigned int)t2 <= (unsigned int)0xC) {
                 FUN_8c29ccd6((*(int *)((a4 + 0x0))), (a5 + 0x8));

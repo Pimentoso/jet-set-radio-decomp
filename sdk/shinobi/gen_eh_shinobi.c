@@ -126,8 +126,8 @@ extern int _builtin_get_imask(void);
 extern void _builtin_prefetch(void *);
 extern void _builtin_set_imask(int);
 int buCalcCRC(int, int);
-extern int memcpy();
-int memset(int, int, int);
+extern int game_memcpy();
+int game_memset(int, int, int);
 int njUnitVector(int);
 int sbGamePlayerGetNoCmdGrfMotion(int);
 int sdDrvMidiSetPan(int, int);
@@ -135,7 +135,7 @@ int sdDrvMidiSetPitch(int, int);
 int sdDrvMidiSetSpeed(int, int);
 int sdDrvMidiSetVol(int, int);
 int sdSysErrTrap(int, int, int, int);
-int strlen(int);
+int game_strlen(int);
 int syChainAddHandler(int, int, int, int);
 int syG2DmaReset(int);
 int syG2DmaSetProtect(int, int);
@@ -162,9 +162,9 @@ int syG2SysInit(void)
 
     t0 = _builtin_get_imask();
     _builtin_set_imask(0xF);
-    strlen(((((struct o8_int *)0x8C2AF408)->v)));
+    game_strlen(((((struct o8_int *)0x8C2AF408)->v)));
     (((struct o0_uint *)0x8C2AF408)->v) = 0x8C33CEA0;
-    memset(0x8C33CEA0, 0xFF, 0x114);
+    game_memset(0x8C33CEA0, 0xFF, 0x114);
     *(unsigned int *)((((((struct o0_int *)0x8C2AF408)->v)) + 0x0)) = 0xA05F7800;
     (((struct oD4_uint *)(((((struct o0_int *)0x8C2AF408)->v))))->v) = 0x1;
     (((struct oD8_uint *)(((((struct o0_int *)0x8C2AF408)->v))))->v) = 0x0;
@@ -246,10 +246,10 @@ int buMakeBackupFileImage(int a4, int a5)
 
     t101 = 0xFFFFFF00;
     if ((((((struct o4C_short *)(a5))->v)) != 0) && ((t1 = (((struct o4C_short *)(a5))->v), (int)(unsigned short)t1 <= (int)0x3) && ((t2 = (((struct o54_short *)(a5))->v), (int)(unsigned short)t2 <= (int)0x3) && ((t3 = (((struct o44_int *)(a5))->v), t3 != 0) && ((t4 = (((struct o48_int *)(a5))->v), t4 != 0) && ((t5 = (((struct o54_short *)(a5))->v), t5 == 0) || (t6 = (((struct o50_int *)(a5))->v), t6 != 0))))))) {
-        memset(a4, 0x0, 0x60);
-        memset(a4, 0x20, 0x10);
-        memset((a4 + 0x10), 0x20, 0x20);
-        memset((a4 + 0x30), 0x0, 0x10);
+        game_memset(a4, 0x0, 0x60);
+        game_memset(a4, 0x20, 0x10);
+        game_memset((a4 + 0x10), 0x20, 0x20);
+        game_memset((a4 + 0x30), 0x0, 0x10);
         t11 = a5;
         t12 = 0x0;
         t13 = a4;
@@ -322,20 +322,20 @@ int buMakeBackupFileImage(int a4, int a5)
             *(unsigned int *)(((int)stk + 4)) = 0x0;
         }
         if (t30 != 0) {
-            t48 = ((int (*)(int, int, int, int))(memcpy))((a4 + 0x60), ((((struct o44_int *)(a5))->v)), 0x20, t24);
-            t51 = ((int (*)(int, int, int))(memcpy))(((*(int *)(((int)stk + 0))) + a4), ((((struct o48_int *)(a5))->v)), t30);
+            t48 = ((int (*)(int, int, int, int))(game_memcpy))((a4 + 0x60), ((((struct o44_int *)(a5))->v)), 0x20, t24);
+            t51 = ((int (*)(int, int, int))(game_memcpy))(((*(int *)(((int)stk + 0))) + a4), ((((struct o48_int *)(a5))->v)), t30);
         } else {
             t71 = t24;
         }
         if (t32 != 0) {
-            t63 = ((int (*)(int, int, int, int))(memcpy))(((*(int *)(((int)stk + 8))) + a4), ((((struct o50_int *)(a5))->v)), t32, t71);
+            t63 = ((int (*)(int, int, int, int))(game_memcpy))(((*(int *)(((int)stk + 8))) + a4), ((((struct o50_int *)(a5))->v)), t32, t71);
         } else {
         }
         if (((((struct o5C_int *)(a5))->v)) != 0) {
-            t77 = ((int (*)(int, int, int, int))(memcpy))(((*(int *)(((int)stk + 4))) + a4), ((((struct o58_int *)(a5))->v)), ((((struct o5C_int *)(a5))->v)), t71);
+            t77 = ((int (*)(int, int, int, int))(game_memcpy))(((*(int *)(((int)stk + 4))) + a4), ((((struct o58_int *)(a5))->v)), ((((struct o5C_int *)(a5))->v)), t71);
         }
         if ((0x1FF & ((t33 + (t30 + t32)) + 0x80)) != 0) {
-            memset((a4 + ((t33 + (t30 + t32)) + 0x80)), 0x0, (0x200 - (0x1FF & ((t33 + (t30 + t32)) + 0x80))));
+            game_memset((a4 + ((t33 + (t30 + t32)) + 0x80)), 0x0, (0x200 - (0x1FF & ((t33 + (t30 + t32)) + 0x80))));
         }
         (((struct o46_ushort *)(a4))->v) = (buCalcCRC(a4, ((t33 + (t30 + t32)) + 0x80)));
         t98 = 0x0;

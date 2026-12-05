@@ -44,7 +44,7 @@ int asmEnemyLibAngleSupple(int, int, int);
 float jtStageGetCameraDistance(int);
 int jtStageGetPlayerDistance(int, int, int);
 int jtTranslate(float, float, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njRotateXYZ(int, int, int, int);
 int sdSysErrTrap(int, int, int);
 int sdMemBlkQueueInit(int a4, int a5, int a6);

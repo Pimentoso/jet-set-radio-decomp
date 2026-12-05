@@ -1,6 +1,6 @@
 /* manual: writes back the twelve 60-byte network records that differ from the saved ones (items from 0xC0): -2 without memory, the write's or the wait's result on failure (the copy is then not freed) */
-char *malloc(int);
-int free(char *);
+char *game_malloc(int);
+int game_free(char *);
 int load_net_info(char *);
 int FUN_8c01386c(char *, char *, int);
 int fmMngWrite(int, char *);
@@ -12,7 +12,7 @@ int save_net_info(char *info)
     int i;
     int r;
 
-    old = malloc(720);
+    old = game_malloc(720);
     if (old == 0) {
         return -2;
     }
@@ -29,6 +29,6 @@ int save_net_info(char *info)
             }
         }
     }
-    free(old);
+    game_free(old);
     return r;
 }

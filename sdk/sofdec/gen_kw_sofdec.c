@@ -238,8 +238,8 @@ int njSetTexture(int);
 int njSubVector(int, int);
 int njTranslateEx(int);
 float njUnitVector(int);
-int rand(void);
-int strncpy(int, int, int);
+int game_rand(void);
+int game_strncpy(int, int, int);
 int syMalloc(int);
 int FUN_8c0bdecc(int a4, int a5);
 int FUN_8c07fe14(int a4, int a5, int a6, int a7);
@@ -300,7 +300,7 @@ int FUN_8c29bb7e(int a4, int a5, int a6, int a7)
     } else {
         t8 = ADXSTMF_Create(t0, a5, (((a6 << 8) << 2) << 1), a7);
         if (t8 != 0) {
-            strncpy((t8 + 0x40), a4, 0x20);
+            game_strncpy((t8 + 0x40), a4, 0x20);
             ADXSTM_Seek(t8, 0x0);
         }
     }

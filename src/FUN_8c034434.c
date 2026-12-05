@@ -50,7 +50,7 @@ void njSetMatrix(int, int *);
         } \
     }
 
-void FUN_8c034434(char *p)
+void map_screen_draw(char *p)
 {
     Clip clip;
     int view[30];

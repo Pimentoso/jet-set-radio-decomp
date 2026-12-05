@@ -92,7 +92,7 @@ int EnemyLibCalcAngle(int, int, int);
 int EnemyLibSubAngle(int, int);
 int FUN_8c012a60(int, int, int);
 int FUN_8c02f6f0(int, int);
-int FUN_8c034434(int);
+int map_screen_draw(int);
 int FUN_8c034ac0(int);
 int FUN_8c09e0e8(int, int, int, float);
 int FUN_8c09e3c0(int, int, int, float);
@@ -138,11 +138,11 @@ int jtStageGetPlayerDistance(int, int, int);
 int jtTranslate(float, float, float);
 int kmFreeTexture(int);
 int kmGetCurrentVertexOffset(int);
-extern int memcpy();
+extern int game_memcpy();
 float njDistanceP2P(float);
 int njRotateXYZ(int, int, int, int);
 int njSubVector(int, int);
-int sprintf(int, int, int, int, int);
+int game_sprintf(int, int, int, int, int);
 int vmsfs_unmount(int);
 int vmsio_ismount(int);
 int vmsio_isready(int);
@@ -557,7 +557,7 @@ int _its(int a4, int a5, int a6, int a7)
     t0 = *(int *)(((int)stk + 12));
     t1 = *(int *)(((int)stk + 0));
     *(unsigned char *)(((t1 + t0) + 0x0)) = 0x0;
-    t6 = ((int (*)(int, int, int, int))(memcpy))((((int)stk + 0) + 0x24), a4, 0x8, a7);
+    t6 = ((int (*)(int, int, int, int))(game_memcpy))((((int)stk + 0) + 0x24), a4, 0x8, a7);
     t3 = *(int *)(((int)stk + 0));
     *(unsigned int *)(((int)stk + 4)) = (t3 - 1);
     *(unsigned int *)(((int)stk + 20)) = ((((t3 - 1) << 2) << 1) + 0x8C102B20);
@@ -573,7 +573,7 @@ int _its(int a4, int a5, int a6, int a7)
         t6 = (t6 << 1);
         t14 = (0x8 - t6);
         t15 = (0x8 - (0x8 - t6));
-        t6 = (((int (*)(int, int, int))(memcpy))(((0x8 - t6) + (((int)stk + 0) + 0x1C)), ((*(int *)(((int)stk + 20))) + (0x8 - t6)), (0x8 - (0x8 - t6))));
+        t6 = (((int (*)(int, int, int))(game_memcpy))(((0x8 - t6) + (((int)stk + 0) + 0x1C)), ((*(int *)(((int)stk + 20))) + (0x8 - t6)), (0x8 - (0x8 - t6))));
         *(unsigned int *)(((int)stk + 8)) = 0x0;
         *(unsigned int *)(((int)stk + 0)) = 0x0;
         t16 = 0x8;
@@ -654,14 +654,14 @@ int FUN_8c0342e4(int a4, float f4, float f5, float f6)
                 *(int *)((int)stk + 4) = ((int)stk + 8);
                 t30 = (*(int *)(((*(int *)0x8C9801E4) + 0x14)));
                 *(int *)((int)stk + 0) = t30;
-                sprintf((((int)stk + 0) + 0x3A), 0x0, 0x0, 0x0, t30);
+                game_sprintf((((int)stk + 0) + 0x3A), 0x0, 0x0, 0x0, t30);
                 t34 = ((int (*)(int, int, int, int, float))(FUN_8c0c1778))((int)((((struct o8_float *)(t16))->v)), (int)((((struct oC_float *)(t16))->v)), (((int)stk + 8) + 0x32), 0xFFE6E600, -0.400000006f);
             }
         }
     }
     t44 = (((struct o6C_int *)(a4))->v);
     if ((t44 != 0) && (t44 != 1)) {
-        FUN_8c034434(a4);
+        map_screen_draw(a4);
     }
     return (FUN_8c034ac0(a4));
 }

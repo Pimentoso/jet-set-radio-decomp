@@ -256,7 +256,7 @@ int njTranslateEx(int);
 int njUnitMatrix(int);
 int pdVmsLcdIsReady(int);
 int pdVmsLcdWrite1(int, int);
-int rand(void);
+int game_rand(void);
 int syMalloc(int);
 int thunk_FUN_8c0c88e4(int);
 int FUN_8c0dd620(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
@@ -322,7 +322,7 @@ int FUN_8c0dd620(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
             t0 = 0x0;
             t2 = 0x0;
             for (;;) {
-                t3 = rand();
+                t3 = game_rand();
                 t4 = *(short *)((((((struct o8C_int *)(a4))->v)) + 0x2));
                 u0 = (((float)t3 / 32768.0f) * (float)(unsigned short)t4);
                 if ((((float)t3 / 32768.0f) * (float)(unsigned short)t4) > 2.14748365e+09f) {
@@ -544,7 +544,7 @@ int FUN_8c044030(int a4)
         } else {
             (((struct o7C_float *)(a4))->v) = u0;
         }
-        (((struct o7C_float *)(a4))->v) = (((((struct o7C_float *)(a4))->v)) + ((((float)(rand()) / 32768.0f) * 0.5f)));
+        (((struct o7C_float *)(a4))->v) = (((((struct o7C_float *)(a4))->v)) + ((((float)(game_rand()) / 32768.0f) * 0.5f)));
         if ((((((struct o80_float *)(a4))->v)) > 0.0f) && (t0 = (((struct o70_int *)(t1))->v), t0 != 5)) {
             FUN_8c0b3e84(a4, 0x8C04426C, 0x8C044244, 0x0, 0x58);
         } else {
@@ -1527,7 +1527,7 @@ int FUN_8c0e43e0(int a4)
 {
     register int t11;
 
-    (((struct o78_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 65536.0f);
+    (((struct o78_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 65536.0f);
     (((struct o80_float *)(a4))->v) = 0.0f;
     (((struct o7C_float *)(a4))->v) = 0.0f;
     (((struct o84_ushort *)(a4))->v) = 0x0;

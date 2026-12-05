@@ -168,7 +168,7 @@ int kmiFBfree(int);
 int kmiQueryFinishDMA(int);
 int kmiVQFBfree(int);
 int kmtex_GetTextureLevel(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njControl3D(int);
 int njGetkmPointer(void);
@@ -597,7 +597,7 @@ int mwSndBufInit(void)
     register int t1;
     register int t2;
 
-    t0 = memset(0x8C302CA8, 0x0, 0x40);
+    t0 = game_memset(0x8C302CA8, 0x0, 0x40);
     t1 = 0x8C302CA8;
     t2 = 0xF;
     for (;;) {
@@ -670,7 +670,7 @@ int ADXB_Destroy(int a4)
 
     if (a4 != 0) {
         FUN_8c29da3a((*(int *)((a4 + 0x8))));
-        t3 = memset(a4, 0x0, 0xAC);
+        t3 = game_memset(a4, 0x0, 0xAC);
         *(unsigned short *)((a4 + 0x0)) = 0x0;
     }
     return t3;

@@ -1,9 +1,9 @@
-/* manual: like FUN_8c27946c for a mesh whose record names a .PVR file: builds the file name, opens it, finds or makes
+/* manual: like tex_load_entry_memory for a mesh whose record names a .PVR file: builds the file name, opens it, finds or makes
    the 68-byte cache entry, loads or reloads the image as the flags ask and closes the file. 1, or -1 on a failure */
 void FUN_8c27fb94(char **, void *, int, int, int);
 void FUN_8c27c9f2(char *);
 void FUN_8c27f988(char *, char *, const char *);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int njSearchTexList3(int, int, int, int);
 int njTexFopen(char *);
 void FUN_8c27a488(void *, const void *, int);
@@ -27,7 +27,7 @@ char *FUN_8c27ff24(int);
     *(int *)0x8C32FF9C = n; \
     *(int *)0x8C32FFA0 = id
 
-int FUN_8c27866c(int *o, int n)
+int tex_load_entry_file(int *o, int n)
 {
     char name[256];
     unsigned char hdr[44];
@@ -42,7 +42,9 @@ int FUN_8c27866c(int *o, int n)
     int kind;
     int load;
     int tex;
-    int id;
+    /* kept between calls: the shared-texture path (flag 0x10000) never sets it and the original reads the stack
+       slot the previous call left, the previous mesh's id */
+    static int id;
     int type;
 
     load = 0;
@@ -65,7 +67,7 @@ int FUN_8c27866c(int *o, int n)
     FUN_8c27f988(name, (char *)rec[0], (const char *)0x8C2A68B8);
     if (((int *)(*o + n * 12))[1] & 0x800000) {
         id = ((int *)(*o + n * 12))[2];
-        slot = FUN_8c27fd4a(LIST, COUNT, id);
+        slot = tex_cache_find_gbix(LIST, COUNT, id);
         if (slot >= 0) {
             kind = 1;
         } else {
@@ -82,7 +84,7 @@ int FUN_8c27866c(int *o, int n)
     } else if (((int *)(*o + n * 12))[1] & 0x1000000) {
         id = rec[2] & 0x3FFFFFF;
         tex = (unsigned int)(rec[2] & 0xFC000000) >> 26;
-        slot = FUN_8c27fd4a(LIST, COUNT, id);
+        slot = tex_cache_find_gbix(LIST, COUNT, id);
         if (slot < 0) {
             kind = 2;
         } else {
@@ -119,7 +121,7 @@ int FUN_8c27866c(int *o, int n)
             FUN_8c27f454();
             return -1;
         }
-        slot = FUN_8c27fd4a(LIST, COUNT, id);
+        slot = tex_cache_find_gbix(LIST, COUNT, id);
         if (load == 1) {
             tex = (unsigned int)(rec[2] & 0xFC000000) >> 26;
             if (slot < 0) {

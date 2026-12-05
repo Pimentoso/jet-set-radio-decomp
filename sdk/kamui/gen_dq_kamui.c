@@ -189,7 +189,7 @@ int mwlRnaStartCopy(int, int, int, int, int);
 int njDistanceP2PL(int, int, int);
 int njSubVector(int, int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syTmrGetCount(void);
 float FUN_8c0757b8(int a4, float f4);
 int FUN_8c0a1234(int a4, int a5, int a6, int a7);

@@ -287,7 +287,7 @@ int kdDevGetFD(int, int);
 int kdRecvFrame(void);
 int kdSetBlockWrite(int, int, int, int, int, int, int);
 int kdSetCallback(int, int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_init_ex(int, int, int, int);
 int mpdrv_set_getminfo_ns(int, int, int);
@@ -370,7 +370,7 @@ void FUN_8c21e0ec(int a4, int a5, int a6, int a7)
                 if ((int)t4 < (int)(t3 - (t1 - t2))) {
                     t5 = t4;
                 }
-                memcpy((((*(int *)((a4 + 0x20))) + (t1 - t2)) + (*(int *)((a4 + 0x1C)))), (*(int *)((a6 + 0x0))), t5);
+                game_memcpy((((*(int *)((a4 + 0x20))) + (t1 - t2)) + (*(int *)((a4 + 0x1C)))), (*(int *)((a6 + 0x0))), t5);
             }
             t1 = *(int *)((a6 + 0x0));
             t2 = *(int *)((a4 + 0x1C));
@@ -383,7 +383,7 @@ void FUN_8c21e0ec(int a4, int a5, int a6, int a7)
                     t6 = t5;
                 }
                 t4 = *(int *)((a4 + 0x1C));
-                memcpy(t4, (t4 + (((t1 - t2) + t3) - t6)), t6);
+                game_memcpy(t4, (t4 + (((t1 - t2) + t3) - t6)), t6);
             }
         } else {
             if (a5 == 0) {

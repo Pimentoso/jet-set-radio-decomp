@@ -334,9 +334,9 @@ int njSetBackColor(int, int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int ovGetLibTbl(int);
-int rand(void);
+int game_rand(void);
 int send_message_in_current_mode(int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syFree(int);
 int thunk_syFree(int);
 int thunk_syFree_8c0b75f8(int);
@@ -841,7 +841,7 @@ int FUN_8c07b228(int a4, int a5)
         switch ((a4 << 2)) {
             case 0:
             {
-                t1 = rand();
+                t1 = game_rand();
                 t2 = 0x30001;
                 if (0.5f > ((float)t1 / 32768.0f)) {
                     t2 = 0x30000;
@@ -1332,7 +1332,7 @@ int FUN_8c0cb6fe(int a4, int a5)
         if (t2 == 1) {
             t3 = (t1 + 0x8);
         }
-        strncpy(a5, t3, 0x1C);
+        game_strncpy(a5, t3, 0x1C);
     }
     return t0;
 }

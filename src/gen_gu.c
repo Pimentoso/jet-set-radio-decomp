@@ -251,7 +251,7 @@ int jtColiObjectMalloc(int, int, int, int);
 int jtStageGetCameraDistance(int);
 int jtStageGetStageObjectID(int, int);
 int jtTranslate(float, float, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCnkSetEasyLight(float, float, float);
 int njCnkSetEasyLightColor(float, float, float);
 int njCnkSetEasyLightIntensity(float, float);
@@ -268,7 +268,7 @@ int njScale(int, float, float, float);
 int njSetBackColor(int, int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c0ce8e0(int a4);
 int FUN_8c0dd7d0(int a4, float f4);
 float FUN_8c021aa4(int a4, int a5, int a6, int a7);
@@ -1622,7 +1622,7 @@ float FUN_8c0ebe18(int a4)
     register float u2;
     register float u3;
 
-    t0 = rand();
+    t0 = game_rand();
     (((struct o7C_ushort *)(a4))->v) = 0x0;
     (((struct o7E_ushort *)(a4))->v) = (int)(((float)t0 / 32768.0f) * 8.0f);
     (((struct o80_float *)(a4))->v) = 0.0f;
@@ -1914,7 +1914,7 @@ int FUN_8c02cfc4(int a4)
     (((struct o278_uint *)(a4))->v) = 0x0;
     (((struct o280_float *)(a4))->v) = 0.0f;
     (((struct o27C_float *)(a4))->v) = 0.0f;
-    memset((a4 + 0x74), 0x200, 0x0);
+    game_memset((a4 + 0x74), 0x200, 0x0);
     (((struct o284_float *)(a4))->v) = -3.0f;
     (((struct o288_uint *)(a4))->v) = 0x138;
     (((struct o28C_uint *)(a4))->v) = 0x60;

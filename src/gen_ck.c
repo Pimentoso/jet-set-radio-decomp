@@ -26,12 +26,12 @@ int FUN_8c013de0(int, int);
 int FUN_8c0b1234(int, int);
 int FUN_8c0b1288(int, float, float, float);
 int FUN_8c0b129c(int, float, float);
-int FUN_8c0b2098(void);
+int game_error_exit(void);
 int FUN_8c0c249c(int);
 int FUN_8c0c5dd4(void);
 int FUN_8c27c50c(int);
 int FUN_8c27c894(int);
-int FUN_8c27e730(void);
+int frame_end(void);
 int FUN_8c280870(int);
 int _jtActionGet(int);
 int buFbrCreateFiber(int, int, int, int);
@@ -371,7 +371,7 @@ int FUN_8c0b1b78(int a4, int a5)
 
     t1 = gdFsOpen(a4, 0x0);
     if ((t1 == 0) && (t0 = (((struct o8_int *)0x8C2CBA70)->v), t0 != 0)) {
-        FUN_8c0b2098();
+        game_error_exit();
     }
     (((struct o0_uint *)0x8C2CBA70)->v) = (gdFsGetFileSize(t1, a5));
     t0 = FUN_8c013ca8((*(int *)((a5 + 0x0))), 0x800);
@@ -382,7 +382,7 @@ int FUN_8c0b1b78(int a4, int a5)
             t0 = gdFsGetStat(t1);
             if (t0 != 1) {
                 if ((t0 != 2) && (t0 != 0)) {
-                    FUN_8c0b2098();
+                    game_error_exit();
                 }
                 continue;
             }
@@ -544,7 +544,7 @@ int FUN_8c0c5c90(int a4, int a5, int a6, int a7)
     register int t10;
     register int t23;
 
-    FUN_8c27e730();
+    frame_end();
     t1 = (((struct o0_int *)0x8C1CF41C)->v);
     *(float *)(((0x0 + ((int)stk + 0)) + 0x0)) = (((float)t1 / 640.0f) * 500.0f);
     (((struct o4_float *)(((int)stk + 0)))->v) = (float)t1;

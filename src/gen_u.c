@@ -177,7 +177,7 @@ int gdFsGetFileSize(int, int);
 int gdFsOpen(int, int);
 int jtClippingVisibleBall(int, int, float, float);
 int jtTranslate(float, float, float);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int njCalcVector(int, int, int);
 int njCnkSetTinyLight(float, float, float);
@@ -864,7 +864,7 @@ int FUN_8c0113e6(int a4, int a5, int a6, int a7)
 
     t0 = *(int *)((a6 + 0x0));
     if (t0 == 1) {
-        t1 = memcpy((*(int *)((a6 + 0x4))), a4, a5);
+        t1 = game_memcpy((*(int *)((a6 + 0x4))), a4, a5);
         *(unsigned int *)((a6 + 0x4)) = ((*(int *)((a6 + 0x4))) + a5);
         *(unsigned int *)((a6 + 0x8)) = ((*(int *)((a6 + 0x8))) + a5);
         t2 = t1;

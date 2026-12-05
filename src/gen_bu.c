@@ -132,7 +132,7 @@ int jtTranslate(float, float, float);
 int kmCreateTextureSurface(int, int, int, int);
 int kmLoadTexture(int, int, int, int);
 int kmProcessVertexRenderState(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCalcPoint(int, int, int);
 float njDistanceP2P(float);
 float njInvertSqrt(float);

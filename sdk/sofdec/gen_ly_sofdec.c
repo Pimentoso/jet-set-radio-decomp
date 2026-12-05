@@ -97,7 +97,7 @@ int _jtActionSet(int, int, int, int, int, int, int, int);
 int asmEnemyLibAngleSupple(int, int, int);
 int gdFsGetStatG(void);
 int kdDevGetFD(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 int mpdrv_set_arctrl_ns(int, int);
 int njGetMatrix(int, int);
@@ -158,7 +158,7 @@ int FUN_8c29e180(void)
     register int t2;
 
     if ((*(int *)0x8C2AFD28) == 0) {
-        t2 = (memset(0x8C34DCF8, 0x0, 0x180));
+        t2 = (game_memset(0x8C34DCF8, 0x0, 0x180));
     }
     *(unsigned int *)0x8C2AFD28 = ((*(int *)0x8C2AFD28) + 0x1);
     return t2;
@@ -170,7 +170,7 @@ int FUN_8c21df92(int a4)
     register int t1;
 
     if (a4 != 0) {
-        t1 = memset(a4, 0x0, 0x30);
+        t1 = game_memset(a4, 0x0, 0x30);
         *(unsigned int *)((a4 + 0x4)) = 0x0;
     }
     return t1;

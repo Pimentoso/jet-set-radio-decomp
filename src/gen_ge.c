@@ -131,7 +131,7 @@ int njPopMatrix(int);
 int njPushMatrix(int, float, float, float, float, float, float, float, float);
 int njRotateXYZ(int, int, int, int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c0df40c(int a4);
 int FUN_8c0eb100(int a4);
 int FUN_8c0e2cd4(int a4);
@@ -176,9 +176,9 @@ int FUN_8c0df40c(int a4)
             u1 = (u0 * ((((struct o14_float *)(t0))->v)));
             (((struct oE4_float *)(a4))->v) = (u1 * 0.720000029f);
             (((struct oE0_float *)(a4))->v) = (u0 * 0.360000014f);
-            (((struct oE8_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 720.0f);
-            (((struct oEC_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 960.000061f);
-            (((struct oF0_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 1200.0f);
+            (((struct oE8_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 720.0f);
+            (((struct oEC_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 960.000061f);
+            (((struct oF0_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 1200.0f);
             (((struct oA0_uint *)(a4))->v) = 0x0;
             if ((((((struct oD0_int *)(a4))->v)) == 0) && ((t1 = *(int *)0x8C2AFEA0, t1 == 0) && (t2 = (((struct oD8_int *)(a4))->v), (int)t2 >= 0))) {
                 (((struct oD0_uint *)(a4))->v) = (_jtSndActSeSet(0x0, a4, (a4 + 0x78), 0x10, (((((struct oD8_int *)(a4))->v))), 0xFFFFFFFF));
@@ -273,9 +273,9 @@ int FUN_8c0eb100(int a4)
             u1 = (u0 * ((((struct o14_float *)(t0))->v)));
             (((struct oF8_float *)(a4))->v) = (u1 * 1.20000005f);
             (((struct oF4_float *)(a4))->v) = (u0 * 0.600000024f);
-            (((struct oFC_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 720.0f);
-            (((struct o100_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 960.000061f);
-            (((struct o104_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 1200.0f);
+            (((struct oFC_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 720.0f);
+            (((struct o100_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 960.000061f);
+            (((struct o104_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 1200.0f);
             (((struct oBC_uint *)(a4))->v) = 0x0;
             if ((((((struct oE4_int *)(a4))->v)) == 0) && ((t1 = *(int *)0x8C2AFEA0, t1 == 0) && (t2 = (((struct oEC_int *)(a4))->v), (int)t2 >= 0))) {
                 (((struct oE4_uint *)(a4))->v) = (_jtSndActSeSet(0x0, a4, (a4 + 0x78), 0x10, (((((struct oEC_int *)(a4))->v))), 0xFFFFFFFF));

@@ -216,8 +216,8 @@ static float iaFscaS(int a)
 }
 int jtStageGetStageObjectID(int, int);
 int jtTranslate(float, float, float);
-int memcpy(int, int, int);
-int memset(int, int, int);
+int game_memcpy(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetTransSw(int);
 int mwRnaLockCs(int);
@@ -329,12 +329,12 @@ int _mult(int a4, int a5, int a6)
     register int t2;
 
     *(unsigned int *)(((int)stk + 4)) = a4;
-    memset(a6, 0x0, 0x10);
+    game_memset(a6, 0x0, 0x10);
     t1 = 0x7;
     for (;;) {
         t15 = (short)t1;
         if ((unsigned char)(*(signed char *)((a5 + (short)t1))) != 0) {
-            memset((((int)stk + 0) + 0x8), 0x0, 0x10);
+            game_memset((((int)stk + 0) + 0x8), 0x0, 0x10);
             t2 = 0x7;
             for (;;) {
                 t6 = *(signed char *)(((short)t2 + (*(int *)(((int)stk + 4)))));
@@ -348,7 +348,7 @@ int _mult(int a4, int a5, int a6)
                 }
             }
             if ((short)t1 == 7) {
-                t15 = (memcpy(((short)t1 + a6), ((short)t1 + (((int)stk + 0) + 0x8)), 0x9));
+                t15 = (game_memcpy(((short)t1 + a6), ((short)t1 + (((int)stk + 0) + 0x8)), 0x9));
             } else {
                 t15 = (_add(((short)t1 + a6), ((short)t1 + (((int)stk + 0) + 0x8)), 0x9));
             }

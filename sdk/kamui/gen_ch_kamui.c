@@ -36,7 +36,7 @@ int FUN_8c29b8ee(int);
 int FUN_8c29c314(int, int);
 extern int _builtin_get_imask(void);
 extern void _builtin_set_imask(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrEntryFunc(int, int);
 int mwRnaInitCs(void);
 int njCacheTextureMalloc(int);

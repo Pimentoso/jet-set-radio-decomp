@@ -209,7 +209,7 @@ int njSetTexture(int);
 int njSetView(int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int thunk_FUN_8c02d310_8c0f60e4(int, int);
 int FUN_8c0ecd54(int a4, float f4);
 int FUN_8c0473ec(int a4);

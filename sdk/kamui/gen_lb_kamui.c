@@ -96,7 +96,7 @@ int mpdrv_get_device(int);
 int mpdrv_set_dkill_ns(int);
 int mpdrv_set_transagain(int);
 int ovInit(int, int);
-int rand(void);
+int game_rand(void);
 int syCblCheckBroadcast(void);
 int syCblCheckCable(void);
 int thunk_syFree_8c0b75f8(int);

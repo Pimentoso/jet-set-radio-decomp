@@ -120,7 +120,7 @@ int mpdrv_dpf(int, ...);
 int mpdrv_recognize(int);
 int mpdrv_set_ft4ctrl(int, int);
 int mpdrv_setcmd(int, int, int, int, int, int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syFree(int);
 int thunk_syFree(int);
 int thunk_syFree_8c0b78c4(int);

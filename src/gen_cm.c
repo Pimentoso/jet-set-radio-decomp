@@ -38,7 +38,7 @@ int buIsFormat(int);
 int jtTranslate(float, float, float);
 int njRotateXYZ(int, int, int, int);
 int njSetTexture(int);
-int rand(void);
+int game_rand(void);
 int set_vmstime(int, int);
 int vmsfs_unmount(int);
 int vmsio_ismount(int);
@@ -76,7 +76,7 @@ int FUN_8c022724(float f4, float f5, float f6, float f7, float f8, float f9, flo
                 if (t5 != 0) {
                     t6 = FUN_8c0be7d8(t5, t2, 0x1, 1.20000005f);
                     if (t6 != 0) {
-                        t6 = rand();
+                        t6 = game_rand();
                         if (0.75f > ((float)t6 / 32768.0f)) {
                             *(unsigned int *)((t3 + 0x8C106FC8)) = (*(int *)((t3 + 0x8C106ED8)));
                         } else {
@@ -128,7 +128,7 @@ int FUN_8c0f7cac(float f4, float f5, float f6, float f7, float f8, float f9, flo
                 if (t5 != 0) {
                     t6 = FUN_8c0be7d8(t5, t2, 0x1, 1.20000005f);
                     if (t6 != 0) {
-                        t6 = rand();
+                        t6 = game_rand();
                         if (0.75f > ((float)t6 / 32768.0f)) {
                             *(unsigned int *)((t3 + 0x8C106FC8)) = (*(int *)((t3 + 0x8C106ED8)));
                         } else {
@@ -176,7 +176,7 @@ float FUN_8c07ac80(int a4)
     *(unsigned int *)((((int)stk + 0) + 0x0)) = ((((struct o0_int *)0x8C1B8F70)->v));
     *(unsigned int *)((((int)stk + 0) + 0x4)) = t2;
     *(unsigned int *)((((int)stk + 0) + 0x8)) = ((((struct o8_int *)0x8C1B8F70)->v));
-    t4 = rand();
+    t4 = game_rand();
     if (((float)t4 / 32768.0f) > 0.5f) {
         *(unsigned int *)(((int)stk + 4)) = (((((struct o168_int *)(t0))->v)) + 0x6000);
     } else {

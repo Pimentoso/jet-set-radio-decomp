@@ -182,7 +182,7 @@ int njSetTexture(int);
 int njSetkmPointer(void);
 int njTranslateEx(int);
 int set_file_info(int, int, int, int);
-int strlen(int);
+int game_strlen(int);
 int syG2DmaResumeAll(void);
 int syG2DmaSuspendAll(void);
 int syG2FifoWaitEmpty(void);

@@ -138,7 +138,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int sbExitSystem(void);
 int sdSysErrTrap(int, int, int, int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syBtExit(void);
 int thunk_FUN_8c0b2324(void);
 int vStopPuru2Pack(void);

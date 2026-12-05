@@ -179,13 +179,13 @@ int gdFsWaitCompleteReq(int);
 int jtCalcPoint(int, int);
 int kdGetDeviceInfo(int);
 int kdInitSystem(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwlSbCopySndToWrk(int, int, int, int, int);
 int mwlSbTrnsDat(int, int, int, int, int);
 float njDistanceP2P(float);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c0a1ba4(int a4, int a5);
 int FUN_8c0abdac(int a4);
 int FUN_8c0a408c(int a4, int a5, int a6, int a7);
@@ -307,7 +307,7 @@ int FUN_8c28ad62(int a4, int a5, int a6)
     (((struct o4_uint *)0x8C33AB38)->v) = 0x0;
     (((struct o0_uint *)0x8C33AB38)->v) = 0x1;
     (((struct o8_uint *)0x8C33AB38)->v) = 0x0;
-    memset(0x8C33AB44, 0x0, 0x4E0);
+    game_memset(0x8C33AB44, 0x0, 0x4E0);
     if ((a6 != 0) && (a5 != 0)) {
         (((struct o4_uint *)0x8C33AB38)->v) = 0x1;
         kdInitSystem(a5, a6);

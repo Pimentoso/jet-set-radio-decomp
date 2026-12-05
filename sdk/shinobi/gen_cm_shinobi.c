@@ -38,7 +38,7 @@ int buIsFormat(int);
 int jtTranslate(float, float, float);
 int njRotateXYZ(int, int, int, int);
 int njSetTexture(int);
-int rand(void);
+int game_rand(void);
 int set_vmstime(int, int);
 int vmsfs_unmount(int);
 int vmsio_ismount(int);

@@ -154,14 +154,14 @@ int kmSetVertexRenderState(int);
 int kmiFBfreeEx(int, int);
 int kmiFBgetfreemem(int, int, int, int);
 int kmiWriteRegister(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njColorBlendingMode(void);
 int njControl3D(int);
 int njEndRenderer(void);
 int pdExitPeripheral(void);
 int sdPstmSetBasePrm(int, int, int, int, int, int, int, int, int);
 int sdSysErrTrap(int, int, int, int);
-int strlen(int);
+int game_strlen(int);
 int syBtCfgSet(int, int, int);
 int syChainAddHandler(int, int, int, int);
 int syChainDeleteHandler(int);
@@ -1726,7 +1726,7 @@ int FUN_8c0b2ae0(int a4, int a5)
 
     t7 = 0x0;
     if ((a4 != 0) && (a5 != 0)) {
-        t0 = strlen((a5 + 0x8));
+        t0 = game_strlen((a5 + 0x8));
         t7 = t0;
         if ((unsigned int)t0 <= (unsigned int)0xC) {
             FUN_8c29aff8((*(int *)((a4 + 0x0))), (a5 + 0x8));

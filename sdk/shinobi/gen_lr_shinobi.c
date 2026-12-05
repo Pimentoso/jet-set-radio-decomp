@@ -302,7 +302,7 @@ int njControl3D(int);
 float njDistanceP2P(float);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int sdMemBlkGetTransferMode(int);
 int sdMemBlkSetTransferMode(int);
 int syFree(int);

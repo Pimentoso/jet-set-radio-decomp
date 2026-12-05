@@ -71,7 +71,7 @@ int pdVmsLcdBltAsm(int, int);
 int pdVmsLcdBltAsmFlipH(int, int);
 int pdVmsLcdBltAsmFlipHV(int, int);
 int pdVmsLcdBltAsmFlipV(int, int);
-int rand(void);
+int game_rand(void);
 int syChainInit(void);
 int syG2SysInit(void);
 int FUN_8c08c32c(int a4);
@@ -102,7 +102,7 @@ int syHwInit2(void);
 int FUN_8c2845e8(int a4, int a5);
 int FUN_8c029074(void);
 int mpdrv_dreqcount(int a4);
-int free(void);
+int game_free(void);
 void kdSetGunTrigger(int a4);
 int FUN_8c072cd0(int a4);
 void FUN_8c27e61e(int a4);
@@ -206,7 +206,7 @@ float FUN_8c0edbd0(int a4)
     register float u4;
     register int t0;
 
-    t0 = rand();
+    t0 = game_rand();
     if (0.100000001f > ((float)t0 / 32768.0f)) {
         (((struct o7D_uchar *)(a4))->v) = 0x3;
         u4 = 0.100000001f;

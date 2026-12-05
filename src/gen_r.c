@@ -133,7 +133,7 @@ int buExitForce(void);
 int buInit(int, int, int, int);
 int buIsReady(int);
 int jtMotionSetLightVector(int, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCalcVector(int, int, int);
 int njControl3D(int);
 int sdHostCmdSet(int);
@@ -327,7 +327,7 @@ int BupInit(void)
     if ((*(int *)0x8C2C4B38) == 0) {
         *(unsigned int *)0x8C2C4B38 = (syMalloc(0x10000));
     }
-    memset(0x8C2C4B3C, 0x0, 0x260);
+    game_memset(0x8C2C4B3C, 0x0, 0x260);
     return (buInit(0xF, 0xFF, (*(int *)0x8C2C4B38), 0x8C02CE44));
 }
 

@@ -177,7 +177,7 @@ int gdFsGetFileSize(int, int);
 int gdFsOpen(int, int);
 int jtClippingVisibleBall(int, int, float, float);
 int jtTranslate(float, float, float);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int njCalcVector(int, int, int);
 int njCnkSetTinyLight(float, float, float);

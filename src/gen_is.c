@@ -140,7 +140,7 @@ int _jtActionGet(int);
 int njDrawPolygon2D(int, int, int, int, float);
 int njSetTexture(int);
 int njTextureFilterMode(int);
-extern int sprintf();
+extern int game_sprintf();
 int FUN_8c09f35c(int a4);
 int FUN_8c068124(int a4);
 int FUN_8c06c248(int a4, int a5);
@@ -475,12 +475,12 @@ int FUN_8c09f35c(int a4)
                                 }
                                 *(int *)((int)stk + 4) = (int)(u208 / 16.0f);
                                 *(int *)((int)stk + 0) = 0x8C1CA3D8;
-                                t210 = ((int (*)(int, int, int, int, int, int))(sprintf))((((int)stk + 0) + 0x8), 0x0, 0x0, 0x0, 0x8C1CA3D8, (int)(u208 / 16.0f));
+                                t210 = ((int (*)(int, int, int, int, int, int))(game_sprintf))((((int)stk + 0) + 0x8), 0x0, 0x0, 0x0, 0x8C1CA3D8, (int)(u208 / 16.0f));
                             }
                             *(int *)((int)stk + 4) = ((int)stk + 8);
                             t215 = ((((struct o10C_int *)(((((struct o8_int *)0x8C900004)->v))))->v));
                             *(int *)((int)stk + 0) = t215;
-                            t216 = ((int (*)(int, int, int, int, int, int))(sprintf))((0x110 + ((int)stk + 0)), 0x0, 0x0, 0x0, t215, ((int)stk + 8));
+                            t216 = ((int (*)(int, int, int, int, int, int))(game_sprintf))((0x110 + ((int)stk + 0)), 0x0, 0x0, 0x0, t215, ((int)stk + 8));
                             t217 = FUN_8c0c1bec((0x108 + ((int)stk + 8)), 0.75f);
                             t218 = FUN_8c013ca8(t217, 0x2);
                             FUN_8c0c1790((0x1D0 - t218), 0x64, (0x108 + ((int)stk + 8)), 0xFF000000, -2.0f, 0.75f);
@@ -500,7 +500,7 @@ int FUN_8c09f35c(int a4)
                                 }
                                 *(int *)((int)stk + 4) = (int)(u230 / 16.0f);
                                 *(int *)((int)stk + 0) = 0x8C1CA3D8;
-                                t232 = ((int (*)(int, int, int, int, int, int))(sprintf))((((int)stk + 0) + 0x8), 0x0, 0x0, 0x0, 0x8C1CA3D8, (int)(u230 / 16.0f));
+                                t232 = ((int (*)(int, int, int, int, int, int))(game_sprintf))((((int)stk + 0) + 0x8), 0x0, 0x0, 0x0, 0x8C1CA3D8, (int)(u230 / 16.0f));
                             }
                             t235 = *(int *)0x8C2FCA18;
                             u238 = (float)t235;
@@ -511,12 +511,12 @@ int FUN_8c09f35c(int a4)
                                 *(int *)((int)stk + 4) = ((int)stk + 8);
                                 t242 = ((((struct o110_int *)(((((struct o8_int *)0x8C900004)->v))))->v));
                                 *(int *)((int)stk + 0) = t242;
-                                t243 = ((int (*)(int, int, int, int, int, int))(sprintf))((0x110 + ((int)stk + 0)), 0x0, 0x0, 0x0, t242, ((int)stk + 8));
+                                t243 = ((int (*)(int, int, int, int, int, int))(game_sprintf))((0x110 + ((int)stk + 0)), 0x0, 0x0, 0x0, t242, ((int)stk + 8));
                             } else {
                                 *(int *)((int)stk + 4) = ((int)stk + 8);
                                 t246 = ((((struct o108_int *)(((((struct o8_int *)0x8C900004)->v))))->v));
                                 *(int *)((int)stk + 0) = t246;
-                                t247 = ((int (*)(int, int, int, int, int, int))(sprintf))((0x110 + ((int)stk + 0)), 0x0, 0x0, 0x0, t246, ((int)stk + 8));
+                                t247 = ((int (*)(int, int, int, int, int, int))(game_sprintf))((0x110 + ((int)stk + 0)), 0x0, 0x0, 0x0, t246, ((int)stk + 8));
                             }
                             t250 = FUN_8c0c1bec((0x108 + ((int)stk + 8)), 0.75f);
                             t251 = FUN_8c013ca8(t250, 0x2);
@@ -641,12 +641,12 @@ int FUN_8c09f35c(int a4)
                 njDrawPolygon2D((0xC8 + ((int)stk + 8)), 0x4, 0x60, (0xF8 + ((int)stk + 8)), -1.0f);
                 t398 = ((((struct oF8_int *)(((((struct o8_int *)0x8C900004)->v))))->v));
                 *(int *)((int)stk + 4) = t398;
-                t399 = ((int (*)(int, int, int, int, int))(sprintf))((0x8C + ((int)stk + 4)), 0x0, 0x0, 0x0, t398);
+                t399 = ((int (*)(int, int, int, int, int))(game_sprintf))((0x8C + ((int)stk + 4)), 0x0, 0x0, 0x0, t398);
                 t400 = FUN_8c0c1bd4((0x88 + ((int)stk + 8)));
                 FUN_8c0c1760((int)((640.0f - (float)t400) / 2.0f), 0xBE, (0x88 + ((int)stk + 8)), -0.200000003f);
                 t404 = ((((struct oFC_int *)(((((struct o8_int *)0x8C900004)->v))))->v));
                 *(int *)((int)stk + 4) = t404;
-                t405 = ((int (*)(int, int, int, int, int))(sprintf))((0x8C + ((int)stk + 4)), 0x0, 0x0, 0x0, t404);
+                t405 = ((int (*)(int, int, int, int, int))(game_sprintf))((0x8C + ((int)stk + 4)), 0x0, 0x0, 0x0, t404);
                 t406 = FUN_8c0c1bd4((0x88 + ((int)stk + 8)));
                 FUN_8c0c1760((int)((640.0f - (float)t406) / 2.0f), 0xE6, (0x88 + ((int)stk + 8)), -0.200000003f);
                 t409 = FUN_8c0b0910(0x4);
@@ -681,7 +681,7 @@ int FUN_8c09f35c(int a4)
             njDrawPolygon2D((((int)stk + 8) + 0x48), 0x4, 0x60, (((int)stk + 8) + 0x78), -1.0f);
             t432 = ((((struct o114_int *)(((((struct o8_int *)0x8C900004)->v))))->v));
             *(int *)((int)stk + 4) = t432;
-            t433 = ((int (*)(int, int, int, int, int, int, int))(sprintf))((((int)stk + 4) + 0xC), 0x0, 0x0, 0x0, t432, *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8));
+            t433 = ((int (*)(int, int, int, int, int, int, int))(game_sprintf))((((int)stk + 4) + 0xC), 0x0, 0x0, 0x0, t432, *(int *)((int)stk + 4 + 4), *(int *)((int)stk + 4 + 8));
             t434 = FUN_8c0c1bd4((((int)stk + 8) + 0x8));
             FUN_8c0c1760((int)((640.0f - (float)t434) / 2.0f), 0xD2, (((int)stk + 8) + 0x8), -0.200000003f);
             return (FUN_8c0b0910(0x2));

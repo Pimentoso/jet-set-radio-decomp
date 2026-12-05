@@ -55,7 +55,7 @@ int njPushMatrix(int);
 int njScale(int, float, float, float);
 int njTranslate(int, float, float, float);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int sdDrvMidiSetPan(int, int);
 int sdDrvMidiSetPitch(int, int);
 int sdDrvMidiSetVol(int, int);

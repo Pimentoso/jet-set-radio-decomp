@@ -122,7 +122,7 @@ float _in_logs(float);
 int adxsjd_clear(int);
 int buFbrCreateServer(int);
 int buFbrInit(int, int);
-int free(int);
+int game_free(int);
 int jtArcTan(float, float);
 int kmSetBorderColor(int, int, int, int, int);
 int kmiFBGarbageCollect(void);
@@ -143,7 +143,7 @@ int vmsfs_read_retry(int, int, int);
 int vmsfs_write_retry(int, int, int);
 int vmsio_exit(void);
 int FUN_8c013bcc(int a4);
-int memset(int a4, int a5, int a6);
+int game_memset(int a4, int a5, int a6);
 int FUN_8c01872c(void);
 int FUN_8c02cf54(int a4, float f4, float f5, float f6);
 int FUN_8c027d88(int a4);
@@ -255,7 +255,7 @@ int FUN_8c072f58(int a4, int a5, int a6, int a7);
 int FUN_8c0b1150(int a4);
 int FUN_8c0b11d8(int a4);
 int FUN_8c0b1310(int a4, int a5, int a6);
-int FUN_8c0b2098(int a4, int a5, int a6);
+int game_error_exit(int a4, int a5, int a6);
 int jtMotionSetLightVector(int a4, float f4);
 int FUN_8c0c2c34(int a4);
 float FUN_8c0c4be0(int a4, int a5, int a6);
@@ -407,7 +407,7 @@ void FUN_8c220ef4(int a4, int a5)
 int mwSbInit(void)
 {
     *(volatile int *)0x8C2A9140;
-    memset(0x8C302CE8, 0x0, 0x340);
+    game_memset(0x8C302CE8, 0x0, 0x340);
     return mwSndBufInit();
 }
 
@@ -422,7 +422,7 @@ int FUN_8c29b3e8(int a4)
 int FUN_8c29daa4(int a4)
 {
     *(unsigned int *)((a4 + 0xC)) = 0x0;
-    return memset((a4 + 0x28), 0x0, 0x8);
+    return game_memset((a4 + 0x28), 0x0, 0x8);
 }
 
 
@@ -467,7 +467,7 @@ int FUN_8c298e7a(int a4)
 int FUN_8c2983d0(void)
 {
     FUN_8c29d9a0();
-    return memset(0x8C346B70, 0x0, 0x560);
+    return game_memset(0x8C346B70, 0x0, 0x560);
 }
 
 int FUN_8c29b1e4(int a4, int a5)
@@ -481,14 +481,14 @@ int FUN_8c29b1e4(int a4, int a5)
 int FUN_8c29b25c(void)
 {
     FUN_8c2983d0();
-    return memset(0x8C34C9F8, 0x0, 0x4E0);
+    return game_memset(0x8C34C9F8, 0x0, 0x4E0);
 }
 
 void FUN_8c29da3a(int a4)
 {
     if (a4 != 0) {
         *(unsigned int *)((a4 + 0x0)) = 0x0;
-        memset(a4, 0x0, 0x34);
+        game_memset(a4, 0x0, 0x34);
     return;
     }
 }
@@ -502,7 +502,7 @@ int FUN_8c29b14a(int a4)
 
 int FUN_8c29b9dc(void)
 {
-    memset(0x8C34CED8, 0x0, 0xC80);
+    game_memset(0x8C34CED8, 0x0, 0xC80);
     return 0x1;
 }
 

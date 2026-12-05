@@ -152,7 +152,7 @@ int FUN_8c104710(int, int);
 int FUN_8c104fac(float);
 int FUN_8c2259de(int, int, int);
 int FUN_8c235968(int);
-int FUN_8c278644(int, int, int, int, int, int, int, int, int, int, int, int);
+int tex_load_entry(int, int, int, int, int, int, int, int, int, int, int, int);
 int FUN_8c27a274(void);
 int FUN_8c27a3c0(void);
 int FUN_8c27a488(int, int, int);
@@ -191,8 +191,8 @@ int kmiQueryFinishDMA(int);
 int kmiRegisterCallback(int, int, int, int, int, int);
 int kmiUnloadDevice(void);
 int kmiWriteRegister(int, int);
-int memcpy(int, int, int);
-int memset(int, int, int);
+int game_memcpy(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njGetkmPointer(void);
 int njSetkmPointer(int, ...);
@@ -270,9 +270,9 @@ int FUN_8c29e142(int a4, int a5);
 int FUN_8c235b50(int a4);
 int sdPstmPlayMw(int a4, int a5, int a6, float f4);
 int sdSysFlushHostCmd(int a4, int a5, int a6, int a7);
-int rand(void);
+int game_rand(void);
 int _allzero(int a4, int a5);
-int strcat(int a4, int a5);
+int game_strcat(int a4, int a5);
 int _mvsto2b(int a4, int a5);
 float FUN_8c0278cc(int a4);
 int FUN_8c02ec44(void);
@@ -317,7 +317,7 @@ int kmChangeContextClampUV(int a4);
 int kmChangeContextStripLength(int a4);
 int kmGetCurrentVertexOffset(int a4);
 int FUN_8c22f0aa(int a4);
-int FUN_8c27e730(void);
+int frame_end(void);
 int buExitForce(void);
 int FUN_8c29ac30(int a4);
 int FUN_8c29ac6c(int a4);
@@ -963,7 +963,7 @@ int FUN_8c1008dc(int a4, int a5, int a6, int a7)
 }
 
 
-int rand(void)
+int game_rand(void)
 {
     register int t0;
 
@@ -995,7 +995,7 @@ int _allzero(int a4, int a5)
     return 0x1;
 }
 
-int strcat(int a4, int a5)
+int game_strcat(int a4, int a5)
 {
     register int t0;
     register int t1;
@@ -2003,7 +2003,7 @@ float FUN_8c104968(int a4, int a5)
 
 int _pow5(int a4, int a5)
 {
-    return memcpy(a5, (((a4 << 2) << 1) + 0x8C102BA8), 0x8);
+    return game_memcpy(a5, (((a4 << 2) << 1) + 0x8C102BA8), 0x8);
 }
 
 int FUN_8c0186e4(void)

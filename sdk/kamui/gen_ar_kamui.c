@@ -207,7 +207,7 @@ int kmiCopyFromFrameBuffer(int, int, int);
 int kmiCopyToFrameBuffer(int, int, int);
 int kmtex_GetTextureLevel(int, int);
 int late_DrawSprite2D(int, int, int, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaLockCs(int);
 int mwRnaStop(int);

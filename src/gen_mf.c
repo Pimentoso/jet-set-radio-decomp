@@ -287,7 +287,7 @@ int kdDevGetFD(int, int);
 int kdRecvFrame(void);
 int kdSetBlockWrite(int, int, int, int, int, int, int);
 int kdSetCallback(int, int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_init_ex(int, int, int, int);
 int mpdrv_set_getminfo_ns(int, int, int);
@@ -1180,13 +1180,13 @@ int FUN_8c0cb802(int a4, int a5, int a6)
             }
         }
         if (t2 == 1) {
-            memcpy(a5, (0xAC + t1), 0x4);
+            game_memcpy(a5, (0xAC + t1), 0x4);
             t2 = ((*(int *)0x8C1CFB5C) + 0xB0);
         } else {
-            memcpy(a5, (0x210 + t1), 0x4);
+            game_memcpy(a5, (0x210 + t1), 0x4);
             t2 = ((*(int *)0x8C1CFB5C) + 0x214);
         }
-        memcpy(a6, t2, 0x4);
+        game_memcpy(a6, t2, 0x4);
     }
     return t0;
 }

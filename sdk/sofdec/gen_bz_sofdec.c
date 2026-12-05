@@ -179,8 +179,8 @@ int buIsFormat(int);
 int get_fat(int, int, int);
 int get_vmstime(int, int);
 int jtArcTan(float, float);
-int memcpy(int, int, int);
-int memset(int, int, int);
+int game_memcpy(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaLockCs(int);
 int mwRnaSetBitPerSmpl(int, int);
@@ -347,7 +347,7 @@ int FUN_8c29b418(int a4, int a5, int a6, int a7)
                 if ((int)t13 < (int)0x40) {
                     t15 = (*(int *)(((int)stk + 0)));
                 }
-                memcpy((a4 + 0x58), (*(int *)(((int)stk + 12))), t15);
+                game_memcpy((a4 + 0x58), (*(int *)(((int)stk + 12))), t15);
             }
             SJ_SplitChunk((((int)stk + 0) + 0xC), t7, (((int)stk + 0) + 0xC), (((int)stk + 0) + 0x4));
             t24 = ((int (*)(int, int, int, int, int, int, int, int, int, int, int))((*(int *)(((*(int *)((t0 + 0x0))) + 0x20)))))(t0, 0x0, (((int)stk + 0) + 0xC), a7, *(int *)((int)stk + 0), *(int *)((int)stk + 0 + 4), *(int *)((int)stk + 0 + 8), *(int *)((int)stk + 0 + 12), *(int *)((int)stk + 0 + 16), *(int *)((int)stk + 0 + 20), *(int *)((int)stk + 0 + 24));
@@ -574,7 +574,7 @@ int ADXB_DecodeHeaderAu(int a4, int a5, int a6)
         (((struct o98_uint *)(a4))->v) = 0x0;
         (((struct oA8_ushort *)(a4))->v) = 0x4;
         (((struct oAA_ushort *)(a4))->v) = (*(int *)(((int)stk + 32)));
-        memset((a4 + 0x4C), 0x0, 0x4);
+        game_memset((a4 + 0x4C), 0x0, 0x4);
         t14 = (*(short *)(((int)stk + 28)));
     }
     return t14;

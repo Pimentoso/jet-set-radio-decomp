@@ -185,11 +185,11 @@ int gdFsReopenHn(int, int, int, int);
 int jtZeroMemory(int, int);
 int kdRecvFrame(void);
 int kdSetCallback(int, int, int);
-int malloc(int);
+int game_malloc(int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_set_getlerr_ns(int, int, int, int, int);
 int mpdrv_setcmd_force(int, int, int, int, int, int);
-int rand(void);
+int game_rand(void);
 int syMalloc(int);
 int FUN_8c0af038(int a4);
 int FUN_8c07dc84(int a4, int a5);
@@ -1020,7 +1020,7 @@ int FUN_8c0845f0(int a4)
     t0 = (((struct o128_int *)(a4))->v);
     t1 = t0;
     if (t0 == 0) {
-        t0 = rand();
+        t0 = game_rand();
         t2 = 0xC0003;
         if (0.330000013f > ((float)t0 / 32768.0f)) {
         } else {

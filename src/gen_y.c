@@ -173,7 +173,7 @@ int adxt_start_stm(int);
 int convert_support(int);
 int fmMngFinish(void);
 int fmcalccrc(int, int);
-int free(int);
+int game_free(int);
 int jtColiMoveGroundMalloc(int);
 int jtStageGetStageObjectID(int, int);
 int kdDevGetControllerInfo(int, int);
@@ -187,7 +187,7 @@ int kmiReadRegister(int);
 int kmiTXalloc(int, int);
 int kmiVQalloc(int);
 int lsc_ExecHndl(int, int, int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_memset_l(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaLockCs(int);
@@ -847,14 +847,14 @@ int ntInfExit(void)
     if (((((struct o0_int *)0x8C1CFB58)->v)) != 0) {
         fmMngFinish();
         if ((((((struct o8_int *)0x8C1CFB58)->v)) & 1) == 0) {
-            free(((((struct o0_int *)0x8C1CFB58)->v)));
+            game_free(((((struct o0_int *)0x8C1CFB58)->v)));
         }
         (((struct o0_uint *)0x8C1CFB58)->v) = 0x0;
     }
     t10 = (((struct o4_int *)0x8C1CFB58)->v);
     if (t10 != 0) {
         if ((((((struct o8_int *)0x8C1CFB58)->v)) & 2) == 0) {
-            free(t10);
+            game_free(t10);
         }
         (((struct o4_uint *)0x8C1CFB58)->v) = 0x0;
     }

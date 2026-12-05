@@ -88,7 +88,7 @@ int _jtActionGet(int);
 int _jtActionSet(int, int, int, int, int, int, int, int);
 int asmEnemyLibAngleSupple(int, int, int);
 int check_valid(int);
-int free(int);
+int game_free(int);
 int gdFsGetDrvStatG(void);
 int gdFsReqDrvStatG(void);
 int kdGetDriverMode(int);
@@ -101,7 +101,7 @@ int mpdrv_set_dreset_ns(int);
 int mpdrv_set_hreset(int);
 int mpdrv_setcmd(int, int, int, int, int, int);
 int mwRnaGetDrctLvl(int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syFree(int);
 int syG2Write(int, int, int, int, int, int);
 int syMallocChangeIF(int);
@@ -212,7 +212,7 @@ int FUN_8c0cba34(int a4, int a5)
         if (t2 == 1) {
             t3 = 0x144;
         }
-        strncpy(a5, (t3 + t1), 0x20);
+        game_strncpy(a5, (t3 + t1), 0x20);
     }
     return t0;
 }

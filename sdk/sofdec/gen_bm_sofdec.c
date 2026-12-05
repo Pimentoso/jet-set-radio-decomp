@@ -44,7 +44,7 @@ int asmEnemyLibAngleSupple(int, int, int);
 float jtStageGetCameraDistance(int);
 int jtStageGetPlayerDistance(int, int, int);
 int jtTranslate(float, float, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njRotateXYZ(int, int, int, int);
 int sdSysErrTrap(int, int, int);
 int sdMemBlkQueueInit(int a4, int a5, int a6);
@@ -73,7 +73,7 @@ int sdMemBlkQueueInit(int a4, int a5, int a6)
         (((struct o8_uint *)0x8C35C248)->v) = ((*(int *)0x8C2AFD50) + 0x68);
         (((struct o0_uint *)0x8C35C248)->v) = a4;
         (((struct o4_uint *)0x8C35C248)->v) = a5;
-        memset(((((struct o68_int *)((*(int *)0x8C2AFD50)))->v)), 0xFF, ((a5 << 2) << 1));
+        game_memset(((((struct o68_int *)((*(int *)0x8C2AFD50)))->v)), 0xFF, ((a5 << 2) << 1));
         if ((int)a5 > 0) {
             t1 = 0x0;
             t4 = 0x0;

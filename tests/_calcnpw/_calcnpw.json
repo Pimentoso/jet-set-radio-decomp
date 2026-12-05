@@ -13,8 +13,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -30,8 +30,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -47,8 +47,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -64,8 +64,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -81,8 +81,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -98,8 +98,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -115,8 +115,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -132,8 +132,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -149,8 +149,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -166,8 +166,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   }
  ],
@@ -185,8 +185,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -202,8 +202,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -219,8 +219,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -236,8 +236,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -253,8 +253,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -270,8 +270,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -287,8 +287,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -304,8 +304,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -321,8 +321,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   },
   {
@@ -338,8 +338,8 @@
     "0C900100": "00000000000000000000000000000000"
    },
    "real": [
-    "memcpy",
-    "memset"
+    "game_memcpy",
+    "game_memset"
    ]
   }
  ]

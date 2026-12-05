@@ -119,7 +119,7 @@ int kdGetDeviceInfo(int);
 int kdRecvFrame(void);
 int kdSetCallback(int, int, int);
 int kdSetGetMediaInfoEx(int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_exit(void);
 int mpdrv_set_allstatreq(int);
@@ -128,7 +128,7 @@ int njGetMatrix(int, int);
 int njSetBackColor(int, int, int);
 int pdVibGetInfo(int, int);
 int pdVibSetUnitInfo(int, int, int, int, int, int);
-int rand(void);
+int game_rand(void);
 int sbGamePlayerGraffitiCheck(int);
 int syChainDeleteHandler(int);
 int syFree(int);
@@ -248,7 +248,7 @@ void kdExitSystem(void)
     syChainDeleteHandler(((((struct o4_int *)0x8C338D6C)->v)));
     syChainDeleteHandler(((((struct o0_int *)0x8C338D6C)->v)));
     mpdrv_exit();
-    memset(0x8C338DF8, 0x0, 0x240);
+    game_memset(0x8C338DF8, 0x0, 0x240);
     _builtin_set_imask(t0);
 }
 

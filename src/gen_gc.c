@@ -96,7 +96,7 @@ int FUN_8c29ac6c(int);
 int FUN_8c29ac8a(int);
 int FUN_8c29acda(int);
 int FUN_8c29acf8(int);
-int NeonuLoadTexture(int);
+int tex_load_list(int);
 int jtMotionSetLightVector(int, float);
 int jtTranslate(float, float, float);
 int njCalcTexture(int);
@@ -116,7 +116,7 @@ int njRotateXYZ(int, int, int, int);
 int njSetTexture(int);
 int njUnitMatrix(int);
 int njUnitVector(int);
-int rand(void);
+int game_rand(void);
 int sdBankDownload(int, int, int);
 int sdMemBlkCreate(int);
 int sdMemBlkDestroy(int);
@@ -685,7 +685,7 @@ int FUN_8c0167f8(int a4, int a5, int a6, int a7)
                             if (t196 == 0) {
                                 break;
                             }
-                            t197 = NeonuLoadTexture(t184);
+                            t197 = tex_load_list(t184);
                             if ((int)t197 < 0) {
                                 FUN_8c280d16(0x8C2BC274, 0x1F4);
                                 t199 = (((struct o74_int *)(a4))->v);
@@ -706,7 +706,7 @@ int FUN_8c0167f8(int a4, int a5, int a6, int a7)
                                     t204 = (t204 + 0xC);
                                     t206 = (t206 + 0x1);
                                 }
-                                t212 = NeonuLoadTexture(t201);
+                                t212 = tex_load_list(t201);
                                 if ((int)t212 < 0) {
                                     njCalcTexture(0x0);
                                     njCalcTexture(0x1);
@@ -1086,7 +1086,7 @@ int FUN_8c025a34(int a4)
             case 0:
                 t238 = FUN_8c0be7d8(t187, ((t23 << 2) + 0x8C107004), 0x1, 1.20000005f);
                 if (t238 != 0) {
-                    t239 = rand();
+                    t239 = game_rand();
                     if (0.75f > ((float)t239 / 32768.0f)) {
                         *(unsigned int *)(((t23 << 2) + 0x8C106FC8)) = (*(int *)(((t23 << 2) + 0x8C106ED8)));
                     } else {
@@ -1175,7 +1175,7 @@ int FUN_8c025a34(int a4)
                             } else {
                                 t355 = FUN_8c0be7d8(t351, t291, 0x1, 1.20000005f);
                                 if (t355 != 0) {
-                                    t356 = rand();
+                                    t356 = game_rand();
                                     if (0.75f > ((float)t356 / 32768.0f)) {
                                         *(unsigned int *)((t292 + 0x8C106FC8)) = (*(int *)((t292 + 0x8C106ED8)));
                                     } else {

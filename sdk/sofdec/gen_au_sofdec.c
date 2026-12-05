@@ -164,7 +164,7 @@ int kmiInitializeDriver(int);
 int kmiInitializeHardware(void);
 int kmtex_CopyTextureFromMem(int, int, int);
 int make_header(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_clear_deviceinfo(int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int njCacheTextureFree(int);
@@ -280,7 +280,7 @@ int sdHostCmdPrimBufInit(int a4)
         *(unsigned int *)0x8C35A230 = a4;
         *(unsigned int *)(((*(int *)0x8C2AFD50) + 0x8)) = a4;
         *(unsigned int *)(((*(int *)0x8C2AFD50) + 0xC)) = 0x0;
-        memset((*(int *)(((*(int *)0x8C2AFD50) + 0x8))), 0xFF, 0x200);
+        game_memset((*(int *)(((*(int *)0x8C2AFD50) + 0x8))), 0xFF, 0x200);
         t9 = 0x0;
         for (;;) {
             if ((unsigned int)t9 >= (unsigned int)0x200) {

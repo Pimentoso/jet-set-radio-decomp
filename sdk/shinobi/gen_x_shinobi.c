@@ -174,7 +174,7 @@ int ovGetLibTbl(int);
 int ovLockCs(int);
 int ovSearchLibByUuid(int);
 int ovUnlockCs(int);
-int rand(void);
+int game_rand(void);
 int sdHostCmdSet(int);
 int sdMidiOpenPort(int);
 int sdMidiStop(int);

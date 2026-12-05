@@ -186,8 +186,8 @@ int jtStageGetPlayerDistance(int, int, int);
 int jtStageGetStageObjectID(int, int);
 int jtTranslate(float, float, float);
 extern int jtZeroMemory();
-int memcpy(int, int, int);
-int memset(int, int, int);
+int game_memcpy(int, int, int);
+int game_memset(int, int, int);
 int njCnkSetEasyLight(float, float, float);
 int njCnkSetEasyLightColor(float, float, float);
 int njCnkSetEasyLightIntensity(float, float);
@@ -254,7 +254,7 @@ int sdMemBlkInit(int a4, int a5)
         (((struct o5C_uint *)((*(int *)0x8C2AFD50)))->v) = 0x0;
         (((struct o64_uint *)((*(int *)0x8C2AFD50)))->v) = 0x0;
         *(unsigned int *)0x8C35C240 = ((*(int *)0x8C2AFD50) + 0x4C);
-        memset(((((struct o4C_int *)((*(int *)0x8C2AFD50)))->v)), 0xFF, (((a5 << 2) << 2) << 2));
+        game_memset(((((struct o4C_int *)((*(int *)0x8C2AFD50)))->v)), 0xFF, (((a5 << 2) << 2) << 2));
         if ((int)a5 > 0) {
             t1 = 0x0;
             t3 = 0x0;

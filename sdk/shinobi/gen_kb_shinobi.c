@@ -297,13 +297,13 @@ int jtStageGetPlayerDistance(int, int, int);
 int kdGetDevice(int);
 int kdGetDeviceInfo(int);
 int kdInitSystemEx(int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_check_port(int);
 int mpdrv_make_devicedata(int, int);
 int njSetBackColor(int, int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int syG2Read(int, int, int, int, int, int);
 int syRtcDbgWriteLog(int);
@@ -412,7 +412,7 @@ int pdInitPeripheralEx(int a4, int a5, int a6, int a7, int a8)
     (((struct o4_uint *)0x8C33AB38)->v) = 0x0;
     (((struct o0_uint *)0x8C33AB38)->v) = 0x1;
     (((struct o8_uint *)0x8C33AB38)->v) = 0x0;
-    memset(0x8C33AB44, 0x0, 0x4E0);
+    game_memset(0x8C33AB44, 0x0, 0x4E0);
     if ((a7 != 0) && (a6 != 0)) {
         (((struct o4_uint *)0x8C33AB38)->v) = 0x1;
         kdInitSystemEx(a5, a6, a7, a8);

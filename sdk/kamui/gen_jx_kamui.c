@@ -184,13 +184,13 @@ static void iaOcbi(void *p)
 int jtCalcPoint(int, int);
 int kdGetDeviceInfo(int);
 int kdInitSystem(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwlSbCopySndToWrk(int, int, int, int, int);
 int mwlSbTrnsDat(int, int, int, int, int);
 float njDistanceP2P(float);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c0a1ba4(int a4, int a5);
 int FUN_8c0abdac(int a4);
 int FUN_8c0a408c(int a4, int a5, int a6, int a7);

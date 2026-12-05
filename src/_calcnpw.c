@@ -7,7 +7,7 @@ int _mult64(void *, void *, short, void *);
 int _setsbit(void *, int, int);
 int _rsfts(void *, int, int);
 int _rnd(void *, int);
-void *memcpy(void *, const void *, unsigned int);
+void *game_memcpy(void *, const void *, unsigned int);
 
 void *_calcnpw(short e, unsigned char *m, int n, unsigned char *out)
 {
@@ -54,5 +54,5 @@ void *_calcnpw(short e, unsigned char *m, int n, unsigned char *out)
     _rsfts(s.buf, 9, sh - by * 8);
     s.se = 63;
     _rnd(s.buf, 64);
-    return memcpy(s.out, s.buf, 8);
+    return game_memcpy(s.out, s.buf, 8);
 }

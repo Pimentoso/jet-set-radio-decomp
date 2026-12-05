@@ -92,7 +92,7 @@ int jtStageGetPlayerDistance(int, int, int);
 int jtTranslate(float, float, float);
 int kmiMIPallocSub(int, int, int);
 int kmytex_ABSalloc(int, int, int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaDestroy(int, int);
 int mwRnaFinishCs(void);
 int mwRnaStop(int, int, int, int);
@@ -211,8 +211,8 @@ void mwRnaFinish(int a4, int a5, int a6, int a7)
                 break;
             }
         }
-        memset(0x8C3016E0, 0x0, 0x480);
-        memset(0x8C301B60, 0x0, 0x820);
+        game_memset(0x8C3016E0, 0x0, 0x480);
+        game_memset(0x8C301B60, 0x0, 0x820);
         t0 = 0x0;
         t1 = 0x8C302380;
         for (;;) {

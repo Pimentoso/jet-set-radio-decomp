@@ -191,7 +191,7 @@ int kmiCopyFromFrameBuffer(int, int, int);
 int kmiCopyToFrameBuffer(int, int, int);
 int kmtex_GetTextureLevel(int, int);
 int late_DrawSprite2D(int, int, int, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaLockCs(int);
 int mwRnaStop(int);
@@ -300,7 +300,7 @@ int sdSysFinish(int a4, int a5, int a6, int a7)
         sdSndMemClear();
         syChainDeleteHandler(((((struct o434_int *)(((((struct o0_int *)0x8C2AFD50)->v))))->v)));
         syG2DmaClose(((((struct o60_int *)(((((struct o0_int *)0x8C2AFD50)->v))))->v)));
-        memset(((((struct o0_int *)0x8C2AFD50)->v)), 0xFF, 0x43C);
+        game_memset(((((struct o0_int *)0x8C2AFD50)->v)), 0xFF, 0x43C);
         (((struct o0_uint *)0x8C2AFD50)->v) = 0x0;
         (((struct o4_uint *)0x8C2AFD50)->v) = 0x0;
         t19 = 0x0;

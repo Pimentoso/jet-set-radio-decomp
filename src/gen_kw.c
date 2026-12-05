@@ -238,8 +238,8 @@ int njSetTexture(int);
 int njSubVector(int, int);
 int njTranslateEx(int);
 float njUnitVector(int);
-int rand(void);
-int strncpy(int, int, int);
+int game_rand(void);
+int game_strncpy(int, int, int);
 int syMalloc(int);
 int FUN_8c0bdecc(int a4, int a5);
 int FUN_8c07fe14(int a4, int a5, int a6, int a7);
@@ -1393,7 +1393,7 @@ int FUN_8c099cb8(int a4, int a5)
                 break;
             case 16:
             {
-                t2 = rand();
+                t2 = game_rand();
                 t3 = 0x80001;
                 if (0.5f > ((float)t2 / 32768.0f)) {
                     t3 = 0x80000;
@@ -1427,7 +1427,7 @@ int FUN_8c0dfbb0(int a4)
 
     if (((((struct o13C_int *)(a4))->v)) == 0) {
         (((struct o10C_uint *)(a4))->v) = (*(int *)((((((struct o108_int *)(a4))->v)) + 0x0)));
-        t0 = rand();
+        t0 = game_rand();
         (((struct o120_float *)(a4))->v) = (FUN_8c013708(((float)(unsigned short)(*(short *)((((((struct o10C_int *)(a4))->v)) + 0x2))) * ((float)t0 / 32768.0f))));
         (((struct o13C_uint *)(a4))->v) = (((((struct o13C_int *)(a4))->v)) + 0x1);
         return 0x13C;
@@ -1520,7 +1520,7 @@ int FUN_8c092a4c(int a4)
         switch ((a4 << 2)) {
             case 0:
             {
-                t2 = ((((0.5f > ((float)(rand()) / 32768.0f))) ? -1 : 0) + 0x1);
+                t2 = ((((0.5f > ((float)(game_rand()) / 32768.0f))) ? -1 : 0) + 0x1);
             }
                 break;
             case 4:
@@ -1703,7 +1703,7 @@ int FUN_8c0cb980(int a4, int a5)
         if (t2 == 1) {
             t3 = 0x124;
         }
-        strncpy(a5, (t3 + t1), 0x10);
+        game_strncpy(a5, (t3 + t1), 0x10);
     }
     return t0;
 }

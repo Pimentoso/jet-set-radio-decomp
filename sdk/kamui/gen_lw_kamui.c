@@ -251,7 +251,7 @@ int ovLockCs(int);
 int ovSearchLibByUuid(int);
 int ovUnlockCs(int);
 int pdVibIsReady(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int syMalloc(void);
 int thunk_syFree(int);

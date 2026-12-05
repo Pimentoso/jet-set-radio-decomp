@@ -265,7 +265,7 @@ int njSetTexture(int);
 int njSetView(int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int sbGamePlayerGraffitiCheck(int);
 int syFree(int);
 int syMalloc(int);
@@ -480,7 +480,7 @@ int FUN_8c0cccdc(int a4, int a5)
             njUnitMatrix((a4 + 0xC4));
             (((struct o104_uchar *)(a4))->v) = 0x2;
             FUN_8c0cd3c4(a4, (signed char)(*(signed char *)((a4 + 0x104))));
-            (((struct o118_float *)(a4))->v) = (((float)(unsigned short)(*(short *)((((((struct o110_int *)(a4))->v)) + 0x2))) + -1.0f) * ((float)(rand()) / 32768.0f));
+            (((struct o118_float *)(a4))->v) = (((float)(unsigned short)(*(short *)((((((struct o110_int *)(a4))->v)) + 0x2))) + -1.0f) * ((float)(game_rand()) / 32768.0f));
         } else {
             t1 = 1;
         }

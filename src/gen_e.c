@@ -122,7 +122,7 @@ float _in_logs(float);
 int adxsjd_clear(int);
 int buFbrCreateServer(int);
 int buFbrInit(int, int);
-int free(int);
+int game_free(int);
 int jtArcTan(float, float);
 int kmSetBorderColor(int, int, int, int, int);
 int kmiFBGarbageCollect(void);
@@ -143,7 +143,7 @@ int vmsfs_read_retry(int, int, int);
 int vmsfs_write_retry(int, int, int);
 int vmsio_exit(void);
 int FUN_8c013bcc(int a4);
-int memset(int a4, int a5, int a6);
+int game_memset(int a4, int a5, int a6);
 int FUN_8c01872c(void);
 int FUN_8c02cf54(int a4, float f4, float f5, float f6);
 int FUN_8c027d88(int a4);
@@ -255,7 +255,7 @@ int FUN_8c072f58(int a4, int a5, int a6, int a7);
 int FUN_8c0b1150(int a4);
 int FUN_8c0b11d8(int a4);
 int FUN_8c0b1310(int a4, int a5, int a6);
-int FUN_8c0b2098(int a4, int a5, int a6);
+int game_error_exit(int a4, int a5, int a6);
 int jtMotionSetLightVector(int a4, float f4);
 int FUN_8c0c2c34(int a4);
 float FUN_8c0c4be0(int a4, int a5, int a6);
@@ -337,7 +337,7 @@ int FUN_8c013bcc(int a4)
     return a4;
 }
 
-int memset(int a4, int a5, int a6)
+int game_memset(int a4, int a5, int a6)
 {
     register int t0;
     register int t1;
@@ -1080,7 +1080,7 @@ int FUN_8c0b1310(int a4, int a5, int a6)
     return (t0 + (((a5 << 2) << 2) << 2));
 }
 
-int FUN_8c0b2098(int a4, int a5, int a6)
+int game_error_exit(int a4, int a5, int a6)
 {
     FUN_8c014418(a4, a5, a6);
     return (syBtExit());
@@ -1256,7 +1256,7 @@ int FUN_8c0139d4(int a4)
     register int t1;
 
     if (a4 != 0) {
-        t1 = (free(a4));
+        t1 = (game_free(a4));
     }
     return t1;
 }

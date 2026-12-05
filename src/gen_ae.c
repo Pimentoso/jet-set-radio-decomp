@@ -191,7 +191,7 @@ int sdSysErrTrap(int, int);
 int sdSysWrkInit(int);
 int search_fat_backward(int, int, int, int);
 int set_fat(int, int, int);
-int strlen(int);
+int game_strlen(int);
 int syChainAddHandler(int, int, int, int);
 int vmsfs_write_retry(int, int, int);
 float FUN_8c01a580(int a4, int a5, float f4);

@@ -23,8 +23,8 @@ static void iaOcbi(void *p)
 {
     .DATA.W H'0493
 }
-int sprintf(int, int, int, int, int, int, float);
-int strlen(int);
+int game_sprintf(int, int, int, int, int, int, float);
+int game_strlen(int);
 int FUN_8c273930(int a4, int a5, float f4);
 int FUN_8c2589a0(int a4);
 int FUN_8c258450(int a4);
@@ -107,8 +107,8 @@ int FUN_8c273930(int a4, int a5, float f4)
         t27 = 0x8C32FCBC;
     }
     *(float *)(((int)stk + 0)) = u29;
-    sprintf((((int)stk + 4) + 0x4), t26, t27, 0x0, 0x8C2A68B0, 0x5, u29);
-    t36 = strlen((((int)stk + 4) + 0x4));
+    game_sprintf((((int)stk + 4) + 0x4), t26, t27, 0x0, 0x8C2A68B0, 0x5, u29);
+    t36 = game_strlen((((int)stk + 4) + 0x4));
     if ((int)t36 > 0) {
         t37 = 0x0;
         for (;;) {

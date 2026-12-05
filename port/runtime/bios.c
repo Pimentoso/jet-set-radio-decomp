@@ -9,7 +9,7 @@
 
    The GD-ROM: the game reads most files through the port's ADXF (files.c), not through the drive. Jet Set Radio also reads
    through the library's own file system (gdFs: the sound driver, the loading screen's picture), which goes to the drive:
-   with PORT_GDI set to the disc's .gdi, the drive serves the disc's sectors (reads, the table of contents); without it,
+   with GDI set to the disc's .gdi, the drive serves the disc's sectors (reads, the table of contents); without it,
    it answers as an idle drive with a GD-ROM in it and reads give nothing. Commands complete at once. */
 #include <stdio.h>
 #include <stdlib.h>
@@ -276,8 +276,8 @@ int32_t port_entry_8c000f40(int r4, int r5, int r6, int r7) { return bios_system
 void port_bios_install(void)
 {
     bios_debug = getenv("PORT_DEBUG_BIOS") != 0;
-    if (getenv("PORT_GDI") && !gd_open(getenv("PORT_GDI")))
-        fprintf(stderr, PORT_NAME ": PORT_GDI %s: no track could be opened; the drive reads nothing\n", getenv("PORT_GDI"));
+    if (getenv("GDI") && !gd_open(getenv("GDI")))
+        fprintf(stderr, PORT_NAME ": GDI %s: no track could be opened; the drive reads nothing\n", getenv("GDI"));
     flash_init();
     sysinfo_fill();
     font_addr = 0x8C001000u;                      /* 0x8C001000-0x8C00C000: zeros stand for the ROM's font */

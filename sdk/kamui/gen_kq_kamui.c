@@ -200,7 +200,7 @@ int jtColiMoveGroundMalloc(int);
 int jtColiObjectMalloc(int, int, int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c099d54(int a4, int a5, int a6, int a7);
 float FUN_8c08d024(int a4);
 int FUN_8c0fafe0(int a4);

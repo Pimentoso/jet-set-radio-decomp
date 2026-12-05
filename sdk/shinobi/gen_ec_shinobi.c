@@ -41,7 +41,7 @@ int FUN_8c018f94(int);
 int FUN_8c030414(void);
 int FUN_8c06d8f4(int);
 int FUN_8c0b1b78(int, int);
-int FUN_8c0b2098(void);
+int game_error_exit(void);
 int FUN_8c0b408c(int);
 int FUN_8c0b46e4(int);
 int FUN_8c0b50a4(int);

@@ -188,7 +188,7 @@ int kmtex_TextureSize_VQ(int);
 int kmtex_TextureSize_smallVQ(int);
 int kmytex_ABSalloc(int, int, int, int, int, int);
 int longjmp(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njControl3D(int);
 float njDistanceP2P(float);
@@ -244,7 +244,7 @@ int ADXSTM_Seek(int a4, int a5);
 int ADXT_IsIbufSafety(int a4, int a5, int a6, int a7);
 int sdMemBlkExecuteCallback(int a4, int a5, int a6, int a7);
 int sdSndMemReadUint16(int a4, int a5);
-int strncmp(int a4, int a5, int a6);
+int game_strncmp(int a4, int a5, int a6);
 int FUN_8c0145bc(void);
 int FUN_8c026b94(void);
 int FUN_8c02bdb8(int a4, int a5, int a6, int a7);
@@ -522,7 +522,7 @@ int FUN_8c29e57c(void)
 
     FUN_8c297550(((int)stk + 0));
     if ((*(int *)0x8C2AFD4C) == 0) {
-        memset(0x8C34DF78, 0x0, 0x17A0);
+        game_memset(0x8C34DF78, 0x0, 0x17A0);
         FUN_8c29e574();
         SAN_EntryErrFunc(0x0, 0x0);
     }

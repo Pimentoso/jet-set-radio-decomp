@@ -105,7 +105,7 @@ int kdGetGunLatchedPort(void);
 int kdRecvFrame(void);
 int kmProcessVertexRenderState(int);
 int kmSetVertexRenderState(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_get_device(int);
 int mpdrv_set_dkill_ns(int);
@@ -167,7 +167,7 @@ int FUN_8c220c9a(int a4)
     register int t1;
 
     if (a4 != 0) {
-        t1 = memset(a4, 0x0, 0x24);
+        t1 = game_memset(a4, 0x0, 0x24);
         *(unsigned int *)((a4 + 0x4)) = 0x0;
     }
     return t1;

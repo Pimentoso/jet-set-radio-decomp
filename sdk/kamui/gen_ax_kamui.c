@@ -184,7 +184,7 @@ int kmSetVertexRenderState(int);
 int kmiCopyFromFrameBuffer(int, int, int);
 int kmiCopyToFrameBuffer(int, int, int);
 int kmtex_GetTextureLevel(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaEntryErrFunc(int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetTransSw(int);

@@ -89,7 +89,7 @@ int jtArcTan(float, float);
 int kmSetHSyncCallback(int, int);
 int kmSetVSyncCallback(int, int);
 int loopStep(int, int, int, int, int, int, int, int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);

@@ -193,7 +193,7 @@ int jtTranslate(float, float, float);
 int jtZeroMemory(int, int, int);
 int kdRecvFrame(void);
 int kdSetCallback(int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 int mpdrv_set_getcond_ns(int, int);
 int mwRnaFinish(int, int, int, int, int, int, int, int, int, int);

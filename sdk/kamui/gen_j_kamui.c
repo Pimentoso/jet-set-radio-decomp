@@ -168,7 +168,7 @@ int kmiFBfree(int);
 int kmiQueryFinishDMA(int);
 int kmiVQFBfree(int);
 int kmtex_GetTextureLevel(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njControl3D(int);
 int njGetkmPointer(void);

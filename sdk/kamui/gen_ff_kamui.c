@@ -185,7 +185,7 @@ extern int njPushMatrix();
 int njRotateY(int, int);
 int njSetTexture(int);
 int njUnitMatrix(int);
-int strlen(int);
+int game_strlen(int);
 int thunk_mwRnaSetBitPerSmpl(int, int);
 int thunk_mwRnaSetNumChan(int, int);
 int thunk_mwRnaSetOutVol(int, int);

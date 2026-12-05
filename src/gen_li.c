@@ -219,7 +219,7 @@ int FUN_8c27a468(int, int, int);
 int FUN_8c27a488(int, int, int);
 int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(void);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 extern void _builtin_ftrv(float *, float *);
 extern void _builtin_prefetch(void *);
 extern int _builtin_tas(char *);
@@ -250,7 +250,7 @@ int mpdrv_set_bwrite_ns(int, int, int, int, int, int, int);
 int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int syMalloc(int);
 int FUN_8c06f184(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c093f78(int a4);
@@ -1442,7 +1442,7 @@ int FUN_8c07e320(int a4)
             if ((t2 & 0x40) != 0) {
                 t2 = (a4 + 0x84);
                 if (((((struct o84_float *)(a4))->v)) == 0.0f) {
-                    t4 = rand();
+                    t4 = game_rand();
                     t2 = 0x8C07E3D4;
                     if (0.00200000009f > ((float)t4 / 32768.0f)) {
                         (((struct oCC_uint *)(a4))->v) = 0x14;

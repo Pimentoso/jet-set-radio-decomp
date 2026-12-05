@@ -200,7 +200,7 @@ int mpdrv_init(int, int, int, int);
 float njDistanceP2P(float);
 int njSubVector(int, int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int thunk_FUN_8c03de18(int);
 int thunk_FUN_8c28468e(int, int, int);

@@ -102,7 +102,7 @@ int kmiSetTAEnvironment(int, int, int, int, int, int);
 int kmtex_ReloadPalettized8MM(int, int, int, Stk2);
 int kmtex_ReloadTwiddledMM(int, int, int);
 int lsc_ReqRead(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaAdjustBuf(int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetPlaySw(int);

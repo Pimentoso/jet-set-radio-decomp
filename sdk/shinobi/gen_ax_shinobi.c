@@ -184,7 +184,7 @@ int kmSetVertexRenderState(int);
 int kmiCopyFromFrameBuffer(int, int, int);
 int kmiCopyToFrameBuffer(int, int, int);
 int kmtex_GetTextureLevel(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaEntryErrFunc(int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetTransSw(int);
@@ -342,7 +342,7 @@ int clear_file(int a4, int a5)
                 t8 = t6;
             }
         }
-        memset((*(int *)(((int)stk + 4))), 0x0, 0x20);
+        game_memset((*(int *)(((int)stk + 4))), 0x0, 0x20);
         FUN_8c294984(a4, t0);
         t21 = 0x0;
     }

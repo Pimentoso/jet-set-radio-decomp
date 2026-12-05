@@ -101,7 +101,7 @@ int FUN_8c06bf04(int, int, float, float, float, float, float, float, float, floa
 int FUN_8c06f830(int, int, int, int);
 int FUN_8c0b0b38(int, float);
 int FUN_8c0b2324(int, int, int, int);
-int FUN_8c0b23e8(int, int, int, int);
+int snd_slot_command(int, int, int, int);
 int FUN_8c0c179c(int, int, int, int, float, float, float);
 int FUN_8c0c1bec(int, int, int, float);
 int FUN_8c0c1c68(int, int, int, int, float);
@@ -159,8 +159,8 @@ int gdFsGetStat(int);
 int gdFsOpen(void);
 int jtArcTan(float, float);
 int kmFreeTexture(int);
-int memset(int, int, int);
-int modff(int, float);
+int game_memset(int, int, int);
+int game_modff(int, float);
 int mwRnaErrEntryFunc(int, int);
 int mwRnaGetNumData(int);
 int njSetkmPointer(void);
@@ -918,7 +918,7 @@ void vmsio_init(void)
 
 int FUN_8c2949cc(int a4)
 {
-    return memset(a4, 0x0, 0x48);
+    return game_memset(a4, 0x0, 0x48);
 }
 
 

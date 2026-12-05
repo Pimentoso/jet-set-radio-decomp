@@ -302,7 +302,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int njUnitVector(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int thunk_syFree(int);
 int thunk_syFree_8c0b78c4(int);

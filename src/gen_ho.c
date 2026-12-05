@@ -162,7 +162,7 @@ int njSetTexture(int);
 int njTextureFilterMode(int);
 int njUnitMatrix(int);
 int njUnitVector(int);
-extern int sprintf();
+extern int game_sprintf();
 int FUN_8c09f35c(int a4);
 int FUN_8c04c188(int a4);
 int FUN_8c06b5bc(int a4);

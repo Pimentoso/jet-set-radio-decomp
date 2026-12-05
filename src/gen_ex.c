@@ -101,7 +101,7 @@ int FUN_8c280316(int, int, int, int);
 int FUN_8c280388(int, int);
 int FUN_8c28dd1e(int, int);
 int FUN_8c296076(int);
-int NeonuLoadTexture(int);
+int tex_load_list(int);
 extern void _builtin_prefetch(void *);
 int jtArcTan(float, float);
 extern int kmQueryFinishLastTextureDMA();
@@ -128,7 +128,7 @@ int njTranslate(int, float, float, float);
 int njUnitMatrix(int);
 int njUnitVector(int);
 int nuTexFseek(int, int);
-int rand(void);
+int game_rand(void);
 int sdDrvPstmSetPan(int, int, int);
 int sdDrvPstmSetPitch(int, int, int);
 int sdDrvPstmSetVol(int, int, int);
@@ -387,10 +387,10 @@ int FUN_8c07ee98(int a4, int a5, int a6, int a7, float f4)
     (((struct o180_float *)(a4))->v) = (((((struct o180_float *)(a4))->v)) * 3.0f);
     (((struct o184_float *)(a4))->v) = (((((struct o184_float *)(a4))->v)) * 3.0f);
     (((struct o188_float *)(a4))->v) = (((((struct o188_float *)(a4))->v)) * 3.0f);
-    u112 = (((float)(rand()) / 32768.0f) * 0.5f);
+    u112 = (((float)(game_rand()) / 32768.0f) * 0.5f);
     (((struct o2C0_float *)(a4))->v) = (u112 + 0.5f);
     (((struct o270_float *)(a4))->v) = (u112 + 0.5f);
-    t113 = rand();
+    t113 = game_rand();
     t114 = 0x2;
     if (0.5f > ((float)t113 / 32768.0f)) {
         t114 = 0x0;
@@ -551,10 +551,10 @@ int FUN_8c0e3fd0(int a4, int a5, int a6, int a7, float f4)
     (((struct o1F8_float *)(a4))->v) = (((((struct o1F8_float *)(a4))->v)) * 3.0f);
     (((struct o1FC_float *)(a4))->v) = (((((struct o1FC_float *)(a4))->v)) * 3.0f);
     (((struct o200_float *)(a4))->v) = (((((struct o200_float *)(a4))->v)) * 3.0f);
-    u108 = (((float)(rand()) / 32768.0f) * 0.5f);
+    u108 = (((float)(game_rand()) / 32768.0f) * 0.5f);
     (((struct o3D8_float *)(a4))->v) = (u108 + 0.5f);
     (((struct o360_float *)(a4))->v) = (u108 + 0.5f);
-    t109 = rand();
+    t109 = game_rand();
     t110 = 0x2;
     if (0.5f > ((float)t109 / 32768.0f)) {
         t110 = 0x0;
@@ -714,10 +714,10 @@ int FUN_8c0ed140(int a4, int a5, int a6, int a7, float f4)
     (((struct o1F8_float *)(a4))->v) = (((((struct o1F8_float *)(a4))->v)) * 3.0f);
     (((struct o1FC_float *)(a4))->v) = (((((struct o1FC_float *)(a4))->v)) * 3.0f);
     (((struct o200_float *)(a4))->v) = (((((struct o200_float *)(a4))->v)) * 3.0f);
-    u108 = (((float)(rand()) / 32768.0f) * 0.5f);
+    u108 = (((float)(game_rand()) / 32768.0f) * 0.5f);
     (((struct o3D8_float *)(a4))->v) = (u108 + 0.5f);
     (((struct o360_float *)(a4))->v) = (u108 + 0.5f);
-    t109 = rand();
+    t109 = game_rand();
     t110 = 0x2;
     if (0.5f > ((float)t109 / 32768.0f)) {
         t110 = 0x0;
@@ -761,7 +761,7 @@ int FUN_8c0955fc(int a4)
                 *(int *)((int)stk + 0) = 0x100;
                 FUN_8c27c8ac((((int)stk + 4) + 0x34), 0x8CFB8000, 0x402, 0x100, 0x100);
                 FUN_8c27c8ba(0x8C2C78F8, (((int)stk + 4) + 0x34), 0x2BF, 0x40800000);
-                NeonuLoadTexture(0x8C1BBC50);
+                tex_load_list(0x8C1BBC50);
                 (((struct o0_uint *)0x8C2C78E0)->v) = 0x8C1BBC50;
             }
         }
@@ -778,7 +778,7 @@ int FUN_8c0955fc(int a4)
                 *(int *)((int)stk + 0) = 0x100;
                 FUN_8c27c8ac((((int)stk + 4) + 0x34), 0x8CFB8000, 0x402, 0x100, 0x100);
                 FUN_8c27c8ba(0x8C2C7910, (((int)stk + 4) + 0x34), 0x2BF, 0x40800000);
-                NeonuLoadTexture(0x8C1BBC58);
+                tex_load_list(0x8C1BBC58);
                 (((struct o4_uint *)0x8C2C78E0)->v) = 0x8C1BBC58;
             }
         }
@@ -796,7 +796,7 @@ int FUN_8c0955fc(int a4)
                 *(int *)((int)stk + 0) = 0x100;
                 FUN_8c27c8ac((((int)stk + 4) + 0x34), 0x8CFB8000, 0x402, 0x100, 0x100);
                 FUN_8c27c8ba(0x8C2C7928, (((int)stk + 4) + 0x34), 0x2BF, 0x40800000);
-                NeonuLoadTexture(0x8C1BBC60);
+                tex_load_list(0x8C1BBC60);
                 (((struct o8_uint *)0x8C2C78E0)->v) = 0x8C1BBC60;
                 t104 = 0x8C1BBC60;
             }
@@ -810,7 +810,7 @@ int FUN_8c0955fc(int a4)
             *(int *)((int)stk + 0) = 0x200;
             FUN_8c27c8ac((((int)stk + 4) + 0x34), 0x8CF00000, 0x302, 0x200, 0x200);
             FUN_8c27c8ba(0x8C2C78F8, (((int)stk + 4) + 0x34), 0x2BC, 0x40800000);
-            NeonuLoadTexture(0x8C1BBC50);
+            tex_load_list(0x8C1BBC50);
             (((struct o0_uint *)0x8C2C78E0)->v) = 0x8C1BBC50;
         }
         if ((a4 & 0x2) != 0) {
@@ -821,7 +821,7 @@ int FUN_8c0955fc(int a4)
             *(int *)((int)stk + 0) = 0x200;
             FUN_8c27c8ac((((int)stk + 4) + 0x34), 0x8CF20000, 0x302, 0x200, 0x200);
             FUN_8c27c8ba(0x8C2C7910, (((int)stk + 4) + 0x34), 0x2BD, 0x40800000);
-            NeonuLoadTexture(0x8C1BBC58);
+            tex_load_list(0x8C1BBC58);
             (((struct o4_uint *)0x8C2C78E0)->v) = 0x8C1BBC58;
         }
         t104 = (a4 & 0x4);
@@ -834,7 +834,7 @@ int FUN_8c0955fc(int a4)
             *(int *)((int)stk + 0) = 0x200;
             FUN_8c27c8ac((((int)stk + 4) + 0x34), 0x8CF40000, 0x302, 0x200, 0x200);
             FUN_8c27c8ba(0x8C2C7928, (((int)stk + 4) + 0x34), 0x2BE, 0x40800000);
-            NeonuLoadTexture(0x8C1BBC60);
+            tex_load_list(0x8C1BBC60);
             (((struct o8_uint *)0x8C2C78E0)->v) = 0x8C1BBC60;
             t104 = 0x8C1BBC60;
         }

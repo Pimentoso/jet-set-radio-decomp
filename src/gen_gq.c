@@ -163,7 +163,7 @@ int FUN_8c0ca8a4(int, float);
 int FUN_8c0ca95c(int, float);
 int FUN_8c0dd070(int);
 int FUN_8c0e2270(int, int, int, int, float);
-int FUN_8c0e79d4(int, int);
+int snd_object_reacquire_slot(int, int);
 int FUN_8c0e7b9c(int);
 int FUN_8c0e7cbc(int);
 int FUN_8c0e7d3c(int);
@@ -209,7 +209,7 @@ int njSetTexture(int);
 int njSetView(int);
 int njTranslate(int, float, float, float);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int thunk_FUN_8c0b23e8(int);
 int FUN_8c0e6c30(int a4);
 int FUN_8c102698(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
@@ -553,7 +553,7 @@ int FUN_8c0e3460(int a4, int a5, float f4, float f5, float f6, float f7, float f
     }
     (((struct oA4_uint *)(a4))->v) = ((((struct o9C_int *)(a4))->v));
     (((struct oA8_uint *)(a4))->v) = 0x0;
-    (((struct oAC_float *)(a4))->v) = (((float)(rand()) / 32768.0f) * 25.0f);
+    (((struct oAC_float *)(a4))->v) = (((float)(game_rand()) / 32768.0f) * 25.0f);
     (((struct oB0_float *)(a4))->v) = 0.0f;
     return 0xB0;
 }
@@ -1178,7 +1178,7 @@ int FUN_8c0e7760(int a4, int a5)
 {
     register int t2;
 
-    FUN_8c0e79d4(a4, a5);
+    snd_object_reacquire_slot(a4, a5);
     FUN_8c0e8c04();
     t2 = (((struct o6C_int *)(a4))->v);
     if (((int)t2 <= (int)0x9) && ((int)t2 >= (int)0x1)) {

@@ -41,7 +41,7 @@ int FUN_8c018f94(int);
 int FUN_8c030414(void);
 int FUN_8c06d8f4(int);
 int FUN_8c0b1b78(int, int);
-int FUN_8c0b2098(void);
+int game_error_exit(void);
 int FUN_8c0b408c(int);
 int FUN_8c0b46e4(int);
 int FUN_8c0b50a4(int);
@@ -85,19 +85,19 @@ int FUN_8c0b1cd8(int a4)
         t1 = sdMemBlkCreate(((int)stk + 4));
         *(unsigned int *)0x8C2CBA78 = t1;
         if (t1 != 0) {
-            FUN_8c0b2098();
+            game_error_exit();
         }
         *(int *)((int)stk + 0) = 0x0;
         t8 = sdMemBlkSetPrm((*(int *)(((int)stk + 4))), t0, (*(int *)(((int)stk + 8))), 0xFFFFFFFF, 0x0);
         *(unsigned int *)0x8C2CBA78 = t8;
         if (t8 != 0) {
-            FUN_8c0b2098();
+            game_error_exit();
         }
         t14 = sdMultiUnitDownload((*(int *)(((int)stk + 4))));
         *(unsigned int *)0x8C2CBA78 = t14;
         t23 = t14;
         if (t14 != 0) {
-            t23 = (FUN_8c0b2098());
+            t23 = (game_error_exit());
         }
         if (t0 != 0) {
             t23 = (syFree(t0));

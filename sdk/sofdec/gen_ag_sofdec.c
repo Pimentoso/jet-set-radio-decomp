@@ -193,7 +193,7 @@ int jtTranslate(float, float, float);
 int jtZeroMemory(int, int, int);
 int kdRecvFrame(void);
 int kdSetCallback(int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 int mpdrv_set_getcond_ns(int, int);
 int mwRnaFinish(int, int, int, int, int, int, int, int, int, int);
@@ -288,13 +288,13 @@ int ADXPD_Create(void)
     if (t0 == 8) {
         t10 = 0x0;
     } else {
-        memset(((t0 * 0x34) + 0x8C34DB58), 0x0, 0x34);
+        game_memset(((t0 * 0x34) + 0x8C34DB58), 0x0, 0x34);
         *(unsigned int *)((((t0 * 0x34) + 0x8C34DB58) + 0x0)) = 0x1;
         *(unsigned int *)((((t0 * 0x34) + 0x8C34DB58) + 0x4)) = t0;
         *(unsigned int *)((((t0 * 0x34) + 0x8C34DB58) + 0x8)) = 0x0;
         *(unsigned int *)((((t0 * 0x34) + 0x8C34DB58) + 0xC)) = 0x0;
         ADX_GetCoefficient(0x1F4, 0xAC44, (((t0 * 0x34) + 0x8C34DB58) + 0x30), ((((t0 * 0x34) + 0x8C34DB58) + 0x30) + 0x2));
-        memset((((t0 * 0x34) + 0x8C34DB58) + 0x28), 0x0, 0x8);
+        game_memset((((t0 * 0x34) + 0x8C34DB58) + 0x28), 0x0, 0x8);
         t10 = ((t0 * 0x34) + 0x8C34DB58);
     }
     return t10;

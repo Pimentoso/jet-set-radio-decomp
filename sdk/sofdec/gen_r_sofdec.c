@@ -133,7 +133,7 @@ int buExitForce(void);
 int buInit(int, int, int, int);
 int buIsReady(int);
 int jtMotionSetLightVector(int, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCalcVector(int, int, int);
 int njControl3D(int);
 int sdHostCmdSet(int);
@@ -275,7 +275,7 @@ void ADXSJD_Destroy(int a4)
             t6 = a4;
         }
         ADXCRS_Lock(t6);
-        memset(a4, 0x0, 0x9C);
+        game_memset(a4, 0x0, 0x9C);
         ADXCRS_Unlock();
     return;
     }
@@ -393,7 +393,7 @@ int FUN_8c29dc6e(int a4)
         FUN_8c297550(((int)stk + 0));
         FUN_8c29dde0(a4);
         *(unsigned char *)((a4 + 0x0)) = 0x0;
-        memset(a4, 0x0, 0x2F4);
+        game_memset(a4, 0x0, 0x2F4);
         t4 = (FUN_8c297568(((int)stk + 0)));
     }
     return t4;

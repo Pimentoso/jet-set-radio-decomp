@@ -287,7 +287,7 @@ int kdDevGetFD(int, int);
 int kdRecvFrame(void);
 int kdSetBlockWrite(int, int, int, int, int, int, int);
 int kdSetCallback(int, int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_init_ex(int, int, int, int);
 int mpdrv_set_getminfo_ns(int, int, int);

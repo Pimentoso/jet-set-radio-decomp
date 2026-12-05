@@ -190,7 +190,7 @@ int kmiWriteRegister(int, int);
 int kmytex_FBAllocEntry(void);
 int kmytex_FBDeQueueEntry(int, int, int);
 int kmytex_FBEnQueueTop(int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 extern int njCnkEasyDrawMotion();
 int njCnkSetEasyLight(float, float, float);

@@ -131,7 +131,7 @@ int njSetBackColor(int, int, int);
 int njSetTexture(int);
 int njTranslate(int, float, float, float);
 int njUnitVector(int);
-int rand(void);
+int game_rand(void);
 int syFree(int);
 int FUN_8c017828(int a4);
 int FUN_8c017ed0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
@@ -780,7 +780,7 @@ int FUN_8c015b5c(int a4, int a5)
         t0 = 0x0;
         t1 = 0x0;
         for (;;) {
-            t2 = rand();
+            t2 = game_rand();
             t0 = (t0 + 0x1);
             t3 = *(int *)((t1 + 0x8C2C474C));
             *(unsigned int *)((t1 + 0x8C2C474C)) = (*(int *)((((int)((float)(int)10.0f * ((float)t2 / 32768.0f)) << 2) + 0x8C2C474C)));

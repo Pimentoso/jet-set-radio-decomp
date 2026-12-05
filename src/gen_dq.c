@@ -189,7 +189,7 @@ int mwlRnaStartCopy(int, int, int, int, int);
 int njDistanceP2PL(int, int, int);
 int njSubVector(int, int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int syTmrGetCount(void);
 float FUN_8c0757b8(int a4, float f4);
 int FUN_8c0a1234(int a4, int a5, int a6, int a7);
@@ -242,8 +242,8 @@ float FUN_8c0757b8(int a4, float f4)
     *(unsigned int *)(((((int)stk + 0) + 0xC) + 0x4)) = t1;
     *(unsigned int *)(((((int)stk + 0) + 0xC) + 0x8)) = (*(int *)(((a4 + 0x88) + 0x8)));
     if ((((((struct oD0_int *)(((((struct o6C_int *)(((((struct o24C_int *)(a4))->v))))->v))))->v)) & 0x800) != 0) {
-        (((struct oC_float *)(((int)stk + 0)))->v) = (((((struct oC_float *)(((int)stk + 0)))->v)) + (((((float)(rand()) / 32768.0f) * 40.0f)) + -20.0f));
-        *(float *)(((int)stk + 20)) = ((*(float *)(((int)stk + 20))) + (((((float)(rand()) / 32768.0f) * 40.0f)) + -20.0f));
+        (((struct oC_float *)(((int)stk + 0)))->v) = (((((struct oC_float *)(((int)stk + 0)))->v)) + (((((float)(game_rand()) / 32768.0f) * 40.0f)) + -20.0f));
+        *(float *)(((int)stk + 20)) = ((*(float *)(((int)stk + 20))) + (((((float)(game_rand()) / 32768.0f) * 40.0f)) + -20.0f));
         u14 = *(float *)(((int)stk + 20));
         *(float *)(((int)stk + 0)) = ((*(float *)(((int)stk + 12))) - ((((struct oD4_float *)(a4))->v)));
         *(float *)(((int)stk + 4)) = 0.0f;

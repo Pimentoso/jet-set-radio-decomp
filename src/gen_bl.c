@@ -152,7 +152,7 @@ int fmMngChkEmptyData(int, int);
 int fmMngNum2Bit(int, int, int);
 int kmiCopyFromFrameBuffer(int, int, int);
 int kmiCopyToFrameBuffer(int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwSbGetExPrm(int, int, int, int);
 int mwSbGetVol(int);
@@ -203,7 +203,7 @@ int vmsfs_write_retry(int a4, int a5, int a6);
 int vmsfs_fwrite(int a4, int a5, int a6);
 int vmsfs_setvolume(int a4, int a5);
 int FUN_8c295fa2(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
-int memcpy(int a4, int a5, int a6, int a7);
+int game_memcpy(int a4, int a5, int a6, int a7);
 float FUN_8c01e21c(int a4, int a5);
 int FUN_8c0a1144(int a4);
 int FUN_8c0bc770(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
@@ -461,7 +461,7 @@ int FUN_8c0e93ac(int a4)
 }
 
 
-int memcpy(int a4, int a5, int a6, int a7)
+int game_memcpy(int a4, int a5, int a6, int a7)
 {
     register int t0;
     register int t1;

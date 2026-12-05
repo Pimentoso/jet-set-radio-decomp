@@ -68,7 +68,7 @@ int njCalcVector(int, int, int);
 int njGetkmPointer(void);
 int njSetMatrix(int, int);
 int njSetkmPointer(void);
-int rand(void);
+int game_rand(void);
 int FUN_8c24a444(int a4, int a5, int a6, int a7);
 int FUN_8c25fd74(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10);
 int FUN_8c2494fc(int a4, int a5, int a6, int a7);
@@ -104,7 +104,7 @@ int FUN_8c0febb8(int a4)
             *(unsigned int *)((((a4 + 0xAC) + t0) + 0x0)) = (t5 - 1);
             if ((int)(-((((struct oA8_int *)(a4))->v))) > (int)(t5 - 1)) {
                 *(unsigned int *)(((a4 + 0xAC) + t0)) = 0x9;
-                u4 = (float)(rand());
+                u4 = (float)(game_rand());
                 u4 = (u4 / (32768.0f));
                 u4 = (u4 * (65536.0f));
                 *(unsigned int *)(((a4 + 0xB8) + t0)) = (int)u4;

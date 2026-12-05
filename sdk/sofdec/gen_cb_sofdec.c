@@ -194,7 +194,7 @@ int kmiFBfree(int);
 int kmiPurgeMemory(int, int);
 int kmiWaitForFinishDMA(int);
 int kmytex_VQFreeEntry(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njGetMatrix(int, int);
 int njRotateXYZ(int, int, int, int);
 int vmsfs_unmount(int);
@@ -270,7 +270,7 @@ int ADXB_DecodeHeaderSpsd(int a4, int a5, int a6)
         (((struct o9C_uint *)(a4))->v) = 0x0;
         (((struct o98_uint *)(a4))->v) = 0x0;
         (((struct oA8_ushort *)(a4))->v) = 0x2;
-        memset((a4 + 0x4C), 0x0, 0x4);
+        game_memset((a4 + 0x4C), 0x0, 0x4);
         t13 = (*(short *)(((int)stk + 28)));
     }
     return t13;

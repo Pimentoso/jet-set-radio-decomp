@@ -304,7 +304,7 @@ int _jtActionGet(int);
 int asmEnemyLibAngleSupple(int, int, int);
 int check_valid(int);
 int fmMngSctRefresh(int);
-int free(int);
+int game_free(int);
 int gdFsGetSearchID(int);
 int gdFsGetStat(int);
 int gdFsStrcmpi(int, int);
@@ -312,13 +312,13 @@ int jtClippingVisibleBall(int, int, float, float);
 int jtColiMoveGroundMalloc(int);
 int jtColiObjectMalloc(int, int, int, int);
 int kmLoadTexturePart(int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njControl3D(int);
 int njGetMatrix(int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
-int strncpy(int, int, int);
+int game_rand(void);
+int game_strncpy(int, int, int);
 int syTmrDiffCount(int, int);
 int syTmrGetCount(void);
 int thunk_FUN_8c03de18(int);
@@ -514,7 +514,7 @@ int buFbrDestroyServer(int a4, int a5, int a6, int a7)
         t2 = (t2 + 0x1);
         t3 = (t3 + t0);
     }
-    return memset(a4, 0x0, 0xD7C);
+    return game_memset(a4, 0x0, 0xD7C);
 }
 
 

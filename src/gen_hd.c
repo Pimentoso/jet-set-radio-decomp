@@ -209,7 +209,7 @@ int njSetTexture(int);
 int njSetView(int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int thunk_FUN_8c02d310_8c0f60e4(int, int);
 int FUN_8c0ecd54(int a4, float f4);
 int FUN_8c0473ec(int a4);
@@ -933,9 +933,9 @@ int FUN_8c058d28(int a4, int a5, int a6, int a7)
                 u1 = (u0 * ((((struct o14_float *)(t1))->v)));
                 (((struct oF8_float *)(a4))->v) = (u1 * 1.20000005f);
                 (((struct oF4_float *)(a4))->v) = (u0 * 0.600000024f);
-                (((struct oFC_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 600.0f);
-                (((struct o100_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 800.0f);
-                (((struct o104_uint *)(a4))->v) = (int)(((float)(rand()) / 32768.0f) * 1000.0f);
+                (((struct oFC_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 600.0f);
+                (((struct o100_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 800.0f);
+                (((struct o104_uint *)(a4))->v) = (int)(((float)(game_rand()) / 32768.0f) * 1000.0f);
                 if ((*(int *)0x8C2AFEA0) == 0) {
                     _jtSndActSeSet(0x0, a4, (a4 + 0xA4), 0x10, (((((struct oEC_int *)(a4))->v))), 0xFFFFFFFF);
                 }

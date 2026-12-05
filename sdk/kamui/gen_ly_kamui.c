@@ -97,7 +97,7 @@ int _jtActionSet(int, int, int, int, int, int, int, int);
 int asmEnemyLibAngleSupple(int, int, int);
 int gdFsGetStatG(void);
 int kdDevGetFD(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 int mpdrv_set_arctrl_ns(int, int);
 int njGetMatrix(int, int);

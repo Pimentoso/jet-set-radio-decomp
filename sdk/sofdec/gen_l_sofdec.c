@@ -48,7 +48,7 @@ int kmFreeTexture(int);
 int kmProcessVertexRenderState(int);
 int kmSetVertexRenderState(int);
 int kmiRegisterCallback(int, int, int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njSetTexture(int);
 int sdMemBlkCheck(int, int, int, int);
@@ -111,7 +111,7 @@ int FUN_8c21def2(void)
     register int t2;
 
     if ((*(int *)0x8C2A911C) == 0) {
-        t2 = (memset(0x8C300AE0, 0x0, 0xC00));
+        t2 = (game_memset(0x8C300AE0, 0x0, 0xC00));
     }
     *(unsigned int *)0x8C2A911C = ((*(int *)0x8C2A911C) + 0x1);
     return t2;
@@ -132,7 +132,7 @@ int SJMEM_Init(void)
     register int t2;
 
     if ((*(int *)0x8C2A91E8) == 0) {
-        t2 = (memset(0x8C303238, 0x0, 0x480));
+        t2 = (game_memset(0x8C303238, 0x0, 0x480));
     }
     *(unsigned int *)0x8C2A91E8 = ((*(int *)0x8C2A91E8) + 0x1);
     return t2;
@@ -143,7 +143,7 @@ int FUN_8c220f0e(void)
     register int t2;
 
     if ((*(int *)0x8C2A9220) == 0) {
-        t2 = (memset(0x8C3036B8, 0x0, 0xC00));
+        t2 = (game_memset(0x8C3036B8, 0x0, 0xC00));
     }
     *(unsigned int *)0x8C2A9220 = ((*(int *)0x8C2A9220) + 0x1);
     return t2;

@@ -42,7 +42,7 @@ float jtStageGetCameraDistance(int);
 int njControl3D(int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c0471c0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 void FUN_8c0921e0(int a4);
 int FUN_8c095de0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
@@ -56,7 +56,7 @@ int FUN_8c0471c0(int a4, float f4, float f5, float f6, float f7, float f8, float
     FUN_8c27a9f8(f4, f5, f6, f7, f8, f9, f10, f11);
     njTranslateEx((a4 + 0x6C));
     u0 = (((struct o90_float *)(a4))->v);
-    u1 = (((float)(rand()) / 32768.0f) * 0.5f);
+    u1 = (((float)(game_rand()) / 32768.0f) * 0.5f);
     FUN_8c104670((u0 + u1), (u0 + u1), (u0 + u1));
     *(unsigned int *)((a4 + 0x0)) = ((*(int *)((a4 + 0x0))) | 0x4);
     FUN_8c2766d4((a4 + 0x2C));

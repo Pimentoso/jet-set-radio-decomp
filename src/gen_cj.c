@@ -18,7 +18,7 @@ int FUN_8c02d5bc(int);
 int FUN_8c0423cc(void);
 int FUN_8c0423dc(void);
 int FUN_8c0b30a8(void);
-int FUN_8c0b3308(void);
+int game_tick(void);
 int FUN_8c0b37c0(void);
 int FUN_8c0b408c(int);
 int FUN_8c0c5c90(void);
@@ -43,7 +43,7 @@ int mwRnaSetBitPerSmpl(int a4, int a5, int a6, int a7);
 int ADXT_Pause(int a4, int a5);
 int FUN_8c09b584(int a4);
 int mwRnaSetOutVol(int a4, int a5, int a6, int a7);
-int FUN_8c0143b8(void);
+int game_main_loop(void);
 int mwRnaGetTime(int a4, int a5, int a6, int a7);
 int send_message_in_current_mode(int a4);
 int FUN_8c02ec9c(void);
@@ -94,12 +94,12 @@ int FUN_8c0da0ac(void)
 }
 
 
-int FUN_8c0143b8(void)
+int game_main_loop(void)
 {
     register int t8;
 
     FUN_8c0b30a8();
-    FUN_8c0b3308();
+    game_tick();
     if ((*(int *)0x8C2EB98C) != 0) {
         FUN_8c0fda7c();
         FUN_8c0b37c0();

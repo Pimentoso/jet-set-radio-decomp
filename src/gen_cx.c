@@ -178,7 +178,7 @@ int njSetTexture(int);
 int njSetkmPointer(void);
 int njTranslateEx(int);
 int set_file_info(int, int, int, int);
-int strlen(int);
+int game_strlen(int);
 int syG2DmaResumeAll(void);
 int syG2DmaSuspendAll(void);
 int syG2FifoWaitEmpty(void);
@@ -713,7 +713,7 @@ int FUN_8c02d1b4(int a4)
     FUN_8c013c98(((int)stk + 0), ((v0_2 + (v0_3 + 0x2)) + 0x74));
     FUN_8c013c98((v0_2 + 0x74), ((int)stk + 0));
     (((struct o70_uint *)(v0_2))->v) = 0x0;
-    (((struct o274_uint *)(v0_2))->v) = (strlen((v0_2 + 0x74)));
+    (((struct o274_uint *)(v0_2))->v) = (game_strlen((v0_2 + 0x74)));
     v0_1 = (0x274);
     goto L_8C02D2E6;
     L_8C02D230:;
@@ -740,7 +740,7 @@ int FUN_8c02d1b4(int a4)
     L_8C02D260:;
     FUN_8c013c98(((int)stk + 0), ((v0_2 + (v0_3 + 0x2)) + 0x74));
     FUN_8c013c98(((v0_2 + ((((struct o70_int *)(v0_2))->v))) + 0x74), ((int)stk + 0));
-    (((struct o274_uint *)(v0_2))->v) = (strlen((v0_2 + 0x74)));
+    (((struct o274_uint *)(v0_2))->v) = (game_strlen((v0_2 + 0x74)));
     (((struct o290_uint *)(v0_2))->v) = 0xC;
     (((struct o294_uint *)(v0_2))->v) = 0x0;
     (((struct o6C_uint *)(v0_2))->v) = 0x4;

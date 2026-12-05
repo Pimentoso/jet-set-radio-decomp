@@ -184,7 +184,7 @@ int kmSetVertexRenderState(int);
 int kmiCopyFromFrameBuffer(int, int, int);
 int kmiCopyToFrameBuffer(int, int, int);
 int kmtex_GetTextureLevel(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaEntryErrFunc(int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);
 int mwRnaGetTransSw(int);
@@ -324,7 +324,7 @@ int ADXB_Create(int a4, int a5, int a6, int a7)
     }
     t1 = 0x0;
     if (t0 != 8) {
-        memset(((t0 * 0xAC) + 0x8C346B70), 0x0, 0xAC);
+        game_memset(((t0 * 0xAC) + 0x8C346B70), 0x0, 0xAC);
         *(unsigned short *)((((t0 * 0xAC) + 0x8C346B70) + 0x0)) = 0x1;
         t1 = ADXPD_Create();
         *(unsigned int *)((((t0 * 0xAC) + 0x8C346B70) + 0x8)) = t1;
@@ -409,7 +409,7 @@ int sdHostCmd2ndBufInit(int a4, int a5, int a6)
         *(unsigned int *)(((*(int *)0x8C2AFD50) + 0x1C)) = 0x0;
         *(unsigned int *)(((*(int *)0x8C2AFD50) + 0x24)) = 0x0;
         *(unsigned int *)0x8C35A228 = a4;
-        memset(a4, 0x0, (((a5 << 2) << 2) << 1));
+        game_memset(a4, 0x0, (((a5 << 2) << 2) << 1));
         if ((unsigned int)0x0 < (unsigned int)a5) {
             t0 = 0x0;
             t3 = 0x0;
@@ -447,7 +447,7 @@ int FUN_8c29ae54(void)
         ADXF_Init();
         thunk_mwRnaInit();
         mwRnaEntryErrFunc(0x8C29AE3A, 0x0);
-        memset(0x8C2AF7F8, 0x0, 0x4E0);
+        game_memset(0x8C2AF7F8, 0x0, 0x4E0);
         FUN_8c29e57c();
         if (((((struct o4_int *)0x8C2AFCD8)->v)) == 1) {
             (((struct o0_uint *)0x8C2AFCD8)->v) = (syChainAddHandler(0x900, 0x8C29C82C, 0x70, 0x0));

@@ -207,7 +207,7 @@ int kmiRegisterCallback(int, int, int, int, int, int);
 int kmiWriteRegister(int, int);
 int kmtex_GetTextureLevel(int, int);
 int kmyConvertAddress32to64(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaErrCallFunc(int, ...);
 int njExitTexture(void);
 int njSetBackColor(int, int, int);
@@ -216,7 +216,7 @@ int njTranslateEx(int);
 int sdMemBlkCheck(int, int, int, int);
 int sdModuleCheckPort(int, int, int, int);
 int sdSysErrTrap(int, int);
-int strlen(int);
+int game_strlen(int);
 int syCfgGetIDAddress(int, int, int);
 int vmsfs_c_getstate(int);
 int vmsfs_fcreate(int, int, int, int);
@@ -259,11 +259,11 @@ int kmiFBfreeEx(int a4, int a5);
 int njInit3D(int a4, int a5);
 int FUN_8c233372(int a4);
 int FUN_8c27b080(int a4);
-int FUN_8c27fd4a(int a4, int a5, int a6);
+int tex_cache_find_gbix(int a4, int a5, int a6);
 int FUN_8c29a0f6(int a4, int a5);
 int ADXF_ExecServer(void);
 int sdModuleClosePort(int a4, int a5, int a6, int a7);
-int strncpy(int a4, int a5, int a6);
+int game_strncpy(int a4, int a5, int a6);
 int FUN_8c02ebfc(void);
 int FUN_8c035dc8(int a4, int a5, int a6, int a7);
 int FUN_8c04137c(int a4);
@@ -520,7 +520,7 @@ void ADXAMP_Destroy(int a4)
 {
     if (a4 != 0) {
         ADXCRS_Lock();
-        memset(a4, 0x0, 0x30);
+        game_memset(a4, 0x0, 0x30);
         ADXCRS_Unlock();
     return;
     }

@@ -66,7 +66,7 @@ int FUN_8c27a488(int, int, int);
 int FUN_8c27bdb0(int, int);
 int FUN_8c27c50c(int);
 int FUN_8c27f45c(int, int);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c285128(void);
 int FUN_8c29422e(int);
 int FUN_8c2949d4(void);
@@ -164,7 +164,7 @@ int FUN_8c27fa2a(int a4)
     v0_0 = (0x8C27FD4A);
     v0_0 = (0x8C2AF1C0);
     L_8C27FAE8:;
-    v0_3 = (FUN_8c27fd4a((*(int *)((v0_1 + 0x0))), (*(int *)((v0_2 + 0x0))), (*(int *)((v0_0 + 0x0))))) != -1;
+    v0_3 = (tex_cache_find_gbix((*(int *)((v0_1 + 0x0))), (*(int *)((v0_2 + 0x0))), (*(int *)((v0_0 + 0x0))))) != -1;
     if (v0_3) goto L_8C27FAE2;
     *(unsigned int *)(((*(int *)(((int)stk + 4))) + 0x0)) = (*(int *)((v0_0 + 0x0)));
     goto L_8C27FAFA;

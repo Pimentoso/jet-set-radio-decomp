@@ -54,7 +54,7 @@ int kmSetCheapShadowMode(int, int, int, int);
 int kmiDiscardRenderPipeline(void);
 int kmiResetBoard(void);
 int kmiWriteRegister(int, int);
-int memcpy(int, int, int);
+int game_memcpy(int, int, int);
 int mwRnaCreate(int, int, int, int);
 int mwRnaDiscardData(int, int, int, int);
 int mwRnaErrCallFunc(int, int, int, int, int);

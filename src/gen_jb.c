@@ -164,7 +164,7 @@ int sdMidiStop(int);
 int sdShotStop(int);
 int FUN_8c052388(int a4, int a5, int a6, int a7);
 float FUN_8c01cd68(int a4);
-int FUN_8c0b23e8(int a4, int a5, int a6, int a7);
+int snd_slot_command(int a4, int a5, int a6, int a7);
 int FUN_8c02e580(int a4, int a5, int a6, int a7);
 int FUN_8c021574(int a4);
 int FUN_8c070654(int a4);
@@ -736,7 +736,7 @@ float FUN_8c01cd68(int a4)
     goto L_8C01CF82;
 }
 
-int FUN_8c0b23e8(int a4, int a5, int a6, int a7)
+int snd_slot_command(int a4, int a5, int a6, int a7)
 {
 
     register int v0_5;

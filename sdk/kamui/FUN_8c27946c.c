@@ -4,8 +4,8 @@
 typedef struct { int fmt; unsigned short w; unsigned short h; } Info;
 void FUN_8c27fb94(char **, void *, int, int, int);
 void FUN_8c27c9f2(char *);
-int FUN_8c280404(Info *, int *, int);
-int FUN_8c27fd4a(int, int, int);
+int tex_read_header(Info *, int *, int);
+int tex_cache_find_gbix(int, int, int);
 int njSearchTexList3(int, int, int, int);
 int FUN_8c27fa02(int);
 int FUN_8c2800d4(int *, void *);
@@ -22,7 +22,7 @@ void FUN_8c27a488(void *, void *, int);
 #define H66(p) (*(short *)((char *)(p) + 66))
 #define FLAGS(p) (*(int *)((char *)(p) + 16))
 #define HEADER() \
-    p = FUN_8c280404(&info, work, t[0]); \
+    p = tex_read_header(&info, work, t[0]); \
     if (p != 0) { \
         t[0] = p; \
         t[4] = info.w; \
@@ -30,9 +30,11 @@ void FUN_8c27a488(void *, void *, int);
         t[1] = info.fmt << 16; \
     }
 
-int FUN_8c27946c(int *o, int n)
+int tex_load_entry_memory(int *o, int n)
 {
-    int id;
+    /* kept between calls: the shared-texture path (flag 0x10000) never sets it and the original reads the stack
+       slot the previous call left, the previous mesh's id */
+    static int id;
     int slot;
     int work[2];
     Info info;
@@ -67,7 +69,7 @@ int FUN_8c27946c(int *o, int n)
         id = rec[2];
         t = (int *)rec[0];
         HEADER();
-        slot = FUN_8c27fd4a(LIST, COUNT, id);
+        slot = tex_cache_find_gbix(LIST, COUNT, id);
         if (slot >= 0) {
             kind = 1;
         } else {
@@ -79,7 +81,7 @@ int FUN_8c27946c(int *o, int n)
         if (rec[1] & 0x1000000) {
             id = rec[2] & 0x3FFFFFF;
             tex = (unsigned int)(((int *)bound)[0] & 0xFC000000) >> 26;
-            slot = FUN_8c27fd4a(LIST, COUNT, id);
+            slot = tex_cache_find_gbix(LIST, COUNT, id);
             t = (int *)((int *)bound)[-2];
             HEADER();
             if (slot < 0) {
@@ -95,10 +97,17 @@ int FUN_8c27946c(int *o, int n)
             load = 1;
         } else {
             t = (int *)((int *)bound)[-2];
-            HEADER();
+            /* this path has the header reader write the global index into id */
+            p = tex_read_header(&info, &id, t[0]);
+            if (p != 0) {
+                t[0] = p;
+                t[4] = info.w;
+                t[5] = info.h;
+                t[1] = info.fmt << 16;
+            }
             if (id == -1) {
                 for (;;) {
-                    slot = FUN_8c27fd4a(LIST, COUNT, NEXT);
+                    slot = tex_cache_find_gbix(LIST, COUNT, NEXT);
                     if (slot == -1) {
                         break;
                     }
@@ -112,7 +121,7 @@ int FUN_8c27946c(int *o, int n)
                 kind = 2;
             } else {
                 load = FUN_8c27fa02(info.fmt & 0xFF00);
-                slot = FUN_8c27fd4a(LIST, COUNT, id);
+                slot = tex_cache_find_gbix(LIST, COUNT, id);
                 if (load == 1) {
                     tex = (unsigned int)(((int *)bound)[0] & 0xFC000000) >> 26;
                     if (slot < 0) {

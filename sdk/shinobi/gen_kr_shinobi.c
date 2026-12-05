@@ -167,7 +167,7 @@ int mpdrv_set_getlerr(int, ...);
 int mpdrv_setcmd(int, int, int, int, int, int);
 int njSetBackColor(int, int, int);
 int njUnitMatrix(int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syRtcAicaSetDateHi(int);
 int syRtcAicaSetDateLo(int);
 int syRtcAicaSetWriteFlag(void);

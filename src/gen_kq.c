@@ -195,7 +195,7 @@ int jtColiMoveGroundMalloc(int);
 int jtColiObjectMalloc(int, int, int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c099d54(int a4, int a5, int a6, int a7);
 float FUN_8c08d024(int a4);
 int FUN_8c0fafe0(int a4);
@@ -841,7 +841,7 @@ int FUN_8c0813f0(int a4)
     t0 = (((struct o14C_int *)(a4))->v);
     t1 = t0;
     if (t0 == 0) {
-        t0 = rand();
+        t0 = game_rand();
         t2 = 0xB0000;
         if (0.330000013f > ((float)t0 / 32768.0f)) {
         } else {

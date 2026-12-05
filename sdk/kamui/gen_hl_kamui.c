@@ -286,7 +286,7 @@ int njTranslate(int, float, float, float);
 int njTranslateEx(int);
 int pdVibMxStart(int, int);
 int pdVibMxStop(int);
-int rand(void);
+int game_rand(void);
 int sbObjCanSetMatrix(int);
 int FUN_8c0de6ac(int a4);
 int FUN_8c0cd218(int a4);

@@ -156,7 +156,7 @@ int FUN_8c27a9f8(float, float, float, float, float, float, float, float);
 int FUN_8c27bdb0(int, int);
 int FUN_8c27c48c(int);
 int FUN_8c27c50c(int);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c294542(int);
 int SearchUsed(int, int);
 extern void _builtin_prefetch(void *);
@@ -540,10 +540,10 @@ int FUN_8c27822c(int a4)
     t0 = (((struct o4_int *)0x8C2AF1B0)->v);
     t1 = (((struct o0_int *)0x8C2AF1B0)->v);
     if (a4 != ((((struct o8_int *)0x8C2AF1B0)->v))) {
-        FUN_8c27fd4a(t1, t0, a4);
+        tex_cache_find_gbix(t1, t0, a4);
         t2 = 0x1;
     } else {
-        t3 = FUN_8c27fd4a(t1, t0, a4);
+        t3 = tex_cache_find_gbix(t1, t0, a4);
         t0 = 0x0;
         if (((((struct oC_int *)0x8C2AF1B0)->v)) != (*(int *)(((((((t3 << 2) << 2) + t3) << 2) + ((((struct o0_int *)0x8C2AF1B0)->v))) + 0x4)))) {
             t0 = 0x1;
@@ -551,7 +551,7 @@ int FUN_8c27822c(int a4)
         t2 = t0;
     }
     if (t2 != 0) {
-        t0 = FUN_8c27fd4a(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
+        t0 = tex_cache_find_gbix(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
         t1 = (((struct o0_int *)0x8C2AF1B0)->v);
         (((struct o8_uint *)0x8C2AF1B0)->v) = a4;
         (((struct oC_uint *)0x8C2AF1B0)->v) = (*(int *)(((((((t0 << 2) << 2) + t0) << 2) + t1) + 0x4)));

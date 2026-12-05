@@ -249,7 +249,7 @@ int mpdrv_set_end_ns(void);
 int njSubVector(int, int);
 int njTranslateEx(int);
 int pdVibMxIsReady(int);
-int rand(void);
+int game_rand(void);
 int syRtcAicaGetCount(int);
 int FUN_8c242244(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
 int FUN_8c094f74(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
@@ -572,7 +572,7 @@ float FUN_8c08aa70(int a4)
     (((struct o9C_uint *)(a4))->v) = 0x1;
     (((struct oA8_uint *)(a4))->v) = 0x1;
     (((struct oE0_uint *)(a4))->v) = (*(int *)((((((struct oD8_int *)(a4))->v)) + ((unsigned char)(*(signed char *)((((((struct oCC_int *)(a4))->v)) + 0x1))) << 2))));
-    t19 = rand();
+    t19 = game_rand();
     t21 = *(short *)((((((struct oE0_int *)(a4))->v)) + 0x2));
     u24 = 2.14748365e+09f;
     u25 = (((float)(unsigned short)t21 + -1.0f) * ((float)t19 / 32768.0f));
@@ -807,7 +807,7 @@ float FUN_8c084b70(int a4)
     (((struct oD4_uint *)(a4))->v) = ((((struct o0_int *)0x8C1B79CC)->v));
     (((struct oE8_float *)(a4))->v) = 0.0f;
     (((struct oDC_uint *)(a4))->v) = ((((struct o4_int *)0x8C1B79CC)->v));
-    (((struct oF0_float *)(a4))->v) = ((float)(unsigned short)(*(short *)((((((struct oDC_int *)(a4))->v)) + 0x2))) * ((float)(rand()) / 32768.0f));
+    (((struct oF0_float *)(a4))->v) = ((float)(unsigned short)(*(short *)((((((struct oDC_int *)(a4))->v)) + 0x2))) * ((float)(game_rand()) / 32768.0f));
     (((struct oF8_float *)(a4))->v) = 0.0f;
     (((struct oD8_uint *)(a4))->v) = 0x0;
     (((struct o84_uint *)(a4))->v) = 0x1;

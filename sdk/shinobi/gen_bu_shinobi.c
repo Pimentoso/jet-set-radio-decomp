@@ -132,7 +132,7 @@ int jtTranslate(float, float, float);
 int kmCreateTextureSurface(int, int, int, int);
 int kmLoadTexture(int, int, int, int);
 int kmProcessVertexRenderState(int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCalcPoint(int, int, int);
 float njDistanceP2P(float);
 float njInvertSqrt(float);
@@ -199,10 +199,10 @@ int init_sub(void)
     (((struct o28_uint *)0x8C3392BC)->v) = 0x0;
     (((struct o2C_uint *)0x8C3392BC)->v) = 0x0;
     (((struct o30_uint *)0x8C3392BC)->v) = 0x0;
-    memset(0x8C339038, 0x0, 0x38);
-    memset(0x8C338DF8, 0x0, 0x240);
-    memset(0x8C339078, 0x0, 0x240);
-    return (memset(0x8C338D78, 0x0, 0x80));
+    game_memset(0x8C339038, 0x0, 0x38);
+    game_memset(0x8C338DF8, 0x0, 0x240);
+    game_memset(0x8C339078, 0x0, 0x240);
+    return (game_memset(0x8C338D78, 0x0, 0x80));
 }
 
 

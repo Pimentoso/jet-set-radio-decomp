@@ -219,7 +219,7 @@ int FUN_8c27a468(int, int, int);
 int FUN_8c27a488(int, int, int);
 int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(void);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 extern void _builtin_ftrv(float *, float *);
 extern void _builtin_prefetch(void *);
 extern int _builtin_tas(char *);
@@ -255,7 +255,7 @@ int mpdrv_set_bwrite_ns(int, int, int, int, int, int, int);
 int njSubVector(int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
-int rand(void);
+int game_rand(void);
 int syMalloc(int);
 int FUN_8c06f184(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c093f78(int a4);
@@ -401,7 +401,7 @@ int FUN_8c2808b6(int a4)
     register int t2;
     register int t3;
 
-    t2 = FUN_8c27fd4a(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
+    t2 = tex_cache_find_gbix(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
     if ((int)t2 >= 0) {
         t3 = (((struct o0_int *)0x8C2AF1B0)->v);
         kmSetPixelClipping(0x0, 0x0, ((*(int *)(((((((t2 << 2) << 2) + t2) << 2) + t3) + 0x24))) - 1), ((*(int *)(((((((t2 << 2) << 2) + t2) << 2) + t3) + 0x28))) - 1));

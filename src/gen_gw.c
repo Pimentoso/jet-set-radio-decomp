@@ -226,8 +226,8 @@ int njScale(int, float, float, float);
 int njSetBackColor(int, int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
-int rand(void);
-int strcat(int, int);
+int game_rand(void);
+int game_strcat(int, int);
 int syBtExit(void);
 int syFree(int);
 int syTmrGetCount(void);
@@ -763,7 +763,7 @@ int FUN_8c058f78(int a4)
 int FUN_8c05bd08(int a4, int a5)
 {
     FUN_8c02f6f0(a5, (a4 + 0x70));
-    strcat((a4 + 0x70), (*(int *)0x8C1844A8));
+    game_strcat((a4 + 0x70), (*(int *)0x8C1844A8));
     (((struct oD4_float *)(a4))->v) = -200.0f;
     (((struct oD8_float *)(a4))->v) = 140.0f;
     (((struct oDC_float *)(a4))->v) = -2.0f;

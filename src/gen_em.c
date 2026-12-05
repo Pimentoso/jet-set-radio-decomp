@@ -202,7 +202,7 @@ int kmiAllocSysConfig(int);
 int kmiGetSysConfigFlag(void);
 int kmiSetSysConfigFlag(int);
 int kmiWriteRegister(int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mpdrv_frame_recv_main(void);
 int mpdrv_frame_recv_post(void);
 int mpdrv_frame_recv_pre(void);

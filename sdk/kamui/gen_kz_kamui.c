@@ -263,7 +263,7 @@ int FUN_8c27a8a0(void);
 int FUN_8c27a9f8(void);
 int FUN_8c27b0d8(int, int, int, int);
 int FUN_8c27e664(void);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c280de0(void);
 extern int _builtin_get_imask(void);
 extern void _builtin_prefetch(void *);
@@ -288,8 +288,8 @@ int njSetTexture(int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
 int pdExecPeripheralServer(void);
-int rand(void);
-int strncpy(int, int, int);
+int game_rand(void);
+int game_strncpy(int, int, int);
 int syTmrDiffCount(int, int);
 int syTmrGetCount(void);
 int syTmrMicroToCount(int);
@@ -442,7 +442,7 @@ int FUN_8c27b2d6(int a4, int a5, int a6, int a7)
     register int t2;
     register int t7;
 
-    t2 = FUN_8c27fd4a(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
+    t2 = tex_cache_find_gbix(((((struct o0_int *)0x8C2AF1B0)->v)), ((((struct o4_int *)0x8C2AF1B0)->v)), a4);
     FUN_8c280de0();
     if ((int)t2 < 0) {
         (((struct o0_uint *)0x8C32FFA0)->v) = a4;

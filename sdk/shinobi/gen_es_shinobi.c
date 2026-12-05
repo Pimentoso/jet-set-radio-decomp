@@ -8,7 +8,7 @@ struct o4_uint { char p[0x4]; unsigned int v; };
 struct o8_uint { char p[0x8]; unsigned int v; };
 struct oC_uint { char p[0xC]; unsigned int v; };
 int FUN_8c0b1b78(int, int);
-int FUN_8c0b2098(void);
+int game_error_exit(void);
 int FUN_8c22b378(int, int);
 extern int _builtin_get_imask(void);
 extern void _builtin_set_imask(int);

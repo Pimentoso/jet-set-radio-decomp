@@ -138,7 +138,7 @@ int njSubVector(int, int);
 int njTranslateEx(int);
 int sbExitSystem(void);
 int sdSysErrTrap(int, int, int, int);
-int strncpy(int, int, int);
+int game_strncpy(int, int, int);
 int syBtExit(void);
 int thunk_FUN_8c0b2324(void);
 int vStopPuru2Pack(void);
@@ -292,7 +292,7 @@ int FUN_8c29dca0(int a4, int a5, int a6, int a7)
                 }
                 t3 = *(int *)((a4 + 0x1C));
                 *(unsigned int *)((((t3 * 0x2C) + (a4 + 0x34)) + 0x0)) = t0;
-                strncpy((((t3 * 0x2C) + (a4 + 0x34)) + 0x4), a5, 0x20);
+                game_strncpy((((t3 * 0x2C) + (a4 + 0x34)) + 0x4), a5, 0x20);
                 *(unsigned int *)((((t3 * 0x2C) + (a4 + 0x34)) + 0x24)) = 0x0;
                 *(unsigned int *)((((t3 * 0x2C) + (a4 + 0x34)) + 0x28)) = 0x0;
                 *(unsigned int *)((a4 + 0x24)) = ((*(int *)((a4 + 0x24))) + 0x1);

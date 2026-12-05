@@ -1,7 +1,7 @@
 /* manual: formats into s: the formatter's string mode over the arguments after the format on the stack (from the next word when that address is not a multiple of 4) */
 int _fmtout(int, int, char *, const char *, void *);
 
-int sprintf(char *s, const char *format, ...)
+int game_sprintf(char *s, const char *format, ...)
 {
     char *args;
 

@@ -92,7 +92,7 @@ int jtStageGetPlayerDistance(int, int, int);
 int jtTranslate(float, float, float);
 int kmiMIPallocSub(int, int, int);
 int kmytex_ABSalloc(int, int, int, int, int, int);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int mwRnaDestroy(int, int);
 int mwRnaFinishCs(void);
 int mwRnaStop(int, int, int, int);

@@ -282,7 +282,7 @@ int njTranslate(int, float, float, float);
 int njTranslateEx(int);
 int pdVibMxStart(int, int);
 int pdVibMxStop(int);
-int rand(void);
+int game_rand(void);
 int sbObjCanSetMatrix(int);
 int FUN_8c0de6ac(int a4);
 int FUN_8c0cd218(int a4);
@@ -424,7 +424,7 @@ int FUN_8c0de9e0(int a4, int a5)
     (((struct o70_uint *)(a4))->v) = a5;
     (((struct o88_uint *)(a4))->v) = 0x0;
     (((struct o80_uint *)(a4))->v) = 0x0;
-    u0 = (((float)(rand()) / 32768.0f) * 360.0f);
+    u0 = (((float)(game_rand()) / 32768.0f) * 360.0f);
     (((struct o84_uint *)(a4))->v) = (int)((u0 * 65536.0f) / 360.0f);
     if (a5 == 2) {
         (((struct o94_float *)(a4))->v) = 1.5f;
@@ -667,7 +667,7 @@ int FUN_8c0ebecc(int a4, int a5, int a6, int a7)
     t1 = (((struct o7E_short *)(a4))->v);
     (((struct o7E_ushort *)(a4))->v) = (t1 + 0x1);
     if ((unsigned int)(unsigned short)(t1 + 0x1) >= (unsigned int)0x8) {
-        t1 = rand();
+        t1 = game_rand();
         u1 = (((float)t1 / 32768.0f) + 0.5f);
         if ((((float)t1 / 32768.0f) + 0.5f) > 2.14748365e+09f) {
             u1 = ((((float)t1 / 32768.0f) + 0.5f) + -4.2949673e+09f);
@@ -1446,7 +1446,7 @@ int FUN_8c07a548(int a4)
     *(unsigned int *)(((a4 + 0x70) + 0xC)) = t7;
     (((struct oB4_uint *)(a4))->v) = 0x0;
     (((struct oB8_uint *)(a4))->v) = 0x0;
-    t8 = rand();
+    t8 = game_rand();
     u11 = (((float)t8 / 32768.0f) + 0.5f);
     if ((((float)t8 / 32768.0f) + 0.5f) > 2.14748365e+09f) {
         u11 = ((((float)t8 / 32768.0f) + 0.5f) + -4.2949673e+09f);
@@ -1843,8 +1843,8 @@ int FUN_8c046d80(int a4)
             }
             t0 = 0x8C046E6C;
             if ((u1 / 2.22222233f) > 0.5f) {
-                (((struct o7C_float *)(a4))->v) = ((u1 / 2.22222233f) + ((float)(rand()) / 32768.0f));
-                (((struct o80_float *)(a4))->v) = ((u1 / 2.22222233f) + ((float)(rand()) / 32768.0f));
+                (((struct o7C_float *)(a4))->v) = ((u1 / 2.22222233f) + ((float)(game_rand()) / 32768.0f));
+                (((struct o80_float *)(a4))->v) = ((u1 / 2.22222233f) + ((float)(game_rand()) / 32768.0f));
                 (((struct o84_float *)(a4))->v) = 1.0f;
                 t3 = _jtActionGetFreeID(0x127, 0x1B9);
                 t0 = t3;

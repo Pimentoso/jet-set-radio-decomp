@@ -156,7 +156,7 @@ int FUN_8c27a9f8(float, float, float, float, float, float, float, float);
 int FUN_8c27bdb0(int, int);
 int FUN_8c27c48c(int);
 int FUN_8c27c50c(int);
-int FUN_8c27fd4a(int, int, int);
+int tex_cache_find_gbix(int, int, int);
 int FUN_8c294542(int);
 int SearchUsed(int, int);
 extern void _builtin_prefetch(void *);

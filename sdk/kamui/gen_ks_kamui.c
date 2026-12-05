@@ -178,7 +178,7 @@ int njGetkmPointer(void);
 int njSetkmPointer(void);
 int njSubVector(int, int);
 int njTranslateEx(int);
-int rand(void);
+int game_rand(void);
 int FUN_8c23cf28(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
 int FUN_8c25f5e0(int a4, int a5, int a6, int a7, float f4, float f5, float f6);
 void FUN_8c2394a6(int a4, int a5, int a6, float f4);

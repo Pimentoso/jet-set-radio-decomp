@@ -133,7 +133,7 @@ int buExitForce(void);
 int buInit(int, int, int, int);
 int buIsReady(int);
 int jtMotionSetLightVector(int, float);
-int memset(int, int, int);
+int game_memset(int, int, int);
 int njCalcVector(int, int, int);
 int njControl3D(int);
 int sdHostCmdSet(int);
