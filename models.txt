@@ -19,3 +19,199 @@
 #                                                executable that holds the character)
 #   name <file> <offset> <text>   /   table <addr> <group> <label>   /   sound <file> <entry> <text>   /   image <file> <offset> <text>   names (the viewer writes these)
 # Nothing is needed here to start: with no rules the map still lists every model, grouped by the table that holds it.
+
+# The playable characters (JETRADIO/PLAYER.AFS): each tree draws with the texture list of its own slot (set <data entry>.<slot>,
+# listed by the Shuriken plugin from the character's txr.bin entry)
+modelset JETRADIO/PLAYER.AFS 89c7c 0.0
+modelset JETRADIO/PLAYER.AFS a2644 0.1
+modelset JETRADIO/PLAYER.AFS 95450 0.2
+modelset JETRADIO/PLAYER.AFS 9b8d4 0.3
+modelset JETRADIO/PLAYER.AFS 9caa4 0.4
+modelset JETRADIO/PLAYER.AFS 8a990 0.5
+modelset JETRADIO/PLAYER.AFS 158e40 2.0
+modelset JETRADIO/PLAYER.AFS 1731cc 2.1
+modelset JETRADIO/PLAYER.AFS 165910 2.2
+modelset JETRADIO/PLAYER.AFS 16c0ac 2.3
+modelset JETRADIO/PLAYER.AFS 16d2f8 2.4
+modelset JETRADIO/PLAYER.AFS 15a95c 2.5
+modelset JETRADIO/PLAYER.AFS 2272c8 4.0
+modelset JETRADIO/PLAYER.AFS 2419b4 4.1
+modelset JETRADIO/PLAYER.AFS 233f20 4.2
+modelset JETRADIO/PLAYER.AFS 23a808 4.3
+modelset JETRADIO/PLAYER.AFS 23b818 4.4
+modelset JETRADIO/PLAYER.AFS 227e68 4.5
+modelset JETRADIO/PLAYER.AFS 2f5574 6.0
+modelset JETRADIO/PLAYER.AFS 30a958 6.1
+modelset JETRADIO/PLAYER.AFS 2ff4cc 6.2
+modelset JETRADIO/PLAYER.AFS 304a98 6.3
+modelset JETRADIO/PLAYER.AFS 305c5c 6.4
+modelset JETRADIO/PLAYER.AFS 2f5b10 6.5
+modelset JETRADIO/PLAYER.AFS 3bdda4 8.0
+modelset JETRADIO/PLAYER.AFS 3d539c 8.1
+modelset JETRADIO/PLAYER.AFS 3c8cf4 8.2
+modelset JETRADIO/PLAYER.AFS 3ceba8 8.3
+modelset JETRADIO/PLAYER.AFS 3cfd70 8.4
+modelset JETRADIO/PLAYER.AFS 3be7b4 8.5
+modelset JETRADIO/PLAYER.AFS 488310 10.0
+modelset JETRADIO/PLAYER.AFS 49bfe8 10.1
+modelset JETRADIO/PLAYER.AFS 490be4 10.2
+modelset JETRADIO/PLAYER.AFS 496168 10.3
+modelset JETRADIO/PLAYER.AFS 4972e8 10.4
+modelset JETRADIO/PLAYER.AFS 488344 10.5
+modelset JETRADIO/PLAYER.AFS 549b00 12.0
+modelset JETRADIO/PLAYER.AFS 561da8 12.1
+modelset JETRADIO/PLAYER.AFS 554c60 12.2
+modelset JETRADIO/PLAYER.AFS 55b0b8 12.3
+modelset JETRADIO/PLAYER.AFS 55c288 12.4
+modelset JETRADIO/PLAYER.AFS 54a468 12.5
+modelset JETRADIO/PLAYER.AFS 61a8cc 14.0
+modelset JETRADIO/PLAYER.AFS 6343c0 14.1
+modelset JETRADIO/PLAYER.AFS 6272e0 14.2
+modelset JETRADIO/PLAYER.AFS 62d710 14.3
+modelset JETRADIO/PLAYER.AFS 62e8fc 14.4
+modelset JETRADIO/PLAYER.AFS 61b8e0 14.5
+modelset JETRADIO/PLAYER.AFS 70ddd4 18.0
+modelset JETRADIO/PLAYER.AFS 72548c 18.1
+modelset JETRADIO/PLAYER.AFS 718c24 18.2
+modelset JETRADIO/PLAYER.AFS 71eb9c 18.3
+modelset JETRADIO/PLAYER.AFS 71fd64 18.4
+modelset JETRADIO/PLAYER.AFS 70f0fc 18.5
+modelset JETRADIO/PLAYER.AFS 7da260 20.0
+modelset JETRADIO/PLAYER.AFS 7f3bac 20.1
+modelset JETRADIO/PLAYER.AFS 7e56c4 20.2
+modelset JETRADIO/PLAYER.AFS 7ec3a8 20.3
+modelset JETRADIO/PLAYER.AFS 7ed528 20.4
+modelset JETRADIO/PLAYER.AFS 7da294 20.5
+modelset JETRADIO/PLAYER.AFS 8a9f64 22.0
+modelset JETRADIO/PLAYER.AFS 8c3848 22.1
+modelset JETRADIO/PLAYER.AFS 8b63b8 22.2
+modelset JETRADIO/PLAYER.AFS 8bc9b0 22.3
+modelset JETRADIO/PLAYER.AFS 8bdb78 22.4
+modelset JETRADIO/PLAYER.AFS 8ab3c8 22.5
+modelset JETRADIO/PLAYER.AFS 978b0c 24.0
+modelset JETRADIO/PLAYER.AFS 98c27c 24.1
+modelset JETRADIO/PLAYER.AFS 983758 24.2
+modelset JETRADIO/PLAYER.AFS 987518 24.3
+modelset JETRADIO/PLAYER.AFS 9886e0 24.4
+modelset JETRADIO/PLAYER.AFS 98d04c 24.5
+modelset JETRADIO/PLAYER.AFS a4b354 26.0
+modelset JETRADIO/PLAYER.AFS a5ed7c 26.1
+modelset JETRADIO/PLAYER.AFS a55a20 26.2
+modelset JETRADIO/PLAYER.AFS a59ee4 26.3
+modelset JETRADIO/PLAYER.AFS a5b0ac 26.4
+modelset JETRADIO/PLAYER.AFS a4c568 26.5
+modelset JETRADIO/PLAYER.AFS b19b70 28.0
+modelset JETRADIO/PLAYER.AFS b2c014 28.1
+modelset JETRADIO/PLAYER.AFS b22dd8 28.2
+modelset JETRADIO/PLAYER.AFS b26f28 28.3
+modelset JETRADIO/PLAYER.AFS b280e8 28.4
+modelset JETRADIO/PLAYER.AFS b11534 28.5
+modelset JETRADIO/PLAYER.AFS bea220 30.0
+modelset JETRADIO/PLAYER.AFS bfbc68 30.1
+modelset JETRADIO/PLAYER.AFS bf3c0c 30.2
+modelset JETRADIO/PLAYER.AFS bf7d4c 30.3
+modelset JETRADIO/PLAYER.AFS be1b10 30.4
+modelset JETRADIO/PLAYER.AFS bea84c 30.5
+modelset JETRADIO/PLAYER.AFS cb875c 32.0
+modelset JETRADIO/PLAYER.AFS ccda34 32.1
+modelset JETRADIO/PLAYER.AFS cc240c 32.2
+modelset JETRADIO/PLAYER.AFS cc7a74 32.3
+modelset JETRADIO/PLAYER.AFS cc8c54 32.4
+modelset JETRADIO/PLAYER.AFS cb9708 32.5
+
+# The playable characters, named by their archive entry (<name>dat.bin) and the slot of the entry's part table: slots 0 to 4
+# are five bodies of 20 nodes, slot 5 a model of 4 nodes
+name JETRADIO/PLAYER.AFS 89c7c bis body 1
+name JETRADIO/PLAYER.AFS a2644 bis body 2
+name JETRADIO/PLAYER.AFS 95450 bis body 3
+name JETRADIO/PLAYER.AFS 9b8d4 bis body 4
+name JETRADIO/PLAYER.AFS 9caa4 bis body 5
+name JETRADIO/PLAYER.AFS 8a990 bis extra
+name JETRADIO/PLAYER.AFS 158e40 code body 1
+name JETRADIO/PLAYER.AFS 1731cc code body 2
+name JETRADIO/PLAYER.AFS 165910 code body 3
+name JETRADIO/PLAYER.AFS 16c0ac code body 4
+name JETRADIO/PLAYER.AFS 16d2f8 code body 5
+name JETRADIO/PLAYER.AFS 15a95c code extra
+name JETRADIO/PLAYER.AFS 2272c8 conpo body 1
+name JETRADIO/PLAYER.AFS 2419b4 conpo body 2
+name JETRADIO/PLAYER.AFS 233f20 conpo body 3
+name JETRADIO/PLAYER.AFS 23a808 conpo body 4
+name JETRADIO/PLAYER.AFS 23b818 conpo body 5
+name JETRADIO/PLAYER.AFS 227e68 conpo extra
+name JETRADIO/PLAYER.AFS 2f5574 corn body 1
+name JETRADIO/PLAYER.AFS 30a958 corn body 2
+name JETRADIO/PLAYER.AFS 2ff4cc corn body 3
+name JETRADIO/PLAYER.AFS 304a98 corn body 4
+name JETRADIO/PLAYER.AFS 305c5c corn body 5
+name JETRADIO/PLAYER.AFS 2f5b10 corn extra
+name JETRADIO/PLAYER.AFS 3bdda4 ereki body 1
+name JETRADIO/PLAYER.AFS 3d539c ereki body 2
+name JETRADIO/PLAYER.AFS 3c8cf4 ereki body 3
+name JETRADIO/PLAYER.AFS 3ceba8 ereki body 4
+name JETRADIO/PLAYER.AFS 3cfd70 ereki body 5
+name JETRADIO/PLAYER.AFS 3be7b4 ereki extra
+name JETRADIO/PLAYER.AFS 488310 goji body 1
+name JETRADIO/PLAYER.AFS 49bfe8 goji body 2
+name JETRADIO/PLAYER.AFS 490be4 goji body 3
+name JETRADIO/PLAYER.AFS 496168 goji body 4
+name JETRADIO/PLAYER.AFS 4972e8 goji body 5
+name JETRADIO/PLAYER.AFS 549b00 gum body 1
+name JETRADIO/PLAYER.AFS 561da8 gum body 2
+name JETRADIO/PLAYER.AFS 554c60 gum body 3
+name JETRADIO/PLAYER.AFS 55b0b8 gum body 4
+name JETRADIO/PLAYER.AFS 55c288 gum body 5
+name JETRADIO/PLAYER.AFS 54a468 gum extra
+name JETRADIO/PLAYER.AFS 61a8cc nat body 1
+name JETRADIO/PLAYER.AFS 6343c0 nat body 2
+name JETRADIO/PLAYER.AFS 6272e0 nat body 3
+name JETRADIO/PLAYER.AFS 62d710 nat body 4
+name JETRADIO/PLAYER.AFS 62e8fc nat body 5
+name JETRADIO/PLAYER.AFS 61b8e0 nat extra
+name JETRADIO/PLAYER.AFS 70ddd4 plug body 1
+name JETRADIO/PLAYER.AFS 72548c plug body 2
+name JETRADIO/PLAYER.AFS 718c24 plug body 3
+name JETRADIO/PLAYER.AFS 71eb9c plug body 4
+name JETRADIO/PLAYER.AFS 71fd64 plug body 5
+name JETRADIO/PLAYER.AFS 70f0fc plug extra
+name JETRADIO/PLAYER.AFS 7da260 pots body 1
+name JETRADIO/PLAYER.AFS 7f3bac pots body 2
+name JETRADIO/PLAYER.AFS 7e56c4 pots body 3
+name JETRADIO/PLAYER.AFS 7ec3a8 pots body 4
+name JETRADIO/PLAYER.AFS 7ed528 pots body 5
+name JETRADIO/PLAYER.AFS 8a9f64 reco body 1
+name JETRADIO/PLAYER.AFS 8c3848 reco body 2
+name JETRADIO/PLAYER.AFS 8b63b8 reco body 3
+name JETRADIO/PLAYER.AFS 8bc9b0 reco body 4
+name JETRADIO/PLAYER.AFS 8bdb78 reco body 5
+name JETRADIO/PLAYER.AFS 8ab3c8 reco extra
+name JETRADIO/PLAYER.AFS 978b0c rival lshocker body 1
+name JETRADIO/PLAYER.AFS 98c27c rival lshocker body 2
+name JETRADIO/PLAYER.AFS 983758 rival lshocker body 3
+name JETRADIO/PLAYER.AFS 987518 rival lshocker body 4
+name JETRADIO/PLAYER.AFS 9886e0 rival lshocker body 5
+name JETRADIO/PLAYER.AFS 98d04c rival lshocker extra
+name JETRADIO/PLAYER.AFS a4b354 rival ntank body 1
+name JETRADIO/PLAYER.AFS a5ed7c rival ntank body 2
+name JETRADIO/PLAYER.AFS a55a20 rival ntank body 3
+name JETRADIO/PLAYER.AFS a59ee4 rival ntank body 4
+name JETRADIO/PLAYER.AFS a5b0ac rival ntank body 5
+name JETRADIO/PLAYER.AFS a4c568 rival ntank extra
+name JETRADIO/PLAYER.AFS b19b70 rival pjam body 1
+name JETRADIO/PLAYER.AFS b2c014 rival pjam body 2
+name JETRADIO/PLAYER.AFS b22dd8 rival pjam body 3
+name JETRADIO/PLAYER.AFS b26f28 rival pjam body 4
+name JETRADIO/PLAYER.AFS b280e8 rival pjam body 5
+name JETRADIO/PLAYER.AFS b11534 rival pjam extra
+name JETRADIO/PLAYER.AFS bea220 rival snpjam body 1
+name JETRADIO/PLAYER.AFS bfbc68 rival snpjam body 2
+name JETRADIO/PLAYER.AFS bf3c0c rival snpjam body 3
+name JETRADIO/PLAYER.AFS bf7d4c rival snpjam body 4
+name JETRADIO/PLAYER.AFS be1b10 rival snpjam body 5
+name JETRADIO/PLAYER.AFS bea84c rival snpjam extra
+name JETRADIO/PLAYER.AFS cb875c yoyo body 1
+name JETRADIO/PLAYER.AFS ccda34 yoyo body 2
+name JETRADIO/PLAYER.AFS cc240c yoyo body 3
+name JETRADIO/PLAYER.AFS cc7a74 yoyo body 4
+name JETRADIO/PLAYER.AFS cc8c54 yoyo body 5
+name JETRADIO/PLAYER.AFS cb9708 yoyo extra

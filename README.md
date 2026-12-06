@@ -43,6 +43,8 @@ SDK
   object code only             0.0%  0 of 2417
   not done                     0.0%  0 of 2417
   no C form                    1.1%  an instruction or a register convention with no C form
+GAME ASSETS (EXTRA)                  
+  models named                 1.4%  94 of 6686 models: a name, or a named table or collection
 ```
 <!-- /progress -->
 
