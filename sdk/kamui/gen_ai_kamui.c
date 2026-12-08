@@ -114,7 +114,7 @@ int FUN_8c04fb90(void);
 int FUN_8c04fba8(void);
 int FUN_8c052a68(int);
 int FUN_8c05b4f4(int);
-int FUN_8c05b69c(int, int, int);
+int trick_name_show(int, int, int);
 int FUN_8c06c200(int);
 int FUN_8c06e4d0(int);
 int FUN_8c06e680(int, float);
@@ -264,7 +264,7 @@ int kmuiGetPassNum(int a4);
 int FUN_8c235168(int a4);
 int FUN_8c23537c(int a4);
 float FUN_8c01a4f8(int a4, float f4, float f5, float f6);
-int FUN_8c05b37c(int a4, int a5);
+int trick_name_show_grind(int a4, int a5);
 
 
 int kmBlankScreen(int a4)

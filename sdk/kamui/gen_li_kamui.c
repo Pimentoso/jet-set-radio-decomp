@@ -208,7 +208,7 @@ int FUN_8c0be07c(int, int, int, int);
 int FUN_8c0be7d8(int, int, int, float);
 int FUN_8c0c3cf4(int, float);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0c7b54(int, int, int);
 int FUN_8c0fc234(int);
 int FUN_8c1045cc(int);

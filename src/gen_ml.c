@@ -70,8 +70,8 @@ struct oE4_uint { char p[0xE4]; unsigned int v; };
 struct oEC_float { char p[0xEC]; float v; };
 struct oF8_uint { char p[0xF8]; unsigned int v; };
 int FUN_8c014650(int);
-int FUN_8c01bb54(int, int, float, float, float, float, float, float, float, float);
-float FUN_8c0208f8(int, int);
+int player_jump_start(int, int, float, float, float, float, float, float, float, float);
+float player_clip_frames(int, int);
 int FUN_8c03fde0(int, int, int);
 int FUN_8c042ed4(int, int, int);
 int FUN_8c052acc(int, int, float, float, float, float, float, float, float, float);
@@ -106,7 +106,7 @@ int mpdrv_dpf(int, ...);
 int mpdrv_set_dreq(int);
 int mpdrv_set_end_ns(void);
 int mpdrv_setcmd(int, int, int, int, int, int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int syCblCheckCableType(void);
 int pdVmsLcdIsReady(int a4);
 int FUN_8c099218(int a4);
@@ -148,7 +148,7 @@ void kdGetGunPosition(int a4, int a5);
 int FUN_8c0edc1c(int a4);
 int mpdrv_rootplay(int a4);
 int FUN_8c08da14(int a4, int a5, int a6, int a7);
-int FUN_8c01d944(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_wallride_situation_0_jump(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c0743bc(int a4);
 int FUN_8c284fa4(int a4, int a5);
 int FUN_8c28d800(void);
@@ -377,8 +377,8 @@ int FUN_8c0432b0(int a4)
     register int t0;
     register float t2;
 
-    t0 = njGetMatrix(a4, 0x5C);
-    t2 = FUN_8c0208f8(a4, (*(int *)((t0 + 0x8))));
+    t0 = player_action_record(a4, 0x5C);
+    t2 = player_clip_frames(a4, (*(int *)((t0 + 0x8))));
     FUN_8c03fde0(a4, (*(int *)((t0 + 0x8))), (int)t2);
     return 0x0;
 }
@@ -470,9 +470,9 @@ int FUN_8c08da14(int a4, int a5, int a6, int a7)
     return FUN_8c06fef8(((((struct o70_int *)(a4))->v)), a5);
 }
 
-int FUN_8c01d944(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int player_wallride_situation_0_jump(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
-    return FUN_8c01bb54(a4, 0x5, f4, f5, f6, f7, f8, f9, f10, f11);
+    return player_jump_start(a4, 0x5, f4, f5, f6, f7, f8, f9, f10, f11);
 }
 
 int FUN_8c0743bc(int a4)

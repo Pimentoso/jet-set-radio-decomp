@@ -193,7 +193,7 @@ int FUN_8c2805c4(int a4, int a5, int a6);
 int check_caps(int a4);
 int write_fat(int a4, int a5, int a6, int a7);
 float _in_ldexps(int a4, float f4);
-int FUN_8c03ccd0(int a4);
+int player_crash_fall_forward_hard_hurt_start(int a4);
 int FUN_8c03ce38(int a4, int a5, int a6, int a7);
 int FUN_8c05a508(int a4, int a5);
 int FUN_8c072a3c(int a4);

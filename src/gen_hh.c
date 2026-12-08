@@ -169,7 +169,7 @@ int FUN_8c04ea10(int, int);
 int FUN_8c04fbb4(int, int, int);
 int FUN_8c050128(int, int, float, float, float, float);
 int FUN_8c0506c8(int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c057e04(int);
 int FUN_8c0660a0(int);
 int FUN_8c066234(int);
@@ -1507,7 +1507,7 @@ int FUN_8c046a60(int a4)
         (((struct o6C_uint *)(a4))->v) = 0x0;
         t2 = (((struct o80_int *)(a4))->v);
         if (t2 != 0) {
-            t4 = FUN_8c0530c0((unsigned short)(*(short *)((t2 + 0x0))), 0x8C10ED7C);
+            t4 = int_list_contains((unsigned short)(*(short *)((t2 + 0x0))), 0x8C10ED7C);
             if (t4 != 0) {
                 t5 = *(int *)((t2 + 0xC));
                 t7 = *(int *)((t5 + 0x4));

@@ -46,7 +46,7 @@ struct oB8_float { char p[0xB8]; float v; };
 struct oC_float { char p[0xC]; float v; };
 struct oC0_float { char p[0xC0]; float v; };
 struct oDC_float { char p[0xDC]; float v; };
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 float FUN_8c104fbc(int, int);
 int FUN_8c24b4cc(int, int, int, int, int);
 float FUN_8c272f90(int);

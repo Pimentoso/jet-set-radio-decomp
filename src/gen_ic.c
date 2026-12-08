@@ -50,7 +50,7 @@ int FUN_8c029088(int, int);
 int FUN_8c0422ec(void);
 int FUN_8c0520fc(int);
 int FUN_8c052388(int, int, int, int);
-int FUN_8c06bf04(int, int);
+int player_ground_start(int, int);
 int FUN_8c0b3e84(int, int, int, int, int);
 int FUN_8c0b408c(int);
 int FUN_8c0b93c4(int, int, int, float);
@@ -409,7 +409,7 @@ int FUN_8c04319c(int a4, int a5, int a6, int a7)
         t10 = t6;
         if (t6 != 0) {
             (((struct oA4_uint *)(a4))->v) = 0x1;
-            return (FUN_8c06bf04(a4, 0x1));
+            return (player_ground_start(a4, 0x1));
         }
     } else {
         return t4;

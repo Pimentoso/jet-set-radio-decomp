@@ -184,7 +184,7 @@ extern void _builtin_ld_ext(float (*)[4]);
 extern void _builtin_set_imask(int);
 extern float _builtin_sqrtf(float);
 extern void _builtin_st_ext(float (*)[4]);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int _jtActionGet(int);
 int copy_device(void);
 int jtArcTan(float, float);
@@ -226,7 +226,7 @@ float FUN_8c27aa44(int a4);
 int FUN_8c27e10c(void);
 int FUN_8c052ea4(int a4, int a5);
 int kmSetUserClipLevelAdjust(int a4, int a5);
-int FUN_8c040680(int a4);
+int player_anim_skate(int a4);
 int sdModuleRefInit(void);
 float FUN_8c01a99c(int a4);
 int kmActivateFrameBuffer(int a4, int a5, int a6, int a7);
@@ -523,7 +523,7 @@ int FUN_8c052ea4(int a4, int a5)
 }
 
 
-int FUN_8c040680(int a4)
+int player_anim_skate(int a4)
 {
     register int t0;
     register int t1;
@@ -533,7 +533,7 @@ int FUN_8c040680(int a4)
     register float u2;
 
     if (((((struct o1CC_int *)(a4))->v)) != 0) {
-        t0 = _jtActionDelete(a4, 0x3A);
+        t0 = player_clip_motion(a4, 0x3A);
         u0 = (((struct o59C_float *)(a4))->v);
         u1 = u0;
         if (u0 > 2.14748365e+09f) {
@@ -541,14 +541,14 @@ int FUN_8c040680(int a4)
         }
         FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o594_int *)(a4))->v)), 0x0, t0, (int)u1);
     } else {
-        t0 = _jtActionDelete(a4, 0x5);
+        t0 = player_clip_motion(a4, 0x5);
         u0 = (((struct o59C_float *)(a4))->v);
         u1 = u0;
         if (u0 > 2.14748365e+09f) {
             u1 = (u0 + -4.2949673e+09f);
         }
         FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o588_int *)(a4))->v)), 0x0, t0, (int)u1);
-        t0 = _jtActionDelete(a4, 0x7);
+        t0 = player_clip_motion(a4, 0x7);
         u0 = (((struct o59C_float *)(a4))->v);
         u1 = u0;
         if (u0 > 2.14748365e+09f) {
@@ -572,13 +572,13 @@ int FUN_8c040680(int a4)
             u1 = u2;
         }
         u0 = (((struct o59C_float *)(a4))->v);
-        t2 = _jtActionDelete(a4, t1);
-        t1 = (_jtActionDelete(a4, t0));
+        t2 = player_clip_motion(a4, t1);
+        t1 = (player_clip_motion(a4, t0));
         FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), ((((struct o594_int *)(a4))->v)), 0x0, t2, t1, u0, u0, u1);
         u0 = (((struct o114_float *)(a4))->v);
         if (u0 > 0.0f) {
             t0 = (((struct o594_int *)(a4))->v);
-            t1 = (_jtActionDelete(a4, 0x8));
+            t1 = (player_clip_motion(a4, 0x8));
             FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), t0, 0x0, t0, t1, 0.0f, ((((struct o59C_float *)(a4))->v)), u0);
         }
         u0 = (((struct o1C8_float *)(a4))->v);

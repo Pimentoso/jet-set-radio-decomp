@@ -213,7 +213,7 @@ int FUN_8c277358(int a4, int a5);
 int mpdrv_make_rootdevicedata(int a4, int a5, int a6, int a7);
 int FUN_8c29b01e(int a4, int a5, int a6, int a7);
 int FUN_8c064ba8(int a4);
-int FUN_8c06bf04(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_ground_start(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int njCnkSimpleDrawObject(int a4, int a5, int a6, int a7, float f4);
 int kmGetTexture(int a4, int a5);
 int njRollCameraInterest(int a4, int a5);

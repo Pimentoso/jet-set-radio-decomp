@@ -203,14 +203,14 @@ struct oFC_float { char p[0xFC]; float v; };
 struct oFC_uint { char p[0xFC]; unsigned int v; };
 int EnemyLibSubAngle(int, int);
 int FUN_8c01a89c(int);
-int FUN_8c01bb54(int, int);
-int FUN_8c027888(int, int);
-float FUN_8c0278cc(int);
+int player_jump_start(int, int);
+int pad_pressed(int, int);
+float pad_analog_amount(int);
 int FUN_8c052a68(int);
 int FUN_8c052dbc(int);
 int FUN_8c052ea4(int, int);
-int FUN_8c0530c0(int, int);
-int FUN_8c06c248(int, int);
+int int_list_contains(int, int);
+int player_ground_control(int, int);
 int FUN_8c06def0(int, float, float);
 int FUN_8c06ed24(int, int, int);
 int FUN_8c08eb38(int);
@@ -301,7 +301,7 @@ int FUN_8c06d170(int a4)
     if (((((struct oF8_int *)(a4))->v)) == 6) {
         FUN_8c08eb38(a4);
     }
-    t8 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+    t8 = pad_analog_amount((*(int *)((a4 + 0x18))));
     if (t8 > 0.899999976f) {
         (((struct o884_uint *)(a4))->v) = 0x1;
         t11 = FUN_8c0b304c(((((struct o168_int *)(a4))->v)), ((((struct o8A0_int *)(a4))->v)));
@@ -315,20 +315,20 @@ int FUN_8c06d170(int a4)
         }
     }
     (((struct o8A0_uint *)(a4))->v) = ((((struct o168_int *)(a4))->v));
-    t29 = FUN_8c027888((*(int *)((a4 + 0x18))), 0x1);
+    t29 = pad_pressed((*(int *)((a4 + 0x18))), 0x1);
     if (t29 != 0) {
-        t31 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
+        t31 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
         if ((t31 != 0) && ((t32 = (((struct o8C_int *)(a4))->v), t33 = (((struct o174_int *)(a4))->v), t34 = (((struct o108_int *)(t32))->v), (int)t33 > (int)t34) && (u35 = (((struct oDC_float *)(a4))->v), u36 = (((struct o104_float *)(t32))->v), u35 > u36))) {
-            return (FUN_8c01bb54(a4, 0x3));
+            return (player_jump_start(a4, 0x3));
         } else {
-            return (FUN_8c01bb54(a4, 0x0));
+            return (player_jump_start(a4, 0x0));
         }
     } else {
-        t41 = FUN_8c027888((*(int *)((a4 + 0x18))), 0x8);
+        t41 = pad_pressed((*(int *)((a4 + 0x18))), 0x8);
         if (t41 != 0) {
-            t43 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+            t43 = pad_analog_amount((*(int *)((a4 + 0x18))));
             if ((t43 > 0.899999976f) && (t44 = (((struct o1CC_int *)(a4))->v), t44 == 0)) {
-                t46 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10E8E0);
+                t46 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10E8E0);
                 if ((t46 == 0) && (t47 = (((struct o110_int *)(a4))->v), t47 == 0)) {
                     (((struct o10C_uint *)(a4))->v) = ((((struct oE8_int *)(((((struct o88_int *)(a4))->v))))->v));
                     (((struct o110_uint *)(a4))->v) = ((((struct oE8_int *)(((((struct o88_int *)(a4))->v))))->v));
@@ -352,7 +352,7 @@ int FUN_8c06d170(int a4)
                 (((struct o78_uint *)(a4))->v) = 0x5;
             }
         } else {
-            FUN_8c06c248(a4, (*(int *)(((int)stk + 0))));
+            player_ground_control(a4, (*(int *)(((int)stk + 0))));
             (((struct o4E0_uint *)(a4))->v) = ((((struct o168_int *)(a4))->v));
             t94 = *(int *)(((a4 + 0xB8) + 0x4));
             (((struct o4E4_uint *)(a4))->v) = ((((struct oB8_int *)(a4))->v));

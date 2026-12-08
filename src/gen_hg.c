@@ -147,7 +147,7 @@ int FUN_8c013de0(int, int);
 int FUN_8c013e94(int, int);
 int FUN_8c01b370(int);
 int FUN_8c021010(int, float);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c0278f0(int);
 int FUN_8c028258(int);
 int FUN_8c02d310(int, int);
@@ -166,10 +166,10 @@ int FUN_8c04231c(void);
 int FUN_8c0429cc(int, float);
 int FUN_8c04ddcc(void);
 int FUN_8c052388(int, int, int, int);
-int FUN_8c052918(int);
-int FUN_8c0530c0(int, int);
+int player_ground_contact_event(int);
+int int_list_contains(int, int);
 int FUN_8c05b248(int);
-int FUN_8c05b4e8(int);
+int trick_name_show_turn(int);
 int FUN_8c05e0d4(int, int);
 int FUN_8c06d7e4(int);
 int FUN_8c06d840(int, int);
@@ -275,7 +275,7 @@ int thunk_FUN_8c06f830(void);
 int FUN_8c0cdc34(int a4);
 int FUN_8c08e35c(int a4);
 int FUN_8c0cccdc(int a4, int a5);
-float FUN_8c06bff0(int a4, int a5, int a6, int a7);
+float player_ground_state(int a4, int a5, int a6, int a7);
 int FUN_8c04b9fc(int a4, int a5, int a6, int a7);
 int FUN_8c05e3cc(int a4, int a5, int a6, int a7);
 int FUN_8c09b2f0(int a4);
@@ -514,7 +514,7 @@ int FUN_8c0cccdc(int a4, int a5)
     return 0xC0;
 }
 
-float FUN_8c06bff0(int a4, int a5, int a6, int a7)
+float player_ground_state(int a4, int a5, int a6, int a7)
 {
     int stk[2];
 
@@ -573,7 +573,7 @@ float FUN_8c06bff0(int a4, int a5, int a6, int a7)
     v0_7 = ((FUN_8c06d918(v0_0, v0_1, v0_2, v0_3)));
     goto L_8C06C180;
     L_8C06C094:;
-    v0_4 = FUN_8c052918(v0_0);
+    v0_4 = player_ground_contact_event(v0_0);
     v0_7 = *(int *)((((FUN_8c052388(v0_0, (((int)stk + 0) + 0x4), ((int)stk + 0), 0x1)) << 2) + 0x8C1B6298));
     v0_4 = (v0_4);
     v0_5 = (v0_7);
@@ -598,7 +598,7 @@ float FUN_8c06bff0(int a4, int a5, int a6, int a7)
     if (((int)v0_6 <= 0)) goto L_8C06C10C;
     *(unsigned int *)((v0_0 + v0_7)) = (v0_5 - 1);
     if (((*(int *)((v0_0 + v0_7))) != 0)) goto L_8C06C10C;
-    FUN_8c05b4e8(v0_0);
+    trick_name_show_turn(v0_0);
     L_8C06C10C:;
     v0_5 = (sbGamePlayerGraffitiCheck(v0_0)) == 0;
     if (v0_5) goto L_8C06C120;
@@ -606,12 +606,12 @@ float FUN_8c06bff0(int a4, int a5, int a6, int a7)
     L_8C06C130:;
     if ((((((struct o10C_int *)(v0_0))->v)) == 0)) goto L_8C06C174;
     if ((((((struct o108_int *)(v0_0))->v)) == 0)) goto L_8C06C16E;
-    w0_0 = FUN_8c0278cc((*(int *)((v0_0 + 0x18))));
+    w0_0 = pad_analog_amount((*(int *)((v0_0 + 0x18))));
     F0 = (w0_0);
     w0_1 = (0.899999976f);
     if ((!(w0_0 > 0.899999976f))) goto L_8C06C16E;
     if ((v0_4 != 8)) goto L_8C06C16E;
-    v0_1 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) != 0;
+    v0_1 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) != 0;
     if (v0_1) goto L_8C06C16E;
     (((struct o10C_uint *)(v0_0))->v) = (((((struct o10C_int *)(v0_0))->v)) - 1);
     L_8C06C174:;

@@ -43,7 +43,7 @@ struct oC4_int { char p[0xC4]; int v; };
 int FUN_8c01abe0(int);
 int FUN_8c02ece4(void);
 int FUN_8c0422d4(void);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c0534c4(int, int);
 int FUN_8c05e350(int);
 int FUN_8c06fba4(int, int);

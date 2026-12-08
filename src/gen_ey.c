@@ -82,8 +82,8 @@ struct oEC_float { char p[0xEC]; float v; };
 struct oF14_int { char p[0xF14]; int v; };
 struct oF14_uint { char p[0xF14]; unsigned int v; };
 int FUN_8c01b370(int);
-float FUN_8c0278cc(int);
-int FUN_8c0530c0(int, int);
+float pad_analog_amount(int);
+int int_list_contains(int, int);
 int FUN_8c0b6400(int, int, int, int);
 int FUN_8c0b6624(int, int, int, float);
 int FUN_8c0b6724(int, int, int, int, float);
@@ -329,7 +329,7 @@ float FUN_8c06caf0(int a4, int a5)
     float u5;
     register float u6;
 
-    u0 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+    u0 = pad_analog_amount((*(int *)((a4 + 0x18))));
     u1 = u0;
     if (0.0500000007f > u0) {
         u1 = 0.0f;
@@ -338,7 +338,7 @@ float FUN_8c06caf0(int a4, int a5)
     if (u1 > 0.899999976f) {
         u0 = 1.0f;
     }
-    t2 = (int)((unsigned int)((int)((unsigned int)t0 - (unsigned int)t0)) - ((((FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EBDC)) == 0)) ? 1u : 0u));
+    t2 = (int)((unsigned int)((int)((unsigned int)t0 - (unsigned int)t0)) - ((((int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EBDC)) == 0)) ? 1u : 0u));
     t0 = FUN_8c01b370(a4);
     if (t0 != 0) {
         if (((((struct o108_int *)(a4))->v)) != 0) {

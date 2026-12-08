@@ -111,7 +111,7 @@ struct oDC_float { char p[0xDC]; float v; };
 struct oF4_int { char p[0xF4]; int v; };
 int DECtoBCD(int);
 float FUN_8c013708(float);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c029088(void);
 int FUN_8c02be98(int, int, int);
 int FUN_8c04fb90(void);

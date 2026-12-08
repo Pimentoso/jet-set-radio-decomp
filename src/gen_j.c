@@ -64,10 +64,10 @@ int FUN_8c013bcc(int);
 int FUN_8c013e94(int, int);
 int FUN_8c01869c(void);
 int FUN_8c01a610(int);
-int FUN_8c01aee4(int, int);
-int FUN_8c01bfd4(int, int, float, float, float, float, float, float, float, float);
+int player_random(int, int);
+int player_jump_begin(int, int, float, float, float, float, float, float, float, float);
 int FUN_8c020f28(int);
-int FUN_8c027888(int, int);
+int pad_pressed(int, int);
 int FUN_8c035da8(int, int, int, int);
 int FUN_8c0390f4(int, int);
 int FUN_8c03919c(int, int);
@@ -82,9 +82,9 @@ int FUN_8c04dd5c(int, int);
 int FUN_8c05117c(int, int);
 int FUN_8c059af8(int);
 int FUN_8c059bd0(int);
-int FUN_8c05b3fc(int, int);
-int FUN_8c05b440(int, int);
-int FUN_8c05b488(int, int);
+int trick_name_show_air_first(int, int);
+int trick_name_show_air_last(int, int);
+int trick_name_show_air_last_180(int, int);
 int FUN_8c05d28c(int);
 int FUN_8c05dea0(int);
 int FUN_8c0613e4(void);
@@ -238,9 +238,9 @@ int ADXB_ExecOneWav(int a4);
 int ADXAMP_ExecServer(void);
 int FUN_8c29dbbc(void);
 void ADXSTM_Close(int a4, int a5, int a6, int a7);
-int FUN_8c02096c(int a4);
-int FUN_8c0209a0(int a4);
-int FUN_8c0209d4(int a4);
+int player_trick_pick_first(int a4);
+int player_trick_pick_last(int a4);
+int player_trick_pick_last_180(int a4);
 int FUN_8c021078(void);
 int FUN_8c021254(int a4);
 int FUN_8c021a60(int a4);
@@ -319,7 +319,7 @@ int adxf_AllocAdxFs(void);
 int FUN_8c235b70(int a4);
 int FUN_8c29aff8(int a4, int a5);
 int FUN_8c01b370(int a4);
-int njGetMatrix(int a4, int a5);
+int player_action_record(int a4, int a5);
 int FUN_8c020920(int a4);
 int FUN_8c021298(int a4);
 int FUN_8c02be74(int a4, int a5, int a6, int a7);
@@ -344,7 +344,7 @@ int FUN_8c069a1c(void);
 int FUN_8c069780(void);
 int FUN_8c06d8c8(int a4);
 int FUN_8c06fbf4(int a4);
-int FUN_8c01bb54(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_jump_start(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c0aafe8(int a4);
 int FUN_8c0ab014(int a4);
 int FUN_8c0a3fe0(int a4);
@@ -695,30 +695,30 @@ int FUN_8c0f6998(int a4, int a5)
 }
 
 
-int FUN_8c02096c(int a4)
+int player_trick_pick_first(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
-    FUN_8c05b3fc(a4, t0);
+    t0 = player_random(a4, 0x2);
+    trick_name_show_air_first(a4, t0);
     return (*(int *)(((t0 << 2) + 0x8C10E6A8)));
 }
 
-int FUN_8c0209a0(int a4)
+int player_trick_pick_last(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
-    FUN_8c05b440(a4, t0);
+    t0 = player_random(a4, 0x2);
+    trick_name_show_air_last(a4, t0);
     return (*(int *)(((t0 << 2) + 0x8C10E6B0)));
 }
 
-int FUN_8c0209d4(int a4)
+int player_trick_pick_last_180(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
-    FUN_8c05b488(a4, t0);
+    t0 = player_random(a4, 0x2);
+    trick_name_show_air_last_180(a4, t0);
     return (*(int *)(((t0 << 2) + 0x8C10E6B8)));
 }
 
@@ -1214,7 +1214,7 @@ int FUN_8c01b370(int a4)
     return t8;
 }
 
-int njGetMatrix(int a4, int a5)
+int player_action_record(int a4, int a5)
 {
     register int t1;
 
@@ -1230,7 +1230,7 @@ int FUN_8c020920(int a4)
     register int t5;
     register int t3;
 
-    t5 = (int)((unsigned int)((int)((unsigned int)t3 - (unsigned int)t3)) - (((((*(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C))) & 0x100) == 0)) ? 1u : 0u));
+    t5 = (int)((unsigned int)((int)((unsigned int)t3 - (unsigned int)t3)) - (((((*(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C))) & 0x100) == 0)) ? 1u : 0u));
     return (t5 + 0x1);
 }
 
@@ -1271,7 +1271,7 @@ int FUN_8c03c0d4(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
+    t0 = player_random(a4, 0x2);
     if (t0 != 0) {
         (((struct o78_uint *)(a4))->v) = 0x84;
     } else {
@@ -1685,10 +1685,10 @@ int FUN_8c06fbf4(int a4)
     return t4;
 }
 
-int FUN_8c01bb54(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int player_jump_start(int a4, int a5, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
     (((struct o70_uint *)(a4))->v) = 0x2;
-    FUN_8c01bfd4(a4, (*(int *)(((a5 << 2) + 0x8C10B8C0))), f4, f5, f6, f7, f8, f9, f10, f11);
+    player_jump_begin(a4, (*(int *)(((a5 << 2) + 0x8C10B8C0))), f4, f5, f6, f7, f8, f9, f10, f11);
     return (FUN_8c01a610(a4));
 }
 
@@ -2030,7 +2030,7 @@ int FUN_8c01b82c(int a4)
     register int t1;
     register int t2;
 
-    t1 = FUN_8c027888((*(int *)((a4 + 0x18))), 0x4);
+    t1 = pad_pressed((*(int *)((a4 + 0x18))), 0x4);
     t2 = t1;
     if (t1 != 0) {
         (((struct o84_uint *)(a4))->v) = 0x1;

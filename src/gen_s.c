@@ -155,7 +155,7 @@ int FUN_8c0c4304(float, float, float, float, float, float, float, float);
 int FUN_8c0c45d8(int, int, int, int, int, int, float, float, float);
 int FUN_8c0c4a40(void);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0c7e04(int, int);
 int FUN_8c0c8b1c(int, int);
 int FUN_8c0dcac0(int, int);
@@ -236,8 +236,8 @@ int vmsfs_c_setfunc(int, int);
 int vmsfs_c_setparam(int, int, int, int, int, int, int);
 int vmsfs_c_settime(int, int);
 void FUN_8c0135ae(int a4, int a5, int a6, int a7);
-int FUN_8c03cb94(int a4);
-int FUN_8c03cdac(int a4);
+int player_crash_fall_forward_start(int a4);
+int player_crash_fall_forward_hard_side_start(int a4);
 int FUN_8c043484(int a4, int a5, int a6);
 int FUN_8c04c7b8(int a4, float f4);
 int FUN_8c06e60c(int a4, int a5, int a6, int a7);
@@ -258,7 +258,7 @@ int FUN_8c0b9050(void);
 int FUN_8c0c3d08(int a4);
 int FUN_8c0c3d80(int a4);
 int FUN_8c0c3df8(int a4);
-int FUN_8c0c8918(int a4, int a5, int a6, int a7, int a8);
+int motion_relocate_table(int a4, int a5, int a6, int a7, int a8);
 int FUN_8c0ca810(int a4, float f4, float f5);
 int FUN_8c0cffa8(int a4);
 int FUN_8c0de95c(int a4, float f4, float f5, float f6);
@@ -349,7 +349,7 @@ void FUN_8c0135ae(int a4, int a5, int a6, int a7)
     }
 }
 
-int FUN_8c03cb94(int a4)
+int player_crash_fall_forward_start(int a4)
 {
     (((struct o70_uint *)(a4))->v) = 0x6;
     (((struct o80_uint *)(a4))->v) = 0x0;
@@ -363,7 +363,7 @@ int FUN_8c03cb94(int a4)
     return (FUN_8c0e6e94(a4));
 }
 
-int FUN_8c03cdac(int a4)
+int player_crash_fall_forward_hard_side_start(int a4)
 {
     (((struct o70_uint *)(a4))->v) = 0x6;
     (((struct o80_uint *)(a4))->v) = 0x0;
@@ -861,7 +861,7 @@ int FUN_8c0c3df8(int a4)
     return 0x0;
 }
 
-int FUN_8c0c8918(int a4, int a5, int a6, int a7, int a8)
+int motion_relocate_table(int a4, int a5, int a6, int a7, int a8)
 {
     register int t0;
     register int t1;
@@ -889,7 +889,7 @@ int FUN_8c0c8918(int a4, int a5, int a6, int a7, int a8)
                 t2 = a6;
                 t1 = t4;
                 t0 = a4;
-                FUN_8c0c7b20(t0, t1, t2, t3);
+                motion_relocate(t0, t1, t2, t3);
             } else {
                 t11 = t0;
                 t12 = t1;

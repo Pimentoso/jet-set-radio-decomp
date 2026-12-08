@@ -74,9 +74,9 @@ struct oE0_ushort { char p[0xE0]; unsigned short v; };
 struct oE4_ushort { char p[0xE4]; unsigned short v; };
 struct oE8_int { char p[0xE8]; int v; };
 int ADXPD_ExecHndl(int);
-int FUN_8c01d81c(int);
+int player_wallride_start(int);
 int FUN_8c031150(void);
-int FUN_8c03ca24(int);
+int player_crash_slip_start(int);
 int FUN_8c05d118(int);
 int FUN_8c05d350(int);
 int FUN_8c06b218(int, int, int, int, int, int, int, int, int, int, int, float);
@@ -551,7 +551,7 @@ int FUN_8c01d76c(int a4)
 {
     FUN_8c05d118(a4);
     FUN_8c05d350(a4);
-    return (FUN_8c03ca24(a4));
+    return (player_crash_slip_start(a4));
 }
 
 int FUN_8c09a630(int a4)
@@ -621,7 +621,7 @@ int FUN_8c028ffc(void)
 
 int FUN_8c06d5bc(int a4)
 {
-    return FUN_8c01d81c(a4);
+    return player_wallride_start(a4);
 }
 
 

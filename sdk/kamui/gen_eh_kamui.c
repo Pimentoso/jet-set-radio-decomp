@@ -99,7 +99,7 @@ int EnemyLibCalcAngle(int, int, int);
 float FUN_8c013668(float);
 float FUN_8c013708(float);
 int FUN_8c01b370(int);
-int FUN_8c027888(int, int);
+int pad_pressed(int, int);
 int FUN_8c03b06c(int, int);
 int FUN_8c03b0cc(int, int);
 int FUN_8c03b12c(int, int);

@@ -102,7 +102,7 @@ struct oF4_int { char p[0xF4]; int v; };
 int ADXSTM_GetCurOfst(int, int);
 int ADXT_Stop(int, int, int, int);
 int FUN_8c01abe0(int);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c02d5bc(int);
 int FUN_8c02f7d8(int);
 int FUN_8c031374(int);

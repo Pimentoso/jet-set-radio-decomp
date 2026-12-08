@@ -151,13 +151,13 @@ int FUN_8c013ca8(int, int);
 int FUN_8c01a4f8(int, float, float, float);
 int FUN_8c01a95c(int);
 int FUN_8c01b370(int);
-int FUN_8c01bc30(int, int, int, float);
-float FUN_8c0278cc(int);
+int player_jump_shape(int, int, int, float);
+float pad_analog_amount(int);
 int FUN_8c043484(int, int, int);
 int FUN_8c043510(int, int, int);
 int FUN_8c043584(int, int, int);
 int FUN_8c0435f8(int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c055dec(int, float, float, float);
 int FUN_8c055e68(int, int, int);
 int FUN_8c056084(int);
@@ -483,7 +483,7 @@ int FUN_8c0534c4(int a4, int a5, float f4, float f5, float f6, float f7, float f
     t54 = (*(int *)((a4 + 0x4)));
     *(int *)((int)stk + 4) = t54;
     FUN_8c0b6d34(((((struct o408_int *)(a4))->v)), (((int)stk + 12) + 0x1C), (*(int *)(((int)stk + 12))), (a4 + 0x40C), t54, t52);
-    t59 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10ECC0);
+    t59 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10ECC0);
     if (t59 == 0) {
         (((struct o484_uint *)(a4))->v) = 0x0;
         (((struct o488_uint *)(a4))->v) = 0x0;

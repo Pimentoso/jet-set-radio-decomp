@@ -111,7 +111,7 @@ struct oDC_float { char p[0xDC]; float v; };
 struct oF4_int { char p[0xF4]; int v; };
 int DECtoBCD(int);
 float FUN_8c013708(float);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c029088(void);
 int FUN_8c02be98(int, int, int);
 int FUN_8c04fb90(void);
@@ -600,7 +600,7 @@ int FUN_8c03bf10(int a4)
             break;
         }
     }
-    (((struct o78_uint *)(a4))->v) = (*(int *)(((*(int *)(((((((struct o2AC_int *)(a4))->v)) << 2) + 0x8C17F974))) + ((*(int *)((((FUN_8c01aee4(a4, t6)) << 2) + ((int)stk + 0)))) << 2))));
+    (((struct o78_uint *)(a4))->v) = (*(int *)(((*(int *)(((((((struct o2AC_int *)(a4))->v)) << 2) + 0x8C17F974))) + ((*(int *)((((player_random(a4, t6)) << 2) + ((int)stk + 0)))) << 2))));
     return 0x78;
 }
 

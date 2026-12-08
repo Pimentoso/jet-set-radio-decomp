@@ -122,7 +122,7 @@ int ADXT_Pause(int, int, int, int, int, int, int);
 int ADXT_Stop(int);
 int EnemyLibCalcAngle(int, int, int, float);
 int FUN_8c01a95c(int);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c03c9e8(void);
 int FUN_8c06dbb0(void);
 int FUN_8c06f82c(void);
@@ -168,7 +168,7 @@ int SJMEM_Init(void);
 int SetObjCarStop(int, int, int, int, int, int, int, int, int, int, int, int);
 extern void _builtin_ld_ext(float (*)[4]);
 extern void _builtin_st_ext(float (*)[4]);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int _jtActionGet(int);
 int _jtActionSetInit(int, int, int, int, int, int, int, int, int);
 int buIsFormat(int);
@@ -193,7 +193,7 @@ int thunk_mwRnaInit(void);
 int mwRnaLockCs(int);
 int mwRnaUnlockCs(int);
 float njDistanceL2PL(int, int, int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njMultiMatrix(int, int);
 int njRotateXYZ(int, int, int, int);
 int njTranslateEx(int);
@@ -239,7 +239,7 @@ int ADXB_Create(int a4, int a5, int a6, int a7);
 int FUN_8c01bf30(int a4);
 float FUN_8c01ccc4(int a4);
 int FUN_8c03c3f0(int a4, int a5, int a6, int a7, int a8);
-int FUN_8c03fe54(int a4);
+int player_anim_single(int a4);
 int FUN_8c056d20(int a4, int a5);
 int FUN_8c0a9344(int a4);
 int FUN_8c0c6f20(int a4, int a5, int a6, int a7, int a8, int a9);
@@ -797,7 +797,7 @@ float FUN_8c01ccc4(int a4)
     register float u0;
     register float u1;
 
-    u0 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+    u0 = pad_analog_amount((*(int *)((a4 + 0x18))));
     u1 = u0;
     if (u0 > 0.5f) {
         t0 = FUN_8c01a95c(a4);
@@ -881,18 +881,18 @@ int FUN_8c03c3f0(int a4, int a5, int a6, int a7, int a8)
     return t1;
 }
 
-int FUN_8c03fe54(int a4)
+int player_anim_single(int a4)
 {
     register int t0;
     register int t1;
     register float u0;
     register float u1;
 
-    t0 = *(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x8));
-    t1 = _jtActionDelete(a4, t0);
-    u0 = (((struct o4_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v);
+    t0 = *(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x8));
+    t1 = player_clip_motion(a4, t0);
+    u0 = (((struct o4_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v);
     FUN_8c0be7d8(t1, (a4 + 0x59C), 0x0, u0);
-    t1 = _jtActionDelete(a4, t0);
+    t1 = player_clip_motion(a4, t0);
     u0 = (((struct o59C_float *)(a4))->v);
     u1 = u0;
     if (u0 > 2.14748365e+09f) {
@@ -1032,14 +1032,14 @@ int FUN_8c040a30(int a4)
     if (0.555555582f > u0) {
         u1 = 1.20000005f;
     }
-    t0 = _jtActionDelete(a4, 0x5C);
+    t0 = player_clip_motion(a4, 0x5C);
     u0 = (((struct o59C_float *)(a4))->v);
     u2 = u0;
     if (u0 > 2.14748365e+09f) {
         u2 = (u0 + -4.2949673e+09f);
     }
     FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o57C_int *)(a4))->v)), 0x0, t0, (int)u2);
-    t0 = _jtActionDelete(a4, 0x5C);
+    t0 = player_clip_motion(a4, 0x5C);
     FUN_8c0be7d8(t0, (a4 + 0x59C), 0x0, u1);
     (((struct o5B8_uint *)(a4))->v) = 0xFFFFFFFF;
     (((struct o5BC_uint *)(a4))->v) = 0x0;

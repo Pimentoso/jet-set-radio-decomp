@@ -125,11 +125,11 @@ int ADXF_LoadPartition(int, int, int, int);
 int ADX_GetCoefficient(int, int, int, int);
 int FUN_8c013c98(int, int);
 int FUN_8c01a95c(int);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c02d5bc(int);
 int FUN_8c02d698(int);
 int FUN_8c052a68(int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c05b4f4(int);
 int FUN_8c06c200(int);
 int FUN_8c075130(int);
@@ -217,7 +217,7 @@ int FUN_8c0ca33c(int a4, int a5, int a6);
 int kdSetGetConditionEx(int a4, int a5, int a6);
 int BupSave(int a4, int a5, int a6, int a7, int a8);
 int FUN_8c035d08(int a4, int a5, int a6);
-int FUN_8c03ca24(int a4);
+int player_crash_slip_start(int a4);
 int FUN_8c03543c(int a4);
 int FUN_8c051bf0(int a4, int a5, int a6);
 float FUN_8c072af8(int a4, float f4);
@@ -396,7 +396,7 @@ int FUN_8c035d08(int a4, int a5, int a6)
     return t6;
 }
 
-int FUN_8c03ca24(int a4)
+int player_crash_slip_start(int a4)
 {
     register float u4;
     register int t8;
@@ -410,7 +410,7 @@ int FUN_8c03ca24(int a4)
     FUN_8c06c200(a4);
     FUN_8c052a68(a4);
     (((struct o6C_uint *)(a4))->v) = 0x8C03D724;
-    t8 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
+    t8 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
     if (t8 != 0) {
         (((struct o78_uint *)(a4))->v) = 0x53;
     } else {
@@ -1438,7 +1438,7 @@ float FUN_8c01cbb4(int a4)
     register float u0;
     register float u1;
 
-    u0 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+    u0 = pad_analog_amount((*(int *)((a4 + 0x18))));
     u1 = u0;
     if (u0 > 0.5f) {
         t0 = FUN_8c01a95c(a4);
@@ -1473,7 +1473,7 @@ float FUN_8c01cc3c(int a4)
     register float u0;
     register float u1;
 
-    u0 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+    u0 = pad_analog_amount((*(int *)((a4 + 0x18))));
     u1 = u0;
     if (u0 > 0.5f) {
         t0 = FUN_8c01a95c(a4);

@@ -66,7 +66,7 @@ int njSetView(int);
 int njTranslate(int, float, float, float);
 int FUN_8c0332c0(int a4, int a5);
 int FUN_8c0f6c3c(int a4, int a5, int a6, int a7);
-float FUN_8c05b69c(int a4, int a5, int a6);
+float trick_name_show(int a4, int a5, int a6);
 int FUN_8c0c5114(int a4, int a5, int a6, int a7);
 int FUN_8c0e6f9c(int a4);
 int FUN_8c037d34(int a4, int a5, int a6, int a7, int a8, int a9, int a10, float f4);
@@ -171,7 +171,7 @@ int FUN_8c0332c0(int a4, int a5)
 }
 
 
-float FUN_8c05b69c(int a4, int a5, int a6)
+float trick_name_show(int a4, int a5, int a6)
 {
     int t0;
     int t1;

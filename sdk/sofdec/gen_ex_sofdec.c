@@ -73,7 +73,7 @@ struct oC_float { char p[0xC]; float v; };
 int EnemyLibCalcAngle(int, int, int);
 float FUN_8c0139ec(float, float);
 int FUN_8c013e94(int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c0959a4(int);
 float FUN_8c104968(int, int);
 float FUN_8c104fbc(int, int);

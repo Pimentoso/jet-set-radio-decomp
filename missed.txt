@@ -151,7 +151,7 @@
 8c01a3b4  after FUN_8c018f94             pointed to from 8c019ca8
 8c01a450  after FUN_8c018f94             pointed to from 8c019cac
 8c01b62c  after FUN_8c01b51c             function start; pointed to from 8c0196e4
-8c01bb84  after FUN_8c01bb54             function start; pointed to from 8c01cb10
+8c01bb84  after player_jump_start             function start; pointed to from 8c01cb10
 8c01bd70  after FUN_8c01bcfc             function start; pointed to from 8c01d750; pointed to from 8c01d958
 8c01be00  after FUN_8c01bcfc             pointed to from 8c01bdec
 8c01be04  after FUN_8c01bcfc             pointed to from 8c01bdf0
@@ -182,8 +182,8 @@
 8c01e15c  after FUN_8c01da84             function start; pointed to from 8c01e130
 8c01e1f8  after FUN_8c01da84             function start; pointed to from 8c01e12c
 8c01e314  after FUN_8c01e21c             function start; pointed to from 8c01e134
-8c020a08  after FUN_8c0209d4             function start; pointed to from 8c01d768; pointed to from 8c01da0c; pointed to from 8c06d5d0
-8c020b1c  after FUN_8c0209d4             pointed to from 8c020ae0
+8c020a08  after player_trick_pick_last_180             function start; pointed to from 8c01d768; pointed to from 8c01da0c; pointed to from 8c06d5d0
+8c020b1c  after player_trick_pick_last_180             pointed to from 8c020ae0
 8c020d50  after FUN_8c020be4             pointed to from 8c10e724
 8c020d5c  after FUN_8c020be4             pointed to from 8c10e704
 8c020d68  after FUN_8c020be4             function start; pointed to from 8c10e750
@@ -1020,19 +1020,19 @@
 8c05afd4  after thunk_FUN_8c0c88e4       function start; pointed to from 8c049404
 8c05b004  after thunk_FUN_8c0c88e4       function start; pointed to from 8c049410
 8c05b1d4  after thunk_FUN_8c0c88e4       function start; pointed to from 8c04940c; pointed to from 8c05b378
-8c05b8e0  after FUN_8c05b69c             pointed to from 8c05b680; pointed to from 8c05b864
-8c05b9c4  after FUN_8c05b69c             pointed to from 8c05b67c; pointed to from 8c05b860
-8c05bafa  after FUN_8c05b69c             pointed to from 8c05bac0
-8c05bb1c  after FUN_8c05b69c             pointed to from 8c05bac4; pointed to from 8c05bac8
-8c05bb3e  after FUN_8c05b69c             pointed to from 8c05bad4
-8c05bb60  after FUN_8c05b69c             pointed to from 8c05bacc
-8c05bb82  after FUN_8c05b69c             pointed to from 8c05bad0
-8c05bbec  after FUN_8c05b69c             pointed to from 8c05b888
-8c05bd08  after FUN_8c05b69c             pointed to from 8c05b68c
-8c05bd7c  after FUN_8c05b69c             pointed to from 8c05b694
-8c05bea8  after FUN_8c05b69c             pointed to from 8c015eec
-8c05bf3c  after FUN_8c05b69c             pointed to from 8c015ef4
-8c05c004  after FUN_8c05b69c             pointed to from 8c015ef0
+8c05b8e0  after trick_name_show             pointed to from 8c05b680; pointed to from 8c05b864
+8c05b9c4  after trick_name_show             pointed to from 8c05b67c; pointed to from 8c05b860
+8c05bafa  after trick_name_show             pointed to from 8c05bac0
+8c05bb1c  after trick_name_show             pointed to from 8c05bac4; pointed to from 8c05bac8
+8c05bb3e  after trick_name_show             pointed to from 8c05bad4
+8c05bb60  after trick_name_show             pointed to from 8c05bacc
+8c05bb82  after trick_name_show             pointed to from 8c05bad0
+8c05bbec  after trick_name_show             pointed to from 8c05b888
+8c05bd08  after trick_name_show             pointed to from 8c05b68c
+8c05bd7c  after trick_name_show             pointed to from 8c05b694
+8c05bea8  after trick_name_show             pointed to from 8c015eec
+8c05bf3c  after trick_name_show             pointed to from 8c015ef4
+8c05c004  after trick_name_show             pointed to from 8c015ef0
 8c05c0f0  after FUN_8c05c090             pointed to from 8c030704
 8c05c0f4  after FUN_8c05c090             pointed to from 8c030710
 8c05c0f8  after FUN_8c05c090             pointed to from 8c030728
@@ -1166,28 +1166,28 @@
 8c06be14  after FUN_8c06bca0             pointed to from 8c06be08
 8c06be48  after FUN_8c06bca0             pointed to from 8c06be04
 8c06be4c  after FUN_8c06bca0             function start; pointed to from 8c06be0c
-8c06bff0  after FUN_8c06bf04             function start; pointed to from 8c06bfc4
-8c06cefc  after FUN_8c06cdf8             pointed to from 8c1b6270
-8c06cf20  after FUN_8c06cdf8             pointed to from 8c1b6274
-8c06cf44  after FUN_8c06cdf8             pointed to from 8c1b6278
-8c06cf6c  after FUN_8c06cdf8             pointed to from 8c1b627c
-8c06cf94  after FUN_8c06cdf8             pointed to from 8c1b6280
-8c06cfbc  after FUN_8c06cdf8             pointed to from 8c1b6284
-8c06cfec  after FUN_8c06cdf8             pointed to from 8c1b6288
-8c06d01c  after FUN_8c06cdf8             pointed to from 8c1b628c
-8c06d044  after FUN_8c06cdf8             pointed to from 8c1b6290
-8c06d06c  after FUN_8c06cdf8             pointed to from 8c1b6294
-8c06d0cc  after FUN_8c06cdf8             pointed to from 8c1b62c4; pointed to from 8c1b62c8; pointed to from 8c1b62cc; pointed to from 8c1b62
-8c06d170  after FUN_8c06cdf8             pointed to from 8c1b62e4
-8c06d3c4  after FUN_8c06cdf8             pointed to from 8c1b62e8
-8c06d444  after FUN_8c06cdf8             pointed to from 8c1b62ec
-8c06d500  after FUN_8c06cdf8             pointed to from 8c1b62f0
-8c06d5d4  after FUN_8c06cdf8             pointed to from 8c1b62f4
-8c06d600  after FUN_8c06cdf8             pointed to from 8c1b62f8
-8c06d62c  after FUN_8c06cdf8             pointed to from 8c1b62fc
-8c06d6dc  after FUN_8c06cdf8             pointed to from 8c1b6300
-8c06d708  after FUN_8c06cdf8             pointed to from 8c1b6304
-8c06d734  after FUN_8c06cdf8             pointed to from 8c1b6308
+8c06bff0  after player_ground_start             function start; pointed to from 8c06bfc4
+8c06cefc  after player_brake_start             pointed to from 8c1b6270
+8c06cf20  after player_brake_start             pointed to from 8c1b6274
+8c06cf44  after player_brake_start             pointed to from 8c1b6278
+8c06cf6c  after player_brake_start             pointed to from 8c1b627c
+8c06cf94  after player_brake_start             pointed to from 8c1b6280
+8c06cfbc  after player_brake_start             pointed to from 8c1b6284
+8c06cfec  after player_brake_start             pointed to from 8c1b6288
+8c06d01c  after player_brake_start             pointed to from 8c1b628c
+8c06d044  after player_brake_start             pointed to from 8c1b6290
+8c06d06c  after player_brake_start             pointed to from 8c1b6294
+8c06d0cc  after player_brake_start             pointed to from 8c1b62c4; pointed to from 8c1b62c8; pointed to from 8c1b62cc; pointed to from 8c1b62
+8c06d170  after player_brake_start             pointed to from 8c1b62e4
+8c06d3c4  after player_brake_start             pointed to from 8c1b62e8
+8c06d444  after player_brake_start             pointed to from 8c1b62ec
+8c06d500  after player_brake_start             pointed to from 8c1b62f0
+8c06d5d4  after player_brake_start             pointed to from 8c1b62f4
+8c06d600  after player_brake_start             pointed to from 8c1b62f8
+8c06d62c  after player_brake_start             pointed to from 8c1b62fc
+8c06d6dc  after player_brake_start             pointed to from 8c1b6300
+8c06d708  after player_brake_start             pointed to from 8c1b6304
+8c06d734  after player_brake_start             pointed to from 8c1b6308
 8c06d90c  after FUN_8c06d8f4             pointed to from 8c06d8f0
 8c06dacc  after FUN_8c06daa0             pointed to from 8c06db14
 8c06dae4  after FUN_8c06daa0             pointed to from 8c06d9ec

@@ -60,7 +60,7 @@ int FUN_8c0b12a8(int a4, int a5, int a6);
 int FUN_8c0b1324(int a4, int a5, int a6);
 int FUN_8c0b3c74(void);
 int FUN_8c0529c8(int a4);
-int FUN_8c052998(int a4);
+int player_air_contact_event(int a4);
 int FUN_8c0c9324(void);
 int FUN_8c0cd380(int a4);
 int FUN_8c0cccb0(int a4);

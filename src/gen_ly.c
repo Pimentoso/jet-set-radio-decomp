@@ -62,11 +62,11 @@ struct oFD8_int { char p[0xFD8]; int v; };
 struct oFD8_uint { char p[0xFD8]; unsigned int v; };
 struct oFDC_int { char p[0xFDC]; int v; };
 struct oFDC_uint { char p[0xFDC]; unsigned int v; };
-int FUN_8c01bc30(int, int, int, float);
+int player_jump_shape(int, int, int, float);
 int FUN_8c01bd70(int, int);
-float FUN_8c0208f8(int, int);
+float player_clip_frames(int, int);
 int FUN_8c031150(void);
-int FUN_8c03ccd0(int);
+int player_crash_fall_forward_hard_hurt_start(int);
 int FUN_8c03ce38(int);
 int FUN_8c03dd5c(void);
 int FUN_8c03fde0(int, int, int);
@@ -100,7 +100,7 @@ int kdDevGetFD(int, int);
 int game_memset(int, int, int);
 int mpdrv_dpf(int, ...);
 int mpdrv_set_arctrl_ns(int, int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetBackColor(int, int, int);
 int pdVibMxIsReady(int);
 int pdVibStart(int, int, int);
@@ -164,7 +164,7 @@ int FUN_8c03d470(int a4)
     (((struct o1DC_uint *)(a4))->v) = 0x1;
     t0 = (((struct o8C_int *)(a4))->v);
     t1 = (((struct oF8_int *)(t0))->v);
-    FUN_8c01bc30(a4, ((unsigned int)t1 >> 1), ((unsigned int)t1 >> 1), ((((struct oF4_float *)(t0))->v)));
+    player_jump_shape(a4, ((unsigned int)t1 >> 1), ((unsigned int)t1 >> 1), ((((struct oF4_float *)(t0))->v)));
     (((struct o1F8_uint *)(a4))->v) = 0x0;
     FUN_8c052acc(a4, 0x0);
     (((struct o6C_uint *)(a4))->v) = 0x8C03D7B0;
@@ -293,8 +293,8 @@ int FUN_8c0431fc(int a4)
     register int t0;
     register float t2;
 
-    t0 = njGetMatrix(a4, 0x5F);
-    t2 = FUN_8c0208f8(a4, (*(int *)((t0 + 0x8))));
+    t0 = player_action_record(a4, 0x5F);
+    t2 = player_clip_frames(a4, (*(int *)((t0 + 0x8))));
     FUN_8c03fde0(a4, (*(int *)((t0 + 0x8))), (int)t2);
     return 0x0;
 }
@@ -327,7 +327,7 @@ int FUN_8c01d7f0(int a4)
 {
     FUN_8c05d118(a4);
     FUN_8c05d390(a4);
-    return (FUN_8c03ccd0(a4));
+    return (player_crash_fall_forward_hard_hurt_start(a4));
 }
 
 

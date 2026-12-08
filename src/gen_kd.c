@@ -56,11 +56,11 @@ struct oD0_uint { char p[0xD0]; unsigned int v; };
 struct oDC_float { char p[0xDC]; float v; };
 struct oE0_int { char p[0xE0]; int v; };
 struct oFAC_uint { char p[0xFAC]; unsigned int v; };
-int FUN_8c01bb54(int, int, float, float, float, float, float, float, float, float);
-float FUN_8c0208f8(int, int);
+int player_jump_start(int, int, float, float, float, float, float, float, float, float);
+float player_clip_frames(int, int);
 int FUN_8c020920(int);
 int FUN_8c02c054(int, int, int);
-int FUN_8c03ca24(int);
+int player_crash_slip_start(int);
 int FUN_8c03fde0(int, int, int);
 int FUN_8c042ed4(int, int, int);
 int FUN_8c052acc(int, int);
@@ -89,7 +89,7 @@ int kdSetDriverMode(int, int);
 int mpdrv_get_deviceinfo(int);
 int mpdrv_set_dreset(int);
 int mpdrv_set_hreset_ns(int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetBackColor(int, int, int);
 int syFree(int);
 int syHwCacheFinish(void);
@@ -131,7 +131,7 @@ int pdGetPeripheral(int a4);
 int FUN_8c0f4480(void);
 int mpdrv_gunmode(int a4);
 int FUN_8c0edbc0(int a4);
-int FUN_8c01d95c(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_wallride_leave_jump(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c089b88(int a4);
 int gdFsInit(int a4, int a5, int a6, int a7);
 void FUN_8c29ae34(int a4);
@@ -298,8 +298,8 @@ int FUN_8c043328(int a4)
     register int t0;
     register float t2;
 
-    t0 = njGetMatrix(a4, 0x5E);
-    t2 = FUN_8c0208f8(a4, (*(int *)((t0 + 0x8))));
+    t0 = player_action_record(a4, 0x5E);
+    t2 = player_clip_frames(a4, (*(int *)((t0 + 0x8))));
     FUN_8c03fde0(a4, (*(int *)((t0 + 0x8))), (int)t2);
     return 0x0;
 }
@@ -418,7 +418,7 @@ int FUN_8c0ed128(int a4)
 
 int FUN_8c043378(int a4)
 {
-    FUN_8c03ca24(a4);
+    player_crash_slip_start(a4);
     return 0x1;
 }
 
@@ -435,9 +435,9 @@ int FUN_8c0edbc0(int a4)
     return 0x7D;
 }
 
-int FUN_8c01d95c(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int player_wallride_leave_jump(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
-    return FUN_8c01bb54(a4, 0x7, f4, f5, f6, f7, f8, f9, f10, f11);
+    return player_jump_start(a4, 0x7, f4, f5, f6, f7, f8, f9, f10, f11);
 }
 
 int FUN_8c089b88(int a4)

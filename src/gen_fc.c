@@ -21,11 +21,11 @@ struct o88_int { char p[0x88]; int v; };
 int FUN_8c0c7b00(int, int, int);
 int FUN_8c0c7b54(int, int, int);
 int FUN_8c0c7b68(int, int, int);
-int FUN_8c0c8918(int, int, int, int, int);
+int motion_relocate_table(int, int, int, int, int);
 int FUN_8c0c897c(int, int, int);
-int FUN_8c0c802c(int a4);
+int player_file_relocate(int a4);
 
-int FUN_8c0c802c(int a4)
+int player_file_relocate(int a4)
 {
 
     register int v0_2;
@@ -235,13 +235,13 @@ int FUN_8c0c802c(int a4)
     goto L_8C0C8140;
     L_8C0C80EC:;
     if ((v0_5 == 0)) goto L_8C0C8108;
-    FUN_8c0c8918(v0_5, (v0_4 + v0_0), 0x0, v0_0, 0x3);
+    motion_relocate_table(v0_5, (v0_4 + v0_0), 0x0, v0_0, 0x3);
     goto L_8C0C8140;
     L_8C0C8108:;
     goto L_8C0C8108;
     L_8C0C80C8:;
     if ((v0_6 == 0)) goto L_8C0C80E8;
-    FUN_8c0c8918(v0_6, (v0_4 + v0_0), 0x0, v0_0, 0xB0);
+    motion_relocate_table(v0_6, (v0_4 + v0_0), 0x0, v0_0, 0xB0);
     goto L_8C0C8140;
     L_8C0C80E8:;
     goto L_8C0C80E8;

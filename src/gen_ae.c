@@ -105,7 +105,7 @@ struct oDC_float { char p[0xDC]; float v; };
 struct oF4_int { char p[0xF4]; int v; };
 struct oF4_uint { char p[0xF4]; unsigned int v; };
 int EnemyLibCalcAngle(int, int, int);
-int FUN_8c01bb54(int, int);
+int player_jump_start(int, int);
 int FUN_8c04137c(int);
 int FUN_8c0422e0(void);
 int FUN_8c0422f8(void);
@@ -114,7 +114,7 @@ int FUN_8c042ed4(int, int, int);
 int FUN_8c043484(int, int, int);
 int FUN_8c052a68(int);
 int FUN_8c05b4f4(int);
-int FUN_8c06bf04(int, int);
+int player_ground_start(int, int);
 int FUN_8c06c200(int);
 int FUN_8c06e4d0(int);
 int FUN_8c06e60c(int, int, int, int);
@@ -196,7 +196,7 @@ int syChainAddHandler(int, int, int, int);
 int vmsfs_write_retry(int, int, int);
 float FUN_8c01a580(int a4, int a5, float f4);
 int FUN_8c03975c(int a4);
-int FUN_8c03cad8(int a4);
+int player_crash_fall_backward_start(int a4);
 int FUN_8c05a3a0(int a4, int a5);
 float FUN_8c08b46c(int a4);
 int FUN_8c0a9208(int a4, int a5, int a6, int a7);
@@ -212,7 +212,7 @@ int FUN_8c24bbbc(int a4);
 float FUN_8c27b7f6(int a4, int a5);
 void syG2DmaEndIntrruptHandler(int a4, int a5, int a6, int a7);
 int FUN_8c02d738(int a4);
-int FUN_8c03cc20(int a4);
+int player_crash_fall_forward_hard_start(int a4);
 int FUN_8c08147c(int a4);
 int FUN_8c08e928(int a4);
 int FUN_8c09643c(int a4, int a5, int a6);
@@ -343,7 +343,7 @@ int FUN_8c03975c(int a4)
     return t1;
 }
 
-int FUN_8c03cad8(int a4)
+int player_crash_fall_backward_start(int a4)
 {
     register float u4;
 
@@ -479,9 +479,9 @@ int FUN_8c03c258(int a4, int a5)
     }
     (((struct o154_uint *)(((((struct o264_int *)(a4))->v))))->v) = 0x0;
     if (a5 != 0) {
-        FUN_8c01bb54(a4, 0x0);
+        player_jump_start(a4, 0x0);
     } else {
-        FUN_8c06bf04(a4, 0x7);
+        player_ground_start(a4, 0x7);
     }
     t15 = ((((struct o35C_int *)(a4))->v));
     for (;;) {
@@ -725,7 +725,7 @@ int FUN_8c02d738(int a4)
     return 0x74;
 }
 
-int FUN_8c03cc20(int a4)
+int player_crash_fall_forward_hard_start(int a4)
 {
     register float u0;
     register float u4;

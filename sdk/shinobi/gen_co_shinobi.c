@@ -134,7 +134,7 @@ struct oFC_float { char p[0xFC]; float v; };
 struct oFC_int { char p[0xFC]; int v; };
 int ADX_DecodeInfoExADPCM2(int, int, int);
 int EnemyLibCalcAngle(int, int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c055484(int, int, int, float);
 int FUN_8c056140(int, int);
 int FUN_8c056e84(int, int);

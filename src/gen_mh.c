@@ -38,8 +38,8 @@ struct oD0_int { char p[0xD0]; int v; };
 struct oD0_uint { char p[0xD0]; unsigned int v; };
 struct oDC_float { char p[0xDC]; float v; };
 struct oE0_int { char p[0xE0]; int v; };
-float FUN_8c0208f8(int, int);
-int FUN_8c020a08(int);
+float player_clip_frames(int, int);
+int player_grind_start(int);
 int FUN_8c0394d8(void);
 int FUN_8c03fde0(int, int, int);
 int FUN_8c05b594(int);
@@ -64,7 +64,7 @@ int kdSendFrame(void);
 int game_memset(int, int, int);
 int mpdrv_set_bwrite(int, ...);
 int mpdrv_setcmd(int, int, int, int, int, int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetBackColor(int, int, int);
 int syCacheInit_P2_(int);
 int syG2Write(int, int, int, int, int, int);
@@ -225,8 +225,8 @@ int FUN_8c043274(int a4)
     register int t0;
     register float t2;
 
-    t0 = njGetMatrix(a4, 0x61);
-    t2 = FUN_8c0208f8(a4, (*(int *)((t0 + 0x8))));
+    t0 = player_action_record(a4, 0x61);
+    t2 = player_clip_frames(a4, (*(int *)((t0 + 0x8))));
     FUN_8c03fde0(a4, (*(int *)((t0 + 0x8))), (int)t2);
     return 0x0;
 }
@@ -299,7 +299,7 @@ int FUN_8c083aec(int a4, int a5, int a6, int a7)
 
 int FUN_8c01d760(int a4)
 {
-    return FUN_8c020a08(a4);
+    return player_grind_start(a4);
 }
 
 int FUN_8c074054(int a4)

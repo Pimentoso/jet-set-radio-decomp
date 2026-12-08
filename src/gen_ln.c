@@ -194,7 +194,7 @@ int ADXCRS_Unlock(void);
 int ADXT_Stop(int, int, int, int);
 int EnemyLibCalcAngle(int, int, int);
 int EnemyLibSubAngle(int, int);
-int FUN_8c03cb94(int);
+int player_crash_fall_forward_start(int);
 int FUN_8c052a68(int);
 int FUN_8c052dbc(int);
 int FUN_8c05d118(int);
@@ -213,7 +213,7 @@ int FUN_8c0be07c(int, int, int, int);
 int FUN_8c0be358(int, int, int, int, int);
 int FUN_8c0be7d8(int, int, int, float);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0e6e64(int);
 int FUN_8c0f0940(int, int);
 float FUN_8c0fb8d4(int);
@@ -275,7 +275,7 @@ int gdFsReqDrvStatG(int a4, int a5, int a6, int a7);
 int FUN_8c085898(int a4);
 int FUN_8c21e294(int a4, int a5, int a6, int a7);
 int FUN_8c06ec88(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
-int FUN_8c06d62c(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_ground_event_14_crash(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int syRtcGetAndCheckCount(int a4, int a5, int a6, int a7);
 float FUN_8c078438(int a4);
 int FUN_8c093eec(int a4);
@@ -912,13 +912,13 @@ int FUN_8c06ec88(int a4, float f4, float f5, float f6, float f7, float f8, float
     return t15;
 }
 
-int FUN_8c06d62c(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int player_ground_event_14_crash(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
     register int t7;
     register int t12;
 
     if (!(2.77777767f > ((((struct oDC_float *)(a4))->v)))) {
-        FUN_8c03cb94(a4);
+        player_crash_fall_forward_start(a4);
         return (FUN_8c05d118(a4));
     } else {
         (((struct o78_uint *)(a4))->v) = 0x5F;
@@ -994,9 +994,9 @@ int FUN_8c0e0368(int a4, int a5)
     FUN_8c0c7b00(0x8C1B7C40, a4, a5);
     FUN_8c0c7b00(0x8C1B7C4C, a4, a5);
     FUN_8c0c7b00(0x8C1B7C58, a4, a5);
-    FUN_8c0c7b20((*(int *)0x8C1B7C34), 0x8C1B7CA4, a4, a5);
-    FUN_8c0c7b20((*(int *)0x8C1B7C34), 0x8C1B7CA8, a4, a5);
-    return (FUN_8c0c7b20((*(int *)0x8C1B7C34), 0x8C1B7CAC, a4, a5));
+    motion_relocate((*(int *)0x8C1B7C34), 0x8C1B7CA4, a4, a5);
+    motion_relocate((*(int *)0x8C1B7C34), 0x8C1B7CA8, a4, a5);
+    return (motion_relocate((*(int *)0x8C1B7C34), 0x8C1B7CAC, a4, a5));
 }
 
 int FUN_8c09945c(int a4)

@@ -96,7 +96,7 @@ int ADXT_Stop(int);
 int EnemyLibCalcAngle(int, int, int);
 int FBCompQueue(int, int, int);
 int FBSortQueue(int, int);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c02d738(int);
 int FUN_8c031d54(int);
 int FUN_8c03c0d4(int);
@@ -115,7 +115,7 @@ int FUN_8c04dc3c(int, int);
 int FUN_8c04fb90(void);
 int FUN_8c04fba8(void);
 int FUN_8c051d28(void);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c0560d8(int, int);
 int FUN_8c05d3d0(int);
 int FUN_8c05d4f4(int, int);
@@ -365,8 +365,8 @@ int FUN_8c0485d8(int a4)
 int FUN_8c057360(int a4, int a5)
 {
     if (a5 != 0) {
-        (((struct o858_uint *)(a4))->v) = (FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10ED8C));
-        (((struct o85C_uint *)(a4))->v) = (FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EDD8));
+        (((struct o858_uint *)(a4))->v) = (int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10ED8C));
+        (((struct o85C_uint *)(a4))->v) = (int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EDD8));
     } else {
         (((struct o858_uint *)(a4))->v) = 0x0;
         (((struct o85C_uint *)(a4))->v) = 0x0;
@@ -427,7 +427,7 @@ int FUN_8c05d474(int a4)
     register int t1;
     register int t2;
 
-    t1 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EE5C);
+    t1 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EE5C);
     if (t1 != 0) {
         t1 = (FUN_8c05d634(a4, 0x1));
     } else {
@@ -1184,7 +1184,7 @@ int FUN_8c05d238(int a4)
 {
     register int t1;
 
-    t1 = FUN_8c01aee4(a4, 0x3);
+    t1 = player_random(a4, 0x3);
     if (t1 != 0) {
         if (t1 != 1) {
             t1 = (FUN_8c05d5c8(a4, 0x9));

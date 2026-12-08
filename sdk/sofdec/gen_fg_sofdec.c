@@ -34,7 +34,7 @@ int FUN_8c0dcc1c(int a4, int a5);
 int FUN_8c0d960c(int a4, int a5);
 int FUN_8c29c82c(void);
 int FUN_8c0c4f3c(int a4);
-float FUN_8c01bc30(int a4, int a5, int a6, float f4);
+float player_jump_shape(int a4, int a5, int a6, float f4);
 
 
 int FUN_8c29c82c(void)

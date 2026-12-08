@@ -102,7 +102,7 @@ int ADXT_Stop(int);
 float FUN_8c013708(float);
 int FUN_8c01a99c(int);
 int FUN_8c01abe0(int);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c021010(int, float);
 int FUN_8c021078(int, int, int, int);
 int FUN_8c02d5bc(int);
@@ -176,7 +176,7 @@ extern void _builtin_ld_ext(float (*)[4]);
 extern void _builtin_prefetch(void *);
 extern float _builtin_sqrtf(float);
 extern void _builtin_st_ext(float (*)[4]);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int _jtActionGet(int);
 int _jtActionSet(int, int, int, int, int, int, int, int);
 int buMount(int);
@@ -274,7 +274,7 @@ int game_rand(void);
 int _allzero(int a4, int a5);
 int game_strcat(int a4, int a5);
 int _mvsto2b(int a4, int a5);
-float FUN_8c0278cc(int a4);
+float pad_analog_amount(int a4);
 int FUN_8c02ec44(void);
 int FUN_8c02ec70(void);
 int FUN_8c02ece4(void);
@@ -283,7 +283,7 @@ int FUN_8c03c0ac(int a4);
 int FUN_8c04a980(int a4);
 int FUN_8c04dad4(int a4, int a5);
 int FUN_8c04f25c(int a4);
-int FUN_8c0530c0(int a4, int a5);
+int int_list_contains(int a4, int a5);
 int FUN_8c065a14(int a4, int a5);
 int FUN_8c05d4c4(int a4);
 int FUN_8c06e4b0(int a4);
@@ -339,7 +339,7 @@ int _mvito4b(int a4, int a5);
 int FUN_8c0146f8(void);
 int FUN_8c0146d4(void);
 int FUN_8c018f94(int a4);
-float FUN_8c0208f8(int a4, int a5);
+float player_clip_frames(int a4, int a5);
 int FUN_8c020fe8(void);
 int FUN_8c035e00(int a4);
 int FUN_8c02ed98(void);
@@ -1040,7 +1040,7 @@ int _mvsto2b(int a4, int a5)
     return (a4 + 0x2);
 }
 
-float FUN_8c0278cc(int a4)
+float pad_analog_amount(int a4)
 {
     if (a4 != 0) {
         return ((float)(unsigned char)(unsigned char)(*(signed char *)(((a4 + 0x6F) + 0x0))) * 0.00392156886f);
@@ -1089,13 +1089,13 @@ int FUN_8c02ece4(void)
 
 int FUN_8c03c084(int a4)
 {
-    (((struct o78_uint *)(a4))->v) = (*(int *)((((FUN_8c01aee4(a4, 0x4)) << 2) + 0x8C17F9E4)));
+    (((struct o78_uint *)(a4))->v) = (*(int *)((((player_random(a4, 0x4)) << 2) + 0x8C17F9E4)));
     return 0x78;
 }
 
 int FUN_8c03c0ac(int a4)
 {
-    (((struct o78_uint *)(a4))->v) = (*(int *)((((FUN_8c01aee4(a4, 0x4)) << 2) + 0x8C17F9F4)));
+    (((struct o78_uint *)(a4))->v) = (*(int *)((((player_random(a4, 0x4)) << 2) + 0x8C17F9F4)));
     return 0x78;
 }
 
@@ -1136,7 +1136,7 @@ int FUN_8c04f25c(int a4)
     return 0x94;
 }
 
-int FUN_8c0530c0(int a4, int a5)
+int int_list_contains(int a4, int a5)
 {
     register int t0;
     register int t1;
@@ -1523,11 +1523,11 @@ int FUN_8c018f94(int a4)
     return t1;
 }
 
-float FUN_8c0208f8(int a4, int a5)
+float player_clip_frames(int a4, int a5)
 {
     register int t1;
 
-    t1 = *(short *)(((_jtActionDelete(a4, a5)) + 0x2));
+    t1 = *(short *)(((player_clip_motion(a4, a5)) + 0x2));
     return ((float)(unsigned short)t1 * 0.833333313f);
 }
 

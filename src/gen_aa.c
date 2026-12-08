@@ -102,7 +102,7 @@ struct oF4_int { char p[0xF4]; int v; };
 int ADXSTM_GetCurOfst(int, int);
 int ADXT_Stop(int, int, int, int);
 int FUN_8c01abe0(int);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c02d5bc(int);
 int FUN_8c02f7d8(int);
 int FUN_8c031374(int);
@@ -1620,7 +1620,7 @@ int FUN_8c05d180(int a4)
     t0 = (((struct o1E0_int *)(a4))->v);
     t1 = t0;
     if (t0 == 25) {
-        t0 = FUN_8c01aee4(a4, 0x3);
+        t0 = player_random(a4, 0x3);
         if (t0 != 0) {
             t2 = t0;
             if (t0 != 1) {

@@ -196,7 +196,7 @@ int FUN_8c27c48c(int);
 int FUN_8c27c894(int);
 int FUN_8c27fa02(int);
 int FUN_8c27fcb2(int);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int _jtActionGet(int);
 int buCalcCRC(int, int);
 int kmFreeTexture(int);
@@ -207,7 +207,7 @@ int njCnkSetEasyLightIntensity(float, float);
 int njCnkSetSimpleLight(float, float, float);
 int njCnkSetSimpleLightColor(float, float, float);
 int njCnkSetSimpleLightIntensity(float, float);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njInitView(int);
 int njPopMatrix(int);
 int njPushMatrix(int);
@@ -237,7 +237,7 @@ int FUN_8c0bac28(int a4);
 int FUN_8c27af34(int a4);
 int buAnalyzeBackupFileImage(int a4, int a5);
 int FUN_8c038654(int a4, int a5);
-int FUN_8c03ff0c(int a4);
+int player_anim_coast(int a4);
 int FUN_8c040890(int a4);
 int FUN_8c049adc(int a4, float f4, float f5);
 int FUN_8c0816b0(int a4, int a5, int a6, int a7);
@@ -1631,7 +1631,7 @@ int FUN_8c038654(int a4, int a5)
     return t1;
 }
 
-int FUN_8c03ff0c(int a4)
+int player_anim_coast(int a4)
 {
     register int t0;
     register int t1;
@@ -1641,10 +1641,10 @@ int FUN_8c03ff0c(int a4)
     register float u3;
 
     if (((((struct o1CC_int *)(a4))->v)) != 0) {
-        t0 = _jtActionDelete(a4, 0x3D);
-        u0 = (((struct o4_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v);
+        t0 = player_clip_motion(a4, 0x3D);
+        u0 = (((struct o4_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v);
         FUN_8c0be7d8(t0, (a4 + 0x59C), 0x0, u0);
-        t0 = _jtActionDelete(a4, 0x3D);
+        t0 = player_clip_motion(a4, 0x3D);
         u0 = (((struct o59C_float *)(a4))->v);
         u1 = u0;
         if (u0 > 2.14748365e+09f) {
@@ -1679,12 +1679,12 @@ int FUN_8c03ff0c(int a4)
         if (!(u2 > 0.0599999987f)) {
             (((struct o214_float *)(a4))->v) = u0;
         }
-        t0 = _jtActionDelete(a4, 0xD);
-        u0 = (((struct o4_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v);
+        t0 = player_clip_motion(a4, 0xD);
+        u0 = (((struct o4_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v);
         FUN_8c0be7d8(t0, (a4 + 0x59C), 0x0, u0);
         u0 = (((struct o59C_float *)(a4))->v);
-        t0 = _jtActionDelete(a4, 0xD);
-        t1 = (_jtActionDelete(a4, 0xE));
+        t0 = player_clip_motion(a4, 0xD);
+        t1 = (player_clip_motion(a4, 0xE));
         FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), ((((struct o57C_int *)(a4))->v)), 0x0, t0, t1, u0, u0, ((((struct o214_float *)(a4))->v)));
     }
     (((struct o5BC_uint *)(a4))->v) = 0x0;
@@ -1712,7 +1712,7 @@ int FUN_8c040890(int a4)
         u1 = 1.20000005f;
     }
     if ((int)0x4000 > (int)t0) {
-        t1 = _jtActionDelete(a4, 0x0);
+        t1 = player_clip_motion(a4, 0x0);
         u0 = (((struct o59C_float *)(a4))->v);
         u2 = u0;
         if (u0 > 2.14748365e+09f) {
@@ -1722,11 +1722,11 @@ int FUN_8c040890(int a4)
     } else {
         if ((int)0x6AAA > (int)t0) {
             u0 = (((struct o59C_float *)(a4))->v);
-            t1 = _jtActionDelete(a4, 0x0);
-            t2 = (_jtActionDelete(a4, 0x5B));
+            t1 = player_clip_motion(a4, 0x0);
+            t2 = (player_clip_motion(a4, 0x5B));
             FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), ((((struct o57C_int *)(a4))->v)), 0x0, t1, t2, u0, u0, ((float)(t0 - 16384) / 10922.0f));
         } else {
-            t0 = _jtActionDelete(a4, 0x5B);
+            t0 = player_clip_motion(a4, 0x5B);
             u0 = (((struct o59C_float *)(a4))->v);
             u2 = u0;
             if (u0 > 2.14748365e+09f) {
@@ -1735,7 +1735,7 @@ int FUN_8c040890(int a4)
             FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o57C_int *)(a4))->v)), 0x0, t0, (int)u2);
         }
     }
-    t0 = _jtActionDelete(a4, 0x0);
+    t0 = player_clip_motion(a4, 0x0);
     FUN_8c0be7d8(t0, (a4 + 0x59C), 0x0, u1);
     (((struct o5B8_uint *)(a4))->v) = 0xFFFFFFFF;
     (((struct o5BC_uint *)(a4))->v) = 0x0;

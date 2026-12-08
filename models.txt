@@ -121,97 +121,277 @@ modelset JETRADIO/PLAYER.AFS cb9708 32.5
 
 # The playable characters, named by their archive entry (<name>dat.bin) and the slot of the entry's part table: slots 0 to 4
 # are five bodies of 20 nodes, slot 5 a model of 4 nodes
+
+# Single models, named by file and offset (kept sorted by the viewer).
 name JETRADIO/PLAYER.AFS 89c7c bis body 1
-name JETRADIO/PLAYER.AFS a2644 bis body 2
+name JETRADIO/PLAYER.AFS 8a990 bis extra
 name JETRADIO/PLAYER.AFS 95450 bis body 3
 name JETRADIO/PLAYER.AFS 9b8d4 bis body 4
 name JETRADIO/PLAYER.AFS 9caa4 bis body 5
-name JETRADIO/PLAYER.AFS 8a990 bis extra
+name JETRADIO/PLAYER.AFS a2644 bis body 2
 name JETRADIO/PLAYER.AFS 158e40 code body 1
-name JETRADIO/PLAYER.AFS 1731cc code body 2
+name JETRADIO/PLAYER.AFS 15a95c code extra
 name JETRADIO/PLAYER.AFS 165910 code body 3
 name JETRADIO/PLAYER.AFS 16c0ac code body 4
 name JETRADIO/PLAYER.AFS 16d2f8 code body 5
-name JETRADIO/PLAYER.AFS 15a95c code extra
+name JETRADIO/PLAYER.AFS 1731cc code body 2
 name JETRADIO/PLAYER.AFS 2272c8 conpo body 1
-name JETRADIO/PLAYER.AFS 2419b4 conpo body 2
+name JETRADIO/PLAYER.AFS 227e68 conpo extra
 name JETRADIO/PLAYER.AFS 233f20 conpo body 3
 name JETRADIO/PLAYER.AFS 23a808 conpo body 4
 name JETRADIO/PLAYER.AFS 23b818 conpo body 5
-name JETRADIO/PLAYER.AFS 227e68 conpo extra
+name JETRADIO/PLAYER.AFS 2419b4 conpo body 2
 name JETRADIO/PLAYER.AFS 2f5574 corn body 1
-name JETRADIO/PLAYER.AFS 30a958 corn body 2
+name JETRADIO/PLAYER.AFS 2f5b10 corn extra
 name JETRADIO/PLAYER.AFS 2ff4cc corn body 3
 name JETRADIO/PLAYER.AFS 304a98 corn body 4
 name JETRADIO/PLAYER.AFS 305c5c corn body 5
-name JETRADIO/PLAYER.AFS 2f5b10 corn extra
+name JETRADIO/PLAYER.AFS 30a958 corn body 2
 name JETRADIO/PLAYER.AFS 3bdda4 ereki body 1
-name JETRADIO/PLAYER.AFS 3d539c ereki body 2
+name JETRADIO/PLAYER.AFS 3be7b4 ereki extra
 name JETRADIO/PLAYER.AFS 3c8cf4 ereki body 3
 name JETRADIO/PLAYER.AFS 3ceba8 ereki body 4
 name JETRADIO/PLAYER.AFS 3cfd70 ereki body 5
-name JETRADIO/PLAYER.AFS 3be7b4 ereki extra
+name JETRADIO/PLAYER.AFS 3d539c ereki body 2
 name JETRADIO/PLAYER.AFS 488310 goji body 1
-name JETRADIO/PLAYER.AFS 49bfe8 goji body 2
 name JETRADIO/PLAYER.AFS 490be4 goji body 3
 name JETRADIO/PLAYER.AFS 496168 goji body 4
 name JETRADIO/PLAYER.AFS 4972e8 goji body 5
+name JETRADIO/PLAYER.AFS 49bfe8 goji body 2
 name JETRADIO/PLAYER.AFS 549b00 gum body 1
-name JETRADIO/PLAYER.AFS 561da8 gum body 2
+name JETRADIO/PLAYER.AFS 54a468 gum extra
 name JETRADIO/PLAYER.AFS 554c60 gum body 3
 name JETRADIO/PLAYER.AFS 55b0b8 gum body 4
 name JETRADIO/PLAYER.AFS 55c288 gum body 5
-name JETRADIO/PLAYER.AFS 54a468 gum extra
+name JETRADIO/PLAYER.AFS 561da8 gum body 2
 name JETRADIO/PLAYER.AFS 61a8cc nat body 1
-name JETRADIO/PLAYER.AFS 6343c0 nat body 2
+name JETRADIO/PLAYER.AFS 61b8e0 nat extra
 name JETRADIO/PLAYER.AFS 6272e0 nat body 3
 name JETRADIO/PLAYER.AFS 62d710 nat body 4
 name JETRADIO/PLAYER.AFS 62e8fc nat body 5
-name JETRADIO/PLAYER.AFS 61b8e0 nat extra
+name JETRADIO/PLAYER.AFS 6343c0 nat body 2
 name JETRADIO/PLAYER.AFS 70ddd4 plug body 1
-name JETRADIO/PLAYER.AFS 72548c plug body 2
+name JETRADIO/PLAYER.AFS 70f0fc plug extra
 name JETRADIO/PLAYER.AFS 718c24 plug body 3
 name JETRADIO/PLAYER.AFS 71eb9c plug body 4
 name JETRADIO/PLAYER.AFS 71fd64 plug body 5
-name JETRADIO/PLAYER.AFS 70f0fc plug extra
+name JETRADIO/PLAYER.AFS 72548c plug body 2
 name JETRADIO/PLAYER.AFS 7da260 pots body 1
-name JETRADIO/PLAYER.AFS 7f3bac pots body 2
 name JETRADIO/PLAYER.AFS 7e56c4 pots body 3
 name JETRADIO/PLAYER.AFS 7ec3a8 pots body 4
 name JETRADIO/PLAYER.AFS 7ed528 pots body 5
+name JETRADIO/PLAYER.AFS 7f3bac pots body 2
 name JETRADIO/PLAYER.AFS 8a9f64 reco body 1
-name JETRADIO/PLAYER.AFS 8c3848 reco body 2
+name JETRADIO/PLAYER.AFS 8ab3c8 reco extra
 name JETRADIO/PLAYER.AFS 8b63b8 reco body 3
 name JETRADIO/PLAYER.AFS 8bc9b0 reco body 4
 name JETRADIO/PLAYER.AFS 8bdb78 reco body 5
-name JETRADIO/PLAYER.AFS 8ab3c8 reco extra
+name JETRADIO/PLAYER.AFS 8c3848 reco body 2
 name JETRADIO/PLAYER.AFS 978b0c rival lshocker body 1
-name JETRADIO/PLAYER.AFS 98c27c rival lshocker body 2
 name JETRADIO/PLAYER.AFS 983758 rival lshocker body 3
 name JETRADIO/PLAYER.AFS 987518 rival lshocker body 4
 name JETRADIO/PLAYER.AFS 9886e0 rival lshocker body 5
+name JETRADIO/PLAYER.AFS 98c27c rival lshocker body 2
 name JETRADIO/PLAYER.AFS 98d04c rival lshocker extra
 name JETRADIO/PLAYER.AFS a4b354 rival ntank body 1
-name JETRADIO/PLAYER.AFS a5ed7c rival ntank body 2
+name JETRADIO/PLAYER.AFS a4c568 rival ntank extra
 name JETRADIO/PLAYER.AFS a55a20 rival ntank body 3
 name JETRADIO/PLAYER.AFS a59ee4 rival ntank body 4
 name JETRADIO/PLAYER.AFS a5b0ac rival ntank body 5
-name JETRADIO/PLAYER.AFS a4c568 rival ntank extra
+name JETRADIO/PLAYER.AFS a5ed7c rival ntank body 2
+name JETRADIO/PLAYER.AFS b11534 rival pjam extra
 name JETRADIO/PLAYER.AFS b19b70 rival pjam body 1
-name JETRADIO/PLAYER.AFS b2c014 rival pjam body 2
 name JETRADIO/PLAYER.AFS b22dd8 rival pjam body 3
 name JETRADIO/PLAYER.AFS b26f28 rival pjam body 4
 name JETRADIO/PLAYER.AFS b280e8 rival pjam body 5
-name JETRADIO/PLAYER.AFS b11534 rival pjam extra
+name JETRADIO/PLAYER.AFS b2c014 rival pjam body 2
+name JETRADIO/PLAYER.AFS be1b10 rival snpjam body 5
 name JETRADIO/PLAYER.AFS bea220 rival snpjam body 1
-name JETRADIO/PLAYER.AFS bfbc68 rival snpjam body 2
+name JETRADIO/PLAYER.AFS bea84c rival snpjam extra
 name JETRADIO/PLAYER.AFS bf3c0c rival snpjam body 3
 name JETRADIO/PLAYER.AFS bf7d4c rival snpjam body 4
-name JETRADIO/PLAYER.AFS be1b10 rival snpjam body 5
-name JETRADIO/PLAYER.AFS bea84c rival snpjam extra
+name JETRADIO/PLAYER.AFS bfbc68 rival snpjam body 2
 name JETRADIO/PLAYER.AFS cb875c yoyo body 1
-name JETRADIO/PLAYER.AFS ccda34 yoyo body 2
+name JETRADIO/PLAYER.AFS cb9708 yoyo extra
 name JETRADIO/PLAYER.AFS cc240c yoyo body 3
 name JETRADIO/PLAYER.AFS cc7a74 yoyo body 4
 name JETRADIO/PLAYER.AFS cc8c54 yoyo body 5
-name JETRADIO/PLAYER.AFS cb9708 yoyo extra
+name JETRADIO/PLAYER.AFS ccda34 yoyo body 2
+
+# Motions, named by file and offset (kept sorted by the viewer).
+motion JETRADIO/PLAYER.AFS 3d6be0 Air Fall Facing Back
+motion JETRADIO/PLAYER.AFS 3d7118 Brake Soft
+motion JETRADIO/PLAYER.AFS 3d8050 Brake Mid
+motion JETRADIO/PLAYER.AFS 3d8978 Brake Slow
+motion JETRADIO/PLAYER.AFS 3d9070 Brake Switch
+motion JETRADIO/PLAYER.AFS 3da130 Brake Hard
+motion JETRADIO/PLAYER.AFS 3dbdd0 Brake Hard Switch
+motion JETRADIO/PLAYER.AFS 3dc500 Car Grab
+motion JETRADIO/PLAYER.AFS 3dcc78 Car Grab Switch
+motion JETRADIO/PLAYER.AFS 3dd4a4 Drop Toes Down
+motion JETRADIO/PLAYER.AFS 3ddd24 Drop Toes Down Switch
+motion JETRADIO/PLAYER.AFS 3df60c Drop Landing
+motion JETRADIO/PLAYER.AFS 3e1014 Drop Landing Switch
+motion JETRADIO/PLAYER.AFS 3e2020 Slip
+motion JETRADIO/PLAYER.AFS 3e3988 Fall Forward Facing Back
+motion JETRADIO/PLAYER.AFS 3e5a50 Fall Forward Hard Facing Back
+motion JETRADIO/PLAYER.AFS 3e7d10 Fall Backward Facing Back
+motion JETRADIO/PLAYER.AFS 3e84e8 Fall Backward Hard
+motion JETRADIO/PLAYER.AFS 3e8d14 Fall Backward
+motion JETRADIO/PLAYER.AFS 3e94c4 Fall Right
+motion JETRADIO/PLAYER.AFS 3e9cc4 Fall Left
+motion JETRADIO/PLAYER.AFS 3ebd10 Get Up Right
+motion JETRADIO/PLAYER.AFS 3eded8 Get Up Left
+motion JETRADIO/PLAYER.AFS 3ee484 Fall Forward Left
+motion JETRADIO/PLAYER.AFS 3eea74 Fall Backward Right
+motion JETRADIO/PLAYER.AFS 3ef224 Fall Flat Left
+motion JETRADIO/PLAYER.AFS 3efa24 Fall Flat Right
+motion JETRADIO/PLAYER.AFS 3f18f4 Get Up Flat Left
+motion JETRADIO/PLAYER.AFS 3f392c Get Up Flat Right
+motion JETRADIO/PLAYER.AFS 3f483c Skate Left
+motion JETRADIO/PLAYER.AFS 3f6c40 Climb Facing Back
+motion JETRADIO/PLAYER.AFS 3f6f98 Jump Start Switch
+motion JETRADIO/PLAYER.AFS 3f73f8 Jump Up Switch
+motion JETRADIO/PLAYER.AFS 3f7648 Jump Down Switch
+motion JETRADIO/PLAYER.AFS 3f7ec8 Land Switch
+motion JETRADIO/PLAYER.AFS 3f8328 Jump 180 Air Switch
+motion JETRADIO/PLAYER.AFS 3f8788 Jump 180 Air
+motion JETRADIO/PLAYER.AFS 3f8ac8 Jump Start
+motion JETRADIO/PLAYER.AFS 3f8f04 Jump Up
+motion JETRADIO/PLAYER.AFS 3f9148 Jump Down
+motion JETRADIO/PLAYER.AFS 3f9974 Land
+motion JETRADIO/PLAYER.AFS 3f9cb4 Jump 2 Start
+motion JETRADIO/PLAYER.AFS 3fa0f0 Jump 2 Up
+motion JETRADIO/PLAYER.AFS 3fa334 Jump 2 Down
+motion JETRADIO/PLAYER.AFS 3fab60 Land 2
+motion JETRADIO/PLAYER.AFS 3faea0 Jump 3 Start
+motion JETRADIO/PLAYER.AFS 3fb2dc Jump 3 Up
+motion JETRADIO/PLAYER.AFS 3fb520 Jump 3 Down
+motion JETRADIO/PLAYER.AFS 3fbd4c Land 3
+motion JETRADIO/PLAYER.AFS 3fc08c Jump 4 Start
+motion JETRADIO/PLAYER.AFS 3fc4c8 Jump 4 Up
+motion JETRADIO/PLAYER.AFS 3fc70c Jump 4 Down
+motion JETRADIO/PLAYER.AFS 3fd034 Land 4
+motion JETRADIO/PLAYER.AFS 3fd524 Air Flail 1 Facing Back
+motion JETRADIO/PLAYER.AFS 3fe434 Skate Slow Left
+motion JETRADIO/PLAYER.AFS 3fe9ec Hop Shrug Facing Back
+motion JETRADIO/PLAYER.AFS 3ff19c Air Flail 2 Facing Back
+motion JETRADIO/PLAYER.AFS 3ff62c Spray Left High
+motion JETRADIO/PLAYER.AFS 3ffabc Spray Left Mid
+motion JETRADIO/PLAYER.AFS 3fff4c Spray Left Overhead
+motion JETRADIO/PLAYER.AFS 4003dc Spray Front Mid Body Left
+motion JETRADIO/PLAYER.AFS 40086c Spray Right Mid Body Left
+motion JETRADIO/PLAYER.AFS 400cfc Spray Front High Body Left
+motion JETRADIO/PLAYER.AFS 40118c Spray Right High Body Left
+motion JETRADIO/PLAYER.AFS 4017c0 Balance Lost Backward Left
+motion JETRADIO/PLAYER.AFS 401df4 Balance Saved Backward Left
+motion JETRADIO/PLAYER.AFS 402d04 Skate Easy Left
+motion JETRADIO/PLAYER.AFS 403c14 Skate Easy Hurt Left
+motion JETRADIO/PLAYER.AFS 404b24 Skate Cruise Left
+motion JETRADIO/PLAYER.AFS 405a34 Skate Cruise Hurt Left
+motion JETRADIO/PLAYER.AFS 406944 Skate Fast Left
+motion JETRADIO/PLAYER.AFS 407854 Skate Fast Hurt Left
+motion JETRADIO/PLAYER.AFS 40880c Skate Switch
+motion JETRADIO/PLAYER.AFS 4097c4 Skate Switch Hurt
+motion JETRADIO/PLAYER.AFS 40a6d4 Skate Lean Right
+motion JETRADIO/PLAYER.AFS 40b5e4 Skate Lean Right Fast
+motion JETRADIO/PLAYER.AFS 40c4f4 Skate Lean Left
+motion JETRADIO/PLAYER.AFS 40d404 Skate Lean Left Fast
+motion JETRADIO/PLAYER.AFS 40f004 Pant Bent Over Facing Back
+motion JETRADIO/PLAYER.AFS 4107f0 Defeat Fall Forward Facing Back
+motion JETRADIO/PLAYER.AFS 412da4 Stand Hurt
+motion JETRADIO/PLAYER.AFS 4130e4 Coast
+motion JETRADIO/PLAYER.AFS 413ff4 Coast Hurt
+motion JETRADIO/PLAYER.AFS 414334 Coast Turn
+motion JETRADIO/PLAYER.AFS 415244 Coast Turn Hurt
+motion JETRADIO/PLAYER.AFS 41559c Coast Switch
+motion JETRADIO/PLAYER.AFS 416554 Coast Switch Hurt
+motion JETRADIO/PLAYER.AFS 4168ac Stand Look Left Feet Forward
+motion JETRADIO/PLAYER.AFS 416c04 Stand Look Left Legs Forward Side
+motion JETRADIO/PLAYER.AFS 419328 Stand
+motion JETRADIO/PLAYER.AFS 41dbb0 Stand Idle Look Around
+motion JETRADIO/PLAYER.AFS 41e5c0 Turn 180
+motion JETRADIO/PLAYER.AFS 41efd0 Turn 180 Switch
+motion JETRADIO/PLAYER.AFS 4203cc Defeat Fall Facing Back
+motion JETRADIO/PLAYER.AFS 420e70 Lie Face Down Facing Back
+motion JETRADIO/PLAYER.AFS 421efc Crawl Facing Back
+motion JETRADIO/PLAYER.AFS 423100 Get Up From Crawl Facing Back
+motion JETRADIO/PLAYER.AFS 424010 Skate Walk
+motion JETRADIO/PLAYER.AFS 424f20 Skate Walk Hurt
+motion JETRADIO/PLAYER.AFS 4258c8 Wall Ride Right
+motion JETRADIO/PLAYER.AFS 4262d8 Wall Ride Right Switch
+motion JETRADIO/PLAYER.AFS 42651c Wall Ride Right Hold
+motion JETRADIO/PLAYER.AFS 42676c Wall Ride Right Hold Switch
+motion JETRADIO/PLAYER.AFS 426aac Wall Ride Right Drop
+motion JETRADIO/PLAYER.AFS 426e04 Wall Ride Right Drop Switch
+motion JETRADIO/PLAYER.AFS 427144 Wall Ride Right Jump
+motion JETRADIO/PLAYER.AFS 42749c Wall Ride Right Jump Switch
+motion JETRADIO/PLAYER.AFS 427e44 Wall Ride Left
+motion JETRADIO/PLAYER.AFS 428854 Wall Ride Left Switch
+motion JETRADIO/PLAYER.AFS 428a98 Wall Ride Left Hold
+motion JETRADIO/PLAYER.AFS 428ce8 Wall Ride Left Hold Switch
+motion JETRADIO/PLAYER.AFS 429028 Wall Ride Left Drop
+motion JETRADIO/PLAYER.AFS 429380 Wall Ride Left Drop Switch
+motion JETRADIO/PLAYER.AFS 4296c0 Wall Ride Left Jump
+motion JETRADIO/PLAYER.AFS 429a18 Wall Ride Left Jump Switch
+motion JETRADIO/PLAYER.AFS 42aa24 Balance Lost
+motion JETRADIO/PLAYER.AFS 42bae4 Balance Lost Switch
+motion JETRADIO/PLAYER.AFS 42c588 Balance Saved Left
+motion JETRADIO/PLAYER.AFS 42d120 Balance Saved Left Switch
+motion JETRADIO/PLAYER.AFS 42dc34 Balance Saved
+motion JETRADIO/PLAYER.AFS 42e758 Balance Saved Switch
+motion JETRADIO/PLAYER.AFS 430160 Trick 720
+motion JETRADIO/PLAYER.AFS 431b68 Trick Method
+motion JETRADIO/PLAYER.AFS 433570 Trick 540
+motion JETRADIO/PLAYER.AFS 434f78 Trick Abstract 540
+motion JETRADIO/PLAYER.AFS 436980 Trick Misty Flip
+motion JETRADIO/PLAYER.AFS 438388 Trick Judo Back Flip 180
+motion JETRADIO/PLAYER.AFS 439d90 Trick Method Back Flip
+motion JETRADIO/PLAYER.AFS 43b798 Trick Flying Kite
+motion JETRADIO/PLAYER.AFS 43bec8 Grind Acid Soul Start
+motion JETRADIO/PLAYER.AFS 43dd1c Grind Acid Soul Balance
+motion JETRADIO/PLAYER.AFS 43e05c Grind Acid Soul Jump
+motion JETRADIO/PLAYER.AFS 43e78c Grind Unity Start
+motion JETRADIO/PLAYER.AFS 4405e0 Grind Unity Balance
+motion JETRADIO/PLAYER.AFS 440920 Grind Unity Jump
+motion JETRADIO/PLAYER.AFS 441050 Grind Back Slide Start
+motion JETRADIO/PLAYER.AFS 442ea4 Grind Back Slide Balance
+motion JETRADIO/PLAYER.AFS 4431e4 Grind Back Slide Jump
+motion JETRADIO/PLAYER.AFS 44395c Grind Soyal Start
+motion JETRADIO/PLAYER.AFS 445914 Grind Soyal Balance
+motion JETRADIO/PLAYER.AFS 445c6c Grind Soyal Jump
+motion JETRADIO/PLAYER.AFS 4463e4 Grind Ally-oop Miz Start
+motion JETRADIO/PLAYER.AFS 44839c Grind Ally-oop Miz Balance
+motion JETRADIO/PLAYER.AFS 4486f4 Grind Ally-oop Miz Jump
+motion JETRADIO/PLAYER.AFS 449700 Spray Tag Circle Right
+motion JETRADIO/PLAYER.AFS 44a70c Spray Tag Circle Big Right
+motion JETRADIO/PLAYER.AFS 44b718 Spray Tag Shapes Right
+motion JETRADIO/PLAYER.AFS 44c724 Spray Tag Up To Down Right
+motion JETRADIO/PLAYER.AFS 44d730 Spray Tag Up And Down Right
+motion JETRADIO/PLAYER.AFS 44e73c Spray Tag Big Move Right
+motion JETRADIO/PLAYER.AFS 44f748 Spray Tag M Shape Right
+motion JETRADIO/PLAYER.AFS 44fff4 Spray Tag Stroke Up To Down Right
+motion JETRADIO/PLAYER.AFS 4508a0 Spray Tag Stroke Vertical Long Right
+motion JETRADIO/PLAYER.AFS 45114c Spray Tag Plus Right
+motion JETRADIO/PLAYER.AFS 4519f8 Spray Tag Stroke Vertical Tall Right
+motion JETRADIO/PLAYER.AFS 452a04 Spray Tag Circle Small Right
+motion JETRADIO/PLAYER.AFS 453a10 Spray Tag Circle Small Wide Right
+motion JETRADIO/PLAYER.AFS 454a1c Spray Tag Sign Right
+motion JETRADIO/PLAYER.AFS 455a28 Spray Tag Last Touch Right
+motion JETRADIO/PLAYER.AFS 456a34 Spray Tag Last Touch Double Right
+motion JETRADIO/PLAYER.AFS 457a40 Spray Tag Cross Right
+motion JETRADIO/PLAYER.AFS 458a4c Spray Tag Signature Big Right
+motion JETRADIO/PLAYER.AFS 4592f8 Spray Tag Diagonal Right
+motion JETRADIO/PLAYER.AFS 459ba4 Spray Tag Stroke Right
+motion JETRADIO/PLAYER.AFS 45a450 Spray Tag Finish Right
+motion JETRADIO/PLAYER.AFS 45acfc Spray Tag Signature 2 Right
+motion JETRADIO/PLAYER.AFS 45bd08 Stand Hand Bounce
+motion JETRADIO/PLAYER.AFS 45cd14 Stand Hand Up Down
+motion JETRADIO/PLAYER.AFS 45e014 Dance Hand Wave
+motion JETRADIO/PLAYER.AFS 45ff44 Celebrate Spin
+motion JETRADIO/PLAYER.AFS 462180 Defeat Down Hands On Head Long
+motion JETRADIO/PLAYER.AFS 462930 Defeat Down Hands On Head
+motion JETRADIO/PLAYER.AFS 465258 Stand Idle Dance
+motion JETRADIO/PLAYER.AFS 46b610 Celebrate Dance
+motion JETRADIO/PLAYER.AFS 46bc44 Wave Move Aside Facing Left 2
+motion JETRADIO/PLAYER.AFS 46c2b4 Wave Move Aside Facing Left

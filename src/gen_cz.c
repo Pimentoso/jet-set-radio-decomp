@@ -150,7 +150,7 @@ int FUN_8c290868(int, int, int);
 int FUN_8c294542(int);
 extern void _builtin_prefetch(void *);
 extern float _builtin_sqrtf(float);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int _jtActionSet(int, int, int, int, int, int, int, int);
 int _jtActionSetInit(int, int, int, int, int, int, int, int, int);
 int asmEnemyLibAngleSupple(int, int, int);
@@ -650,27 +650,27 @@ int FUN_8c03ee6c(int a4)
 {
     register int t0;
 
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o584_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o57C_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o580_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o588_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o58C_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o590_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o594_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     (((struct o598_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o550_int *)(a4))->v)), t0, 0x1));
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o57C_int *)(a4))->v)), 0x0, t0, 0x0);
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o580_int *)(a4))->v)), 0x0, t0, 0x0);
-    t0 = _jtActionDelete(a4, 0x70);
+    t0 = player_clip_motion(a4, 0x70);
     return (FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o584_int *)(a4))->v)), 0x0, t0, 0x0));
 }
 

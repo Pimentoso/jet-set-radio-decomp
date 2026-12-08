@@ -46,7 +46,7 @@ struct oB8_float { char p[0xB8]; float v; };
 struct oC_float { char p[0xC]; float v; };
 struct oC0_float { char p[0xC0]; float v; };
 struct oDC_float { char p[0xDC]; float v; };
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 float FUN_8c104fbc(int, int);
 int FUN_8c24b4cc(int, int, int, int, int);
 float FUN_8c272f90(int);
@@ -180,7 +180,7 @@ int FUN_8c0554bc(int a4, int a5, int a6, float f4)
         *(unsigned int *)(((int)stk + 28)) = 0x0;
         t17 = 0x0;
         for (;;) {
-            t20 = FUN_8c0530c0((unsigned short)(*(short *)((t16 + 0x0))), 0x8C10E86C);
+            t20 = int_list_contains((unsigned short)(*(short *)((t16 + 0x0))), 0x8C10E86C);
             if (t20 != 0) {
                 *(unsigned int *)(((int)stk + 44)) = 0x0;
                 t15 = 0x0;
@@ -346,7 +346,7 @@ int FUN_8c0554bc(int a4, int a5, int a6, float f4)
         t135 = t119;
         u136 = u127;
         for (;;) {
-            t138 = FUN_8c0530c0((unsigned short)(*(short *)((t130 + 0x0))), 0x8C10E86C);
+            t138 = int_list_contains((unsigned short)(*(short *)((t130 + 0x0))), 0x8C10E86C);
             if (t138 != 0) {
                 *(unsigned int *)(((int)stk + 8)) = 0x0;
                 t133 = 0x0;

@@ -150,7 +150,7 @@ int FUN_8c290868(int, int, int);
 int FUN_8c294542(int);
 extern void _builtin_prefetch(void *);
 extern float _builtin_sqrtf(float);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int _jtActionSet(int, int, int, int, int, int, int, int);
 int _jtActionSetInit(int, int, int, int, int, int, int, int, int);
 int asmEnemyLibAngleSupple(int, int, int);

@@ -163,7 +163,7 @@ int FUN_8c0c42f8(void);
 int FUN_8c0c45cc(void);
 int FUN_8c0c5808(int);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0db14c(void);
 int FUN_8c0f0940(int, int);
 int FUN_8c1045a0(int);
@@ -446,7 +446,7 @@ int FUN_8c08d414(int a4, int a5)
         if ((*(int *)((t0 + 0x8C1B74E8))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B74C8), t1, a4, a5);
+        motion_relocate((*(int *)0x8C1B74C8), t1, a4, a5);
         t1 = (t1 + 0x4);
         t0 = (t0 + 0x4);
         t2 = (t2 + 0x1);
@@ -460,7 +460,7 @@ int FUN_8c08d414(int a4, int a5)
         if (t3 == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B755C), t0, a4, a5);
+        motion_relocate((*(int *)0x8C1B755C), t0, a4, a5);
         t0 = (t0 + 0x4);
         t1 = (t1 + 0x4);
         t2 = (t2 + 0x1);
@@ -1008,9 +1008,9 @@ int FUN_8c0e0260(int a4, int a5)
     FUN_8c0c7b00(0x8C1B7C38, a4, a5);
     FUN_8c0c7b00(0x8C1B7C44, a4, a5);
     FUN_8c0c7b00(0x8C1B7C50, a4, a5);
-    FUN_8c0c7b20((*(int *)0x8C1B7C2C), 0x8C1B7C8C, a4, a5);
-    FUN_8c0c7b20((*(int *)0x8C1B7C2C), 0x8C1B7C90, a4, a5);
-    return (FUN_8c0c7b20((*(int *)0x8C1B7C2C), 0x8C1B7C94, a4, a5));
+    motion_relocate((*(int *)0x8C1B7C2C), 0x8C1B7C8C, a4, a5);
+    motion_relocate((*(int *)0x8C1B7C2C), 0x8C1B7C90, a4, a5);
+    return (motion_relocate((*(int *)0x8C1B7C2C), 0x8C1B7C94, a4, a5));
 }
 
 int FUN_8c094b5c(int a4, int a5)
@@ -1028,7 +1028,7 @@ int FUN_8c094b5c(int a4, int a5)
         if ((*(int *)((t2 + 0x8C1B7364))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B7358), t3, a4, a5);
+        motion_relocate((*(int *)0x8C1B7358), t3, a4, a5);
         t3 = (t3 + 0x4);
         t2 = (t2 + 0x4);
         t4 = (t4 + 0x1);

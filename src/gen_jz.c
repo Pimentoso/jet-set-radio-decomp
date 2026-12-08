@@ -77,14 +77,14 @@ struct oE8_int { char p[0xE8]; int v; };
 struct oF4_float { char p[0xF4]; float v; };
 struct oF8_int { char p[0xF8]; int v; };
 int FUN_8c01714c(int);
-int FUN_8c01bb54(int, int);
-int FUN_8c01bc30(int, int, int, float);
+int player_jump_start(int, int);
+int player_jump_shape(int, int, int, float);
 int FUN_8c01bd70(int);
 int FUN_8c01bf30(int);
-float FUN_8c0208f8(int, int);
+float player_clip_frames(int, int);
 int FUN_8c02c054(int, int, int);
 int FUN_8c0326a0(int);
-int FUN_8c03cad8(int);
+int player_crash_fall_backward_start(int);
 int FUN_8c03fde0(int, int, int);
 int FUN_8c042ed4(int, int, int);
 int FUN_8c048ae8(int, int, int);
@@ -124,7 +124,7 @@ int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_exit(void);
 int mpdrv_set_allstatreq(int);
 int mpdrv_set_ft4ctrl_ns(int, int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetBackColor(int, int, int);
 int pdVibGetInfo(int, int);
 int pdVibSetUnitInfo(int, int, int, int, int, int);
@@ -137,7 +137,7 @@ int syRtcDateToCount(int, int);
 int syRtcGetCountForce(void);
 int thunk_syFree(int);
 int thunk_syFree_8c0b78c4(int);
-int FUN_8c020b1c(int a4);
+int player_grind_state(int a4);
 int pdVibEnumerateUnit(int a4, int a5, int a6);
 int FUN_8c03d1b8(int a4);
 int pdVibGetDirection(int a4);
@@ -190,7 +190,7 @@ void FUN_8c29ae24(int a4);
 void FUN_8c0af60c(void);
 int gdFsOpenFastG(int a4, int a5);
 
-int FUN_8c020b1c(int a4)
+int player_grind_state(int a4)
 {
     int stk[2];
 
@@ -226,7 +226,7 @@ int FUN_8c020b1c(int a4)
     FUN_8c05b4f4(v0_0);
     (((struct o174_uint *)(v0_0))->v) = 0x0;
     (((struct o1DC_uint *)(v0_0))->v) = 0x1;
-    v0_1 = ((FUN_8c01bb54(v0_0, 0x8)));
+    v0_1 = ((player_jump_start(v0_0, 0x8)));
     L_8C020BA8:;
     return v0_1;
     L_8C020BA2:;
@@ -247,7 +247,7 @@ int FUN_8c03d1b8(int a4)
     (((struct o1DC_uint *)(a4))->v) = 0x1;
     t0 = (((struct o8C_int *)(a4))->v);
     t1 = (((struct oF8_int *)(t0))->v);
-    FUN_8c01bc30(a4, ((unsigned int)t1 >> 1), ((unsigned int)t1 >> 1), ((((struct oF4_float *)(t0))->v)));
+    player_jump_shape(a4, ((unsigned int)t1 >> 1), ((unsigned int)t1 >> 1), ((((struct oF4_float *)(t0))->v)));
     FUN_8c01bf30(a4);
     (((struct o1F8_uint *)(a4))->v) = 0x0;
     FUN_8c052acc(a4, 0x0);
@@ -497,8 +497,8 @@ int FUN_8c0432ec(int a4)
     register int t0;
     register float t2;
 
-    t0 = njGetMatrix(a4, 0x5D);
-    t2 = FUN_8c0208f8(a4, (*(int *)((t0 + 0x8))));
+    t0 = player_action_record(a4, 0x5D);
+    t2 = player_clip_frames(a4, (*(int *)((t0 + 0x8))));
     FUN_8c03fde0(a4, (*(int *)((t0 + 0x8))), (int)t2);
     return 0x0;
 }
@@ -587,7 +587,7 @@ int FUN_8c09a6e0(int a4)
 
 int FUN_8c043364(int a4)
 {
-    FUN_8c03cad8(a4);
+    player_crash_fall_backward_start(a4);
     return 0x1;
 }
 

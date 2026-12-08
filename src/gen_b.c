@@ -74,7 +74,7 @@ int ADXB_ExecOneAiff8(int);
 int ADXB_GetOutBps(int);
 int FUN_8c013e94(int, int);
 int FUN_8c018f48(int, int);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c01da84(int);
 int FUN_8c021010(int, float);
 int FUN_8c026c78(float);
@@ -91,13 +91,13 @@ int FUN_8c04ef14(int, int, int, int);
 int FUN_8c04f140(int);
 int FUN_8c04f25c(int);
 int FUN_8c04fe14(int, int, float, float, float, float);
-int FUN_8c05b69c(int, int, int);
+int trick_name_show(int, int, int);
 int FUN_8c05d4f4(int, int);
 int FUN_8c05d570(int, int);
 int FUN_8c05d59c(int, int);
 int FUN_8c05d5c8(int, int);
 int FUN_8c05d71c(int, int);
-int FUN_8c06bf04(int, int, float, float, float, float, float, float, float, float);
+int player_ground_start(int, int, float, float, float, float, float, float, float, float);
 int FUN_8c06f830(int, int, int, int);
 int FUN_8c0b0b38(int, float);
 int FUN_8c0b2324(int, int, int, int);
@@ -220,7 +220,7 @@ void vmsfs_c_setfunc(int a4, int a5);
 int ADXB_ExecOneAiff(int a4);
 int FUN_8c29b0b2(int a4);
 int FUN_8c29b972(int a4, int a5, int a6, int a7);
-int FUN_8c0208e4(int a4);
+int clip_flags(int a4);
 int FUN_8c0208d0(int a4);
 int FUN_8c02cfb4(int a4);
 int FUN_8c05eaa8(int a4);
@@ -249,7 +249,7 @@ int njCnkSetTinyLightIntensity(float f4, float f5);
 void FUN_8c2987d2(int a4);
 int FUN_8c29b0f0(int a4);
 int FUN_8c29daba(int a4);
-int FUN_8c020958(int a4);
+int player_grind_action(int a4);
 int FUN_8c02cd24(int a4);
 int FUN_8c036240(int a4, float f4, float f5);
 int FUN_8c05d3e8(int a4, int a5);
@@ -388,9 +388,9 @@ int FUN_8c04ae64(int a4);
 int FUN_8c04dabc(void);
 int FUN_8c04fb60(void);
 int FUN_8c05aeb0(int a4);
-int FUN_8c05b4d0(int a4);
-int FUN_8c05b4dc(int a4);
-int FUN_8c05b4e8(int a4);
+int trick_name_show_wallride(int a4);
+int trick_name_show_180(int a4);
+int trick_name_show_turn(int a4);
 int FUN_8c05e350(int a4);
 int FUN_8c069aac(void);
 int FUN_8c096d8c(int a4);
@@ -462,7 +462,7 @@ void FUN_8c29dacc(void);
 int FUN_8c01877c(int a4);
 int FUN_8c020fb0(int a4);
 int FUN_8c0229ac(int a4);
-int FUN_8c02094c(int a4);
+int player_grind_pick(int a4);
 int FUN_8c0361ec(void);
 void FUN_8c03624c(int a4, float f4);
 int thunk_FUN_8c026c78(float f4);
@@ -900,7 +900,7 @@ int FUN_8c0f2d04(int a4)
 }
 
 
-int FUN_8c0208e4(int a4)
+int clip_flags(int a4)
 {
     return (*(int *)((0x8C10BA94 + ((a4 << 2) << 2))));
 }
@@ -1002,7 +1002,7 @@ void jtTranslate(float f4, float f5, float f6)
 }
 
 
-int FUN_8c020958(int a4)
+int player_grind_action(int a4)
 {
     return (*(int *)(((((((struct o1D4_int *)(a4))->v)) << 2) + 0x8C10E6C0)));
 }
@@ -1516,19 +1516,19 @@ int FUN_8c05aeb0(int a4)
     return (*(int *)(((a4 << 2) + 0x8C184290)));
 }
 
-int FUN_8c05b4d0(int a4)
+int trick_name_show_wallride(int a4)
 {
-    return FUN_8c05b69c(a4, 0x0, 0x6);
+    return trick_name_show(a4, 0x0, 0x6);
 }
 
-int FUN_8c05b4dc(int a4)
+int trick_name_show_180(int a4)
 {
-    return FUN_8c05b69c(a4, 0x0, 0x4);
+    return trick_name_show(a4, 0x0, 0x4);
 }
 
-int FUN_8c05b4e8(int a4)
+int trick_name_show_turn(int a4)
 {
-    return FUN_8c05b69c(a4, 0x0, 0x5);
+    return trick_name_show(a4, 0x0, 0x5);
 }
 
 int FUN_8c05e350(int a4)
@@ -1821,9 +1821,9 @@ int FUN_8c0229ac(int a4)
     return ((((struct o6C_int *)(a4))->v));
 }
 
-int FUN_8c02094c(int a4)
+int player_grind_pick(int a4)
 {
-    return FUN_8c01aee4(a4, 0x6);
+    return player_random(a4, 0x6);
 }
 
 int FUN_8c0361ec(void)
@@ -1868,7 +1868,7 @@ int thunk_FUN_8c04fe14(int a4, int a5, float f4, float f5, float f6, float f7)
 
 int FUN_8c03c3a0(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
-    return FUN_8c06bf04(a4, 0x7, f4, f5, f6, f7, f8, f9, f10, f11);
+    return player_ground_start(a4, 0x7, f4, f5, f6, f7, f8, f9, f10, f11);
 }
 
 int thunk_FUN_8c06f830(int a4, int a5, int a6, int a7)

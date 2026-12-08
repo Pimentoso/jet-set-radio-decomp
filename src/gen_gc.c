@@ -67,7 +67,7 @@ int FUN_8c05c120(int);
 int FUN_8c0b2ab0(int, int, int, int);
 int FUN_8c0b408c(int);
 int FUN_8c0be7d8(int, int, int, float);
-int FUN_8c0c802c(int);
+int player_file_relocate(int);
 int FUN_8c0c8344(int);
 int FUN_8c0c84c4(int, int, int, int);
 int FUN_8c0ca748(int);
@@ -628,7 +628,7 @@ int FUN_8c0167f8(int a4, int a5, int a6, int a7)
                                         break;
                                     case 24:
                                     {
-                                        FUN_8c0c802c((*(int *)((t80 + 0x8))));
+                                        player_file_relocate((*(int *)((t80 + 0x8))));
                                         (((struct o80_uint *)(a4))->v) = 0x9;
                                         t157 = 0x80;
                                     }

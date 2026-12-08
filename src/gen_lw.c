@@ -203,7 +203,7 @@ int FUN_8c0c3720(void);
 int FUN_8c0c42f8(void);
 int FUN_8c0c45cc(void);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0da5f0(int, int, int);
 int FUN_8c0da66c(int);
 int FUN_8c0dbc68(int);
@@ -1192,7 +1192,7 @@ int FUN_8c07b19c(int a4, int a5)
         if (t7 == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B73A4), t5, a4, a5);
+        motion_relocate((*(int *)0x8C1B73A4), t5, a4, a5);
         t5 = (t5 + 0x4);
         t4 = (t4 + 0x4);
         t6 = (t6 + 0x1);
@@ -1263,7 +1263,7 @@ int FUN_8c0fa498(int a4, int a5)
         if ((*(int *)((t2 + 0x8C1B7CBC))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B7CB0), t3, a4, a5);
+        motion_relocate((*(int *)0x8C1B7CB0), t3, a4, a5);
         t3 = (t3 + 0x4);
         t2 = (t2 + 0x4);
         t4 = (t4 + 0x1);

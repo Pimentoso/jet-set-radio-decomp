@@ -137,14 +137,14 @@ struct oD0_uint { char p[0xD0]; unsigned int v; };
 struct oDC_float { char p[0xDC]; float v; };
 struct oFC_float { char p[0xFC]; float v; };
 int FUN_8c013ca8(int, int);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c0278b4(int);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c03fe0c(int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c055e10(int);
 int FUN_8c0560d8(int, int);
-int FUN_8c056174(int);
+int player_contact_situation(int);
 int FUN_8c056874(int);
 int FUN_8c056d20(int, int);
 int FUN_8c056dc4(int);
@@ -453,7 +453,7 @@ int FUN_8c03b18c(int a4)
     t0 = 0x0;
     t1 = 0x0;
     for (;;) {
-        t2 = FUN_8c01aee4(a4, 0x18);
+        t2 = player_random(a4, 0x18);
         t3 = *(int *)(((a4 + 0x2FC) + (t2 << 2)));
         t0 = (t0 + 0x1);
         *(unsigned int *)(((a4 + 0x2FC) + (t2 << 2))) = (*(int *)(((a4 + 0x2FC) + t1)));
@@ -473,7 +473,7 @@ int FUN_8c03b18c(int a4)
     FUN_8c0c5884((a4 + 0xB8), ((((struct o264_int *)(a4))->v)), (a4 + 0x2F0));
     (((struct o27C_uint *)(a4))->v) = 0x0;
     (((struct o370_uint *)(a4))->v) = (FUN_8c0278b4((*(int *)((a4 + 0x18)))));
-    (((struct o374_float *)(a4))->v) = (FUN_8c0278cc((*(int *)((a4 + 0x18)))));
+    (((struct o374_float *)(a4))->v) = (pad_analog_amount((*(int *)((a4 + 0x18)))));
     (((struct o154_uint *)(((((struct o264_int *)(a4))->v))))->v) = 0x1;
     FUN_8c03fe0c(a4, 0x1);
     (((struct o70_uint *)(a4))->v) = 0x5;
@@ -503,7 +503,7 @@ int FUN_8c055098(int a4)
             t3 = *(int *)((t1 + 0xC));
             (((struct o178_uint *)(a4))->v) = (unsigned short)(*(short *)((t1 + 0x0)));
             FUN_8c057360(a4, 0x1);
-            t4 = FUN_8c0530c0((unsigned short)(*(short *)((t1 + 0x0))), 0x8C10EE68);
+            t4 = int_list_contains((unsigned short)(*(short *)((t1 + 0x0))), 0x8C10EE68);
             if (t4 != 0) {
                 (((struct o81C_float *)(a4))->v) = 0.0f;
                 (((struct o820_float *)(a4))->v) = 0.0f;
@@ -514,7 +514,7 @@ int FUN_8c055098(int a4)
                 *(unsigned int *)(((a4 + 0x81C) + 0x4)) = t4;
                 *(unsigned int *)(((a4 + 0x81C) + 0x8)) = (*(int *)(((t3 + 0x24) + 0x8)));
             }
-            t4 = FUN_8c0530c0((unsigned short)(*(short *)((t1 + 0x0))), 0x8C10E8E0);
+            t4 = int_list_contains((unsigned short)(*(short *)((t1 + 0x0))), 0x8C10E8E0);
             if (t4 != 0) {
                 (((struct o174_uint *)(a4))->v) = 0x0;
                 (((struct o180_uint *)(a4))->v) = (FUN_8c056d20(((((struct o168_int *)(a4))->v)), t3));
@@ -543,7 +543,7 @@ int FUN_8c055098(int a4)
             *(unsigned int *)(((a4 + 0xB8) + 0x4)) = t1;
             *(unsigned int *)(((a4 + 0xB8) + 0x8)) = (*(int *)((t3 + 0x8)));
             (((struct oFC_float *)(a4))->v) = ((((struct oBC_float *)(a4))->v));
-            t0 = (FUN_8c056174(a4));
+            t0 = (player_contact_situation(a4));
         }
     }
     return t0;

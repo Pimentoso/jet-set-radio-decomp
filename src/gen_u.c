@@ -116,7 +116,7 @@ int FUN_8c0422f8(void);
 int FUN_8c042334(void);
 int FUN_8c0425b4(int);
 int FUN_8c0425ec(int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c054a68(int, int);
 int FUN_8c056e1c(int);
 int FUN_8c05b4f4(int);
@@ -214,10 +214,10 @@ int FUN_8c08cc44(int a4, int a5, int a6, int a7);
 int FUN_8c08b864(int a4);
 int FUN_8c08eac4(int a4);
 int FUN_8c0a93e8(int a4);
-int FUN_8c052918(int a4);
+int player_ground_contact_event(int a4);
 void FUN_8c0b776c(int a4, int a5);
 int FUN_8c0c7cb4(int a4, int a5);
-int FUN_8c0c7d14(int a4, int a5, int a6);
+int motion_relocate_nodes(int a4, int a5, int a6);
 int FUN_8c0c7ee8(int a4, int a5, int a6);
 int FUN_8c0d7a3c(int a4, int a5, int a6, int a7);
 int FUN_8c0e4360(int a4, int a5);
@@ -555,15 +555,15 @@ int FUN_8c0a93e8(int a4)
     return (FUN_8c0b6d34(((((struct o19C_int *)(a4))->v)), (((int)stk + 0) + 0x14), (((int)stk + 0) + 0x8), (a4 + 0x1A0), t8, 0x1));
 }
 
-int FUN_8c052918(int a4)
+int player_ground_contact_event(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
+    t0 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
     if (t0 != 0) {
         t0 = (FUN_8c054a68(a4, 0x8C10EB30));
     } else {
-        t0 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EB24);
+        t0 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EB24);
         if (t0 != 0) {
             t0 = (FUN_8c054a68(a4, 0x8C10EA7C));
         } else {
@@ -670,7 +670,7 @@ int FUN_8c0c7cb4(int a4, int a5)
     return t0;
 }
 
-int FUN_8c0c7d14(int a4, int a5, int a6)
+int motion_relocate_nodes(int a4, int a5, int a6)
 {
     register int t0;
     register int t1;
@@ -706,7 +706,7 @@ int FUN_8c0c7d14(int a4, int a5, int a6)
             if (t5 != 0) {
                 t1 = a6;
                 t0 = a5;
-                t3 = (((int (*)(int, int, int))(FUN_8c0c7d14))(t5, t0, t1));
+                t3 = (((int (*)(int, int, int))(motion_relocate_nodes))(t5, t0, t1));
             } else {
                 t4 = t0;
                 t5 = t1;
@@ -1097,9 +1097,9 @@ int FUN_8c0560d8(int a4, int a5)
     if (a4 != 0) {
         t1 = a4;
         for (;;) {
-            t2 = FUN_8c0530c0((unsigned short)(*(short *)((t1 + 0x0))), a5);
+            t2 = int_list_contains((unsigned short)(*(short *)((t1 + 0x0))), a5);
             if (t2 != 0) {
-                t2 = FUN_8c0530c0((unsigned short)(*(short *)((t1 + 0x0))), 0x8C10EBE8);
+                t2 = int_list_contains((unsigned short)(*(short *)((t1 + 0x0))), 0x8C10EBE8);
                 if (t2 != 0) {
                     t2 = FUN_8c056e1c((*(int *)((t1 + 0xC))));
                     t3 = t2;

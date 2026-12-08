@@ -180,7 +180,7 @@ int FUN_8c04fd50(int, int, float, float, float, float);
 int FUN_8c04ffcc(int, int, int, float, float, float, float);
 int FUN_8c0500e0(int, int, int, int, float);
 int FUN_8c052388(int, int, int, int);
-int FUN_8c052918(int);
+int player_ground_contact_event(int);
 int FUN_8c05c120(int);
 int FUN_8c06961c(int);
 int FUN_8c08ea54(int);
@@ -243,7 +243,7 @@ int FUN_8c27a9f8(void);
 int FUN_8c27bdb0(int, int);
 int FUN_8c282690(int);
 int FUN_8c296076(int);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int _jtActionGet(int);
 int _jtActionSetInit(int, int, int, int, int, int, int, int, int);
 int jtClippingVisibleBall(int, int, float, float);
@@ -292,7 +292,7 @@ int FUN_8c0cd874(int a4);
 int FUN_8c0dfedc(int a4, int a5, int a6, int a7);
 int FUN_8c100804(int a4);
 int FUN_8c016650(int a4, int a5);
-int FUN_8c03d724(int a4, int a5, int a6, int a7);
+int player_crash_state(int a4, int a5, int a6, int a7);
 int FUN_8c043fa4(int a4, int a5);
 int FUN_8c049860(int a4);
 int FUN_8c091640(int a4);
@@ -1009,7 +1009,7 @@ int FUN_8c016650(int a4, int a5)
     return t0;
 }
 
-int FUN_8c03d724(int a4, int a5, int a6, int a7)
+int player_crash_state(int a4, int a5, int a6, int a7)
 {
     int stk[5];
     register int t7;
@@ -1023,7 +1023,7 @@ int FUN_8c03d724(int a4, int a5, int a6, int a7)
     if ((((((struct oA8_int *)(a4))->v)) == 0) && (t1 = (((struct o870_int *)(a4))->v), (int)t1 > 0)) {
         (((struct o870_uint *)(a4))->v) = (*(int *)((((((struct o88_int *)(a4))->v)) + 0x0)));
     }
-    t7 = FUN_8c052918(a4);
+    t7 = player_ground_contact_event(a4);
     t9 = *(int *)((((FUN_8c052388(a4, (((int)stk + 0) + 0x4), ((int)stk + 0), 0x1)) << 2) + 0x8C17FA30));
     t13 = 0;
     if (t9 != 0) {
@@ -1316,7 +1316,7 @@ int FUN_8c0469ac(int a4)
     t0 = *(int *)((a4 + 0x18));
     (((struct o70_uint *)(a4))->v) = ((((struct o548_int *)(t0))->v));
     (((struct o74_uint *)(a4))->v) = ((((struct o550_int *)(t0))->v));
-    t1 = _jtActionDelete(t0, 0x70);
+    t1 = player_clip_motion(t0, 0x70);
     (((struct o78_uint *)(a4))->v) = (FUN_8c0be07c(((((struct o74_int *)(a4))->v)), t1, 0x1));
     return (FUN_8c046c58(a4, t0));
 }

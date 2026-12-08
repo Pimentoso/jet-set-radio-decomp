@@ -146,15 +146,15 @@ int FUN_8c013ca8(int, int);
 int FUN_8c01b370(int);
 int FUN_8c0208d0(int);
 int FUN_8c02f6f0(int, int);
-int FUN_8c03fe54(int);
-int FUN_8c03ff0c(int);
-int FUN_8c04009c(int);
+int player_anim_single(int);
+int player_anim_coast(int);
+int player_anim_car_grab(int);
 int FUN_8c0401a4(int);
-int FUN_8c0402a8(int);
-int FUN_8c040680(int);
+int player_anim_skate_lean(int);
+int player_anim_skate(int);
 int FUN_8c040890(int);
 int FUN_8c040a30(int);
-int FUN_8c040aec(int);
+int player_anim_clip_start(int);
 int FUN_8c040c18(int);
 int FUN_8c05d408(int);
 int FUN_8c05d474(int);
@@ -188,14 +188,14 @@ float FUN_8c27c3bc(float);
 int FUN_8c27c894(int);
 int FUN_8c27edbe(int, int);
 int FUN_8c280c60(int);
-int _jtActionDelete(int, int);
+int player_clip_motion(int, int);
 int njDrawPolygon2D(int, int, int, int, float);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
 int game_sprintf(int, int, int, int, int);
 int FUN_8c063004(int a4);
-int FUN_8c03f04c(int a4);
+int player_anim_update(int a4);
 
 int FUN_8c063004(int a4)
 {
@@ -742,7 +742,7 @@ int FUN_8c063004(int a4)
     return (FUN_8c064ba8(a4));
 }
 
-int FUN_8c03f04c(int a4)
+int player_anim_update(int a4)
 {
     int t0;
     int t1;
@@ -762,16 +762,16 @@ int FUN_8c03f04c(int a4)
     if (((((struct o5F0_int *)(a4))->v)) == ((((struct o78_int *)(a4))->v))) {
     } else {
         FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o580_int *)(a4))->v)), 0x0, ((((struct o584_int *)(a4))->v)), 0x0);
-        t5 = *(int *)(((njGetMatrix(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
+        t5 = *(int *)(((player_action_record(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
         t6 = 0x0;
         if (((t5 & 0x1) != 0) && (t0 = (((struct o78_int *)(a4))->v), t0 == 15)) {
             t6 = 0x1;
         }
         t0 = (((struct o70_int *)(a4))->v);
         if ((t0 != 10) && ((t0 != 19) && (t0 != 20))) {
-            t0 = *(int *)(((njGetMatrix(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
+            t0 = *(int *)(((player_action_record(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
             if (((t0 & 0x2) != 0) && (t6 == 0)) {
-                t0 = *(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x0));
+                t0 = *(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x0));
                 if (t0 != 7) {
                     if (((((struct o1CC_int *)(a4))->v)) != 0) {
                         t0 = *(int *)(((*(int *)((((((struct o580_int *)(a4))->v)) + 0x4))) + 0x8));
@@ -794,7 +794,7 @@ int FUN_8c03f04c(int a4)
                     }
                 }
             }
-            t0 = *(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C));
+            t0 = *(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C));
             if ((t0 & 0x40) != 0) {
                 t0 = *(int *)(((*(int *)((((((struct o580_int *)(a4))->v)) + 0x4))) + 0x8));
                 if (t0 != 0) {
@@ -812,7 +812,7 @@ int FUN_8c03f04c(int a4)
                 (((struct o1FC_float *)(a4))->v) = u0;
             }
         }
-        (((struct o5A8_float *)(a4))->v) = ((((struct o10_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v));
+        (((struct o5A8_float *)(a4))->v) = ((((struct o10_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v));
         t0 = (((struct o5F0_int *)(a4))->v);
         if (((t0 == 6) && (t1 = (((struct o78_int *)(a4))->v), t1 == 7)) || ((t0 == 7) && (t2 = (((struct o78_int *)(a4))->v), t2 == 6))) {
             (((struct o5A8_float *)(a4))->v) = 1.0f;
@@ -846,20 +846,20 @@ int FUN_8c03f04c(int a4)
             }
         }
         if (((((struct o78_int *)(a4))->v)) != 17) {
-            t0 = *(int *)(((njGetMatrix(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
+            t0 = *(int *)(((player_action_record(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
             if ((t0 & 0x8) != 0) {
                 (((struct o1CC_uint *)(a4))->v) = 0x1;
             } else {
-                t0 = *(int *)(((njGetMatrix(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
+                t0 = *(int *)(((player_action_record(a4, ((((struct o5F0_int *)(a4))->v)))) + 0x1C));
                 if ((t0 & 0x20) != 0) {
                     (((struct o1CC_uint *)(a4))->v) = 0x0;
                 }
             }
-            t0 = *(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C));
+            t0 = *(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C));
             if ((t0 & 0x4) != 0) {
                 (((struct o1CC_uint *)(a4))->v) = 0x1;
             } else {
-                t0 = *(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C));
+                t0 = *(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x1C));
                 if ((t0 & 0x10) != 0) {
                     (((struct o1CC_uint *)(a4))->v) = 0x0;
                 }
@@ -867,23 +867,23 @@ int FUN_8c03f04c(int a4)
         }
     }
     (((struct o5AC_uint *)(a4))->v) = 0x0;
-    t0 = *(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x0));
+    t0 = *(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x0));
     if ((int)t0 <= (int)0x9) {
         if ((int)t0 >= 0) {
             switch ((t0 << 2)) {
                 case 0:
                 {
-                    FUN_8c03fe54(a4);
+                    player_anim_single(a4);
                 }
                     break;
                 case 4:
                 {
-                    FUN_8c03ff0c(a4);
+                    player_anim_coast(a4);
                 }
                     break;
                 case 8:
                 {
-                    FUN_8c04009c(a4);
+                    player_anim_car_grab(a4);
                 }
                     break;
                 case 12:
@@ -900,16 +900,16 @@ int FUN_8c03f04c(int a4)
                             (((struct o114_float *)(a4))->v) = 0.0f;
                         }
                     }
-                    FUN_8c0402a8(a4);
-                    FUN_8c040680(a4);
+                    player_anim_skate_lean(a4);
+                    player_anim_skate(a4);
                     FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), ((((struct o57C_int *)(a4))->v)), 0x0, ((((struct o590_int *)(a4))->v)), (((((struct o594_int *)(a4))->v))), 0.0f, 0.0f, ((((struct o5A0_float *)(a4))->v)));
-                    t0 = *(int *)(((njGetMatrix(a4, ((((struct o78_int *)(a4))->v)))) + 0x0));
+                    t0 = *(int *)(((player_action_record(a4, ((((struct o78_int *)(a4))->v)))) + 0x0));
                     if (t0 == 3) {
                         (((struct o5A0_float *)(a4))->v) = (((((struct o5A0_float *)(a4))->v)) - 0.200000003f);
                         if (0.0f > ((((struct o5A0_float *)(a4))->v))) {
                             (((struct o5A0_float *)(a4))->v) = 0.0f;
                         }
-                        u0 = (((((struct o17C_float *)(a4))->v)) * ((((struct o4_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v)));
+                        u0 = (((((struct o17C_float *)(a4))->v)) * ((((struct o4_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v)));
                     } else {
                         (((struct o5A0_float *)(a4))->v) = (((((struct o5A0_float *)(a4))->v)) + 0.200000003f);
                         if (((((struct o5A0_float *)(a4))->v)) > 1.0f) {
@@ -921,13 +921,13 @@ int FUN_8c03f04c(int a4)
                             u2 = (-u1);
                         }
                         if (0.100000001f > u2) {
-                            u2 = (((((struct o17C_float *)(a4))->v)) * ((((struct o4_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v)));
+                            u2 = (((((struct o17C_float *)(a4))->v)) * ((((struct o4_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v)));
                         } else {
                             u3 = u1;
                             if (0.0f > u1) {
                                 u3 = (-u1);
                             }
-                            u2 = ((u3 + 1.0f) * ((((struct o4_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v)));
+                            u2 = ((u3 + 1.0f) * ((((struct o4_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v)));
                         }
                         u0 = u2;
                     }
@@ -948,7 +948,7 @@ int FUN_8c03f04c(int a4)
                     u0 = (((struct o59C_float *)(a4))->v);
                     t0 = *(signed char *)(((int)u0 + 0x8C17FB38));
                     t1 = *(signed char *)((0x8C17FB54 + (int)u0));
-                    t2 = _jtActionDelete(a4, 0x0);
+                    t2 = player_clip_motion(a4, 0x0);
                     FUN_8c0be7d8(t2, (a4 + 0x59C), 0x0, u1);
                     u0 = (((struct o59C_float *)(a4))->v);
                     t2 = *(signed char *)((0x8C17FB54 + (int)u0));
@@ -977,7 +977,7 @@ int FUN_8c03f04c(int a4)
                     break;
                 case 28:
                 {
-                    FUN_8c040aec(a4);
+                    player_anim_clip_start(a4);
                 }
                     break;
                 case 32:
@@ -1007,7 +1007,7 @@ int FUN_8c03f04c(int a4)
     u0 = (((struct o5A8_float *)(a4))->v);
     if (1.0f > u0) {
         FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), ((((struct o584_int *)(a4))->v)), 0x0, ((((struct o580_int *)(a4))->v)), (((((struct o57C_int *)(a4))->v))), 0.0f, 0.0f, u0);
-        (((struct o5A8_float *)(a4))->v) = (((((struct o5A8_float *)(a4))->v)) + ((((struct o10_float *)((njGetMatrix(a4, ((((struct o78_int *)(a4))->v))))))->v)));
+        (((struct o5A8_float *)(a4))->v) = (((((struct o5A8_float *)(a4))->v)) + ((((struct o10_float *)((player_action_record(a4, ((((struct o78_int *)(a4))->v))))))->v)));
     } else {
         t0 = (((struct o57C_int *)(a4))->v);
         FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), ((((struct o584_int *)(a4))->v)), 0x0, t0, (t0), 0.0f, 0.0f, 0.0f);
@@ -1016,9 +1016,9 @@ int FUN_8c03f04c(int a4)
     } else {
         if (((((struct o284_int *)(a4))->v)) != 0) {
             t0 = (((struct o584_int *)(a4))->v);
-            t1 = (_jtActionDelete(a4, ((((struct o2A8_int *)(a4))->v))));
+            t1 = (player_clip_motion(a4, ((((struct o2A8_int *)(a4))->v))));
             FUN_8c0bb80c(((((struct o550_int *)(a4))->v)), t0, 0x0, t0, t1, 0.0f, ((((struct o28C_float *)(a4))->v)));
-            t0 = _jtActionDelete(a4, ((((struct o2A8_int *)(a4))->v)));
+            t0 = player_clip_motion(a4, ((((struct o2A8_int *)(a4))->v)));
             t1 = FUN_8c0be7d8(t0, (a4 + 0x28C), 0x1, 1.20000005f);
             if (t1 != 0) {
                 (((struct o284_uint *)(a4))->v) = 0x0;
@@ -1042,15 +1042,15 @@ int FUN_8c03f04c(int a4)
         if (((((struct o5D4_float *)(a4))->v)) > 0.0f) {
             t0 = FUN_8c0208d0(((((struct o5CC_int *)(a4))->v)));
             if (t0 == 0) {
-                t0 = _jtActionDelete(a4, ((((struct o5CC_int *)(a4))->v)));
+                t0 = player_clip_motion(a4, ((((struct o5CC_int *)(a4))->v)));
                 FUN_8c0be7d8(t0, (a4 + 0x5D0), 0x0, 1.20000005f);
             } else {
-                t0 = _jtActionDelete(a4, ((((struct o5CC_int *)(a4))->v)));
+                t0 = player_clip_motion(a4, ((((struct o5CC_int *)(a4))->v)));
                 FUN_8c0be7d8(t0, (a4 + 0x5D0), 0x1, 1.20000005f);
             }
             FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o588_int *)(a4))->v)), 0x0, ((((struct o584_int *)(a4))->v)), 0x0);
             t0 = (((struct o588_int *)(a4))->v);
-            t1 = (_jtActionDelete(a4, ((((struct o5CC_int *)(a4))->v))));
+            t1 = (player_clip_motion(a4, ((((struct o5CC_int *)(a4))->v))));
             FUN_8c0bb80c(((((struct o550_int *)(a4))->v)), t0, 0x0, t0, t1, 0.0f, ((((struct o5D0_float *)(a4))->v)));
             t0 = (((struct o584_int *)(a4))->v);
             FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), t0, 0x0, t0, (((((struct o588_int *)(a4))->v))), 0.0f, 0.0f, ((((struct o5D4_float *)(a4))->v)));
@@ -1068,11 +1068,11 @@ int FUN_8c03f04c(int a4)
             }
         }
         if (((((struct o5DC_float *)(a4))->v)) > 0.0f) {
-            t0 = _jtActionDelete(a4, 0x9F);
+            t0 = player_clip_motion(a4, 0x9F);
             FUN_8c0be7d8(t0, (a4 + 0x5D8), 0x0, 1.20000005f);
             FUN_8c0be358(((((struct o550_int *)(a4))->v)), ((((struct o588_int *)(a4))->v)), 0x0, ((((struct o584_int *)(a4))->v)), 0x0);
             t0 = (((struct o588_int *)(a4))->v);
-            t1 = (_jtActionDelete(a4, 0x9F));
+            t1 = (player_clip_motion(a4, 0x9F));
             FUN_8c0bb80c(((((struct o550_int *)(a4))->v)), t0, 0x0, t0, t1, 0.0f, ((((struct o5D8_float *)(a4))->v)));
             t0 = (((struct o584_int *)(a4))->v);
             FUN_8c0bbd78(((((struct o550_int *)(a4))->v)), t0, 0x0, t0, (((((struct o588_int *)(a4))->v))), 0.0f, 0.0f, ((((struct o5DC_float *)(a4))->v)));

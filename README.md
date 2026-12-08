@@ -4,7 +4,7 @@
 
 **Explore this decomp project with [Shuriken Explorer](https://consolesplayingconsoles.github.io/dc-shuriken-explorer/) and see the game's models, skeletons, animations, textures, images, sounds, text and side-by-side C and assembly code directly in your browser.**
 
-A decompilation of the Dreamcast **Jet Set Radio**, in progress.
+**A complete decompilation of the Dreamcast Jet Set Radio**. It builds and plays. No issues are known, please report any.
 
 It rebuilds the game's executable byte for byte. A function is **done** when its C behaves like the original's code: [`tools/sim/equiv.py`](tools/sim/equiv.py) runs both on test cases and compares
 every register and memory write the original makes. The C is not the original's bytes. The game is built from it with the
@@ -30,14 +30,14 @@ TOTAL TEST COVERAGE           73.5%  the instructions the cases ran, of all inst
 FUNCTIONS LEFT  (100.0% complete) 0  of the 7237 functions that can be C (2 with no C form are counted apart)
 BYTES LEFT      (100.0% complete) 0  of 1344284 bytes of code that can be C
 FUNCTIONS                            
-  unnamed                      5763  functions still called FUN_... (5763 of 7265)
+  unnamed                      5701  functions still called FUN_... (5701 of 7265)
   Not written C                   0  0 bytes
   Written C with errors           0  0 bytes
   Not drawn                       0  0 bytes
   Drawn with errors               0  0 bytes
   Checked with errors             0  0 bytes
   No C form                    0.0%  an instruction or a register convention with no C form
-  documented                  20.4%  1482 named functions in docs/*.md
+  documented                  21.3%  1544 named functions in docs/*.md
 SDK                                  
   with C                     100.0%  2417 of 2417
   object code only             0.0%  0 of 2417

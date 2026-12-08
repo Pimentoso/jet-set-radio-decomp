@@ -223,19 +223,19 @@ struct oF8_uint { char p[0xF8]; unsigned int v; };
 struct oFC_float { char p[0xFC]; float v; };
 struct oFC_int { char p[0xFC]; int v; };
 int FUN_8c01714c(int);
-int FUN_8c01bb54(int, int);
-int FUN_8c01bc30(int, int, int, float);
+int player_jump_start(int, int);
+int player_jump_shape(int, int, int, float);
 int FUN_8c01bf30(int);
 int FUN_8c020be4(int);
-int FUN_8c027888(int, int);
-float FUN_8c0278cc(int);
+int pad_pressed(int, int);
+float pad_analog_amount(int);
 int FUN_8c02d310(int, int);
 int FUN_8c03dd5c(void);
 int FUN_8c052acc(int, int);
 int FUN_8c052b38(int, int);
 int FUN_8c052b68(int);
-int FUN_8c05b37c(int, int);
-int FUN_8c05b4d0(int);
+int trick_name_show_grind(int, int);
+int trick_name_show_wallride(int);
 int FUN_8c05b594(int);
 int FUN_8c05d180(int);
 int FUN_8c05d468(int);
@@ -914,18 +914,18 @@ int FUN_8c020d68(int a4)
     }
     (((struct o3C4_float *)(a4))->v) = (((((struct o3C4_float *)(a4))->v)) + u1);
     if (((((struct o3C4_float *)(a4))->v)) > ((((struct o9C_float *)(((((struct o88_int *)(a4))->v))))->v))) {
-        FUN_8c05b37c(a4, ((((struct o1D4_int *)(a4))->v)));
+        trick_name_show_grind(a4, ((((struct o1D4_int *)(a4))->v)));
         t0 = (((struct o1EC_int *)(a4))->v);
         if ((int)t0 > 0) {
             (((struct o1EC_uint *)(a4))->v) = (t0 - 1);
         }
     }
     FUN_8c05d180(a4);
-    t0 = FUN_8c027888((*(int *)((a4 + 0x18))), 0x1);
+    t0 = pad_pressed((*(int *)((a4 + 0x18))), 0x1);
     if (t0 != 0) {
-        return (FUN_8c01bb54(a4, 0x2));
+        return (player_jump_start(a4, 0x2));
     } else {
-        u0 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+        u0 = pad_analog_amount((*(int *)((a4 + 0x18))));
         if (u0 > 0.5f) {
             (((struct o1E4_uint *)(a4))->v) = 0x0;
         } else {
@@ -938,7 +938,7 @@ int FUN_8c020d68(int a4)
             if ((int)((((struct o1D8_int *)(a4))->v)) < 0) {
                 (((struct o174_uint *)(a4))->v) = 0x0;
                 (((struct o1DC_uint *)(a4))->v) = 0x1;
-                return (FUN_8c01bb54(a4, 0x8));
+                return (player_jump_start(a4, 0x8));
             } else {
                 return (FUN_8c052b38(a4, 0x0));
             }
@@ -1453,9 +1453,9 @@ int FUN_8c01d968(int a4)
     register int t0;
     register float u1;
 
-    t0 = FUN_8c027888((*(int *)((a4 + 0x18))), 0x1);
+    t0 = pad_pressed((*(int *)((a4 + 0x18))), 0x1);
     if (t0 != 0) {
-        return (FUN_8c01bb54(a4, 0x1));
+        return (player_jump_start(a4, 0x1));
     } else {
         u0 = (((struct oDC_float *)(a4))->v);
         u1 = u0;
@@ -1464,11 +1464,11 @@ int FUN_8c01d968(int a4)
         }
         (((struct o3C4_float *)(a4))->v) = (((((struct o3C4_float *)(a4))->v)) + u1);
         if (((((struct o3C4_float *)(a4))->v)) > ((((struct oA0_float *)(((((struct o88_int *)(a4))->v))))->v))) {
-            FUN_8c05b4d0(a4);
+            trick_name_show_wallride(a4);
         }
         (((struct oF0_uint *)(a4))->v) = (((((struct oF0_int *)(a4))->v)) - 1);
         if ((int)((((struct oF0_int *)(a4))->v)) < 0) {
-            return (FUN_8c01bb54(a4, 0x5));
+            return (player_jump_start(a4, 0x5));
         } else {
             return (FUN_8c052b68(a4));
         }
@@ -1516,7 +1516,7 @@ int FUN_8c03d334(int a4)
     (((struct o1DC_uint *)(a4))->v) = 0x1;
     t0 = (((struct o8C_int *)(a4))->v);
     t1 = (((struct oF8_int *)(t0))->v);
-    FUN_8c01bc30(a4, ((unsigned int)t1 >> 1), ((unsigned int)t1 >> 1), ((((struct oF4_float *)(t0))->v)));
+    player_jump_shape(a4, ((unsigned int)t1 >> 1), ((unsigned int)t1 >> 1), ((((struct oF4_float *)(t0))->v)));
     FUN_8c01bf30(a4);
     (((struct o1F8_uint *)(a4))->v) = 0x0;
     FUN_8c052acc(a4, 0x0);

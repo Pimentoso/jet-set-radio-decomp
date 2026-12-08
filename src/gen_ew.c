@@ -92,7 +92,7 @@ int FUN_8c018708(void);
 int FUN_8c018764(int);
 int FUN_8c018770(int);
 int FUN_8c0422f8(void);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c055484(int, int, int, float);
 int FUN_8c05609c(int);
 int FUN_8c056140(int, int);
@@ -156,7 +156,7 @@ int vmsfs_write_retry(int, int, int);
 int vmsio_ismount(int);
 int write_fat(int);
 int njInitSystem(int a4, int a5, int a6);
-int FUN_8c056174(int a4);
+int player_contact_situation(int a4);
 int FUN_8c0c2ee4(int a4, int a5, int a6, int a7);
 int FUN_8c2346d4(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c250dfc(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
@@ -166,7 +166,7 @@ int FUN_8c0602e8(int a4);
 int FUN_8c063fa8(int a4, int a5);
 
 
-int FUN_8c056174(int a4)
+int player_contact_situation(int a4)
 {
     register int t0;
     register int t1;
@@ -233,7 +233,7 @@ int FUN_8c056174(int a4)
                 (((struct o168_uint *)(a4))->v) = t1;
                 t0 = 0x9;
             } else {
-                t6 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10E8E0);
+                t6 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10E8E0);
                 if (t6 != 0) {
                     (((struct o168_uint *)(a4))->v) = t1;
                     t6 = 0x9;

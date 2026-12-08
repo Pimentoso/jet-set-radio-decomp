@@ -97,7 +97,7 @@ int FUN_8c04fba8(void);
 int FUN_8c0514d0(int);
 int FUN_8c051d40(void);
 int FUN_8c059af8(int);
-int FUN_8c05b69c(int, int, int);
+int trick_name_show(int, int, int);
 int FUN_8c06dbb0(void);
 int FUN_8c08e824(int);
 int FUN_8c08ee24(int);
@@ -196,7 +196,7 @@ float FUN_8c0136b8(float f4);
 float FUN_8c0137a8(float f4);
 float FUN_8c0139ec(float f4, float f5);
 float FUN_8c013618(float f4);
-int _jtActionDelete(int a4, int a5);
+int player_clip_motion(int a4, int a5);
 int FUN_8c018570(int a4);
 int FUN_8c020ecc(int a4);
 int FUN_8c020f28(int a4);
@@ -249,8 +249,8 @@ int FUN_8c04980c(int a4);
 int FUN_8c04ab84(void);
 int FUN_8c04ea10(int a4, int a5);
 int sbExitSystem(void);
-int FUN_8c05b488(int a4, int a5);
-int FUN_8c05b440(int a4, int a5);
+int trick_name_show_air_last_180(int a4, int a5);
+int trick_name_show_air_last(int a4, int a5);
 float FUN_8c08e7dc(int a4, int a5);
 int FUN_8c0b12cc(int a4, int a5, int a6);
 int FUN_8c0c2724(int a4);
@@ -444,7 +444,7 @@ float FUN_8c013618(float f4)
     return (*(float *)(((int)stk + 0)));
 }
 
-int _jtActionDelete(int a4, int a5)
+int player_clip_motion(int a4, int a5)
 {
     int t3;
 
@@ -1173,26 +1173,26 @@ int sbExitSystem(void)
     return 0xF0;
 }
 
-int FUN_8c05b488(int a4, int a5)
+int trick_name_show_air_last_180(int a4, int a5)
 {
     register int t7;
 
     if (((((struct o1CC_int *)(a4))->v)) != 0) {
-        t7 = (FUN_8c05b69c(a4, (*(int *)(((((((struct o3D8_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x3));
+        t7 = (trick_name_show(a4, (*(int *)(((((((struct o3D8_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x3));
     } else {
-        t7 = (FUN_8c05b69c(a4, (*(int *)(((((((struct o3D4_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x3));
+        t7 = (trick_name_show(a4, (*(int *)(((((((struct o3D4_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x3));
     }
     return t7;
 }
 
-int FUN_8c05b440(int a4, int a5)
+int trick_name_show_air_last(int a4, int a5)
 {
     register int t7;
 
     if (((((struct o1CC_int *)(a4))->v)) != 0) {
-        t7 = (FUN_8c05b69c(a4, (*(int *)(((((((struct o3D8_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x2));
+        t7 = (trick_name_show(a4, (*(int *)(((((((struct o3D8_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x2));
     } else {
-        t7 = (FUN_8c05b69c(a4, (*(int *)(((((((struct o3D4_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x2));
+        t7 = (trick_name_show(a4, (*(int *)(((((((struct o3D4_int *)(a4))->v)) + 0x8) + (a5 << 2)))), 0x2));
     }
     return t7;
 }

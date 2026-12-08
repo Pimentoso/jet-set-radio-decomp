@@ -154,7 +154,7 @@ struct oF4_uint { char p[0xF4]; unsigned int v; };
 struct oF8_uint { char p[0xF8]; unsigned int v; };
 int FUN_8c01a4f8(int, float, float, float);
 int FUN_8c0278b4(int);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c03bf10(int);
 int FUN_8c03c3ac(int, int);
 int FUN_8c055dec(int, float, float, float);
@@ -796,7 +796,7 @@ int FUN_8c03bbcc(int a4)
     v0_2 = ((((((v0_2 << 2) << 1) - v0_2) << 2) + 0x8C17F698));
     v0_4 = (0x0);
     v0_3 = ((FUN_8c0278b4((*(int *)((v0_7 + 0x18))))));
-    w0_0 = ((FUN_8c0278cc((*(int *)((v0_7 + 0x18))))));
+    w0_0 = ((pad_analog_amount((*(int *)((v0_7 + 0x18))))));
     if ((v0_6 == 1)) goto L_8C03BC4C;
     if ((v0_5 == 2)) goto L_8C03BC68;
     L_8C03BC78:;

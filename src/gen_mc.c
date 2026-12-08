@@ -74,8 +74,8 @@ struct oDC_float { char p[0xDC]; float v; };
 struct oE0_int { char p[0xE0]; int v; };
 struct oE4_uint { char p[0xE4]; unsigned int v; };
 struct oFC0_int { char p[0xFC0]; int v; };
-int FUN_8c01d81c(int);
-float FUN_8c0208f8(int, int);
+int player_wallride_start(int);
+float player_clip_frames(int, int);
 int FUN_8c02c054(int, int, int);
 int FUN_8c02caf4(void);
 int FUN_8c03cf24(int);
@@ -109,7 +109,7 @@ int game_memset(int, int, int);
 int mpdrv_dpf(int, int, int, int, int);
 int mpdrv_get_device(int);
 int mpdrv_set_dkill_ns(int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetBackColor(int, int, int);
 int njSetTexture(int);
 int syG2Write(int, int, int, int, int, int);
@@ -365,8 +365,8 @@ int FUN_8c043238(int a4)
     register int t0;
     register float t2;
 
-    t0 = njGetMatrix(a4, 0x60);
-    t2 = FUN_8c0208f8(a4, (*(int *)((t0 + 0x8))));
+    t0 = player_action_record(a4, 0x60);
+    t2 = player_clip_frames(a4, (*(int *)((t0 + 0x8))));
     FUN_8c03fde0(a4, (*(int *)((t0 + 0x8))), (int)t2);
     return 0x0;
 }
@@ -451,7 +451,7 @@ int FUN_8c073bd8(int a4)
 
 int FUN_8c01d754(int a4)
 {
-    return FUN_8c01d81c(a4);
+    return player_wallride_start(a4);
 }
 
 

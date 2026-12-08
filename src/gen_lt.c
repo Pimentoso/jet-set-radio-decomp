@@ -46,7 +46,7 @@ struct oFD8_uint { char p[0xFD8]; unsigned int v; };
 struct oFDC_int { char p[0xFDC]; int v; };
 struct oFDC_uint { char p[0xFDC]; unsigned int v; };
 int FUN_8c0394d8(void);
-int FUN_8c03cc20(int);
+int player_crash_fall_forward_hard_start(int);
 int FUN_8c05b594(int);
 int FUN_8c05d118(int);
 int FUN_8c05d350(int);
@@ -264,7 +264,7 @@ int FUN_8c01d7c4(int a4)
 {
     FUN_8c05d118(a4);
     FUN_8c05d350(a4);
-    return (FUN_8c03cc20(a4));
+    return (player_crash_fall_forward_hard_start(a4));
 }
 
 int FUN_8c0aba1c(int a4)

@@ -227,8 +227,8 @@ int EnemyLibSubAngle(int, int);
 int FUN_8c01386c(int, int, int);
 int FUN_8c0139d4(int);
 int FUN_8c01b370(int);
-float FUN_8c0208f8(int, int);
-int FUN_8c020a08(int);
+float player_clip_frames(int, int);
+int player_grind_start(int);
 int FUN_8c02c054(int, int, int);
 int FUN_8c02d310(int, int);
 int FUN_8c030c5c(int);
@@ -280,7 +280,7 @@ int FUN_8c0c45cc(void);
 int FUN_8c0c4838(void);
 int FUN_8c0c4a40(void);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0da574(int, int);
 int FUN_8c0db97c(int);
 int FUN_8c0db9e0(int, int, int);
@@ -329,7 +329,7 @@ int kmSetVertexRenderState(int);
 int mpdrv_get_portstatus(int);
 int mpdrv_hreset(int);
 int mpdrv_set_dkill(int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetBackColor(int, int, int);
 int njTranslateEx(int);
 int njUnitMatrix(int);
@@ -806,7 +806,7 @@ int FUN_8c099bd4(int a4, int a5)
         if ((*(int *)((t0 + 0x8C1B7644))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B762C), t1, a4, a5);
+        motion_relocate((*(int *)0x8C1B762C), t1, a4, a5);
         t1 = (t1 + 0x4);
         t0 = (t0 + 0x4);
         t2 = (t2 + 0x1);
@@ -821,7 +821,7 @@ int FUN_8c099bd4(int a4, int a5)
         if (t3 == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B76A4), t0, a4, a5);
+        motion_relocate((*(int *)0x8C1B76A4), t0, a4, a5);
         t0 = (t0 + 0x4);
         t1 = (t1 + 0x4);
         t2 = (t2 + 0x1);
@@ -1060,8 +1060,8 @@ int FUN_8c01d37c(int a4)
     FUN_8c05d14c(a4);
     FUN_8c05d350(a4);
     FUN_8c05b4f4(a4);
-    t13 = njGetMatrix(a4, 0x5D);
-    (((struct o5C4_uint *)(a4))->v) = (int)(FUN_8c0208f8(a4, (*(int *)((t13 + 0x8)))));
+    t13 = player_action_record(a4, 0x5D);
+    (((struct o5C4_uint *)(a4))->v) = (int)(player_clip_frames(a4, (*(int *)((t13 + 0x8)))));
     FUN_8c03fde0(a4, (*(int *)((t13 + 0x8))), ((((struct o5C4_int *)(a4))->v)));
     FUN_8c052acc(a4, 0x0);
     return (FUN_8c0e6e64(a4));
@@ -1634,7 +1634,7 @@ int FUN_8c0edbc8(int a4)
 
 int FUN_8c01da04(int a4)
 {
-    return FUN_8c020a08(a4);
+    return player_grind_start(a4);
 }
 
 int FUN_8c092474(int a4)

@@ -213,12 +213,12 @@ int FUN_8c01b82c(int);
 int FUN_8c01b85c(int);
 int FUN_8c01da10(int, int);
 int FUN_8c02786c(int, int);
-int FUN_8c027888(int, int);
+int pad_pressed(int, int);
 int FUN_8c0278b4(int);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c02d310(int, int);
 int FUN_8c03ee6c(int);
-int FUN_8c03f04c(int);
+int player_anim_update(int);
 int FUN_8c042ed4(int, int, int);
 int FUN_8c043658(int, int);
 int FUN_8c0521c4(int);
@@ -226,7 +226,7 @@ int FUN_8c052388(int, int, int, int);
 int FUN_8c052a40(int);
 int FUN_8c052ca0(int);
 int FUN_8c05b4f4(int);
-int FUN_8c06bf04(int, int);
+int player_ground_start(int, int);
 int FUN_8c06fe18(int);
 int FUN_8c070dc4(int, int);
 int FUN_8c070e84(int, int);
@@ -499,7 +499,7 @@ int FUN_8c01907c(int a4, int a5)
     if ((((((struct o74_int *)(a4))->v)) & 0x4) != 0) {
         (((struct o6C_uint *)(a4))->v) = 0x8C01B62C;
     } else {
-        FUN_8c06bf04(a4, 0x1);
+        player_ground_start(a4, 0x1);
     }
     FUN_8c0521c4(a4);
     t1 = (((struct o74_int *)(a4))->v);
@@ -512,7 +512,7 @@ int FUN_8c01907c(int a4, int a5)
     } else {
         (((struct o840_uint *)(a4))->v) = (_jtActionGet(0x1));
     }
-    FUN_8c03f04c(a4);
+    player_anim_update(a4);
     FUN_8c043658(a4, t3);
     (((struct o1D0_uint *)(a4))->v) = 0x0;
     (((struct o1D8_uint *)(a4))->v) = 0x0;
@@ -797,12 +797,12 @@ int FUN_8c0199e0(int a4, int a5, int a6, int a7)
             break;
         }
     }
-    (((struct o1AC_float *)(a4))->v) = (FUN_8c0278cc((*(int *)((a4 + 0x18)))));
+    (((struct o1AC_float *)(a4))->v) = (pad_analog_amount((*(int *)((a4 + 0x18)))));
     t0 = FUN_8c0278b4((*(int *)((a4 + 0x18))));
     (((struct o190_uint *)(a4))->v) = (((((struct oC4_int *)(((((struct o840_int *)(a4))->v))))->v)) - t0);
     t1 = ((int (*)(int, int, int, int))(((((struct o6C_int *)(a4))->v))))(a4, 0x190, t0, a7);
     FUN_8c01b82c(a4);
-    FUN_8c03f04c(a4);
+    player_anim_update(a4);
     exGamePlayer(a4);
     if ((((((struct o218_int *)(a4))->v)) != 0) && (t4 = (((struct o5AC_int *)(a4))->v), t4 != 0)) {
         (((struct o218_uint *)(a4))->v) = 0x0;
@@ -1138,7 +1138,7 @@ int FUN_8c042fe4(int a4)
 
     t0 = FUN_8c052a40(a4);
     FUN_8c052388(a4, (((int)stk + 0) + 0x4), ((int)stk + 0), 0x1);
-    t3 = FUN_8c0278cc((*(int *)((a4 + 0x18))));
+    t3 = pad_analog_amount((*(int *)((a4 + 0x18))));
     if ((t3 > 0.5f) && (t4 = (((struct o218_int *)(a4))->v), t4 == 0)) {
         u7 = (((struct oDC_float *)(a4))->v);
         u8 = u7;
@@ -1163,7 +1163,7 @@ int FUN_8c042fe4(int a4)
         (((struct oDC_float *)(a4))->v) = 0.0f;
         (((struct o78_uint *)(a4))->v) = 0x63;
     }
-    t36 = FUN_8c027888((*(int *)((a4 + 0x18))), 0x1);
+    t36 = pad_pressed((*(int *)((a4 + 0x18))), 0x1);
     if (t36 != 0) {
         (((struct o87C_float *)(a4))->v) = (((((struct o87C_float *)(a4))->v)) - ((((struct o18_float *)(((((struct o8C_int *)(a4))->v))))->v)));
     } else {

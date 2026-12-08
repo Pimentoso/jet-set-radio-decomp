@@ -217,7 +217,7 @@ struct oF8_uint { char p[0xF8]; unsigned int v; };
 struct oFC_float { char p[0xFC]; float v; };
 int EnemyLibCalcAngle(int, int, int);
 int FUN_8c01469c(int);
-float FUN_8c0208f8(int, int);
+float player_clip_frames(int, int);
 int FUN_8c020920(int);
 int FUN_8c02d310(int, int);
 int FUN_8c031cb4(void);
@@ -226,12 +226,12 @@ int FUN_8c042ed4(int, int, int);
 int FUN_8c0485d8(int);
 int FUN_8c052a68(int);
 int FUN_8c052dbc(int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c059910(int);
 int FUN_8c05d14c(int);
 int FUN_8c05d350(int);
 int FUN_8c05d3fc(int);
-int FUN_8c06bf04(int, int, int, int, float, float, float, float, float, float, float, float);
+int player_ground_start(int, int, int, int, float, float, float, float, float, float, float, float);
 int FUN_8c06c200(int);
 int FUN_8c06d840(int, int);
 int FUN_8c06db1c(int, int);
@@ -267,7 +267,7 @@ int FUN_8c0c3720(void);
 int FUN_8c0c42f8(void);
 int FUN_8c0c45cc(void);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0c7b54(int, int, int);
 int FUN_8c0dfa88(void);
 int FUN_8c0e1654(int);
@@ -314,7 +314,7 @@ int jtColiObjectMalloc(int, int, int, int);
 int kmLoadTexturePart(int, int, int, int);
 int game_memset(int, int, int);
 int njControl3D(int);
-int njGetMatrix(int, int);
+int player_action_record(int, int);
 int njSetTexture(int);
 int njTranslateEx(int);
 int game_rand(void);
@@ -491,7 +491,7 @@ int FUN_8c0a616c(int a4, int a5)
         if ((*(int *)((t0 + 0x8C1B7B88))) == 0) {
             break;
         }
-        FUN_8c0c7b20(((((struct o0_int *)0x8C1B7B6C)->v)), t1, a4, a5);
+        motion_relocate(((((struct o0_int *)0x8C1B7B6C)->v)), t1, a4, a5);
         t1 = (t1 + 0x4);
         t0 = (t0 + 0x4);
         t2 = (t2 + 0x1);
@@ -505,7 +505,7 @@ int FUN_8c0a616c(int a4, int a5)
         if ((*(int *)((t2 + 0x8C1B7BA8))) == 0) {
             break;
         }
-        FUN_8c0c7b20(((((struct o8_int *)0x8C1B7B6C)->v)), t1, a4, a5);
+        motion_relocate(((((struct o8_int *)0x8C1B7B6C)->v)), t1, a4, a5);
         t1 = (t1 + 0x4);
         t2 = (t2 + 0x4);
         t0 = (t0 + 0x1);
@@ -513,11 +513,11 @@ int FUN_8c0a616c(int a4, int a5)
     FUN_8c0c7b54(0x8C1B7BB4, a4, a5);
     FUN_8c0c7b54(0x8C1B7BB8, a4, a5);
     FUN_8c0c7b00(0x8C1B7BC0, a4, a5);
-    FUN_8c0c7b20(((((struct o0_int *)0x8C1B7BC0)->v)), 0x8C1B7BC4, a4, a5);
+    motion_relocate(((((struct o0_int *)0x8C1B7BC0)->v)), 0x8C1B7BC4, a4, a5);
     FUN_8c0c7b00(0x8C1B7BD0, a4, a5);
-    FUN_8c0c7b20(((((struct o10_int *)0x8C1B7BC0)->v)), 0x8C1B7BD8, a4, a5);
+    motion_relocate(((((struct o10_int *)0x8C1B7BC0)->v)), 0x8C1B7BD8, a4, a5);
     FUN_8c0c7b00(0x8C1B7BD4, a4, a5);
-    FUN_8c0c7b20(((((struct o14_int *)0x8C1B7BC0)->v)), 0x8C1B7BDC, a4, a5);
+    motion_relocate(((((struct o14_int *)0x8C1B7BC0)->v)), 0x8C1B7BDC, a4, a5);
     t0 = 0x0;
     t1 = 0x8C1B7BE4;
     t2 = 0x8C1B7C08;
@@ -528,7 +528,7 @@ int FUN_8c0a616c(int a4, int a5)
             break;
         }
         FUN_8c0c7b00(t1, a4, a5);
-        FUN_8c0c7b20((*(int *)((t3 + 0x8C1B7BE4))), t2, a4, a5);
+        motion_relocate((*(int *)((t3 + 0x8C1B7BE4))), t2, a4, a5);
         t1 = (t1 + 0x4);
         t2 = (t2 + 0x4);
         t3 = (t3 + 0x4);
@@ -1140,11 +1140,11 @@ int FUN_8c03d8cc(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
         if (((((struct oA8_int *)(a4))->v)) != 0) {
             t0 = (FUN_8c06d840(a4, 0x14));
         } else {
-            t0 = (FUN_8c06bf04(a4, 0x1, a6, a7, f4, f5, f6, f7, f8, f9, f10, f11));
+            t0 = (player_ground_start(a4, 0x1, a6, a7, f4, f5, f6, f7, f8, f9, f10, f11));
         }
         return t0;
     } else {
-        t0 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
+        t0 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
         if (t0 != 0) {
             if (!(0.0f > ((((struct oDC_float *)(a4))->v)))) {
                 (((struct o168_uint *)(a4))->v) = (FUN_8c0b2f70(((((struct o168_int *)(a4))->v)), ((((struct o188_int *)(a4))->v)), 0x38E));
@@ -1212,8 +1212,8 @@ int FUN_8c06d500(int a4)
     (((struct oDC_float *)(a4))->v) = (((((struct oDC_float *)(a4))->v)) * ((((struct oB0_float *)(((((struct o88_int *)(a4))->v))))->v)));
     FUN_8c05d14c(a4);
     FUN_8c05d350(a4);
-    t0 = njGetMatrix(a4, 0x61);
-    u0 = FUN_8c0208f8(a4, (*(int *)((t0 + 0x8))));
+    t0 = player_action_record(a4, 0x61);
+    u0 = player_clip_frames(a4, (*(int *)((t0 + 0x8))));
     FUN_8c03fde0(a4, (*(int *)((t0 + 0x8))), (int)u0);
     FUN_8c052a68(a4);
     (((struct o4E0_uint *)(a4))->v) = ((((struct o168_int *)(a4))->v));

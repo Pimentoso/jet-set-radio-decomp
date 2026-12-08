@@ -2,7 +2,7 @@ int FUN_8c013e94(int, int, int, int);
 
 /* The second argument is passed through untouched as the divisor of the callee (an unsigned division routine). r6 and r7 hold what the original
    leaves there (the dividend and the new counter value), which the check compares too. */
-int FUN_8c01aee4(char *a, int d)
+int player_random(char *a, int d)
 {
     int base;
     unsigned short v;

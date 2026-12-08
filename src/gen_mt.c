@@ -4,9 +4,9 @@ int FUN_8c052388(int, int, int, int);
 int FUN_8c0529f8(int);
 int FUN_8c08e928(int);
 int sbGamePlayerGraffitiCheck(int);
-int FUN_8c01d8c8(int a4, int a5, int a6, int a7);
+int player_wallride_state(int a4, int a5, int a6, int a7);
 
-int FUN_8c01d8c8(int a4, int a5, int a6, int a7)
+int player_wallride_state(int a4, int a5, int a6, int a7)
 {
     int stk[5];
     register int t6;

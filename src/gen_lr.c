@@ -204,12 +204,12 @@ struct oFC_float { char p[0xFC]; float v; };
 struct oFC_int { char p[0xFC]; int v; };
 int EnemyLibCalcAngle(int, int, int);
 int EnemyLibSubAngle(int, int);
-int FUN_8c02094c(int);
-int FUN_8c020958(int);
+int player_grind_pick(int);
+int player_grind_action(int);
 int FUN_8c02bee8(void);
 int FUN_8c038f64(int);
 int FUN_8c039ad0(void);
-int FUN_8c03cdac(int);
+int player_crash_fall_forward_hard_side_start(int);
 int FUN_8c03fe0c(int, int);
 int FUN_8c051098(int);
 int FUN_8c052a68(int);
@@ -267,7 +267,7 @@ int FUN_8c0c3720(void);
 int FUN_8c0c42f8(void);
 int FUN_8c0c45cc(void);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0dbc34(int);
 int FUN_8c0dfa88(void);
 int FUN_8c0e125c(int);
@@ -318,7 +318,7 @@ int FUN_8c0ad9bc(int a4, int a5);
 int FUN_8c08da20(int a4);
 int FUN_8c078220(int a4);
 int FUN_8c094e70(int a4);
-int FUN_8c020a08(int a4);
+int player_grind_start(int a4);
 int FUN_8c076dd8(int a4);
 int FUN_8c089a20(int a4, int a5, int a6);
 int FUN_8c09cad4(int a4);
@@ -330,7 +330,7 @@ int FUN_8c07c710(int a4, int a5);
 int FUN_8c0859f0(int a4);
 int FUN_8c220b24(int a4, int a5);
 int FUN_8c076394(int a4, int a5);
-int FUN_8c06d734(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_ground_event_17_crash(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 float FUN_8c076d40(int a4);
 float FUN_8c07870c(int a4);
 int FUN_8c02bd14(void);
@@ -837,7 +837,7 @@ int FUN_8c094e70(int a4)
     return t0;
 }
 
-int FUN_8c020a08(int a4)
+int player_grind_start(int a4)
 {
     int t0;
 
@@ -848,8 +848,8 @@ int FUN_8c020a08(int a4)
         (((struct oDC_float *)(a4))->v) = 0.111111112f;
     }
     (((struct o6C_uint *)(a4))->v) = 0x8C020B1C;
-    (((struct o1D4_uint *)(a4))->v) = (FUN_8c02094c(a4));
-    (((struct o78_uint *)(a4))->v) = (FUN_8c020958(a4));
+    (((struct o1D4_uint *)(a4))->v) = (player_grind_pick(a4));
+    (((struct o78_uint *)(a4))->v) = (player_grind_action(a4));
     (((struct o1D8_uint *)(a4))->v) = 0x5;
     (((struct o1DC_uint *)(a4))->v) = 0x0;
     (((struct o1E0_uint *)(a4))->v) = 0x0;
@@ -1128,7 +1128,7 @@ int FUN_8c076394(int a4, int a5)
         if ((*(int *)((t0 + 0x8C1B71E4))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B71D0), t1, a4, a5);
+        motion_relocate((*(int *)0x8C1B71D0), t1, a4, a5);
         t1 = (t1 + 0x4);
         t0 = (t0 + 0x4);
         t2 = (t2 + 0x1);
@@ -1139,13 +1139,13 @@ int FUN_8c076394(int a4, int a5)
     return t0;
 }
 
-int FUN_8c06d734(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int player_ground_event_17_crash(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
     register int t7;
     register int t12;
 
     if (!(2.77777767f > ((((struct oDC_float *)(a4))->v)))) {
-        FUN_8c03cdac(a4);
+        player_crash_fall_forward_hard_side_start(a4);
         return (FUN_8c05d118(a4));
     } else {
         (((struct o78_uint *)(a4))->v) = 0x5F;

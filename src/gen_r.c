@@ -83,11 +83,11 @@ int FUN_8c039244(int, int);
 int FUN_8c039418(int, int);
 int FUN_8c04fba8(void);
 int FUN_8c05b53c(int);
-int FUN_8c05b69c(int, int, int);
+int trick_name_show(int, int, int);
 int FUN_8c065b4c(int);
 int FUN_8c065c44(void);
 int FUN_8c065eb8(int);
-int FUN_8c06bf04(int, int);
+int player_ground_start(int, int);
 int FUN_8c06dbb0(void);
 int FUN_8c06fc40(int, int, int, int, float, float, float, float, float, float, float, float);
 int FUN_8c09de18(int);
@@ -155,7 +155,7 @@ int BupInit(void);
 float FUN_8c03fe0c(int a4, int a5);
 int FUN_8c043a64(int a4);
 int FUN_8c051c7c(int a4, int a5);
-int FUN_8c05b3fc(int a4, int a5);
+int trick_name_show_air_first(int a4, int a5);
 int FUN_8c05b4f4(int a4);
 int FUN_8c072104(int a4);
 int FUN_8c07d2a8(int a4);
@@ -272,7 +272,7 @@ int FUN_8c01af24(int a4, int a5)
     t5 = t2;
     if (t2 != 0) {
         FUN_8c01af64(t2, t0, a5);
-        t5 = (FUN_8c06bf04(t2, 0x1));
+        t5 = (player_ground_start(t2, 0x1));
     }
     return t5;
 }
@@ -402,14 +402,14 @@ int FUN_8c051c7c(int a4, int a5)
     return t3;
 }
 
-int FUN_8c05b3fc(int a4, int a5)
+int trick_name_show_air_first(int a4, int a5)
 {
     register int t7;
 
     if (((((struct o1CC_int *)(a4))->v)) != 0) {
-        t7 = (FUN_8c05b69c(a4, (*(int *)((((((struct o3D8_int *)(a4))->v)) + (a5 << 2)))), 0x2));
+        t7 = (trick_name_show(a4, (*(int *)((((((struct o3D8_int *)(a4))->v)) + (a5 << 2)))), 0x2));
     } else {
-        t7 = (FUN_8c05b69c(a4, (*(int *)((((((struct o3D4_int *)(a4))->v)) + (a5 << 2)))), 0x2));
+        t7 = (trick_name_show(a4, (*(int *)((((((struct o3D4_int *)(a4))->v)) + (a5 << 2)))), 0x2));
     }
     return t7;
 }

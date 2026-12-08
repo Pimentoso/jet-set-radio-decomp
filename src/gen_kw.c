@@ -160,9 +160,9 @@ int FUN_8c03a47c(void);
 int FUN_8c03a584(void);
 int FUN_8c03e0b8(int);
 int FUN_8c052a68(int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c059c18(int);
-int FUN_8c06bf04(int, int, int, int, float, float, float, float, float, float, float, float);
+int player_ground_start(int, int, int, int, float, float, float, float, float, float, float, float);
 int FUN_8c06d840(int, int);
 int FUN_8c06db1c(int, int, int);
 float FUN_8c06ddbc(int, float);
@@ -202,7 +202,7 @@ int FUN_8c0c323c(int, float);
 int FUN_8c0c5808(int);
 int FUN_8c0c78fc(int, int, float, float, float, float, float);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0c7b54(int, int, int);
 int FUN_8c0dbc9c(int);
 int FUN_8c0dfa9c(int);
@@ -897,7 +897,7 @@ int FUN_8c08345c(int a4, int a5)
         if ((*(int *)((t0 + 0x8C1B79AC))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B7990), t1, a4, a5);
+        motion_relocate((*(int *)0x8C1B7990), t1, a4, a5);
         t1 = (t1 + 0x4);
         t0 = (t0 + 0x4);
         t2 = (t2 + 0x1);
@@ -924,7 +924,7 @@ int FUN_8c08345c(int a4, int a5)
         if (t3 == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)((t1 + 0x8C1B79FC))), t0, a4, a5);
+        motion_relocate((*(int *)((t1 + 0x8C1B79FC))), t0, a4, a5);
         t0 = (t0 + 0x4);
         t1 = (t1 + 0x4);
         t2 = (t2 + 0x1);
@@ -1184,11 +1184,11 @@ int FUN_8c03d994(int a4, int a5, int a6, int a7, float f4, float f5, float f6, f
         if (((((struct oA8_int *)(a4))->v)) != 0) {
             t0 = (FUN_8c06d840(a4, 0x14));
         } else {
-            t0 = (FUN_8c06bf04(a4, 0x1, a6, a7, f4, f5, f6, f7, f8, f9, f10, f11));
+            t0 = (player_ground_start(a4, 0x1, a6, a7, f4, f5, f6, f7, f8, f9, f10, f11));
         }
         return t0;
     } else {
-        t0 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
+        t0 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
         if (t0 != 0) {
             if (!(0.0f > ((((struct oDC_float *)(a4))->v)))) {
                 (((struct o168_uint *)(a4))->v) = (FUN_8c0b2f70(((((struct o168_int *)(a4))->v)), ((((struct o188_int *)(a4))->v)), 0x38E));
@@ -1594,7 +1594,7 @@ int FUN_8c09c194(int a4, int a5)
         if (t5 == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B7784), t3, a4, a5);
+        motion_relocate((*(int *)0x8C1B7784), t3, a4, a5);
         t3 = (t3 + 0x4);
         t2 = (t2 + 0x4);
         t4 = (t4 + 0x1);

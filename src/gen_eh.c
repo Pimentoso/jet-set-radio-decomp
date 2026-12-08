@@ -99,7 +99,7 @@ int EnemyLibCalcAngle(int, int, int);
 float FUN_8c013668(float);
 float FUN_8c013708(float);
 int FUN_8c01b370(int);
-int FUN_8c027888(int, int);
+int pad_pressed(int, int);
 int FUN_8c03b06c(int, int);
 int FUN_8c03b0cc(int, int);
 int FUN_8c03b12c(int, int);
@@ -770,7 +770,7 @@ int sbGamePlayerGraffitiCheck(int a4)
     return v0_0;
     L_8C01AC84:;
     if (!((((((struct o264_int *)(v0_0))->v)) != 0))) goto L_8C01AE56;
-    v0_1 = (FUN_8c027888((*(int *)((v0_0 + 0x18))), 0x4)) != 0;
+    v0_1 = (pad_pressed((*(int *)((v0_0 + 0x18))), 0x4)) != 0;
     if (v0_1) goto L_8C01ACA0;
     goto L_8C01AE56;
     L_8C01AE56:;

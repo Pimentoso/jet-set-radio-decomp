@@ -152,7 +152,7 @@ int FUN_8c0b408c(int);
 int FUN_8c0be358(int, int, int, int, int);
 int FUN_8c0be7d8(int, int, int, float);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0c7b54(int, int, int);
 int FUN_8c0d8eb4(int, int, float);
 int FUN_8c0e6e94(int);
@@ -209,7 +209,7 @@ int gdFsRead(int a4, int a5, int a6);
 int FUN_8c277c36(int a4, int a5);
 int FUN_8c042b4c(int a4, int a5, int a6, int a7, float f4);
 int FUN_8c0743c8(int a4, int a5, int a6, int a7);
-int FUN_8c01d81c(int a4);
+int player_wallride_start(int a4);
 int FUN_8c082d64(int a4);
 int FUN_8c0dfcfc(int a4);
 

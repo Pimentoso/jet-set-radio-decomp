@@ -19,7 +19,7 @@ struct oF4_uint { char p[0xF4]; unsigned int v; };
 int FUN_8c02786c(int, int);
 int FUN_8c03d64c(int);
 int FUN_8c052388(int, int, int, int);
-int FUN_8c052998(int);
+int player_air_contact_event(int);
 int FUN_8c0b2ed0(int);
 int FUN_8c0e8f90(int);
 int FUN_8c0e8fc4(int);
@@ -83,7 +83,7 @@ int FUN_8c01bb84(int a4, int a5, int a6, int a7)
     register int t14;
     register int t23;
 
-    t0 = FUN_8c052998(a4);
+    t0 = player_air_contact_event(a4);
     if (((((struct o504_int *)(a4))->v)) != 0) {
         return (FUN_8c03d64c(a4));
     } else {
@@ -128,7 +128,7 @@ int FUN_8c03d7b0(int a4, int a5, int a6, int a7)
     if ((((((struct oA8_int *)(a4))->v)) == 0) && (t1 = (((struct o870_int *)(a4))->v), (int)t1 > 0)) {
         (((struct o870_uint *)(a4))->v) = (*(int *)((((((struct o88_int *)(a4))->v)) + 0x0)));
     }
-    t7 = FUN_8c052998(a4);
+    t7 = player_air_contact_event(a4);
     if (((((struct o504_int *)(a4))->v)) != 0) {
         return (FUN_8c03d64c(a4));
     } else {

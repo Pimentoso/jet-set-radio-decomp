@@ -154,7 +154,7 @@ struct oF4_uint { char p[0xF4]; unsigned int v; };
 struct oF8_uint { char p[0xF8]; unsigned int v; };
 int FUN_8c01a4f8(int, float, float, float);
 int FUN_8c0278b4(int);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c03bf10(int);
 int FUN_8c03c3ac(int, int);
 int FUN_8c055dec(int, float, float, float);

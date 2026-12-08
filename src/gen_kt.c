@@ -148,10 +148,10 @@ struct oE8_float { char p[0xE8]; float v; };
 struct oF8_int { char p[0xF8]; int v; };
 struct oF8_uint { char p[0xF8]; unsigned int v; };
 int EnemyLibSubAngle(int, int);
-int FUN_8c01bb54(int, int);
+int player_jump_start(int, int);
 int FUN_8c042ed4(int, int, int);
 int FUN_8c052a68(int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c05d468(int);
 extern int FUN_8c06db1c();
 int FUN_8c06e438(void);
@@ -169,7 +169,7 @@ int FUN_8c098ba8(int, int);
 int FUN_8c0b408c(int);
 int FUN_8c0be7d8(int, int, int, float);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0e6e94(int);
 int FUN_8c0f0940(int, int);
 int FUN_8c27a468(int, int, int);
@@ -288,7 +288,7 @@ int FUN_8c07dc84(int a4, int a5)
         if ((*(int *)((t4 + 0x8C1B76CC))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B76B8), t5, a4, a5);
+        motion_relocate((*(int *)0x8C1B76B8), t5, a4, a5);
         t5 = (t5 + 0x4);
         t4 = (t4 + 0x4);
         t6 = (t6 + 0x1);
@@ -969,7 +969,7 @@ int FUN_8c06d0cc(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
+    t0 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EBD4);
     if (t0 != 0) {
         (((struct o178_uint *)(a4))->v) = 0x6;
         (((struct o174_uint *)(a4))->v) = 0x0;
@@ -981,7 +981,7 @@ int FUN_8c06d0cc(int a4)
         (((struct o78_uint *)(a4))->v) = 0xC;
         return (FUN_8c052a68(a4));
     } else {
-        return (FUN_8c01bb54(a4, 0x4));
+        return (player_jump_start(a4, 0x4));
     }
     return t0;
 }

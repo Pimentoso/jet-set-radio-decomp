@@ -134,7 +134,7 @@ struct oFC_float { char p[0xFC]; float v; };
 struct oFC_int { char p[0xFC]; int v; };
 int ADX_DecodeInfoExADPCM2(int, int, int);
 int EnemyLibCalcAngle(int, int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c055484(int, int, int, float);
 int FUN_8c056140(int, int);
 int FUN_8c056e84(int, int);
@@ -728,7 +728,7 @@ int FUN_8c056874(int a4)
     L_8C056976:;
     return v0_0;
     L_8C0568A6:;
-    v0_2 = (FUN_8c0530c0((unsigned short)(*(short *)((v0_1 + 0x0))), 0x8C10ED54)) == 0;
+    v0_2 = (int_list_contains((unsigned short)(*(short *)((v0_1 + 0x0))), 0x8C10ED54)) == 0;
     if (v0_2) goto L_8C056968;
     v0_1 = *(int *)((v0_1 + 0xC));
     v0_4 = FUN_8c056e84(v0_0, v0_1);

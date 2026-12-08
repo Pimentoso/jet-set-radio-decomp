@@ -113,14 +113,14 @@ int FUN_8c01a89c(int);
 int FUN_8c01a914(int);
 int FUN_8c01b370(int);
 int FUN_8c0278b4(int);
-float FUN_8c0278cc(int);
+float pad_analog_amount(int);
 int FUN_8c02f6f0(int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c06961c(int);
 int FUN_8c069694(int, float, float, float, float);
 int FUN_8c06c200(int);
 int FUN_8c06caf0(int, int);
-int FUN_8c06cdf8(int);
+int player_brake_start(int);
 int FUN_8c08ea7c(int);
 int FUN_8c0b0910(int);
 int FUN_8c0b1234(int, int);
@@ -143,7 +143,7 @@ int njTextureFilterMode(int);
 extern int game_sprintf();
 int FUN_8c09f35c(int a4);
 int FUN_8c068124(int a4);
-int FUN_8c06c248(int a4, int a5);
+int player_ground_control(int a4, int a5);
 
 int FUN_8c09f35c(int a4)
 {
@@ -1043,7 +1043,7 @@ int FUN_8c068124(int a4)
     return t349;
 }
 
-int FUN_8c06c248(int a4, int a5)
+int player_ground_control(int a4, int a5)
 {
 
     register int v0_0;
@@ -1057,7 +1057,7 @@ int FUN_8c06c248(int a4, int a5)
     register int v0_5;
     v0_1 = a4;
     v0_3 = a5;
-    v0_2 = (FUN_8c0278cc((*(int *)((v0_1 + 0x18))))) > 0.0500000007f;
+    v0_2 = (pad_analog_amount((*(int *)((v0_1 + 0x18))))) > 0.0500000007f;
     v0_0 = (v0_1);
     v0_1 = (v0_3);
     if (v0_2) goto L_8C06C266;
@@ -1078,7 +1078,7 @@ int FUN_8c06c248(int a4, int a5)
     if ((!((-w0_1) > ((((struct oDC_float *)(v0_0))->v))))) goto L_8C06C86E;
     *(float *)((v0_2 + 0x0)) = w0_0;
     L_8C06C86E:;
-    v0_1 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) == 0;
+    v0_1 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) == 0;
     if (v0_1) goto L_8C06C902;
     if (((int)((((struct o180_int *)(v0_0))->v)) < 0)) goto L_8C06C8D4;
     w0_1 = (((struct o68_float *)(((((struct o88_int *)(v0_0))->v))))->v);
@@ -1098,7 +1098,7 @@ int FUN_8c06c248(int a4, int a5)
     v0_1 = (((struct o20C_int *)(v0_0))->v);
     v0_2 = (v0_1);
     if (!((v0_1 == 0))) goto L_8C06CAD4;
-    v0_1 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10EBD4)) == 0;
+    v0_1 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10EBD4)) == 0;
     if (v0_1) goto L_8C06C9AC;
     v0_1 = (((struct o8C_int *)(v0_0))->v);
     v0_3 = (v0_1);
@@ -1113,7 +1113,7 @@ int FUN_8c06c248(int a4, int a5)
     v0_2 = (0x168);
     goto L_8C06CAD4;
     L_8C06C9AC:;
-    w0_1 = FUN_8c0278cc((*(int *)((v0_0 + 0x18))));
+    w0_1 = pad_analog_amount((*(int *)((v0_0 + 0x18))));
     v0_2 = (0x8C06C9EC);
     w0_0 = (w0_1);
     w0_0 = (0.5f);
@@ -1209,7 +1209,7 @@ int FUN_8c06c248(int a4, int a5)
     FUN_8c06caf0(v0_0, v0_1);
     if ((((((struct oDC_float *)(v0_0))->v)) == 0.0f)) goto L_8C06C7E0;
     if ((((((struct o218_int *)(v0_0))->v)) != 0)) goto L_8C06C83A;
-    v0_1 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) == 0;
+    v0_1 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) == 0;
     if (v0_1) goto L_8C06C7D8;
     v0_1 = (int)(FUN_8c0b304c(((((struct o168_int *)(v0_0))->v)), ((((struct o188_int *)(v0_0))->v)))) >= 0;
     if (v0_1) goto L_8C06C7A4;
@@ -1252,7 +1252,7 @@ int FUN_8c06c248(int a4, int a5)
     L_8C06C266:;
     (((struct o20C_uint *)(v0_0))->v) = 0x0;
     if ((((((struct o108_int *)(v0_0))->v)) == 0)) goto L_8C06C328;
-    v0_2 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10EBD4)) == 0;
+    v0_2 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10EBD4)) == 0;
     if (v0_2) goto L_8C06C2E4;
     w0_1 = (((struct oDC_float *)(v0_0))->v);
     w0_0 = (w0_1);
@@ -1301,7 +1301,7 @@ int FUN_8c06c248(int a4, int a5)
     v0_2 = (FUN_8c01a89c(v0_0)) == 0;
     if (v0_2) goto L_8C06C4C4;
     if ((((((struct o204_int *)(v0_0))->v)) != 0)) goto L_8C06C4C4;
-    FUN_8c06cdf8(v0_0);
+    player_brake_start(v0_0);
     goto L_8C06C666;
     L_8C06C4C4:;
     v0_2 = FUN_8c0278b4((*(int *)((v0_0 + 0x18))));
@@ -1322,7 +1322,7 @@ int FUN_8c06c248(int a4, int a5)
     if ((((((struct o218_int *)(v0_0))->v)) == 0)) goto L_8C06C54C;
     goto L_8C06C666;
     L_8C06C54C:;
-    v0_1 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) == 0;
+    v0_1 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10E8E0)) == 0;
     if (v0_1) goto L_8C06C5F8;
     v0_1 = (int)(FUN_8c0b304c(((((struct o168_int *)(v0_0))->v)), ((((struct o188_int *)(v0_0))->v)))) >= 0;
     if (v0_1) goto L_8C06C5C4;
@@ -1338,7 +1338,7 @@ int FUN_8c06c248(int a4, int a5)
     v0_2 = ((FUN_8c0b304c(((((struct o168_int *)(v0_0))->v)), ((((struct o188_int *)(v0_0))->v)))));
     goto L_8C06C5D0;
     L_8C06C5F8:;
-    v0_1 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10EBDC)) == 0;
+    v0_1 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10EBDC)) == 0;
     if (v0_1) goto L_8C06C640;
     if ((!(((((struct oDC_float *)(v0_0))->v)) > ((((struct o104_float *)(((((struct o8C_int *)(v0_0))->v))))->v))))) goto L_8C06C640;
     (((struct o78_uint *)(v0_0))->v) = 0x8;
@@ -1361,7 +1361,7 @@ int FUN_8c06c248(int a4, int a5)
     w0_0 = (((((1.0f - (w0_0 / ((((struct o68_float *)(v0_2))->v)))) * ((((struct oA4_float *)(v0_2))->v)))) + ((((struct oA0_float *)(v0_2))->v))));
     goto L_8C06C3BA;
     L_8C06C328:;
-    v0_2 = (FUN_8c0530c0(((((struct o178_int *)(v0_0))->v)), 0x8C10EBD4)) == 0;
+    v0_2 = (int_list_contains(((((struct o178_int *)(v0_0))->v)), 0x8C10EBD4)) == 0;
     if (v0_2) goto L_8C06C388;
     w0_1 = (((struct oDC_float *)(v0_0))->v);
     w0_0 = (w0_1);

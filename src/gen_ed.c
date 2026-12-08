@@ -128,11 +128,11 @@ int EnemyLibCalcAngle(int, int, int);
 float FUN_8c0139ec(float, float);
 int FUN_8c013ca8(int, int);
 int FUN_8c013de0(int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c0531bc(int);
 int FUN_8c055e10(int);
 int FUN_8c0560d8(int, int);
-int FUN_8c056174(int);
+int player_contact_situation(int);
 int FUN_8c0564b4(int);
 int FUN_8c0569d8(int, int, int, int);
 int FUN_8c056d20(int, int);
@@ -712,7 +712,7 @@ int FUN_8c054d98(int a4, int a5)
             t29 = *(int *)((t7 + 0xC));
             (((struct o178_uint *)(a4))->v) = (unsigned short)(*(short *)((t7 + 0x0)));
             FUN_8c057360(a4, 0x1);
-            t32 = FUN_8c0530c0((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10EE68);
+            t32 = int_list_contains((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10EE68);
             if (t32 != 0) {
                 (((struct o81C_float *)(a4))->v) = 0.0f;
                 (((struct o820_float *)(a4))->v) = 0.0f;
@@ -728,7 +728,7 @@ int FUN_8c054d98(int a4, int a5)
             (((struct oB8_uint *)(a4))->v) = (*(int *)((t29 + 0x0)));
             *(unsigned int *)(((a4 + 0xB8) + 0x4)) = t44;
             *(unsigned int *)(((a4 + 0xB8) + 0x8)) = (*(int *)((t29 + 0x8)));
-            t47 = FUN_8c0530c0((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10E8E0);
+            t47 = int_list_contains((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10E8E0);
             if (t47 != 0) {
                 (((struct o174_uint *)(a4))->v) = 0x0;
                 (((struct o180_uint *)(a4))->v) = (FUN_8c056d20(((((struct o168_int *)(a4))->v)), t29));
@@ -742,7 +742,7 @@ int FUN_8c054d98(int a4, int a5)
                 (((struct o184_uint *)(a4))->v) = (FUN_8c056e1c(t29));
                 (((struct o16C_uint *)(a4))->v) = (FUN_8c056dc4(t29));
                 (((struct o170_uint *)(a4))->v) = (FUN_8c056de4(t29));
-                t58 = FUN_8c0530c0((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10ECC8);
+                t58 = int_list_contains((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10ECC8);
                 if (t58 != 0) {
                     FUN_8c056fc8(a4);
                     t62 = FUN_8c0569d8((*(short *)((t7 + 0x0))), ((((struct o168_int *)(a4))->v)), t29, (a4 + 0xB8));
@@ -768,13 +768,13 @@ int FUN_8c054d98(int a4, int a5)
             *(unsigned int *)(((a4 + 0x228) + 0x14)) = t82;
             (((struct o188_uint *)(a4))->v) = (FUN_8c056e50(((((struct o168_int *)(a4))->v)), t29));
             (((struct oFC_float *)(a4))->v) = ((((struct oBC_float *)(a4))->v));
-            t87 = FUN_8c0530c0((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10ECC8);
+            t87 = int_list_contains((unsigned short)(*(short *)((t7 + 0x0))), 0x8C10ECC8);
             if (t87 != 0) {
                 FUN_8c0572fc(a4);
                 t97 = 0x13;
             } else {
                 FUN_8c057288(a4);
-                t97 = (FUN_8c056174(a4));
+                t97 = (player_contact_situation(a4));
             }
         }
     }

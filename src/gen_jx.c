@@ -152,7 +152,7 @@ int FUN_8c0b408c(int);
 int FUN_8c0be358(int, int, int, int, int);
 int FUN_8c0be7d8(int, int, int, float);
 int FUN_8c0c7b00(int, int, int);
-int FUN_8c0c7b20(int, int, int, int);
+int motion_relocate(int, int, int, int);
 int FUN_8c0c7b54(int, int, int);
 int FUN_8c0d8eb4(int, int, float);
 int FUN_8c0e6e94(int);
@@ -209,7 +209,7 @@ int gdFsRead(int a4, int a5, int a6);
 int FUN_8c277c36(int a4, int a5);
 int FUN_8c042b4c(int a4, int a5, int a6, int a7, float f4);
 int FUN_8c0743c8(int a4, int a5, int a6, int a7);
-int FUN_8c01d81c(int a4);
+int player_wallride_start(int a4);
 int FUN_8c082d64(int a4);
 int FUN_8c0dfcfc(int a4);
 
@@ -541,7 +541,7 @@ int FUN_8c0a1f3c(int a4, int a5)
         if ((*(int *)((t0 + 0x8C1B7850))) == 0) {
             break;
         }
-        FUN_8c0c7b20((*(int *)0x8C1B7840), t1, a4, a5);
+        motion_relocate((*(int *)0x8C1B7840), t1, a4, a5);
         t1 = (t1 + 0x4);
         t0 = (t0 + 0x4);
         t2 = (t2 + 0x1);
@@ -553,7 +553,7 @@ int FUN_8c0a1f3c(int a4, int a5)
         if ((*(int *)((t1 + 0x8C1B78B8))) == 0) {
             break;
         }
-        FUN_8c0c7b20(((((struct o0_int *)0x8C1B78AC)->v)), t0, a4, a5);
+        motion_relocate(((((struct o0_int *)0x8C1B78AC)->v)), t0, a4, a5);
         t0 = (t0 + 0x4);
         t1 = (t1 + 0x4);
         t2 = (t2 + 0x1);
@@ -561,9 +561,9 @@ int FUN_8c0a1f3c(int a4, int a5)
     FUN_8c0c7b54(0x8C1B78A4, a4, a5);
     FUN_8c0c7b54(0x8C1B78A8, a4, a5);
     FUN_8c0c7b00(0x8C1B78D0, a4, a5);
-    FUN_8c0c7b20(((((struct o24_int *)0x8C1B78AC)->v)), 0x8C1B78D4, a4, a5);
+    motion_relocate(((((struct o24_int *)0x8C1B78AC)->v)), 0x8C1B78D4, a4, a5);
     FUN_8c0c7b00(0x8C1B78D8, a4, a5);
-    return (FUN_8c0c7b20(((((struct o2C_int *)0x8C1B78AC)->v)), 0x8C1B78DC, a4, a5));
+    return (motion_relocate(((((struct o2C_int *)0x8C1B78AC)->v)), 0x8C1B78DC, a4, a5));
 }
 
 
@@ -851,7 +851,7 @@ int FUN_8c0743c8(int a4, int a5, int a6, int a7)
     return 0x74;
 }
 
-int FUN_8c01d81c(int a4)
+int player_wallride_start(int a4)
 {
     (((struct o80_uint *)(a4))->v) = 0x3;
     FUN_8c05d338(a4);

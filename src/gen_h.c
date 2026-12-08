@@ -101,7 +101,7 @@ int FUN_8c013b38(int, int);
 int FUN_8c013c98(int, int);
 int FUN_8c018678(void);
 int FUN_8c0186c0(void);
-int FUN_8c01aee4(int, int);
+int player_random(int, int);
 int FUN_8c027528(int, int, int);
 int FUN_8c0278b4(int);
 int FUN_8c02cf54(int, float, float, float);
@@ -132,7 +132,7 @@ int FUN_8c049280(int, int);
 int FUN_8c049314(int, int);
 int FUN_8c049420(int, int);
 int FUN_8c04dd74(int, int);
-int FUN_8c0530c0(int, int);
+int int_list_contains(int, int);
 int FUN_8c0554bc(int, int, int, float);
 int FUN_8c055a14(int, int, int, float);
 int FUN_8c059af8(int);
@@ -158,7 +158,7 @@ int FUN_8c0b8ce8(int, int, int, int);
 int FUN_8c0c1578(int, int);
 int FUN_8c0c2724(int);
 int FUN_8c0c7c90(int, int, int);
-int FUN_8c0c7d14(int, int, int);
+int motion_relocate_nodes(int, int, int);
 int FUN_8c0d7748(int, int, int);
 int FUN_8c0d77b8(int, int);
 int FUN_8c0db39c(int, int);
@@ -282,7 +282,7 @@ int FUN_8c0a0800(int a4);
 int FUN_8c0b41ec(int a4);
 int FUN_8c0be048(int a4, int a5);
 int FUN_8c0c5844(int a4, int a5, int a6);
-int FUN_8c0c7b20(int a4, int a5, int a6, int a7);
+int motion_relocate(int a4, int a5, int a6, int a7);
 int FUN_8c0c6088(int a4, int a5);
 int FUN_8c0c897c(int a4, int a5, int a6);
 int FUN_8c0d777c(int a4);
@@ -342,7 +342,7 @@ int pdVmsLcdBltAsmFlipH(int a4, int a5);
 int ADXB_EvokeExpandMono(int a4, int a5);
 void ADXAMP_Destroy(int a4);
 int FUN_8c018544(int a4, int a5, int a6, int a7);
-int FUN_8c027888(int a4, int a5);
+int pad_pressed(int a4, int a5);
 int FUN_8c02eafc(void);
 int FUN_8c02eb38(void);
 int FUN_8c030fc0(int a4, int a5);
@@ -540,7 +540,7 @@ int FUN_8c056140(int a4, int a5)
     if (a4 != 0) {
         t0 = a4;
         for (;;) {
-            t1 = FUN_8c0530c0((unsigned short)(*(short *)((t0 + 0x0))), a5);
+            t1 = int_list_contains((unsigned short)(*(short *)((t0 + 0x0))), a5);
             if (t1 != 0) {
                 break;
             }
@@ -581,7 +581,7 @@ int FUN_8c05d350(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c0530c0(((((struct o18C_int *)(a4))->v)), 0x8C10EE2C);
+    t0 = int_list_contains(((((struct o18C_int *)(a4))->v)), 0x8C10EE2C);
     if (t0 != 0) {
         t0 = (FUN_8c05d4f4(a4, 0x5));
     } else {
@@ -594,7 +594,7 @@ int FUN_8c05d2ec(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c0530c0(((((struct o178_int *)(a4))->v)), 0x8C10EE34);
+    t0 = int_list_contains(((((struct o178_int *)(a4))->v)), 0x8C10EE34);
     if (t0 != 0) {
         t0 = (FUN_8c05d4f4(a4, 0x8));
     } else {
@@ -607,7 +607,7 @@ int FUN_8c05d390(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c0530c0(((((struct o18C_int *)(a4))->v)), 0x8C10EE2C);
+    t0 = int_list_contains(((((struct o18C_int *)(a4))->v)), 0x8C10EE2C);
     if (t0 != 0) {
         t0 = (FUN_8c05d4f4(a4, 0x5));
     } else {
@@ -1230,7 +1230,7 @@ int FUN_8c0c5844(int a4, int a5, int a6)
     return t1;
 }
 
-int FUN_8c0c7b20(int a4, int a5, int a6, int a7)
+int motion_relocate(int a4, int a5, int a6, int a7)
 {
     int stk[1];
     register int t0;
@@ -1244,7 +1244,7 @@ int FUN_8c0c7b20(int a4, int a5, int a6, int a7)
         t1 = *(int *)((a5 + 0x0));
         *(unsigned int *)((t1 + 0x4)) = ((*(int *)((t1 + 0x4))) + a7);
         *(unsigned int *)(((int)stk + 0)) = (*(int *)(((*(int *)((a5 + 0x0))) + 0x4)));
-        t6 = (FUN_8c0c7d14(a4, ((int)stk + 0), a7));
+        t6 = (motion_relocate_nodes(a4, ((int)stk + 0), a7));
     }
     return t6;
 }
@@ -1910,7 +1910,7 @@ int FUN_8c018544(int a4, int a5, int a6, int a7)
     return t0;
 }
 
-int FUN_8c027888(int a4, int a5)
+int pad_pressed(int a4, int a5)
 {
     if ((a4 != 0) && ((((~(unsigned char)(unsigned char)(*(signed char *)(((a4 + 0x74) + 0x0)))) & (unsigned char)(unsigned char)(*(signed char *)(((a4 + 0x6D) + 0x0)))) & a5) != 0)) {
         return 0x1;
@@ -2139,7 +2139,7 @@ int FUN_8c05d118(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
+    t0 = player_random(a4, 0x2);
     if (t0 != 0) {
         t0 = (FUN_8c05d5c8(a4, 0x5));
     } else {
@@ -2152,7 +2152,7 @@ int FUN_8c05d1d0(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
+    t0 = player_random(a4, 0x2);
     if (t0 != 0) {
         t0 = (FUN_8c05d5c8(a4, 0x3));
     } else {
@@ -2165,7 +2165,7 @@ int FUN_8c05d204(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
+    t0 = player_random(a4, 0x2);
     if (t0 != 0) {
         t0 = (FUN_8c05d5c8(a4, 0x0));
     } else {
@@ -2178,7 +2178,7 @@ int FUN_8c05d14c(int a4)
 {
     register int t0;
 
-    t0 = FUN_8c01aee4(a4, 0x2);
+    t0 = player_random(a4, 0x2);
     if (t0 != 0) {
         t0 = (FUN_8c05d5c8(a4, 0x5));
     } else {

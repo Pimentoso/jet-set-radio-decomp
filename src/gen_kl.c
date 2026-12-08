@@ -65,13 +65,13 @@ struct oE0_int { char p[0xE0]; int v; };
 struct oFBC_uint { char p[0xFBC]; unsigned int v; };
 struct oFCC_int { char p[0xFCC]; int v; };
 int FUN_8c03c56c(int, int);
-int FUN_8c03ca24(int);
+int player_crash_slip_start(int);
 int FUN_8c042ed4(int, int, int);
 int FUN_8c059910(int);
 int FUN_8c05d118(int);
 int FUN_8c05d350(int);
 int FUN_8c05d468(int);
-int FUN_8c06bf04(int, int, int, int, float, float, float, float, float, float, float, float);
+int player_ground_start(int, int, int, int, float, float, float, float, float, float, float, float);
 int FUN_8c06dbec(int);
 int FUN_8c07d508(int);
 int FUN_8c08b8dc(int, int);
@@ -117,7 +117,7 @@ int kdSetGetCondition(int a4, int a5);
 int FUN_8c07e5ac(int a4);
 int FUN_8c28c850(int a4, int a5, int a6, int a7);
 int FUN_8c0ae804(int a4);
-int FUN_8c06d5d4(int a4);
+int player_ground_event_12_crash(int a4);
 int FUN_8c28510a(int a4);
 int FUN_8c09a6bc(int a4);
 int FUN_8c03241c(int a4);
@@ -131,7 +131,7 @@ int pdSetOptimize(int a4);
 int FUN_8c0f4ba0(void);
 int mpdrv_autoflash(int a4);
 int FUN_8c0edc14(int a4);
-int FUN_8c020d50(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_grind_situation_8_ground(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c0f44c4(int a4);
 int kdGetStatus(int a4, int a5);
 void FUN_8c0301f8(void);
@@ -312,11 +312,11 @@ int FUN_8c0ae804(int a4)
     return t1;
 }
 
-int FUN_8c06d5d4(int a4)
+int player_ground_event_12_crash(int a4)
 {
     FUN_8c05d118(a4);
     FUN_8c05d350(a4);
-    return (FUN_8c03ca24(a4));
+    return (player_crash_slip_start(a4));
 }
 
 
@@ -374,9 +374,9 @@ int FUN_8c0edc14(int a4)
     return 0x7D;
 }
 
-int FUN_8c020d50(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int player_grind_situation_8_ground(int a4, int a5, int a6, int a7, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
-    return FUN_8c06bf04(a4, 0x4, a6, a7, f4, f5, f6, f7, f8, f9, f10, f11);
+    return player_ground_start(a4, 0x4, a6, a7, f4, f5, f6, f7, f8, f9, f10, f11);
 }
 
 int FUN_8c0f44c4(int a4)

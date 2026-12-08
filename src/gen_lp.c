@@ -91,9 +91,9 @@ struct oF8_int { char p[0xF8]; int v; };
 struct oF8_uint { char p[0xF8]; unsigned int v; };
 int ADXCRS_Lock(void);
 int ADXCRS_Unlock(void);
-int FUN_8c01bb54(int, int);
-int FUN_8c020a08(int);
-int FUN_8c03cad8(int);
+int player_jump_start(int, int);
+int player_grind_start(int);
+int player_crash_fall_backward_start(int);
 int FUN_8c048628(void);
 int FUN_8c05b4f4(int);
 int FUN_8c05d118(int);
@@ -163,7 +163,7 @@ int FUN_8c032350(int a4, float f4, float f5, float f6, float f7, float f8, float
 int FUN_8c29a928(int a4, int a5, int a6);
 int mpdrv_set_getminfo(int a4, int a5, int a6);
 int FUN_8c24cd0e(void);
-int FUN_8c020e94(int a4);
+int player_grind_leave_jump(int a4);
 int pdGunLeave(void);
 int FUN_8c0f4504(void);
 int FUN_8c2850b4(int a4, int a5, int a6);
@@ -498,12 +498,12 @@ int FUN_8c032350(int a4, float f4, float f5, float f6, float f7, float f8, float
 }
 
 
-int FUN_8c020e94(int a4)
+int player_grind_leave_jump(int a4)
 {
     FUN_8c05b4f4(a4);
     (((struct o174_uint *)(a4))->v) = 0x0;
     (((struct o1DC_uint *)(a4))->v) = 0x1;
-    return (FUN_8c01bb54(a4, 0x8));
+    return (player_jump_start(a4, 0x8));
 }
 
 
@@ -527,7 +527,7 @@ int FUN_8c01d798(int a4)
 {
     FUN_8c05d118(a4);
     FUN_8c05d390(a4);
-    return (FUN_8c03cad8(a4));
+    return (player_crash_fall_backward_start(a4));
 }
 
 int FUN_8c0a313c(int a4)
@@ -584,7 +584,7 @@ int FUN_8c029038(void)
 
 int FUN_8c06d5c8(int a4)
 {
-    return FUN_8c020a08(a4);
+    return player_grind_start(a4);
 }
 
 

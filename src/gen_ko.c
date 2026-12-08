@@ -32,8 +32,8 @@ struct oD8_float { char p[0xD8]; float v; };
 struct oD8_int { char p[0xD8]; int v; };
 struct oF0_float { char p[0xF0]; float v; };
 struct oFBC_int { char p[0xFBC]; int v; };
-int FUN_8c01bb54(int, int, float, float, float, float, float, float, float, float);
-int FUN_8c03cad8(int);
+int player_jump_start(int, int, float, float, float, float, float, float, float, float);
+int player_crash_fall_backward_start(int);
 int FUN_8c042ed4(int, int, int);
 int FUN_8c059910(int);
 int FUN_8c05d118(int);
@@ -70,7 +70,7 @@ int kdSetGetMediaInfo(int a4, int a5, int a6);
 int FUN_8c07ee54(int a4);
 int FUN_8c071408(int a4);
 int FUN_8c0b0524(int a4);
-int FUN_8c06d600(int a4);
+int player_ground_event_13_crash(int a4);
 int gdFsFinish(void);
 int FUN_8c0a4064(int a4);
 int FUN_8c093a70(int a4);
@@ -84,7 +84,7 @@ int pdGunSetFlashColor(int a4);
 int gdFsSetGlobalErrG(int a4);
 int mpdrv_get_autoflash(void);
 int FUN_8c0f453c(int a4);
-int FUN_8c020d5c(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
+int player_grind_situation_0_jump(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11);
 int FUN_8c0f5150(void);
 int kdGetVersion(int a4, int a5);
 void FUN_8c031d60(void);
@@ -195,11 +195,11 @@ int FUN_8c0b0524(int a4)
     return (FUN_8c06dbec((*(int *)((a4 + 0x4)))));
 }
 
-int FUN_8c06d600(int a4)
+int player_ground_event_13_crash(int a4)
 {
     FUN_8c05d118(a4);
     FUN_8c05d390(a4);
-    return (FUN_8c03cad8(a4));
+    return (player_crash_fall_backward_start(a4));
 }
 
 
@@ -249,9 +249,9 @@ int FUN_8c0f453c(int a4)
     return (*(int *)(((a4 << 2) + 0x8C1FB6E0)));
 }
 
-int FUN_8c020d5c(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
+int player_grind_situation_0_jump(int a4, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11)
 {
-    return FUN_8c01bb54(a4, 0x6, f4, f5, f6, f7, f8, f9, f10, f11);
+    return player_jump_start(a4, 0x6, f4, f5, f6, f7, f8, f9, f10, f11);
 }
 
 int FUN_8c0f5150(void)
