@@ -31,3 +31,9 @@ overlays/*/BASE
 
 # crash dumps of the SDK tools
 /core
+
+# The toolset: dc-decomp-kickoff's, at the version in KICKOFF (README, Tools); this game's serial debug patcher is its own
+/tools/*
+!/tools/9-runtime/
+/tools/9-runtime/*
+!/tools/9-runtime/gen_dbg_patch.py
