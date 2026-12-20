@@ -17,14 +17,7 @@ The first SDL gamepad is used. Rumble requires a compatible controller and drive
 
 ## Rebuild on macOS
 
-Install the Xcode command line tools, Python 3 and the tools pinned in `KICKOFF` as described in [AGENTS.md](../../AGENTS.md). Keep this repo's serial debug patcher. Put your PAL V1.002 GDI and its three tracks in `gamedata/`. From the repository root run
-
-```sh
-brew install llvm@18
-python3 port/mac/package.py
-```
-
-The first build downloads the universal SDL 3.2.10 framework from the SDL project's GitHub release. The build checks the boot file, extracts the data and packages both the files and the original sectors read by the disc driver. Supply `--gdi "path/to/disc.gdi"` to select a disc explicitly.
+Follow the [clean build guide](BUILD.md) to install the pinned tools, supply your PAL disc dump, and build the app and DMG.
 
 The launcher, engine and bundled SDL framework are ARM64 only. The launcher handles graphics, audio and input and communicates with the engine through two private pipes. LLVM first compiles the game with 32-bit pointer and long sizes. The pass in `arm_ir.cpp` preserves those field sizes and offsets, maps memory accesses into two address ranges clear of the macOS shared cache and routes indirect calls through the runtime. The macOS backend then generates ARM64 machine code. Neither building nor playing requires Docker or Rosetta.
 

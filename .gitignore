@@ -1,6 +1,7 @@
 # Everything game-derived or SDK-derived stays local: setup.sh regenerates it from your own disc.
 1ST_READ.BIN
 IP.BIN
+/gamedata/
 *.gdi
 *.bin
 *.raw
