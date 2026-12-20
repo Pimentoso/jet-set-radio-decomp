@@ -33,8 +33,11 @@ struct rdraw {
     uint8_t fill;             /* untextured, or a texture of at most 32x32: stretched it stays a plain fill */
     uint8_t no_squeeze;       /* a wider picture (PORT_WIDESCREEN): drawn as it is even as a screen sprite (a picture of the game's own
                                  render, the pause screen's background, holds the wider view already) */
+    uint8_t clip_mode;     /* 2 keep inside, 3 keep outside, otherwise disabled */
+    uint8_t tile[4];       /* inclusive left, top, right, bottom in 32-pixel tiles */
 };
 
+extern unsigned render_alpha_ref;
 void render_setup(void);
 void render_flush(int w, int h);
 /* a triangle list in the frame's records */

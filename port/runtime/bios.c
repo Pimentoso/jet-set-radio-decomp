@@ -17,8 +17,8 @@
 
 #include "port.h"
 
-#define U32(a) (*(volatile uint32_t *)(uintptr_t)(a))
-#define PTR(a) ((void *)(uintptr_t)(uint32_t)(a))
+#define U32(a) (*(volatile uint32_t *)guest_addr(a))
+#define PTR(a) ((void *)guest_addr(a))
 
 static int bios_debug;
 
@@ -153,7 +153,18 @@ static int gd_open(const char *gdi)
     while (gd_ntracks < n && gd_ntracks < GD_TRACKS && fgets(line, sizeof line, g)) {
         struct gd_track *t = &gd_track[gd_ntracks];
         char path[1600];
-        if (sscanf(line, "%d %d %d %d %511s", &t->number, &t->lba, &t->type, &t->size, name) != 5)
+        int pos = 0;
+        if (sscanf(line, "%d %d %d %d %n", &t->number, &t->lba, &t->type, &t->size, &pos) != 4 || t->size <= 0)
+            continue;
+        /* GDI quotes filenames containing spaces. The offset follows the closing quote. */
+        const char *start = line + pos;
+        if (*start == '"') {
+            const char *end = strchr(++start, '"');
+            if (!end || end == start || (size_t)(end - start) >= sizeof name)
+                continue;
+            memcpy(name, start, end - start);
+            name[end - start] = 0;
+        } else if (sscanf(start, "%511s", name) != 1)
             continue;
         snprintf(path, sizeof path, "%s/%s", dir, name);
         t->f = fopen(path, "rb");

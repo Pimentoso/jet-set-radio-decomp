@@ -17,9 +17,9 @@
 
 #include "port.h"
 
-#define RAM ((uint8_t *)(uintptr_t)0xA0800000u)
+#define RAM ((uint8_t *)guest_addr(0xA0800000u))
 #define RAM_MASK 0x1FFFFFu
-#define REGS ((uint8_t *)(uintptr_t)0xA0700000u)
+#define REGS ((uint8_t *)guest_addr(0xA0700000u))
 
 static inline uint16_t reg16(uint32_t off) { return *(volatile uint16_t *)(REGS + off); }
 static inline void set_reg16(uint32_t off, uint16_t v) { *(volatile uint16_t *)(REGS + off) = v; }
@@ -629,7 +629,10 @@ advance:
         k->frac -= 65536;
         k->prev = k->sample;
         k->cur++;
-        if (k->cur > lea) {
+        /* For looping PCM16, LEA is exclusive. The music stream sets it
+           to 8192 for a 16384-byte bank. Reading sample 8192 adds a glitch
+           and puts playback one sample behind on every wrap. */
+        if (k->cur > lea || (k->loop && k->fmt == 0 && k->cur == lea)) {
             k->lp_hit = 1;
             if (k->loop) {
                 k->cur = lsa;

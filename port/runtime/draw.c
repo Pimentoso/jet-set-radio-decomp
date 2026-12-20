@@ -25,6 +25,7 @@
 #include "port.h"
 #include "game.h"
 
+unsigned render_alpha_ref;
 #define MAX_VERTS (1 << 20)
 #define MAX_DRAWS (1 << 15)
 
@@ -35,7 +36,7 @@ static GLuint program, vao, vbo, white;
 extern int render_target_w, render_target_h;   /* a render into a texture (below) */
 static int view_x, view_y, view_w, view_h;      /* the picture's place in the window (render_flush) */
 static float scr_w = 640.0f;                    /* the game's width in pixels for this render (640; a render into a texture: its own) */
-static GLint u_screen, u_squeeze, u_anchor, u_tex, u_alpha_test, u_shade, u_textured, u_ignore_tex_alpha, u_alpha_ref;
+static GLint u_screen, u_squeeze, u_anchor, u_clip_mode, u_clip_rect, u_tex, u_alpha_test, u_shade, u_textured, u_ignore_tex_alpha, u_alpha_ref;
 
 static const char *vs_src =
     "#version 330 core\n"
@@ -45,6 +46,7 @@ static const char *vs_src =
     "layout(location=3) in vec4 ofs;\n"
     "layout(location=4) in float flatw;\n"
     "layout(location=5) in vec4 box;\n"
+    "noperspective out vec2 v_screen;\n"
     "uniform vec2 screen;\n"
     "uniform float squeeze;\n"
     "uniform float anchor;\n"
@@ -58,9 +60,8 @@ static const char *vs_src =
        triangle it cut at the edge (W in the thousands) came out with a 1/W near the cut that made it the nearest thing
        on the screen: the sky over the road and the HUD */
     "  float w = clamp(pos.z, 1e-6, 1e9);\n"
-    /* a wider picture (PORT_WIDESCREEN): the game drew a wider view into its 640 pixels and they are spread over the wider screen;
-       a draw of the PowerVR's sprites (the HUD, the menus: render_draw squeeze) is drawn squeezed back to its 4:3 shape, in
-       the middle */
+    /* The camera projects to 640x480. Scale about the view centre or a HUD anchor. */
+    "  v_screen = pos.xy;\n"
     "  float x = anchor + (pos.x - anchor) * squeeze;\n"
     "  gl_Position = vec4(x / screen.x * 2.0 - 1.0, 1.0 - pos.y / screen.y * 2.0, 0.0, 1.0);\n"
     "  float iw = 1.0 / w;\n"
@@ -72,11 +73,19 @@ static const char *fs_src =
     "noperspective in vec2 v_uv; noperspective in vec4 v_col; noperspective in vec4 v_ofs; noperspective in float v_invw;\n"
     "flat in float v_flat;\n"
     "flat in vec4 v_box;\n"
+    "noperspective in vec2 v_screen;\n"
+    "uniform int clip_mode;\n"
+    "uniform vec4 clip_rect;\n"
     "uniform sampler2D tex;\n"
     "uniform int alpha_test, shade, textured, ignore_tex_alpha;\n"
     "uniform float alpha_ref;\n"
     "out vec4 o;\n"
     "void main() {\n"
+    /* Clip in guest coordinates so scaling and HUD anchoring move the mask with the geometry. */
+    "  if (clip_mode != 0) {\n"
+    "    bool inside = all(greaterThanEqual(v_screen, clip_rect.xy)) && all(lessThan(v_screen, clip_rect.zw));\n"
+    "    if (inside != (clip_mode == 2)) discard;\n"
+    "  }\n"
     "  float pw = 1.0 / v_invw;\n"                  /* this pixel's W: the attributes over W, back to themselves */
     "  vec2 uv = v_uv * pw; vec4 col = v_col * pw; vec4 ofs = v_ofs * pw;\n"
     /* a screen sprite takes its picture from the texels its corners span and no others. On the console's 640 pixels its
@@ -97,7 +106,8 @@ static const char *fs_src =
     "  else if (shade == 2) c = vec4(mix(col.rgb, t.rgb, t.a), col.a);\n"
     "  else c = t * col;\n"
     "  c.rgb += ofs.rgb;\n"
-    "  if (alpha_test != 0 && c.a < alpha_ref) discard;\n"
+    /* Compare 8-bit alpha. Perspective interpolation can leave solid pixels just below 1. */
+    "  if (alpha_test != 0 && floor(c.a * 255.0 + 0.5) < alpha_ref) discard;\n"
     "  o = c;\n"
     /* nearness as a logarithm of W, 0 at W = 2^20 and 1 at W = 2^-20: even relative steps in W over the whole range */
     /* a screen sprite has one W over the whole triangle: its constant, not an interpolation that rounding can tilt (two
@@ -132,6 +142,8 @@ void render_setup(void)
     glLinkProgram(program);
     u_screen = glGetUniformLocation(program, "screen");
     u_squeeze = glGetUniformLocation(program, "squeeze");
+    u_clip_mode = glGetUniformLocation(program, "clip_mode");
+    u_clip_rect = glGetUniformLocation(program, "clip_rect");
     u_anchor = glGetUniformLocation(program, "anchor");
     u_tex = glGetUniformLocation(program, "tex");
     u_alpha_test = glGetUniformLocation(program, "alpha_test");
@@ -234,15 +246,12 @@ static void bind_state(const struct rdraw *d)
         glDisable(GL_BLEND);
     }
     glUniform1i(u_alpha_test, d->blend == 1);
-    /* squeezed: the 2D the game draws (HUD, menus, their text: flat2d), not its 3D, and not a picture of the game's own render
-       (no_squeeze) or a render into a texture. A triangle whose corners share one W was the first test: the camera-facing 3D
-       models matched it too (the passengers' dollar marker, the SEGA logo) and were pulled to the middle; the PowerVR's sprite
-       type the second: menu text comes as polygons and stayed stretched */
-    /* and not a band across the whole width (bar: mark_bars) */
-    /* in a render into a texture too: the game shows that picture full-screen (the pause, the register and "try again"
-       screens, dimmed) with the wider view in it, and its menus were drawn there unsqueezed: stretched */
-    int squeezed = !(!d->flat2d || d->no_squeeze || d->bar);
-    glUniform1f(u_squeeze, squeezed ? 1.0f / PORT_WIDE : 1.0f);
+    /* Preserve pixel proportions for JSR's already projected 4:3 geometry.
+       Only menus are clipped at the original edges. Full-width bands and
+       images of an already widened render target span the whole screen. */
+    int scale = !d->no_squeeze && !d->bar;
+    int squeezed = scale && d->flat2d;
+    glUniform1f(u_squeeze, scale ? 1.0f / PORT_WIDE : 1.0f);
     /* the point the squeeze keeps in place: the middle, or a side for a HUD piece pinned there (mark_hud) */
     glUniform1f(u_anchor, d->anchor == 1 ? 0.0f : d->anchor == 2 ? scr_w : scr_w * 0.5f);
     /* squeezed 2D is cut at the 4:3 picture's edges, as the console's screen cuts it: what the game slides in and out from
@@ -252,11 +261,15 @@ static void bind_state(const struct rdraw *d)
         glScissor(view_x + (int)(view_w * (1.0f - 1.0f / PORT_WIDE) * 0.5f), view_y, (int)(view_w / PORT_WIDE + 0.5f), view_h);
     } else
         glDisable(GL_SCISSOR_TEST);
+    glUniform1i(u_clip_mode, d->clip_mode);
+    if (d->clip_mode)
+        glUniform4f(u_clip_rect, 32 * d->tile[0], 32 * d->tile[1],
+                    32 * (d->tile[2] + 1), 32 * (d->tile[3] + 1));
     glUniform1i(u_shade, d->shade);
     glUniform1i(u_textured, d->textured);
     glUniform1i(u_ignore_tex_alpha, d->ignore_tex_alpha);
     /* PT_ALPHA_REF: the punch-through list's alpha threshold (0-255) */
-    glUniform1f(u_alpha_ref, (float)(*(volatile uint32_t *)(uintptr_t)0xA05F811Cu & 255) / 255.0f);
+    glUniform1f(u_alpha_ref, (float)render_alpha_ref);
     glEnable(GL_DEPTH_TEST);
     glDepthFunc(func[d->depth_func & 7]);
     glDepthMask(d->depth_write ? GL_TRUE : GL_FALSE);
@@ -432,7 +445,7 @@ static void mark_hud(void)
     for (unsigned i = 0; i < ndraws; i++)
         draws[i].anchor = 0;
 #ifdef GAME_HUD_MODE
-    if (PORT_WIDE <= 1.0f || render_target_w > 0 || *(volatile int32_t *)(uintptr_t)GAME_MAIN_MODE != GAME_HUD_MODE)
+    if (PORT_WIDE <= 1.0f || render_target_w > 0 || *(volatile int32_t *)guest_addr(GAME_MAIN_MODE) != GAME_HUD_MODE)
         return;
     /* a race: the city's 3D on screen (6,000 to 24,000 vertices in the recorded races; the driver select, in the same mode,
        about 1,800 in all) */

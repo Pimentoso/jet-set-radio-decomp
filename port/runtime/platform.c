@@ -13,7 +13,7 @@
 #include <string.h>
 #include <time.h>
 #include <math.h>
-#include <xmmintrin.h>
+#include "float_env.h"
 #include <stdlib.h>
 #ifdef __APPLE__                 /* macOS: its OpenGL header (the C tests run there, tests/c) */
 #define GL_SILENCE_DEPRECATION
@@ -23,13 +23,13 @@
 #endif
 
 #include "port.h"
+#include "bridge.h"
 #include "game.h"
 
 int port_headless;
 int port_fast;
 static SDL_Window *window;
 static SDL_GLContext gl;
-static SDL_Gamepad *pad;
 static SDL_AudioStream *audio;
 
 /* the host's own float rules while host code runs (SDL, OpenGL, the mixer); the game's are restored after */
@@ -39,14 +39,14 @@ void hw_deliver(void);
 
 unsigned port_host_fp_enter(void)
 {
-    unsigned game = _mm_getcsr();
+    unsigned game = fp_read();
     port_host_depth++;
-    _mm_setcsr(0x1F80);
+    fp_write(FP_HOST);
     return game;
 }
 void port_host_fp_leave(unsigned game)
 {
-    _mm_setcsr(game);
+    fp_write(game);
     if (--port_host_depth == 0)
         hw_deliver();
 }
@@ -67,70 +67,14 @@ static struct pds_peripheral peripheral[4];
 
 /* the standard controller's buttons as Katana numbers them (on: set while held) */
 static uint32_t port_keys_held(unsigned long frame);
-#define PDD_DGT_TB (1u << 1)
-#define PDD_DGT_TA (1u << 2)
-#define PDD_DGT_ST (1u << 3)
-#define PDD_DGT_KU (1u << 4)
-#define PDD_DGT_KD (1u << 5)
-#define PDD_DGT_KL (1u << 6)
-#define PDD_DGT_KR (1u << 7)
-#define PDD_DGT_TY (1u << 9)
-#define PDD_DGT_TX (1u << 10)
-#define PDD_DGT_TR (1u << 16)
-#define PDD_DGT_TL (1u << 17)
-#define PAD_SUPPORT 0x000F06FEu
+#include "controls.h"
 
 static void read_controller(void)
 {
     struct pds_peripheral *p = &peripheral[0];
-    uint32_t on = 0;
-    int x = 0, y = 0, l = 0, r = 0;
-    if (!pad) {
-        int n;
-        SDL_JoystickID *ids = SDL_GetGamepads(&n);
-        if (ids && n > 0)
-            pad = SDL_OpenGamepad(ids[0]);
-        SDL_free(ids);
-    }
-    if (pad) {
-        static const struct { SDL_GamepadButton b; uint32_t dc; } map[] = {
-            {SDL_GAMEPAD_BUTTON_SOUTH, PDD_DGT_TA}, {SDL_GAMEPAD_BUTTON_EAST, PDD_DGT_TB},
-            {SDL_GAMEPAD_BUTTON_WEST, PDD_DGT_TX}, {SDL_GAMEPAD_BUTTON_NORTH, PDD_DGT_TY},
-            {SDL_GAMEPAD_BUTTON_START, PDD_DGT_ST}, {SDL_GAMEPAD_BUTTON_DPAD_UP, PDD_DGT_KU},
-            {SDL_GAMEPAD_BUTTON_DPAD_DOWN, PDD_DGT_KD}, {SDL_GAMEPAD_BUTTON_DPAD_LEFT, PDD_DGT_KL},
-            {SDL_GAMEPAD_BUTTON_DPAD_RIGHT, PDD_DGT_KR},
-        };
-        for (unsigned i = 0; i < sizeof map / sizeof map[0]; i++)
-            if (SDL_GetGamepadButton(pad, map[i].b))
-                on |= map[i].dc;
-        x = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_LEFTX) / 256;
-        y = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_LEFTY) / 256;
-        l = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_LEFT_TRIGGER) / 128;
-        r = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_RIGHT_TRIGGER) / 128;
-        if (SDL_GetGamepadButton(pad, SDL_GAMEPAD_BUTTON_LEFT_SHOULDER))
-            l = 255;
-        if (SDL_GetGamepadButton(pad, SDL_GAMEPAD_BUTTON_RIGHT_SHOULDER))
-            r = 255;
-    }
-    /* the keyboard: arrows, Z X C V for A B X Y, Enter for Start, A and S for the triggers */
-    const bool *k = SDL_GetKeyboardState(0);
-    if (k[SDL_SCANCODE_UP]) on |= PDD_DGT_KU;
-    if (k[SDL_SCANCODE_DOWN]) on |= PDD_DGT_KD;
-    if (k[SDL_SCANCODE_LEFT]) on |= PDD_DGT_KL;
-    if (k[SDL_SCANCODE_RIGHT]) on |= PDD_DGT_KR;
-    if (k[SDL_SCANCODE_Z]) on |= PDD_DGT_TA;
-    if (k[SDL_SCANCODE_X]) on |= PDD_DGT_TB;
-    if (k[SDL_SCANCODE_C]) on |= PDD_DGT_TX;
-    if (k[SDL_SCANCODE_V]) on |= PDD_DGT_TY;
-    if (k[SDL_SCANCODE_RETURN]) on |= PDD_DGT_ST;
-    if (k[SDL_SCANCODE_A]) l = 255;
-    if (k[SDL_SCANCODE_S]) r = 255;
-    if (x == 0 && y == 0) {
-        if (on & PDD_DGT_KL) x = -128;
-        if (on & PDD_DGT_KR) x = 127;
-        if (on & PDD_DGT_KU) y = -128;
-        if (on & PDD_DGT_KD) y = 127;
-    }
+    struct controls input = mac_display ? mac_pad : poll_controls();
+    uint32_t on = input.buttons;
+    int x = input.x, y = input.y, l = input.l, r = input.r;
     /* --press N: Start held for 10 frames from frame N (A from N + 120, Start again from N + 900 for the pause menu, then down), to test the input path unattended */
     extern unsigned long port_press_frame, port_frames;
     on |= port_keys_held(port_frames);
@@ -156,6 +100,8 @@ static void read_controller(void)
     y = y < -128 ? -128 : y > 127 ? 127 : y;
     p->id = 1;                 /* the device type, nonzero while connected: padUnplugCheck pauses the match when it reads 0 */
     p->support = PAD_SUPPORT;
+    if (port_skip_intro(on & PDD_DGT_ST))
+        on &= ~PDD_DGT_ST;
     p->press = on & ~p->on;
     p->release = p->on & ~on;
     p->on = on;
@@ -167,7 +113,7 @@ static void read_controller(void)
 }
 
 /* pdGetPeripheral(port): pdGetPeripheral. Port A (0) holds the controller; the others are empty */
-struct pds_peripheral *pdGetPeripheral(uint32_t port) __asm__("pdGetPeripheral");
+struct pds_peripheral *pdGetPeripheral(uint32_t port) PORT_LABEL("pdGetPeripheral");
 /* PDS_PERIPHERALINFO: the device's function bits first (1 controller, 0x100 vibration), its product name at +0x14 */
 struct pds_peripheral_info {
     uint32_t type, reserved[3];
@@ -176,7 +122,7 @@ struct pds_peripheral_info {
     char license[64];
     uint16_t stdby_pow, max_pow;
 };
-struct pds_peripheral_info *pd_get_peripheral_info(uint32_t port) __asm__("pdGetPeripheralInfo");
+struct pds_peripheral_info *pd_get_peripheral_info(uint32_t port) PORT_LABEL("pdGetPeripheralInfo");
 struct pds_peripheral *pdGetPeripheral(uint32_t port)
 {
     struct pds_peripheral *p = &peripheral[(port / 6) & 3];
@@ -195,7 +141,7 @@ struct pds_peripheral *pdGetPeripheral(uint32_t port)
 /* the rest of Katana's peripheral API (pd*) as the game uses it. The Maple bus's driver (mpdrv_*, kd*) has no C; the
    controller is read once a frame (port_frame_end) */
 #define NOOP(sym, fn)                                                                                                  \
-    int32_t fn(void) __asm__(sym);                                                                                     \
+    int32_t fn(void) PORT_LABEL(sym);                                                                                     \
     int32_t fn(void) { return 0; }
 NOOP("pdInitPeripheral", pd_init_peripheral)
 NOOP("pdExecPeripheralServer", pd_exec_server)
@@ -208,7 +154,7 @@ static struct pds_peripheral_info peripheral_info[24];
 static int rumble_ok(uint32_t h);
 
 /* pdGetPeripheralInfo(port): port * 6 + socket; A0 the controller, A2 its vibration pack when the host pad rumbles */
-struct pds_peripheral_info *pd_get_peripheral_info(uint32_t port) __asm__("pdGetPeripheralInfo");
+struct pds_peripheral_info *pd_get_peripheral_info(uint32_t port) PORT_LABEL("pdGetPeripheralInfo");
 struct pds_peripheral_info *pd_get_peripheral_info(uint32_t port)
 {
     struct pds_peripheral_info *i = &peripheral_info[port % 24];
@@ -228,36 +174,39 @@ struct pds_peripheral_info *pd_get_peripheral_info(uint32_t port)
 }
 
 /* pdVibMxStart(port, pattern) / pdVibMxStop(port): the pattern's first byte holds the power (0-7 in its low bits) */
-int32_t pd_vib_start(uint32_t h, uint32_t param) __asm__("pdVibMxStart");
+int32_t pd_vib_start(uint32_t h, uint32_t param) PORT_LABEL("pdVibMxStart");
 int32_t pd_vib_start(uint32_t h, uint32_t param)
 {
     if (!rumble_ok(h) || !param)
         return 0;
-    int power = *(uint8_t *)(uintptr_t)param & 7;
+    int power = *(uint8_t *)guest_addr(param) & 7;
     uint16_t strength = (uint16_t)(power ? 0x3000 + power * 0x1800 : 0x8000);
     unsigned game = port_host_fp_enter();
-    SDL_RumbleGamepad(pad, strength, strength, 500);
+    if (mac_display) mac_send((struct packet){RUMBLE, strength}, NULL, 0);
+    else SDL_RumbleGamepad(pad, strength, strength, 500);
     port_host_fp_leave(game);
     return 0;
 }
 
-int32_t pd_vib_stop(uint32_t h) __asm__("pdVibMxStop");
+int32_t pd_vib_stop(uint32_t h) PORT_LABEL("pdVibMxStop");
 int32_t pd_vib_stop(uint32_t h)
 {
     if (rumble_ok(h)) {
         unsigned game = port_host_fp_enter();
-        SDL_RumbleGamepad(pad, 0, 0, 0);
+        if (mac_display) mac_send((struct packet){RUMBLE}, NULL, 0);
+        else SDL_RumbleGamepad(pad, 0, 0, 0);
         port_host_fp_leave(game);
     }
     return 0;
 }
 
-/* --- vibration (the Puru Puru pack): the game's handles are Maple port * 6 + expansion socket; port A's first socket
+/* --- vibration (the Puru Puru pack): the game's handles are Maple port * 6 + expansion socket; port A's second socket
    is the host pad's rumble. The game times each pattern itself and stops it with pdVibMxStop ---------------------- */
 
 static int rumble_ok(uint32_t h)
 {
-    if (!pad || h / 6 != 0 || h % 6 != 1)
+    if (mac_display) return h == 2 && mac_pad.rumble;
+    if (!pad || h != 2)
         return 0;
     SDL_PropertiesID props = SDL_GetGamepadProperties(pad);
     return SDL_GetBooleanProperty(props, SDL_PROP_GAMEPAD_CAP_RUMBLE_BOOLEAN, false);
@@ -289,12 +238,13 @@ static int SDLCALL sound_thread(void *arg)
                 extern int aica_arm_running(void);
                 fprintf(stderr, "audio %.1fs rms %.0f  arm %s pc %06X key-ons %lu ready %X\n", made / 44100.0,
                         n ? sqrt(energy / n) : 0.0, aica_arm_running() ? "on" : "off", aica_arm_pc(), aica_key_ons(),
-                        *(volatile uint32_t *)(uintptr_t)0xA080005Cu);
+                        *(volatile uint32_t *)guest_addr(0xA080005Cu));
                 energy = 0;
                 n = 0;
             }
         }
-        if (audio)
+        if (mac_display) mac_audio(buf, sizeof buf);
+        else if (audio)
             SDL_PutAudioStreamData(audio, buf, sizeof buf);
         /* stay about 50 ms ahead of real time */
         uint64_t due = start + made * 1000000000ull / 44100;
@@ -312,9 +262,14 @@ void port_render_frame(int w, int h);  /* render.c: draws the frame's records, t
 
 int port_platform_init(void)
 {
-    if (!SDL_Init(SDL_INIT_GAMEPAD | SDL_INIT_AUDIO | (port_headless ? 0 : SDL_INIT_VIDEO))) {
+    mac_init();
+    if (!SDL_Init(mac_display ? 0 : SDL_INIT_GAMEPAD | SDL_INIT_AUDIO | (port_headless ? 0 : SDL_INIT_VIDEO))) {
         fprintf(stderr, PORT_NAME ": SDL: %s\n", SDL_GetError());
         return 0;
+    }
+    if (mac_display) {
+        SDL_CreateThread(sound_thread, "sound", 0);
+        return 1;
     }
     if (!port_headless) {
         SDL_GL_SetAttribute(SDL_GL_CONTEXT_MAJOR_VERSION, 3);
@@ -428,10 +383,10 @@ void port_frame_end(void)
         static uint32_t lo[5], hi[5];
         if (on < 0)
             on = getenv("PORT_DEBUG_LISTS") != 0;
-        uint32_t arr = GAME_NL_LIST_PTRS ? *(volatile uint32_t *)(uintptr_t)GAME_NL_LIST_PTRS : 0;   /* 0: no NAOMI library */
+        uint32_t arr = GAME_NL_LIST_PTRS ? *(volatile uint32_t *)guest_addr(GAME_NL_LIST_PTRS) : 0;   /* 0: no NAOMI library */
         if (on && (arr >> 24 == 0x0C || arr >> 24 == 0x8C)) {
             for (int k = 0; k < 5; k++) {
-                uint32_t v = *(volatile uint32_t *)(uintptr_t)(arr + 4u * (uint32_t)k);
+                uint32_t v = *(volatile uint32_t *)guest_addr(arr + 4u * (uint32_t)k);
                 if (!lo[k] || v < lo[k])
                     lo[k] = v;
                 if (v > hi[k])
@@ -457,6 +412,7 @@ void port_frame_end(void)
             fprintf(stderr, PORT_NAME ": window closed after %lu frames\n", port_frames);
             exit(0);
         }
+    if (mac_display) mac_frame();
     if (window) {
         int w, h;
         SDL_GetWindowSizeInPixels(window, &w, &h);

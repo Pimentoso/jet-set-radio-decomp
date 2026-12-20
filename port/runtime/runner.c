@@ -21,14 +21,19 @@
 #include <stdlib.h>
 #include <string.h>
 #include <sys/mman.h>
+#ifdef __APPLE__
+#include "../mac/context.h"
+#else
 #include <sys/personality.h>
 #include <ucontext.h>
+#define GREGS(ctx) ((ctx)->uc_mcontext.gregs)
+#endif
 #include <fcntl.h>
 #include <sys/time.h>
 #include <unistd.h>
 #include <sys/syscall.h>
 #include <pthread.h>
-#include <xmmintrin.h>
+#include "float_env.h"
 
 #include "port.h"
 #include "game.h"
@@ -57,8 +62,26 @@ static void die(const char *what)
 
 static char **saved_argv;
 
+#ifdef __APPLE__
+#include <mach/mach.h>
+#include <mach/mach_vm.h>
+#endif
+
 static void map_fixed(uint64_t at, size_t size, int fd, const char *what)
 {
+#ifdef __APPLE__
+    at = guest_addr(at);
+    /* mmap hints can be relocated even in free space. First reserve
+       the exact range without overwriting any existing mappings. */
+    mach_vm_address_t base = at;
+    kern_return_t kr = mach_vm_allocate(mach_task_self(), &base, size, VM_FLAGS_FIXED);
+    if (kr != KERN_SUCCESS) {
+        fprintf(stderr, "%s at %p: %s\n", what, (void *)at, mach_error_string(kr));
+        exit(2);
+    }
+    void *p = fd < 0 ? (void *)base :
+        mmap((void *)base, size, PROT_READ | PROT_WRITE, MAP_FIXED | MAP_SHARED, fd, 0);
+#else
     /* something of the host's (its heap, with address randomization) can sit where the console's memory goes: run
        again once without the randomization */
     if (!(personality(0xffffffff) & ADDR_NO_RANDOMIZE) && msync((void *)(uintptr_t)(at & ~0xFFFull), 4096, MS_ASYNC) == 0) {
@@ -72,13 +95,23 @@ static void map_fixed(uint64_t at, size_t size, int fd, const char *what)
         personality(personality(0xffffffff) | ADDR_NO_RANDOMIZE);
         execv("/proc/self/exe", saved_argv);
     }
-    if (p != (void *)at)
+#endif
+    if (p != (void *)at) {
+        fprintf(stderr, "map requested %p got %p\n", (void*)at, p);
+        if (p != MAP_FAILED) errno = EEXIST;
         die(what);
+    }
 }
 
 static void map_machine(void)
 {
+#ifdef __APPLE__
+    char path[] = "/tmp/jsr-ram.XXXXXX";
+    int fd = mkstemp(path);
+    if (fd >= 0) unlink(path);
+#else
     int fd = memfd_create("dreamcast-ram", 0);
+#endif
     if (fd < 0 || ftruncate(fd, PORT_RAM_SIZE) < 0)
         die("main RAM");
     map_fixed(PORT_RAM, PORT_RAM_SIZE, fd, "main RAM at 0x0C000000");
@@ -95,6 +128,8 @@ static void map_machine(void)
        then flushes it (hw.c); only the pages it touches take memory */
     map_fixed(0xE0000000u, 0x04000000u, -1, "store queues");
     map_fixed(0xFF000000u, 0x01000000u, -1, "SH-4 control registers");
+    close(fd);
+#ifndef __APPLE__
     /* the boot ROM and flash (0x00000000-0x0021FFFF), read as zeros: the game reads there through a null entry of its own
        tables and goes on, on the console with the ROM's bytes. Read only: a write
        still faults. Below vm.mmap_min_addr only root may map; else the runtime says so and such a read faults as before */
@@ -102,6 +137,7 @@ static void map_machine(void)
     if (rom != (void *)0)
         fprintf(stderr, PORT_NAME ": the boot ROM's addresses (0x00000000) could not be mapped (%s): a read there faults\n",
                 strerror(errno));
+#endif
     map_fixed(GAME_STACK, GAME_STACK_SIZE, -1, "the game's stack");
 }
 
@@ -119,14 +155,14 @@ static void load_image(void)
     FILE *f = fopen(image_path, "rb");
     if (!f)
         die(image_path);
-    size_t n = fread((void *)(uintptr_t)PORT_IMAGE_BASE, 1, PORT_RAM_SIZE - (PORT_IMAGE_BASE & 0x00FFFFFFu), f);
+    size_t n = fread((void *)guest_addr(PORT_IMAGE_BASE), 1, PORT_RAM_SIZE - (PORT_IMAGE_BASE & 0x00FFFFFFu), f);
     fclose(f);
     fprintf(stderr, PORT_NAME ": %s, %zu bytes at 0x%08X\n", image_path, n, PORT_IMAGE_BASE);
 }
 
 static uint32_t word(uint32_t addr)
 {
-    return *(uint32_t *)(uintptr_t)addr;
+    return *(uint32_t *)guest_addr(addr);
 }
 
 /* what the start code (GAME_START) does before _INITSCT: the word "SEGA" over 0x8C00C000-0x8C00F400 (the
@@ -134,7 +170,7 @@ static uint32_t word(uint32_t addr)
 static void start_fill(void)
 {
     for (uint32_t a = 0x8C00C000u; a < 0x8C00F400u; a += 4)
-        *(uint32_t *)(uintptr_t)a = 0x41474553u;
+        *(uint32_t *)guest_addr(a) = 0x41474553u;
 }
 
 /* --- dispatch -------------------------------------------------------------------------------------------------------- */
@@ -173,9 +209,10 @@ static void report_fault(const char *kind, uint64_t rip, uint64_t addr)
    0x44E; nothing traps. On the host the same C compiles to div / idiv, which does. So a div or idiv that faults with a
    divisor of 0 is given the console's answer (quotient and remainder 0, errno set) and the game goes on after it. Any
    other arithmetic fault (INT_MIN / -1) is not handled here. Returns 1 when it handled the fault. */
+#ifndef __aarch64__
 static int console_div_by_zero(ucontext_t *uc)
 {
-    greg_t *g = uc->uc_mcontext.gregs;
+    greg_t *g = GREGS(uc);
     static const int R[16] = {REG_RAX, REG_RCX, REG_RDX, REG_RBX, REG_RSP, REG_RBP, REG_RSI, REG_RDI,
                               REG_R8, REG_R9, REG_R10, REG_R11, REG_R12, REG_R13, REG_R14, REG_R15};
     const unsigned char *p = (const unsigned char *)(uintptr_t)g[REG_RIP];
@@ -249,12 +286,13 @@ static int console_div_by_zero(ucontext_t *uc)
         g[REG_RAX] &= ~(greg_t)0xFFFF, g[REG_RDX] &= ~(greg_t)0xFFFF;
     else
         g[REG_RAX] = 0, g[REG_RDX] = 0;             /* a 32-bit result clears the upper half too */
-    *(volatile uint32_t *)(uintptr_t)GAME_ERRNO = 0x44E;
+    *(volatile uint32_t *)guest_addr(GAME_ERRNO) = 0x44E;
     g[REG_RIP] += n;
     return 1;
 }
 
 /* the last fault on_fault saw, for the watchdog: a game stuck faulting over and over shows where */
+#endif
 static volatile int last_fault_sig;
 static volatile uint64_t last_fault_rip, last_fault_addr, last_fault_rbp;
 static volatile unsigned long fault_count;
@@ -265,23 +303,49 @@ static int raw_guest_call(int a, int b, int c, int d, int e, int f, int g, int h
                           float x5, float x6, float x7)
 {
     int r = interp_call(raw_addr, a, b, c, d, e, f, g, h, x0, x1, x2, x3, x4, x5, x6, x7);
-    __asm__ volatile("movss %0, %%xmm0" :: "m"(interp_f0));
+    RETURN_FR0(interp_f0);
     return r;
+}
+
+#ifdef __APPLE__
+/* Resolve before the indirect call. A host pointer already refers to code
+   in this Mach-O. Unknown guest tails use the original SH-4 interpreter. */
+void *jsr_resolve(uint32_t addr)
+{
+    uint32_t bank = addr >> 24;
+    if (bank != 0x0c && bank != 0x8c && bank != 0xac)
+        return (void *)guest_addr(addr);
+    const struct port_entry *e = port_lookup(0x8c000000 | (addr & 0xffffff));
+    if (e)
+        return e->fn;
+    raw_addr = addr;
+    return raw_guest_call;
+}
+#endif
+
+/* Optimized code can use rbp for ordinary values. Only follow a saved
+   frame if both its previous pointer and return PC fit in the game stack. */
+static int game_frame(uint64_t fp)
+{
+    return fp >= guest_addr(GAME_STACK) && fp <= guest_addr(GAME_STACK + GAME_STACK_SIZE - 16) && !(fp & 7);
 }
 
 static void on_fault(int sig, siginfo_t *si, void *ctx)
 {
     ucontext_t *uc = ctx;
     last_fault_sig = sig;
-    last_fault_rip = uc->uc_mcontext.gregs[REG_RIP];
+    last_fault_rip = GREGS(uc)[REG_RIP];
     last_fault_addr = (uint64_t)(uintptr_t)si->si_addr;
-    last_fault_rbp = uc->uc_mcontext.gregs[REG_RBP];
+    last_fault_rbp = GREGS(uc)[REG_RBP];
     fault_count++;
+#ifndef __aarch64__
     if (sig == SIGFPE && console_div_by_zero(uc))
         return;
-    uint64_t rip = uc->uc_mcontext.gregs[REG_RIP];
+#endif
+    uint64_t rip = GREGS(uc)[REG_RIP];
+#ifndef __aarch64__
     uint32_t target = (uint32_t)rip;
-    if (sig == SIGSEGV && rip == target && (target >> 24 == 0x0C || target >> 24 == 0x8C || target >> 24 == 0xAC)) {
+    if ((sig == SIGSEGV || sig == SIGBUS) && rip == target && (target >> 24 == 0x0C || target >> 24 == 0x8C || target >> 24 == 0xAC)) {
         const struct port_entry *e = port_lookup(0x8C000000u | (target & 0x00FFFFFFu));
         if (e) {
             if (trace_calls) {
@@ -290,14 +354,14 @@ static void on_fault(int sig, siginfo_t *si, void *ctx)
                 if (write(2, line, n) < 0)
                     _exit(3);
             }
-            uc->uc_mcontext.gregs[REG_RIP] = (greg_t)(uintptr_t)e->fn;
+            GREGS(uc)[REG_RIP] = (greg_t)(uintptr_t)e->fn;
             return;
         }
         /* a call to an address where functions.txt lists no function: code the decomp has not found yet. The game stops
            here on purpose, so it gets listed and given C instead of running on with a wrong result; PORT_UNLISTED_OK=1
            lets it return 0 and go on (the old behaviour) */
         raw_addr = target;                        /* code no function owns (a jump into the middle of one, a tail): interpreted from the original */
-        uc->uc_mcontext.gregs[REG_RIP] = (greg_t)(uintptr_t)raw_guest_call;
+        GREGS(uc)[REG_RIP] = (greg_t)(uintptr_t)raw_guest_call;
         return;
         if (!getenv("PORT_UNLISTED_OK")) {
             const struct port_entry *n = port_nearest(target);
@@ -325,20 +389,21 @@ static void on_fault(int sig, siginfo_t *si, void *ctx)
             if (write(2, line, n) < 0)
                 _exit(3);
         }
-        uint64_t *sp = (uint64_t *)(uintptr_t)uc->uc_mcontext.gregs[REG_RSP];
-        uc->uc_mcontext.gregs[REG_RIP] = (greg_t)sp[0];
-        uc->uc_mcontext.gregs[REG_RSP] += 8;
-        uc->uc_mcontext.gregs[REG_RAX] = 0;
+        uint64_t *sp = (uint64_t *)(uintptr_t)GREGS(uc)[REG_RSP];
+        GREGS(uc)[REG_RIP] = (greg_t)sp[0];
+        GREGS(uc)[REG_RSP] += 8;
+        GREGS(uc)[REG_RAX] = 0;
         return;
     }
+#endif
     report_fault(sig == SIGSEGV ? "memory fault" : sig == SIGILL ? "illegal instruction" : sig == SIGFPE ? "arithmetic fault" : "bus error",
                  rip, (uint64_t)(uintptr_t)si->si_addr);
     {
         /* where it came from: the word at the stack top (a call to 0 leaves its return address there) and the frame chain */
-        uint64_t rsp = uc->uc_mcontext.gregs[REG_RSP], rbp = uc->uc_mcontext.gregs[REG_RBP];
+        uint64_t rsp = GREGS(uc)[REG_RSP], rbp = GREGS(uc)[REG_RBP];
         char line[400];
-        int n = snprintf(line, sizeof line, PORT_NAME ": [rsp] %#lx, callers", (unsigned long)(rsp ? *(uint64_t *)rsp : 0));
-        for (int i = 0; i < 12 && rbp > 0x1000 && rbp < 0x7fffffffffffull && !(rbp & 3); i++) {
+        int n = snprintf(line, sizeof line, PORT_NAME ": [rsp] %#lx, callers", (unsigned long)(game_frame(rsp) ? *(uint64_t *)rsp : 0));
+        for (int i = 0; i < 12 && game_frame(rbp); i++) {
             n += snprintf(line + n, sizeof line - n, " %#lx", (unsigned long)*(uint64_t *)(rbp + 8));
             rbp = *(uint64_t *)rbp;
             if (n > 360)
@@ -372,12 +437,12 @@ static void on_watchdog(int sig, siginfo_t *si, void *ctx)
     (void)sig;
     (void)si;
     ucontext_t *uc = ctx;
-    uint64_t rip = uc->uc_mcontext.gregs[REG_RIP], rbp = uc->uc_mcontext.gregs[REG_RBP];
+    uint64_t rip = GREGS(uc)[REG_RIP], rbp = GREGS(uc)[REG_RBP];
     char line[300];
     int n = snprintf(line, sizeof line, PORT_NAME ": watchdog: game thread at rip=%#lx, callers", (unsigned long)rip);
     /* the frame chain, followed only inside the interrupted stack (the game's C keeps no frame pointer everywhere) */
-    uint64_t rsp = uc->uc_mcontext.gregs[REG_RSP];
-    for (int i = 0; i < 12 && rbp >= rsp && rbp < rsp + (8u << 20) && !(rbp & 7); i++) {
+    uint64_t rsp = GREGS(uc)[REG_RSP];
+    for (int i = 0; i < 12 && rbp >= rsp && game_frame(rbp); i++) {
         uint64_t ret = *(uint64_t *)(rbp + 8);
         n += snprintf(line + n, sizeof line - n, " %#lx", (unsigned long)ret);
         rbp = *(uint64_t *)rbp;
@@ -446,7 +511,7 @@ static void *watchdog(void *arg)
                              "since the last sample, callers", last_fault_sig, (unsigned long)last_fault_rip,
                              (unsigned long)last_fault_addr, fc - last_count);
                 last_count = fc;
-                for (int i = 0; i < 8 && rbp >= 0x20000000ull && rbp < 0x7fffffffffffull && !(rbp & 7); i++) {
+                for (int i = 0; i < 8 && game_frame(rbp); i++) {
                     uint64_t ret = *(volatile uint64_t *)(rbp + 8);
                     n += snprintf(line + n, sizeof line - n, " %#lx", (unsigned long)ret);
                     rbp = *(volatile uint64_t *)rbp;
@@ -482,7 +547,7 @@ static int prof_fd = -1;
 static void on_prof(int sig, siginfo_t *si, void *ctx)
 {
     (void)sig, (void)si;
-    prof_buf[prof_n++] = (uint64_t)((ucontext_t *)ctx)->uc_mcontext.gregs[REG_RIP];
+    prof_buf[prof_n++] = (uint64_t)GREGS((ucontext_t *)ctx)[REG_RIP];
     if (prof_n == 4096) {
         if (write(prof_fd, prof_buf, sizeof prof_buf) < 0)
             prof_fd = -1;
@@ -518,6 +583,9 @@ static void install_handlers(void)
     struct sigaction sa;
     memset(&sa, 0, sizeof sa);
     sa.sa_sigaction = on_fault;
+#ifdef __APPLE__
+    sigaddset(&sa.sa_mask, SIGUSR2);
+#endif
     sa.sa_flags = SA_SIGINFO | SA_ONSTACK | SA_NODEFER;
     sigaction(SIGSEGV, &sa, 0);
     sigaction(SIGBUS, &sa, 0);
@@ -527,7 +595,9 @@ static void install_handlers(void)
     sa.sa_flags = SA_SIGINFO | SA_ONSTACK | SA_RESTART;
     sigaction(SIGUSR1, &sa, 0);
     game_thread = pthread_self();
+#ifndef __APPLE__
     game_tid = (pid_t)syscall(SYS_gettid);
+#endif
     pthread_t w;
     pthread_create(&w, 0, watchdog, 0);
 }
@@ -565,7 +635,20 @@ static void report_unimplemented(void)
 
 /* --- the game --------------------------------------------------------------------------------------------------------- */
 
+#ifdef __APPLE__
+/* The game's pointers include stack locals and must fit in 32 bits. */
+extern void mac_game_stack(void (*entry)(void), uintptr_t top);
+#if defined(__aarch64__)
+__asm__(".text\n.p2align 2\n_mac_game_stack:\n"
+        "stp x29, x30, [sp, #-16]!\nmov x29, sp\nmov sp, x1\nblr x0\n"
+        "mov sp, x29\nldp x29, x30, [sp], #16\nret\n");
+#else
+__asm__(".text\n_mac_game_stack:\n pushq %rbp\n movq %rsp,%rbp\n"
+        " movq %rsi,%rsp\n callq *%rdi\n leave\n retq\n");
+#endif
+#else
 static ucontext_t host_context, game_context;
+#endif
 
 static void call_console(uint32_t addr, uint32_t arg)
 {
@@ -586,7 +669,7 @@ void port_files_init(void);
 static void game_main(void)
 {
     /* the SH-4's FPSCR as the game runs it: single precision, rounding toward zero, denormals as zero */
-    _mm_setcsr((_mm_getcsr() & ~0x6000u) | 0x6000u | 0x8040u);
+    fp_write(FP_GAME);
     start_fill();
     port_bios_install();                          /* the boot ROM's system call vectors (bios.c) */
     port_hw_init();                               /* video timing, timers, interrupts (hw.c) */
@@ -661,11 +744,15 @@ int main(int argc, char **argv)
         signal(SIGALRM, on_alarm);
         alarm(max_seconds);
     }
+#ifdef __APPLE__
+    mac_game_stack(game_main, guest_addr(GAME_STACK + GAME_STACK_SIZE));
+#else
     getcontext(&game_context);
     game_context.uc_stack.ss_sp = (void *)(uintptr_t)GAME_STACK;
     game_context.uc_stack.ss_size = GAME_STACK_SIZE;
     game_context.uc_link = &host_context;
     makecontext(&game_context, game_main, 0);
     swapcontext(&host_context, &game_context);
+#endif
     return 0;
 }

@@ -30,9 +30,9 @@
 #define USER_BLOCKS 200
 #define DRIVE 0
 
-#define U8(a) (*(volatile uint8_t *)(uintptr_t)(a))
-#define U16(a) (*(volatile uint16_t *)(uintptr_t)(a))
-#define U32(a) (*(volatile uint32_t *)(uintptr_t)(a))
+#define U8(a) (*(volatile uint8_t *)guest_addr(a))
+#define U16(a) (*(volatile uint16_t *)guest_addr(a))
+#define U32(a) (*(volatile uint32_t *)guest_addr(a))
 
 const char *port_vmu_dir;
 static char dir[1024];
@@ -92,7 +92,7 @@ static void set_dir(void)
 /* a card file's host path; 0 for a name that is no card file name (1-12 characters) */
 static int path_of(uint32_t name, char *out, size_t size)
 {
-    const char *n = (const char *)(uintptr_t)name;
+    const char *n = (const char *)guest_addr(name);
     size_t len = strnlen(n, 13);
     if (!len || len > 12 || strchr(n, '/'))
         return 0;
@@ -188,7 +188,7 @@ static int find_at;   /* the next entry buFindNextFile gives */
 
 /* buInit(capacity, drives, work, callback): the library ready; then the callback that registers the game's callbacks
    (FUN_8c0dfc08); the card mounts at the next frame */
-int32_t bu_init(int32_t capacity, int32_t drives, uint32_t work, uint32_t cb) __asm__("buInit");
+int32_t bu_init(int32_t capacity, int32_t drives, uint32_t work, uint32_t cb) PORT_LABEL("buInit");
 int32_t bu_init(int32_t capacity, int32_t drives, uint32_t work, uint32_t cb)
 {
     (void)capacity;
@@ -206,36 +206,36 @@ int32_t bu_init(int32_t capacity, int32_t drives, uint32_t work, uint32_t cb)
     return 0;
 }
 
-int32_t bu_exit(void) __asm__("buExit");
+int32_t bu_exit(void) PORT_LABEL("buExit");
 int32_t bu_exit(void) { ready = 0; return 0; }
 
-int32_t bu_set_complete(uint32_t fn) __asm__("buSetCompleteCallback");
+int32_t bu_set_complete(uint32_t fn) PORT_LABEL("buSetCompleteCallback");
 int32_t bu_set_complete(uint32_t fn) { complete_cb = fn; return 0; }
-int32_t bu_set_progress(uint32_t fn) __asm__("buSetProgressCallback");
+int32_t bu_set_progress(uint32_t fn) PORT_LABEL("buSetProgressCallback");
 int32_t bu_set_progress(uint32_t fn) { (void)fn; return 0; }
 
 /* buStat(drive): -1 while an operation runs (never here), 0 idle */
-int32_t bu_stat(int32_t drive) __asm__("buStat");
+int32_t bu_stat(int32_t drive) PORT_LABEL("buStat");
 int32_t bu_stat(int32_t drive) { (void)drive; return 0; }
 
 /* buIsReady(drive), buIsFormat(drive): 1 for the card once the library is up, else 0, asked before each
    load or save; the library's own C would ask the Maple driver, which has none. The
    file system's vmsio_isready / vmsio_ismount, which the game's card code also asks, say the same */
-int32_t bu_is_ready(int32_t drive) __asm__("buIsReady");
+int32_t bu_is_ready(int32_t drive) PORT_LABEL("buIsReady");
 int32_t bu_is_ready(int32_t drive) { return ours(drive) ? 1 : 0; }
-int32_t bu_is_format(int32_t drive) __asm__("buIsFormat");
+int32_t bu_is_format(int32_t drive) PORT_LABEL("buIsFormat");
 int32_t bu_is_format(int32_t drive) { return ours(drive) ? 1 : 0; }
-int32_t vmsio_is_ready(int32_t drive) __asm__("vmsio_isready");
+int32_t vmsio_is_ready(int32_t drive) PORT_LABEL("vmsio_isready");
 int32_t vmsio_is_ready(int32_t drive) { return ours(drive) ? 1 : 0; }
-int32_t vmsio_is_mount(int32_t drive) __asm__("vmsio_ismount");
+int32_t vmsio_is_mount(int32_t drive) PORT_LABEL("vmsio_ismount");
 int32_t vmsio_is_mount(int32_t drive) { return ours(drive) ? 1 : 0; }
 
-int32_t bu_last_error(int32_t drive) __asm__("buGetLastError");
+int32_t bu_last_error(int32_t drive) PORT_LABEL("buGetLastError");
 int32_t bu_last_error(int32_t drive) { return ours(drive) ? last_error : BUD_ERR_NO_DISK; }
 
 /* buGetDiskInfo(drive, info): the volume label (32 bytes), capacity at +0x20, the block size's word at +0x22, free
    blocks at +0x24 and +0x26, the user blocks at +0x28, free at +0x2A, ... the time at +0x30 */
-int32_t bu_disk_info(int32_t drive, uint32_t info) __asm__("buGetDiskInfo");
+int32_t bu_disk_info(int32_t drive, uint32_t info) PORT_LABEL("buGetDiskInfo");
 int32_t bu_disk_info(int32_t drive, uint32_t info)
 {
     if (!ours(drive))
@@ -243,7 +243,7 @@ int32_t bu_disk_info(int32_t drive, uint32_t info)
     int free_blocks = USER_BLOCKS - used_blocks();
     if (free_blocks < 0)
         free_blocks = 0;
-    memset((void *)(uintptr_t)info, 0, 0x38);
+    memset((void *)guest_addr(info), 0, 0x38);
     U16(info + 0x20) = 256;
     U16(info + 0x22) = 255;
     U16(info + 0x24) = (uint16_t)free_blocks;
@@ -258,7 +258,7 @@ int32_t bu_disk_info(int32_t drive, uint32_t info)
 
 /* buGetFileInfo(drive, name, info): bytes at +0, blocks at +4, executable at +6, the header's block at +8, the time at
    +0xA */
-int32_t bu_file_info(int32_t drive, uint32_t name, uint32_t info) __asm__("buGetFileInfo");
+int32_t bu_file_info(int32_t drive, uint32_t name, uint32_t info) PORT_LABEL("buGetFileInfo");
 int32_t bu_file_info(int32_t drive, uint32_t name, uint32_t info)
 {
     char p[1100];
@@ -270,33 +270,33 @@ int32_t bu_file_info(int32_t drive, uint32_t name, uint32_t info)
     uint32_t blocks = (uint32_t)((st.st_size + BLOCK - 1) / BLOCK);
     U32(info) = blocks * BLOCK;
     U16(info + 4) = (uint16_t)blocks;
-    U8(info + 6) = (uint8_t)is_exec((const char *)(uintptr_t)name);
+    U8(info + 6) = (uint8_t)is_exec((const char *)guest_addr(name));
     U8(info + 7) = 0;
     U16(info + 8) = 0;
     put_time(info + 0xA, st.st_mtime);
     return BUD_ERR_OK;
 }
 
-int32_t bu_exists(int32_t drive, uint32_t name) __asm__("buIsExistFile");
+int32_t bu_exists(int32_t drive, uint32_t name) PORT_LABEL("buIsExistFile");
 int32_t bu_exists(int32_t drive, uint32_t name)
 {
     int32_t r = !ours(drive) ? BUD_ERR_NO_DISK : file_bytes(name) >= 0 ? BUD_ERR_OK : BUD_ERR_FILE_NOT_FOUND;
-    LOG("exists %.12s, drive %d: %d\n", (const char *)(uintptr_t)name, drive, r);
+    LOG("exists %.12s, drive %d: %d\n", (const char *)guest_addr(name), drive, r);
     return r;
 }
 
 /* buGetFileSize(drive, name): in blocks */
-int32_t bu_file_size(int32_t drive, uint32_t name) __asm__("buGetFileSize");
+int32_t bu_file_size(int32_t drive, uint32_t name) PORT_LABEL("buGetFileSize");
 int32_t bu_file_size(int32_t drive, uint32_t name)
 {
     long n = ours(drive) ? file_bytes(name) : -1;
     int32_t r = !ours(drive) ? BUD_ERR_NO_DISK : n < 0 ? BUD_ERR_FILE_NOT_FOUND : (int32_t)((n + BLOCK - 1) / BLOCK);
-    LOG("size %.12s, drive %d: %d\n", (const char *)(uintptr_t)name, drive, r);
+    LOG("size %.12s, drive %d: %d\n", (const char *)guest_addr(name), drive, r);
     return r;
 }
 
 /* buLoadFile(drive, name, buffer, blocks) */
-int32_t bu_load(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks) __asm__("buLoadFile");
+int32_t bu_load(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks) PORT_LABEL("buLoadFile");
 int32_t bu_load(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks)
 {
     char p[1100];
@@ -306,19 +306,19 @@ int32_t bu_load(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks)
     if (!f)
         last_error = BUD_ERR_FILE_NOT_FOUND;
     else {
-        size_t want = (size_t)(blocks > 0 ? blocks : 0) * BLOCK, got = fread((void *)(uintptr_t)buf, 1, want, f);
+        size_t want = (size_t)(blocks > 0 ? blocks : 0) * BLOCK, got = fread((void *)guest_addr(buf), 1, want, f);
         if (got < want)
-            memset((char *)(uintptr_t)buf + got, 0, want - got);
+            memset((char *)guest_addr(buf) + got, 0, want - got);
         fclose(f);
         last_error = BUD_ERR_OK;
     }
-    LOG("load %.12s, %d blocks: %d\n", (const char *)(uintptr_t)name, blocks, last_error);
+    LOG("load %.12s, %d blocks: %d\n", (const char *)guest_addr(name), blocks, last_error);
     post(drive, 11, last_error);
     return 0;
 }
 
 /* buSaveFile(drive, name, buffer, blocks, time, flags) */
-int32_t bu_save(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks, uint32_t tm, int32_t flags) __asm__("buSaveFile");
+int32_t bu_save(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks, uint32_t tm, int32_t flags) PORT_LABEL("buSaveFile");
 int32_t bu_save(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks, uint32_t tm, int32_t flags)
 {
     char p[1100], tmp[1200];
@@ -335,17 +335,17 @@ int32_t bu_save(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks, uint
     else {
         snprintf(tmp, sizeof tmp, "%s.tmp", p);
         FILE *f = fopen(tmp, "wb");
-        int ok = f && fwrite((const void *)(uintptr_t)buf, BLOCK, (size_t)blocks, f) == (size_t)blocks;
+        int ok = f && fwrite((const void *)guest_addr(buf), BLOCK, (size_t)blocks, f) == (size_t)blocks;
         if (f && fclose(f) != 0)
             ok = 0;
         last_error = ok && rename(tmp, p) == 0 ? BUD_ERR_OK : BUD_ERR_GENERIC;
     }
-    LOG("save %.12s, %d blocks: %d\n", (const char *)(uintptr_t)name, blocks, last_error);
+    LOG("save %.12s, %d blocks: %d\n", (const char *)guest_addr(name), blocks, last_error);
     post(drive, 12, last_error);
     return 0;
 }
 
-int32_t bu_delete(int32_t drive, uint32_t name) __asm__("buDeleteFile");
+int32_t bu_delete(int32_t drive, uint32_t name) PORT_LABEL("buDeleteFile");
 int32_t bu_delete(int32_t drive, uint32_t name)
 {
     char p[1100];
@@ -359,7 +359,7 @@ int32_t bu_delete(int32_t drive, uint32_t name)
 
 /* buGetDiskFree(drive, kind): the free blocks (kind 1: the free blocks in one piece from the card's start, the same number
    here: a folder has no gaps) */
-int32_t bu_disk_free(int32_t drive, int32_t kind) __asm__("buGetDiskFree");
+int32_t bu_disk_free(int32_t drive, int32_t kind) PORT_LABEL("buGetDiskFree");
 int32_t bu_disk_free(int32_t drive, int32_t kind)
 {
     (void)kind;
@@ -371,13 +371,13 @@ int32_t bu_disk_free(int32_t drive, int32_t kind)
 
 /* buFindFirstFile(drive, name), buFindNextFile(drive, name): the card's files one at a time, the name's 12 bytes and a 0
    written to name; BUD_ERR_FILE_NOT_FOUND after the last */
-int32_t bu_find_first(int32_t drive, uint32_t name) __asm__("buFindFirstFile");
-int32_t bu_find_next(int32_t drive, uint32_t name) __asm__("buFindNextFile");
+int32_t bu_find_first(int32_t drive, uint32_t name) PORT_LABEL("buFindFirstFile");
+int32_t bu_find_next(int32_t drive, uint32_t name) PORT_LABEL("buFindNextFile");
 int32_t bu_find_next(int32_t drive, uint32_t name)
 {
     if (!ours(drive))
         return BUD_ERR_NO_DISK;
-    if (!nth_file(find_at, (char *)(uintptr_t)name))
+    if (!nth_file(find_at, (char *)guest_addr(name)))
         return BUD_ERR_FILE_NOT_FOUND;
     find_at++;
     return BUD_ERR_OK;
@@ -389,7 +389,7 @@ int32_t bu_find_first(int32_t drive, uint32_t name)
 }
 
 /* buFindExecFile(drive, name): the name of the card's executable file */
-int32_t bu_find_exec(int32_t drive, uint32_t name) __asm__("buFindExecFile");
+int32_t bu_find_exec(int32_t drive, uint32_t name) PORT_LABEL("buFindExecFile");
 int32_t bu_find_exec(int32_t drive, uint32_t name)
 {
     char x[13] = {0};
@@ -397,13 +397,13 @@ int32_t bu_find_exec(int32_t drive, uint32_t name)
         return BUD_ERR_NO_DISK;
     if (!exec_name(x) || file_bytes((uint32_t)(uintptr_t)x) < 0)
         return BUD_ERR_FILE_NOT_FOUND;
-    memcpy((void *)(uintptr_t)name, x, 13);
+    memcpy((void *)guest_addr(name), x, 13);
     return BUD_ERR_OK;
 }
 
 /* buSaveExecFile(drive, name, buffer, blocks, time, flags): a save that also makes the file the card's executable one
    (operation 13) */
-int32_t bu_save_exec(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks, uint32_t tm, int32_t flags) __asm__("buSaveExecFile");
+int32_t bu_save_exec(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks, uint32_t tm, int32_t flags) PORT_LABEL("buSaveExecFile");
 int32_t bu_save_exec(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks, uint32_t tm, int32_t flags)
 {
     char p[1100], tmp[1200];
@@ -420,7 +420,7 @@ int32_t bu_save_exec(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks,
     else {
         snprintf(tmp, sizeof tmp, "%s/.exec.tmp", dir);
         FILE *f = fopen(tmp, "wb");
-        int ok = f && fwrite((const void *)(uintptr_t)buf, BLOCK, (size_t)blocks, f) == (size_t)blocks;
+        int ok = f && fwrite((const void *)guest_addr(buf), BLOCK, (size_t)blocks, f) == (size_t)blocks;
         if (f && fclose(f) != 0)
             ok = 0;
         last_error = ok && rename(tmp, p) == 0 ? BUD_ERR_OK : BUD_ERR_GENERIC;
@@ -428,19 +428,19 @@ int32_t bu_save_exec(int32_t drive, uint32_t name, uint32_t buf, int32_t blocks,
             snprintf(tmp, sizeof tmp, "%s/.exec", dir);
             f = fopen(tmp, "wb");
             if (f) {
-                fwrite((const void *)(uintptr_t)name, 1, strnlen((const char *)(uintptr_t)name, 12), f);
+                fwrite((const void *)guest_addr(name), 1, strnlen((const char *)guest_addr(name), 12), f);
                 fclose(f);
             }
         }
     }
-    LOG("save executable %.12s, %d blocks: %d\n", (const char *)(uintptr_t)name, blocks, last_error);
+    LOG("save executable %.12s, %d blocks: %d\n", (const char *)guest_addr(name), blocks, last_error);
     post(drive, 13, last_error);
     return 0;
 }
 
 /* buSetFileAttr(drive, name, attribute, copy flag): the card's directory flags of a file, which a folder does not hold:
    done when the file is there (operation 10) */
-int32_t bu_set_attr(int32_t drive, uint32_t name, int32_t attr, int32_t copy) __asm__("buSetFileAttr");
+int32_t bu_set_attr(int32_t drive, uint32_t name, int32_t attr, int32_t copy) PORT_LABEL("buSetFileAttr");
 int32_t bu_set_attr(int32_t drive, uint32_t name, int32_t attr, int32_t copy)
 {
     (void)attr;
@@ -453,7 +453,7 @@ int32_t bu_set_attr(int32_t drive, uint32_t name, int32_t attr, int32_t copy)
 }
 
 /* buDefragDisk(drive, work): a folder has nothing to move (operation 9) */
-int32_t bu_defrag(int32_t drive, uint32_t work) __asm__("buDefragDisk");
+int32_t bu_defrag(int32_t drive, uint32_t work) PORT_LABEL("buDefragDisk");
 int32_t bu_defrag(int32_t drive, uint32_t work)
 {
     (void)work;

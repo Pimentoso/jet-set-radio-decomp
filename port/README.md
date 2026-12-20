@@ -1,5 +1,7 @@
 # Native Port
 
+For Apple Silicon, see [Run on macOS](mac/README.md). The standalone ARM64 app runs without Docker or Rosetta.
+
 **Experimental.** A native port: the game's own C ([src/](../src/), [sdk/<library>/](../sdk/)) built into an x86-64 Linux program that runs
 without an emulator. The console's RAM is mapped at its addresses, the game's C is compiled for the host with the SH-4's
 sizes, and this runtime stands in for the hardware and the boot ROM. The tools that build and check it are in

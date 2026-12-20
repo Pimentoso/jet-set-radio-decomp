@@ -1,8 +1,13 @@
 /* render.c: the game's pictures with OpenGL 3.3. The NAOMI library's drawing calls (nl*, the sprite and polygon
    submission) record what a frame draws; port_render_frame draws the records and clears them. */
+#ifdef __APPLE__
+#define GL_SILENCE_DEPRECATION
+#include <OpenGL/gl3.h>
+#else
 #define GL_GLEXT_PROTOTYPES
 #include <GL/gl.h>
 #include <GL/glext.h>
+#endif
 #include <stdint.h>
 #include <stdio.h>
 

@@ -27,11 +27,12 @@
 #include "game.h"
 #include "port.h"
 #include "render.h"
+#include "bridge.h"
 
-#define REG(a) (*(volatile uint32_t *)(uintptr_t)(a))
+#define REG(a) (*(volatile uint32_t *)guest_addr(a))
 #define PVR 0xA05F8000u
-#define VRAM64 ((uint8_t *)(uintptr_t)0xA4000000u)
-#define VRAM32 ((uint8_t *)(uintptr_t)0xA5000000u)
+#define VRAM64 ((uint8_t *)guest_addr(0xA4000000u))
+#define VRAM32 ((uint8_t *)guest_addr(0xA5000000u))
 #define VRAM_MASK 0x007FFFFFu
 
 unsigned port_host_fp_enter(void);
@@ -318,7 +319,7 @@ static struct tex *texture(uint32_t tcw, uint32_t tsp)
     uint64_t hsh = fnv(VRAM64 + start, bytes, 0xCBF29CE484222325ull);
     if (fmt == 5 || fmt == 6) {
         uint32_t palbase = fmt == 5 ? ((tcw >> 21) & 63) * 16 : ((tcw >> 25) & 3) * 256;
-        hsh = fnv((const uint8_t *)(uintptr_t)(0xA05F9000u + palbase * 4), (fmt == 5 ? 16 : 256) * 4, hsh);
+        hsh = fnv((const uint8_t *)guest_addr(0xA05F9000u + palbase * 4), (fmt == 5 ? 16 : 256) * 4, hsh);
     }
     if (t->gl && hsh == t->hash)
         return t;
@@ -329,11 +330,16 @@ static struct tex *texture(uint32_t tcw, uint32_t tsp)
     decode(tcw, w, h, stride_w, px, &t->alpha);
     t->w = w;
     t->h = h;
-    if (!t->gl)
-        glGenTextures(1, &t->gl);
-    glBindTexture(GL_TEXTURE_2D, t->gl);
-    glPixelStorei(GL_UNPACK_ALIGNMENT, 4);
-    glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, px);
+    if (mac_display) {
+        t->gl = (unsigned)(t - texs) + 1;
+        mac_send((struct packet){TEXTURE, t->gl, w, h}, px, w * h * sizeof *px);
+    } else {
+        if (!t->gl)
+            glGenTextures(1, &t->gl);
+        glBindTexture(GL_TEXTURE_2D, t->gl);
+        glPixelStorei(GL_UNPACK_ALIGNMENT, 4);
+        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, px);
+    }
     if (getenv("PORT_DUMP_TEX")) {
         char name[512];
         snprintf(name, sizeof name, "%s/t_%08X_%02X_%dx%d.ppm", getenv("PORT_DUMP_TEX"), tcw, tsp & 0x3F, w, h);
@@ -354,6 +360,7 @@ static struct tex *texture(uint32_t tcw, uint32_t tsp)
    render, when texture memory holds what the frame uses */
 struct poly {
     uint32_t pcw, isp, tsp, tcw;
+    uint8_t tile[4];
     unsigned first, count; /* triangles' vertices in the buffer's array */
     int list;
 };
@@ -385,6 +392,7 @@ static struct {
     int list;               /* the list being filled: 0 opaque, 1 opaque modifier volume, 2 translucent, 3 translucent
                                modifier volume, 4 punch-through; -1 none since the last end of list */
     uint32_t pcw, isp, tsp, tcw;
+    uint8_t tile[4];
     float face[4], face_ofs[4]; /* a r g b */
     int vtype;              /* the vertex parameter kind for the current polygon */
     int sprite;
@@ -413,6 +421,7 @@ static void open_poly(void)
     }
     struct poly *p = &b->p[b->np++];
     p->pcw = ta.pcw;
+    memcpy(p->tile, ta.tile, sizeof p->tile);
     p->isp = ta.isp;
     p->tsp = ta.tsp;
     p->tcw = ta.tcw;
@@ -633,6 +642,11 @@ static void parameter(const uint32_t *w)
         end_of_list();
         return;
     case 1:                                           /* user tile clip */
+        ta.tile[0] = w[4] & 63;
+        ta.tile[1] = w[5] & 31;
+        ta.tile[2] = w[6] & 63;
+        ta.tile[3] = w[7] & 31;
+        return;
     case 2:                                           /* object list set */
         return;
     case 4:                                           /* polygon or modifier volume */
@@ -815,10 +829,14 @@ extern int port_no_window;
 /* where the last render into a texture went: a sprite drawn with that texture shows the game's own (wider) picture */
 static uint32_t rtt_addr = 0xFFFFFFFFu;
 
-static void mode_of(const struct poly *p, struct rdraw *d)
+static void mode_of(const struct poly *p, const struct rvert *v, struct rdraw *d)
 {
     memset(d, 0, sizeof *d);
     uint32_t isp = p->isp, tsp = p->tsp, pcw = p->pcw;
+    if (pcw & (1u << 17)) {
+        d->clip_mode = (pcw >> 16) & 3;
+        memcpy(d->tile, p->tile, sizeof d->tile);
+    }
     d->blend = p->list == 2 ? 2 : p->list == 4 ? 1 : 0;
     d->src = (uint8_t)((tsp >> 29) & 7);
     d->dst = (uint8_t)((tsp >> 26) & 7);
@@ -830,7 +848,6 @@ static void mode_of(const struct poly *p, struct rdraw *d)
     d->depth_write = !((isp >> 26) & 1);
     if (d->blend == 2) {                       /* the translucent list is sorted: its depth test is "greater or equal" */
         d->depth_func = 6;
-        d->depth_write = 0;
     }
     d->clamp_u = (uint8_t)((tsp >> 16) & 1);
     d->clamp_v = (uint8_t)((tsp >> 15) & 1);
@@ -844,13 +861,26 @@ static void mode_of(const struct poly *p, struct rdraw *d)
        all with it; the HUD (PowerVR sprites) and the pause text (polygons) without */
     d->flat2d = !((pcw >> 23) & 1);
     d->fill = !((pcw >> 3) & 1) || (((tsp >> 3) & 7) <= 2 && (tsp & 7) <= 2);
+    int texture_alpha = 0;
     d->texture = 0;
     if ((pcw >> 3) & 1) {
         struct tex *t = texture(p->tcw, tsp);
+        texture_alpha = !t || t->alpha;
         if (t)
             d->texture = t->gl;
         d->textured = 1;
         d->no_squeeze = ((p->tcw & 0x1FFFFFu) << 3) == rtt_addr;
+    }
+    /* JSR submits solid character meshes to the translucent list. Sorting
+       whole strips by their farthest vertex can put a leg over a nearer
+       skirt. Keep the ISP depth write for fully opaque source-over meshes.
+       Fades, effects and screen layers still use sorted blending alone. */
+    if (d->blend == 2 && d->depth_write) {
+        d->depth_write = !d->flat2d && d->src == 4 && d->dst == 5 &&
+                         (!d->textured || (d->shade == 3 && !texture_alpha));
+        for (unsigned i = 0; d->depth_write && i < p->count; i++)
+            if ((v[i].argb >> 24) != 255)
+                d->depth_write = 0;
     }
 }
 
@@ -868,7 +898,8 @@ static void background(void)
     int textured = (isp >> 25) & 1, uvs = (isp >> 24) & 1 ? 1 : 2;
     (void)skip;
     uint32_t col = w[3 + 3 + (textured ? uvs : 0)];
-    render_set_background(((col >> 16) & 255) / 255.0f, ((col >> 8) & 255) / 255.0f, (col & 255) / 255.0f);
+    if (mac_display) mac_send((struct packet){BACKGROUND, col}, NULL, 0);
+    else render_set_background(((col >> 16) & 255) / 255.0f, ((col >> 8) & 255) / 255.0f, (col & 255) / 255.0f);
 }
 
 int port_dump_polys;
@@ -889,7 +920,10 @@ static void render_to_texture(uint32_t addr)
     if (w <= 0 || h <= 0 || w > 1024 || h > 1024)
         return;
     static uint32_t px[1024 * 1024];
-    port_render_to(px, w, h);
+    if (mac_display) {
+        mac_send((struct packet){TARGET, render_alpha_ref, w, h}, NULL, 0);
+        mac_reply(px, w * h * sizeof *px);
+    } else port_render_to(px, w, h);
     int bpp = fmt <= 3 ? 2 : fmt == 4 ? 3 : 4;
     if (!stride)
         stride = (uint32_t)(w * bpp);
@@ -951,6 +985,7 @@ void pvr_start_render(void)
     int to_texture = (REG(PVR + 0x060) & 0x1000000u) != 0;   /* Kamui's render to a texture: the write address in the
                                                                 texture area (kmyStartRenderTexture) */
     if (!port_headless && b) {
+        render_alpha_ref = REG(PVR + 0x11C) & 255;
         background();
         /* the polygons in their lists' order: opaque, punch-through, translucent */
         static long dump_at = -2;
@@ -975,8 +1010,9 @@ void pvr_start_render(void)
             if (!p->count)
                 continue;
             struct rdraw d;
-            mode_of(p, &d);
-            render_tris(&b->v[p->first], p->count, &d);
+            mode_of(p, &b->v[p->first], &d);
+            if (mac_display) mac_draw(&d, &b->v[p->first], p->count);
+            else render_tris(&b->v[p->first], p->count, &d);
         }
         if (dump && dump != stderr)
             fclose(dump);

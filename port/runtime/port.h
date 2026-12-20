@@ -1,11 +1,34 @@
-/* port.h: what the native runtime's x86-64 C shares (port/runtime/). The game's own C never includes it. */
+/* port.h: what the native runtime's C shares (port/runtime/). The game's own C never includes it. */
 #ifndef PORT_H
 #define PORT_H
 
 #include <stdint.h>
 
+/* ARM64 macOS reserves the first 4 GiB. Keep console pointers as words,
+   adding the bank offset only when the runtime accesses guest memory. */
+#if defined(__APPLE__) && defined(__aarch64__)
+/* Mirror arm_ir.cpp. Skip dyld's shared cache for the high half. */
+#define PORT_BANK(addr) (UINT64_C(0x100000000) | (((uintptr_t)(addr) & 0x80000000u) << 2))
+#else
+#define PORT_BANK(addr) 0u
+#endif
+static inline uintptr_t guest_addr(uint32_t addr) { return PORT_BANK(addr) + (uintptr_t)addr; }
+
+#if defined(__aarch64__)
+#define RETURN_FR0(value) __asm__ volatile("fmov s0, %s0" :: "w"(value) : "v0")
+#define READ_FR0(value) __asm__ volatile("fmov %s0, s0" : "=w"(value))
+#else
+#define RETURN_FR0(value) __asm__ volatile("movss %0, %%xmm0" :: "m"(value))
+#define READ_FR0(value) __asm__ volatile("movss %%xmm0, %0" : "=m"(value))
+#endif
+
 /* the picture's shape: PORT_WIDESCREEN in the repo's .env, 1 or 0, which native_build.py passes as two numbers, 16:9 or the
    console's 4:3. PORT_WIDE: the view's width over the console's 4:3 width, 1 for 4:3, 4/3 for 16:9 */
+#ifdef JSR_BUNDLE
+extern int aspect_w, aspect_h;
+#define PORT_ASPECT_W aspect_w
+#define PORT_ASPECT_H aspect_h
+#endif
 #if !defined(PORT_ASPECT_W) || !defined(PORT_ASPECT_H)
 #error "PORT_ASPECT_W and PORT_ASPECT_H: the build passes them from PORT_WIDESCREEN in the repo's .env (tools/10-port/native_build.py)"
 #endif
@@ -52,11 +75,18 @@ extern float interp_f0;
 float *interp_xf(void);
 #define port_xmtrx (interp_xf())     /* XMTRX is the interpreter's back float bank: the C's ld_ext / ftrv and the interpreted code share it */
 
+#ifdef __APPLE__
+#define INTERP_LABEL(name) "_" #name
+#define PORT_LABEL(name) __asm__("_" name)
+#else
+#define INTERP_LABEL(name) #name
+#define PORT_LABEL(name) __asm__(name)
+#endif
 #define PORT_INTERP(name, addr) \
     int port_interp_##name(int a, int b, int c, int d, int e, int f, int g, int h, float x0, float x1, float x2, float x3, float x4, \
-                           float x5, float x6, float x7) __asm__(#name); \
+                           float x5, float x6, float x7) __asm__(INTERP_LABEL(name)); \
     int port_interp_##name(int a, int b, int c, int d, int e, int f, int g, int h, float x0, float x1, float x2, float x3, float x4, \
                            float x5, float x6, float x7) \
-    { int r = interp_call(addr, a, b, c, d, e, f, g, h, x0, x1, x2, x3, x4, x5, x6, x7); __asm__ volatile("movss %0, %%xmm0" :: "m"(interp_f0)); return r; }
+    { int r = interp_call(addr, a, b, c, d, e, f, g, h, x0, x1, x2, x3, x4, x5, x6, x7); RETURN_FR0(interp_f0); return r; }
 
 #endif

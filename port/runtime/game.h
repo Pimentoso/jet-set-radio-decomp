@@ -5,6 +5,8 @@
 #ifndef GAME_H
 #define GAME_H
 
+int port_skip_intro(int start);
+
 /* the start code: the function that calls _INITSCT, what runs before main (the entry may reach it through code it copies
    first), and the three calls the runtime makes in its place (runner.c game_main) */
 #define GAME_START      0x8C2213ECu

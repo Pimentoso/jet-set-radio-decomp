@@ -10,7 +10,7 @@
 #include "port.h"
 
 #define NOOP(sym, fn)                                                                                                  \
-    int32_t fn(void) __asm__(sym);                                                                                     \
+    int32_t fn(void) PORT_LABEL(sym);                                                                                     \
     int32_t fn(void) { return 0; }
 
 
@@ -20,10 +20,10 @@ NOOP("syG2AicaFifoWaitEmpty", sy_g2_aica_fifo_wait_empty)
 NOOP("syG2DmaReset", sy_g2_dma_reset)
 
 /* _slow_strcmp1(a, b): the C runtime's strcmp (signed bytes, the difference at the first mismatch) */
-int32_t slow_strcmp(uint32_t a, uint32_t b) __asm__("_slow_strcmp1");
+int32_t slow_strcmp(uint32_t a, uint32_t b) PORT_LABEL("_slow_strcmp1");
 int32_t slow_strcmp(uint32_t a, uint32_t b)
 {
-    const signed char *p = (const signed char *)(uintptr_t)a, *q = (const signed char *)(uintptr_t)b;
+    const signed char *p = (const signed char *)guest_addr(a), *q = (const signed char *)guest_addr(b);
     while (*p && *p == *q)
         p++, q++;
     return *p - *q;
@@ -33,13 +33,13 @@ int32_t slow_strcmp(uint32_t a, uint32_t b)
    the week, the moon's age */
 #define RTC_EPOCH_OFFSET 631152000LL   /* 1950-01-01 to 1970-01-01 */
 
-int32_t sy_rtc_count_to_date(uint32_t count, uint32_t date) __asm__("syRtcCountToDate");
+int32_t sy_rtc_count_to_date(uint32_t count, uint32_t date) PORT_LABEL("syRtcCountToDate");
 int32_t sy_rtc_count_to_date(uint32_t count, uint32_t date)
 {
     time_t t = (time_t)((int64_t)count - RTC_EPOCH_OFFSET);
     struct tm tm;
     gmtime_r(&t, &tm);
-    uint8_t *d = (uint8_t *)(uintptr_t)date;
+    uint8_t *d = (uint8_t *)guest_addr(date);
     *(int16_t *)d = (int16_t)(tm.tm_year + 1900);
     d[2] = (uint8_t)(tm.tm_mon + 1);
     d[3] = (uint8_t)tm.tm_mday;
@@ -50,10 +50,10 @@ int32_t sy_rtc_count_to_date(uint32_t count, uint32_t date)
     return 0;
 }
 
-int32_t sy_rtc_date_to_count(uint32_t date) __asm__("syRtcDateToCount");
+int32_t sy_rtc_date_to_count(uint32_t date) PORT_LABEL("syRtcDateToCount");
 int32_t sy_rtc_date_to_count(uint32_t date)
 {
-    const uint8_t *d = (const uint8_t *)(uintptr_t)date;
+    const uint8_t *d = (const uint8_t *)guest_addr(date);
     struct tm tm;
     memset(&tm, 0, sizeof tm);
     tm.tm_year = *(const int16_t *)d - 1900;
@@ -67,10 +67,10 @@ int32_t sy_rtc_date_to_count(uint32_t date)
 
 /* syBtCfgSet: the boot ROM's copy of the console's settings into RAM. The only one the game reads is the language,
    0x8C00007D (syCfgGetLanguage: 0 Japanese, 1 English); the host's settings say English */
-int32_t sy_bt_cfg_set(void) __asm__("syBtCfgSet");
+int32_t sy_bt_cfg_set(void) PORT_LABEL("syBtCfgSet");
 int32_t sy_bt_cfg_set(void)
 {
-    *(volatile signed char *)(uintptr_t)0x8C00007Du = 1;
+    *(volatile signed char *)guest_addr(0x8C00007Du) = 1;
     return 0;
 }
 

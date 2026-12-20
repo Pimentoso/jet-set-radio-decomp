@@ -1,0 +1,99 @@
+# Jet Set Radio on Apple Silicon · session handoff
+
+For bug fixes and optimization in this checkout, resume **Step 10 of 10 — Native port**. The user wants one offline, standalone, ARM64-only DMG with no Docker or Rosetta dependency. Keep the existing display options, controls, sound and save compatibility. See [the Mac README](README.md) for prerequisites, controls and focused tests.
+
+## Start a session
+
+1. Follow [the root instructions](../../AGENTS.md) for mode, tools, evidence, step announcements and logs. At this handoff the mode was `equivalent`. Run commands from the repository root.
+2. Check `git status --short --untracked-files=all` and `git diff`. Much of this working port was **untracked** at handoff, including `port/mac/` and runtime headers. A clean chat should reuse this working tree. Avoid reset, clean, stash or checkout operations that could discard it.
+3. Identify the scene, display mode, controller, input sequence and expected behavior. Reproduce on the existing app first. Check whether the installed app, staged app and current sources differ.
+4. Keep disc material, builds, captures and saves private. The app uses `~/Library/Application Support/Jet Set Radio/vmu/` even in scripted runs. Back up saves before tests that could change them. Avoid overwriting player progress.
+
+Use a distinct log for each action. Announce its full path and `tail -f` command as required by the root instructions. The examples below show the commands to log. Use `set -o pipefail` when piping through `tee`. Keep diagnostic files outside the packaged volume.
+
+## Rebuild only what changed
+
+| Change | Run in order |
+|---|---|
+| Launcher, dialog, SDL client | `python3 port/mac/package.py bundle` |
+| Engine, runtime, shared headers, draw or render code | `python3 port/mac/engine.py`, then bundle |
+| Game or SDK C, LLVM pass, compiler scripts, address tables | `python3 port/mac/compile_game.py`, then engine and bundle |
+| Missing stage or new disc | `python3 port/mac/package.py setup`, then compile, engine and bundle |
+| Tested staged app ready for delivery | `python3 port/mac/package.py dmg` |
+
+`setup` recreates the staged app and extracts a PAL V1.002 GDI with its three tracks from `gamedata/`. The boot SHA-1 is `3ef539e30eed9fdcbb90414208df58cc7760e84c`. With no action, `package.py` runs the whole pipeline including DMG replacement. So does `play.py --build`. The renderer smoke build in `port/mac/build.sh` alone does not update the playable app.
+
+## Reproduce and measure
+
+`play.py` runs `build/arm/volume/Jet Set Radio.app`. Omit `--aspect` and unset `JSR_ASPECT` to test the startup dialog. With a preset, use `JSR_FULLSCREEN=0` or `1`. F11 toggles fullscreen. Escape quits.
+
+The following run reached the Shibuya-cho tutorial on this machine. Inputs are frame-based and depend on the starting state. Confirm the scene visually.
+
+```sh
+keys=$(python3 -c 'print(",".join([f"{i}:S" for i in range(600,2400,55)] + [f"{i}:A" for i in range(2400,4400,130)]))')
+captures=$(mktemp -d /tmp/jsr-captures.XXXXXX)
+JSR_CAPTURE_DIR="$captures" JSR_CAPTURE_EVERY=300 JSR_FULLSCREEN=0 \
+  python3 port/mac/play.py --aspect 16:9 --seconds 100 --keys "$keys"
+```
+
+For timing, repeat the same route before and after the change with captures disabled. Keep the window size, save state and power conditions consistent. Record elapsed time, frames, stalls, CPU use and the actual scene reached. Profile `jsr-engine` and `JetSetRadio` separately. Check audio sync, animation speed and input latency. An average near 30 FPS can hide uneven frames or high CPU use.
+
+**Baseline on 2026-12-20** · M3 Pro, macOS 15, 1706×960 windowed, captures enabled. The run rendered 2,935 frames in 99.93 seconds (29.4 FPS). The mounted DMG also passed a short 4:3 fullscreen launch. Windowed 4:3 is 1280×960. Fullscreen follows the display. The ARM64 virtual pad test passed. The user verified Bluetooth analogs, triggers and jumping on the earlier Intel engine. Physical controller testing on ARM64 remains open.
+
+## Where to investigate
+
+- **Rendering and input** — `port/mac/display.m`, `bundle.c`, `client.c`, plus `port/runtime/controls.h`, `bridge.c`, `draw.c`, `render.c` and `pvr.c`. The launcher and engine communicate over private pipes. Keep diagnostics on stderr. In widescreen, watch for dialogue bars ending at 4:3 edges and objects popping in near the sides.
+- **Timing and CPU** — inspect `kmFlipFrameBuffer` handling in `compile_game.py`, `jsr_wait_for_flip` and the runtime timer. Preserve game polling, interrupts and callbacks. Measure time spent waiting separately from computation.
+- **Crashes and memory** — inspect `arm_ir.cpp`, `port/runtime/port.h`, `runner.c` and `port/mac/context.h`. Game pointers occupy 32 bits. Keep LLVM address translation and `guest_addr()` consistent. The two ranges avoid the macOS shared cache. The watchOS triple supplies the frontend layout only. Final binaries target macOS ARM64.
+- **Calls and symbols** — `engine.py` generates `build/arm/dispatch.c`. Indirect calls use `jsr_resolve`. Preserve private linkage to avoid host libc taking over SDK calls such as `vsprintf`. Two known cache-operation warnings (`FUN_8c28d872`, `FUN_8c28dd1e`) occurred in successful runs. Investigate new warnings separately.
+- **Game logic** — trace the failing function before editing generated C. Follow the root proof and coverage rules for changes under `src/` or `sdk/`. Edit durable sources, since generated files under `build/` are replaced.
+
+## Verify and hand off
+
+Run the relevant display, renderer and virtual gamepad checks in [Development checks](README.md#development-checks). Retest the original failure and both aspect ratios. Check fullscreen, audio and input when affected. Distinguish scripted checks from hands-on play.
+
+For a release, preserve the current working DMG before replacement. The older Intel fallback lives at `build/mac/Jet Set Radio (Intel backup).dmg`. Keep only the app and Applications link in `build/arm/volume/`. After packaging, verify the image, mount it read-only and test the actual bundle. Use a fresh mount point and detach it after testing.
+
+```sh
+hdiutil verify "build/Jet Set Radio.dmg"
+```
+
+On the mounted app, run `codesign --verify --deep --strict` and check `lipo -archs` on both executables under `Contents/MacOS/` and `Contents/Frameworks/SDL3.framework/SDL3`. Each should report only `arm64`. The app is locally signed and has no Apple notarization.
+
+Run `git diff --check`, `python3 tools/progress.py` and the root `bash build.sh` check. The separate Dreamcast byte comparison previously stopped because the Katana SDK path was unset. Report the actual result. A successful Mac launch cannot establish a Dreamcast `MATCH`.
+
+Leave a concise record of the symptom, root cause, files changed, before/after measurements, test coverage, unresolved issues, log paths and which artifact was updated. Refresh this handoff when the workflow or verified baseline changes.
+
+## PAL title replay · 2026-12-20
+
+The skater missed rails and eventually jumped against scenery. The ARM64 game thread now rounds to nearest with subnormals flushed (`port/runtime/float_env.h`). The earlier round-toward-zero setting turned a 48-frame clip scaled by `0.833333313f` into 39.999996 frames. `player_jump_begin` truncates the result of `player_clip_frames` before using it for jump timing. Changing only clip rounding restored the early rails but the route diverged later. Keep the game rounding mode on interrupt entry too. The refresh timer is unchanged.
+
+For the reference, run the European disc in Flycast with TV RGB and select 50 Hz. VGA boots the other executable. Compare the first `PLAYDEMO_P50.AFS` segment by pad record address and remaining repeat count, since startup frames vary. The player is action 0x6A. Its state function is at +0x6C, position at +0xB8 and pad pointer at +0x18. The first 2,324 paired samples (replay updates 4 through 2,327) went from 1,007 state differences and six grinds to zero state differences and all 23 grinds. Maximum position error was 0.078 game units or less. This is an emulator comparison with HLE BIOS. Run the rounding test in README.md and leave the app idle for 110 seconds when retesting.
+
+The staged app was rebuilt. The DMG was left unchanged. Local comparison logs are available with `tail -f /tmp/jsr-title-original.log /tmp/jsr-title-clips.log /tmp/jsr-title-fix.log`.
+
+## Stereo music · 2026-12-20
+
+Music played on the left with noise on the right. At 0x8C21FEA8 the original `mwSbOpenPort` pushes the right bank ID, left bank ID and channel count for `sdPstmOpenPortMw`. Generated C passed only the first bank. The Mac build now passes both IDs explicitly and restores the missing SH-4 stack word in `port/mac/compile_game.py`. The two known calls are mono and stereo. Recheck the call sites if the SDK C changes. Channel 57 should use 0x1F7F80 with loop end 0x2000. The wrong bank was 0x1E0000 with loop end 0xF800.
+
+The PCM16 streaming loop in `port/runtime/aica.c` now wraps before reading the end address. The earlier extra sample every 8,192 samples caused drift even after routing was fixed. The change leaves one-shot effects and ADPCM untouched. Use `python3 port/mac/audio_test.py --reference` after bundling to compare the actual Mac audio pipe with `LET_F1.ADX`. An instrumented mix gave left and right correlations of 0.99995 and 0.99994 in seconds 3–5 of the music. A 115-second scripted check exercised three stereo starts along with mono and effect channels. These checks cover digital samples before speaker output.
+
+Local logs are available with `tail -f /tmp/jsr-audio-compare.log /tmp/jsr-audio-play.log /tmp/jsr-audio-validation.log`.
+
+The signed ARM64 staged app passed the audio pipe test at −0.28 dB right relative to left. The two disc correlations matched the instrumented run. The old app failed at +6.30 dB with nearly unrelated channels. The DMG was not rebuilt.
+
+## Boot skip and Tutorial text · 2026-12-20
+
+Start skips the remaining Sega, ADX and graffiti screens in one press. The native controller path remembers an early tap through loading. In the PAL action table, slot 14 runs FUN_8c017518 and slot 15 runs FUN_8c024bb0. Their cleanup phases are 5 and 11. Slot 6 reaching FUN_8c014c60 ends the override. Keep resource loading intact. Test separate starts with scripted taps at frames 60, 230 and 348. The last tap reached phase 7, before the original disclaimer accepted input.
+
+Main menu Tutorial, Lesson 1, sends a PowerVR user tile clip with inclusive bounds (6,0) to (14,13) for the scrolling message. The port ignored that command. The renderer now tests the polygon's clip in guest coordinates before widescreen scaling. Rebuild the engine and launcher together because the draw record grew from 32 to 36 bytes. Run bash port/mac/build.sh followed by python3 port/mac/smoke.py to check inside, outside and disabled clipping.
+
+Local traces and checks can be followed with `tail -f /tmp/jsr-tutorial-render.log /tmp/jsr-tutorial-fix.log /tmp/jsr-tutorial-check.log /tmp/jsr-tutorial-validation.log`.
+
+## Foliage and character depth · 2026-12-20
+
+Start at frame 60, then let the title demo run. The featured skater varies between launches. When Gum appears, check the close-up around frame 300. For street trees, choose New Game at frame 470 and advance dialogue with A. Check Gum's first skating demonstration. Use the same input timings in both aspect ratios.
+
+Captured frames had PT_ALPHA_REF zero. Initialize PVR + 0x11C to 255 at hardware startup, matching [Flycast's register reset](https://github.com/flyinghead/flycast/blob/master/core/hw/pvr/pvr_regs.cpp). Explicit writes, including zero, still work. Compare rounded 8-bit alpha to avoid rejecting opaque texels due to interpolation error. Gum's solid meshes used the translucent list with ISP C8800000, opaque vertex and texture alpha and source-over blending. The renderer previously disabled all depth writes in that list. Preserve requested writes for solid 3D source-over polygons so overlapping strips resolve per pixel. The smoke test exercises the alpha cutoff and overlapping surfaces. Actual mesh intersections can still occur.
+
+Follow the local checks with `tail -f /tmp/jsr-trees-capture.log /tmp/jsr-trees-replay.log /tmp/jsr-trees-fix.log /tmp/jsr-trees-validation.log`.

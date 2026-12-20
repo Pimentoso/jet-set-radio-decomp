@@ -24,14 +24,14 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
-#include <xmmintrin.h>
+#include "float_env.h"
 
 #include "port.h"
 #include "game.h"
 
-#define REG(a) (*(volatile uint32_t *)(uintptr_t)(a))
-#define REG16(a) (*(volatile uint16_t *)(uintptr_t)(a))
-#define REG8(a) (*(volatile uint8_t *)(uintptr_t)(a))
+#define REG(a) (*(volatile uint32_t *)guest_addr(a))
+#define REG16(a) (*(volatile uint16_t *)guest_addr(a))
+#define REG8(a) (*(volatile uint8_t *)guest_addr(a))
 
 /* pvr.c */
 void pvr_ta_write(const void *data, uint32_t bytes);
@@ -165,8 +165,8 @@ void hw_deliver(void)
         }
         in_interrupt = 1;
         int sr = port_sr;
-        unsigned csr = _mm_getcsr();
-        _mm_setcsr((csr & ~0x6000u) | 0x6000u | 0x8040u);   /* the game's float rules */
+        unsigned csr = fp_read();
+        fp_write(FP_GAME);   /* the game's float rules */
         port_sr = (sr & ~0xF0) | 0xF0;                         /* the exception code's mask: 15 */
         REG(0xFF000028u) = (uint32_t)evt;                      /* INTEVT */
         REG(GAME_INTEVT_COPY) = (uint32_t)evt;                 /* where the game's exception code keeps it (game.h) */
@@ -175,7 +175,7 @@ void hw_deliver(void)
         ((void (*)(int))fn)(evt);
         interp_restore();
         port_sr = sr;
-        _mm_setcsr(csr);
+        fp_write(csr);
         in_interrupt = 0;
     }
 }
@@ -329,7 +329,7 @@ static void *ram_ptr(uint32_t a)
 {
     uint32_t p = a & 0x1FFFFFFF;
     if (p >= 0x0C000000u && p < 0x10000000u)
-        return (void *)(uintptr_t)(0x8C000000u | (p & 0x00FFFFFFu));
+        return (void *)guest_addr(0x8C000000u | (p & 0x00FFFFFFu));
     return 0;
 }
 
@@ -357,7 +357,7 @@ static void bus_write(uint32_t a, const void *src, uint32_t n)
     } else if (p >= 0x05000000u && p < 0x06000000u) {           /* 32-bit path */
         pvr_vram_write(p & 0x007FFFFFu, src, n, 1);
     } else if (p >= 0x00800000u && p < 0x00A00000u) {           /* sound RAM */
-        memcpy((void *)(uintptr_t)(0xA0000000u | p), src, n);
+        memcpy((void *)guest_addr(0xA0000000u | p), src, n);
     } else {
         static int warned;
         if (warned++ < 8)
@@ -393,7 +393,7 @@ static void sq_mark_page(uint32_t page, uint32_t keep)
 {
     if (page >= (SQ_SIZE >> 12) || sq_page_ready[page])
         return;
-    uint32_t *w = (uint32_t *)(uintptr_t)(SQ_BASE + (page << 12));
+    uint32_t *w = (uint32_t *)guest_addr(SQ_BASE + (page << 12));
     for (uint32_t i = 0; i < 1024; i++) {
         uint32_t at = SQ_BASE + (page << 12) + i * 4;
         if (at - keep >= 96)                      /* the flushed block and its neighbours hold the game's stores */
@@ -409,7 +409,7 @@ void hw_sq_flush(uint32_t a)
     uint32_t page = ((a & ~31u) - SQ_BASE) >> 12, k = (a >> 5) & 1;
     sq_mark_page(page, (a & ~31u) - 32);
     sq_mark_page(page + 1, (a & ~31u) - 32);
-    uint32_t *m = (uint32_t *)(uintptr_t)(a & ~31u), out[8];
+    uint32_t *m = (uint32_t *)guest_addr(a & ~31u), out[8];
     for (int i = 0; i < 8; i++) {
         out[i] = m[i] == SQ_MARK ? sq_kept[k][i] : m[i];
         sq_kept[k][i] = out[i];
@@ -478,7 +478,7 @@ static void pvr_dma(void)
     else if (s && len) {
         uint32_t p = pa & 0x1FFFFFFF;
         if (p >= 0x04000000u && p < 0x06000000u)
-            memcpy(s, (void *)(uintptr_t)(0xA0000000u | (p & 0x017FFFFFu)), len);
+            memcpy(s, (void *)guest_addr(0xA0000000u | (p & 0x017FFFFFu)), len);
     }
     REG(0xA05F7C18u) = 0;
     hw_raise_later(11, 20);                /* PVR DMA end */
@@ -494,7 +494,7 @@ static void g2_dma(int ch)
         fprintf(stderr, "hw: G2 DMA %d %08X %s %08X, %u bytes\n", ch, sa, dir ? "<-" : "->", ga, len);
     uint32_t gp = ga & 0x1FFFFFFF;
     if (s && len && gp >= 0x00800000u && gp + len <= 0x00A00000u) {
-        void *g = (void *)(uintptr_t)(0xA0000000u | gp);
+        void *g = (void *)guest_addr(0xA0000000u | gp);
         if (dir)
             memcpy(s, g, len);
         else
@@ -548,9 +548,9 @@ static void pvr_reg_write(uint32_t off, uint32_t v)
     }
 }
 
-int32_t kmi_read_register(int32_t off) __asm__("kmiReadRegister");
+int32_t kmi_read_register(int32_t off) PORT_LABEL("kmiReadRegister");
 int32_t kmi_read_register(int32_t off) { return (int32_t)pvr_reg_read((uint32_t)off & 0x1FFC); }
-int32_t kmi_write_register(int32_t off, int32_t v) __asm__("kmiWriteRegister");
+int32_t kmi_write_register(int32_t off, int32_t v) PORT_LABEL("kmiWriteRegister");
 int32_t kmi_write_register(int32_t off, int32_t v)
 {
     pvr_reg_write((uint32_t)off & 0x1FFC, (uint32_t)v);
@@ -727,6 +727,23 @@ static void on_tick(int sig)
 }
 
 static pthread_t game;
+#ifdef __APPLE__
+#define TICK_SIGNAL SIGUSR2
+
+/* The ticker delivers SIGUSR2 on the game thread. An interrupt ends the
+   sleep early. Do not retry it as the interrupt can have completed the flip.
+   Bound the wait in case a tick arrived just before the sleep. */
+void jsr_wait_for_flip(void)
+{
+    if (!in_interrupt && !port_host_depth && !port_masked() &&
+        *(volatile uint32_t *)guest_addr(0x8C32F850u)) {
+        const struct timespec delay = {0, 250000};
+        nanosleep(&delay, NULL);
+    }
+}
+#else
+#define TICK_SIGNAL (SIGRTMIN + 1)
+#endif
 
 static void *ticker(void *arg)
 {
@@ -734,20 +751,21 @@ static void *ticker(void *arg)
     for (;;) {
         struct timespec ts = {0, 250000};  /* 4 kHz */
         nanosleep(&ts, 0);
-        pthread_kill(game, SIGRTMIN + 1);
+        pthread_kill(game, TICK_SIGNAL);
     }
     return 0;
 }
 
 void port_hw_init(void)
 {
+    REG(PVR + 0x11C) = 0xFF;  /* PT_ALPHA_REF reset value, until the game writes it */
     hw_debug = getenv("PORT_DEBUG_HW") != 0;
     t0 = last_tick = now_ns();
     struct sigaction sa;
     memset(&sa, 0, sizeof sa);
     sa.sa_handler = on_tick;
     sa.sa_flags = SA_RESTART | SA_ONSTACK;
-    sigaction(SIGRTMIN + 1, &sa, 0);
+    sigaction(TICK_SIGNAL, &sa, 0);
     game = pthread_self();
     pthread_t t;
     pthread_create(&t, 0, ticker, 0);

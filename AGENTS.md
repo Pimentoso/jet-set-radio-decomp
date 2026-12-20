@@ -37,6 +37,8 @@ If the mode is anything else, stop: `tools/progress.py` refuses it too.
 them) writes to a log file of its own. The message that starts it, and every later message about it (its state, its progress, its
 result), names the log's full path and a `tail -f` command for it, so the user can follow it without asking.
 
+For macOS bug fixes, performance work or packaging, read the [Apple Silicon session handoff](port/mac/HANDOFF.md) before working on the port.
+
 ## The steps of this decomp *(both)*
 
 This repo follows the steps of the dc-decomp-kickoff skill: six to proven C for every function, then three to build, run and stabilise the game from it, then the native port. They are the milestones of the run: say which step you are in, announce
