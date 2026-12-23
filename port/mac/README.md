@@ -59,8 +59,9 @@ Captures go to `build/arm/`. Use `--keys 900:S,1050:A` for scripted buttons. The
 ```sh
 bash port/mac/test/build.sh
 python3 port/mac/test/smoke.py
+python3 port/mac/test/overlays.py
 clang -Iport/runtime port/mac/test/pad_test.c $(pkg-config --cflags --libs sdl3) -o build/native/pad-test
 build/native/pad-test
 ```
 
-The host skips two Dreamcast cache operations, `FUN_8c28d872` and `FUN_8c28dd1e`. Dialogue bars may end at the original 4:3 edges and objects culled outside the original view can pop in. The separate Dreamcast byte-match check needs a Katana SDK.
+The host skips two Dreamcast cache operations, `FUN_8c28d872` and `FUN_8c28dd1e`. Cutscene bars and fades span the widescreen view. Objects culled outside the original view can still pop in. The separate Dreamcast byte-match check needs a Katana SDK.

@@ -177,10 +177,47 @@ static uint32_t argb_to_rgba(uint32_t c)
     return ((c >> 16) & 255) | (((c >> 8) & 255) << 8) | ((c & 255) << 16) | ((c >> 24) << 24);
 }
 
+/* JSR sends letterbox bars and fades with the 3D group bit set. Identify
+   solid screen rectangles before batching can mix them with other polygons
+   of the same material. A pair of bars may arrive in one submission. */
+static int screen_overlay(const struct rvert *v, unsigned n, const struct rdraw *mode)
+{
+    if (PORT_WIDE <= 1.0f || mode->flat2d || mode->textured || !mode->fill ||
+        (n != 6 && n != 12))
+        return 0;
+    for (unsigned i = 0; i < n; i += 6) {
+        float top = v[i].y, bottom = v[i].y;
+        for (unsigned j = i; j < i + 6; j++) {
+            if ((v[j].x != 0 && v[j].x != 640) || v[j].z != v[i].z ||
+                v[j].argb != v[i].argb)
+                return 0;
+            top = fminf(top, v[j].y);
+            bottom = fmaxf(bottom, v[j].y);
+        }
+        if (top != 0 && bottom != 480)
+            return 0;
+        unsigned corners = 0;
+        for (unsigned j = i; j < i + 6; j++) {
+            if (v[j].y != top && v[j].y != bottom)
+                return 0;
+            corners |= 1u << ((v[j].x == 640) + 2 * (v[j].y == bottom));
+        }
+        if (corners != 15)
+            return 0;
+    }
+    return 1;
+}
+
 void render_tris(const struct rvert *v, unsigned n, const struct rdraw *mode)
 {
     if (!verts || nverts + n > MAX_VERTS || ndraws >= MAX_DRAWS || n == 0)
         return;
+    struct rdraw overlay;
+    if (screen_overlay(v, n, mode)) {
+        overlay = *mode;
+        overlay.bar = 1;
+        mode = &overlay;
+    }
     struct rdraw *last = ndraws ? &draws[ndraws - 1] : 0;
     if (last && last->first + last->count == nverts && !memcmp((const char *)last + 8, (const char *)mode + 8, sizeof *mode - 8)) {
         last->count += n;
@@ -358,7 +395,6 @@ static void mark_bars(void)
     float box[N][4];
     for (unsigned i = 0; i < ndraws; i++) {
         struct rdraw *d = &draws[i];
-        d->bar = 0;
         if (!d->flat2d || d->no_squeeze || !d->count)
             continue;
         unsigned k = 0;

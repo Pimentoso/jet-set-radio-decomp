@@ -42,7 +42,7 @@ For timing, repeat the same route before and after the change with captures disa
 
 ## Where to investigate
 
-- **Rendering and input** — `port/mac/display.m`, `bundle.c`, `client.c`, plus `port/runtime/controls.h`, `bridge.c`, `draw.c`, `render.c` and `pvr.c`. The launcher and engine communicate over private pipes. Keep diagnostics on stderr. In widescreen, watch for dialogue bars ending at 4:3 edges and objects popping in near the sides.
+- **Rendering and input** — `port/mac/display.m`, `bundle.c`, `client.c`, plus `port/runtime/controls.h`, `bridge.c`, `draw.c`, `render.c` and `pvr.c`. The launcher and engine communicate over private pipes. Keep diagnostics on stderr. In widescreen, check the cutscene overlays with `python3 port/mac/test/overlays.py` and watch for objects popping in near the sides.
 - **Timing and CPU** — inspect `kmFlipFrameBuffer` handling in `compile_game.py`, `jsr_wait_for_flip` and the runtime timer. Preserve game polling, interrupts and callbacks. Measure time spent waiting separately from computation.
 - **Crashes and memory** — inspect `arm_ir.cpp`, `port/runtime/port.h`, `runner.c` and `port/mac/context.h`. Game pointers occupy 32 bits. Keep LLVM address translation and `guest_addr()` consistent. The two ranges avoid the macOS shared cache. The watchOS triple supplies the frontend layout only. Final binaries target macOS ARM64.
 - **Calls and symbols** — `engine.py` generates `build/arm/dispatch.c`. Indirect calls use `jsr_resolve`. Preserve private linkage to avoid host libc taking over SDK calls such as `vsprintf`. Two known cache-operation warnings (`FUN_8c28d872`, `FUN_8c28dd1e`) occurred in successful runs. Investigate new warnings separately.
@@ -113,3 +113,9 @@ Rebuild the launcher and engine together. The controller reply is now 32 bytes, 
 Shibuya replays with injected right-stick input exercised orbit, tilt, R3 and the transition to scripted graffiti views. The initial widescreen run used the original aim point. The final 4:3 run used a 30-unit orbit centered on the skater and completed 2,541 frames. Nearby scenery can still obscure the player, especially beside the bus and ramp. R3 restores follow. Physical right-stick testing remains open. The installed app and DMG match the signed staged build.
 
 Follow with `tail -f /tmp/jsr-camera-build.log /tmp/jsr-camera-replay.log /tmp/jsr-camera-tests.log /tmp/jsr-camera-package.log /tmp/jsr-camera-install.log`.
+
+## Widescreen cutscene overlays · 2026-12-23
+
+Shibuya uses the 3D group bit for untextured, constant-depth letterbox bars and fades. The previous flat2d check left the outer edges exposed. In port/runtime/draw.c, screen_overlay identifies solid full-width rectangles touching the top or bottom before batching. The 16:9 edge test failed before the change. Both aspect ratios now pass, including the partial-width control. The Shibuya replay confirmed the transition and dialogue bars reach both sides. One diagnostic launch could not reserve the stack at 0x120000000. Retrying succeeded.
+
+Follow with `tail -f /tmp/jsr-bars-baseline.log /tmp/jsr-bars-replay.log /tmp/jsr-bars-tests.log /tmp/jsr-bars-package.log /tmp/jsr-bars-install.log`.
