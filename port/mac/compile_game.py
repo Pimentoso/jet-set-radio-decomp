@@ -62,6 +62,18 @@ def stream_port_text(name, text):
 
 def mac_text(src):
     text = original_text(src)
+    # Player input history, ground turns and jump steering read the follow
+    # camera through player+0x840. Keep the solver's own yaw untouched.
+    yaw_reads = {'gen_h.c': ('a4', 1), 'gen_hx.c': ('a4', 3), 'gen_is.c': ('v0_0', 2)}
+    name = Path(src).name
+    if name in yaw_reads:
+        text = text or Path(src).read_text()
+        player, count = yaw_reads[name]
+        read = f'((struct oC4_int *)(((((struct o840_int *)({player}))->v))))->v'
+        if text.count(read) != count:
+            raise RuntimeError(f'Check player camera yaw reads in {name}')
+        text = text.replace(read, f'jsr_steering_yaw({player}, {read})')
+        return 'extern int jsr_steering_yaw(unsigned, int);\n' + text
     if Path(src).name == 'FUN_8c01dd1c.c':
         # Only the normal follow handler accepts input. Apply it to the
         # finished draw camera before the game copies it to the display list.

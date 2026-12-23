@@ -127,3 +127,11 @@ The New Game comic is chapter 29 of FUN_8c0515a4, action 0x8BE. Its script and F
 With a fresh VMU and keys 60:S,330:S,400:A,470:A,540:A,610:A,680:A the audio pipe matched SND_DJTALK.AFS entries 159, 160 and 161 at 15.169, 39.094 and 50.214 seconds. All three retained their last full second. Use `python3 port/mac/test/story_sync_test.py` to check the timing before, during and after the comic. This covers the New Game sequence. Other chapters using that task share the change.
 
 Follow with `tail -f /tmp/jsr-k-sync-baseline.log /tmp/jsr-k-sync-story.log /tmp/jsr-k-sync-build.log /tmp/jsr-k-sync-verify.log /tmp/jsr-k-sync-test.log /tmp/jsr-k-sync-package.log`.
+
+## Camera-relative steering · 2026-12-23
+
+Recompile gen_h.c, gen_hx.c and gen_is.c when changing the steering adapter in compile_game.py. The six reads of camera +0xC4 via player +0x840 use jsr_steering_yaw during orbit. The normal follow solver retains its own heading. Waiting at rest preserves the turn delay. Holding up waits for the follow view to align before blending.
+
+Shibuya replays rotated 90 degrees each way, waited 42 frames, then held up. Travel from frames 1420 to 1500 aligned within 0.5 degrees of the recorded view in both runs. Follow resumed by frame 1600. Tested with injected input. The verified DMG and installed app match the staged binaries.
+
+Follow with `tail -f /tmp/jsr-steer-{inspect,replay,left,build,right-final,left-final,tests,package,install}.log`.

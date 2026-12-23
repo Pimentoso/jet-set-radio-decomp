@@ -13,7 +13,7 @@ This personal build contains files from your disc. Keep the disk image and app p
 | Stick and D-pad | Left stick and D-pad | Arrows |
 | L and R | Analog triggers or shoulder buttons | A and S |
 
-Use the **right stick** to orbit around the skater and tilt the view during gameplay. Push up to look up, or down for a higher vantage point. Press **R3** to return to the original follow camera. Releasing the stick holds the angle while stationary. After 0.8 seconds without camera input, steering eases the view back behind the skater. Scripted camera sequences retain their original framing.
+Use the **right stick** to orbit around the skater and tilt the view during gameplay. Push up to look up, or down for a higher vantage point. Press **R3** to return to the original follow camera. Releasing the stick holds the angle while stationary. Push the left stick up to turn and skate in the direction the camera faces. After 0.8 seconds of steering without right-stick input, the view eases back to follow. When you hold up, the camera waits for the follow view to align first. Scripted camera sequences retain their original framing.
 
 The first SDL gamepad is used. Rumble requires a compatible controller and driver.
 
