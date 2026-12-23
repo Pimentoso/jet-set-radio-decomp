@@ -119,3 +119,11 @@ Follow with `tail -f /tmp/jsr-camera-build.log /tmp/jsr-camera-replay.log /tmp/j
 Shibuya uses the 3D group bit for untextured, constant-depth letterbox bars and fades. The previous flat2d check left the outer edges exposed. In port/runtime/draw.c, screen_overlay identifies solid full-width rectangles touching the top or bottom before batching. The 16:9 edge test failed before the change. Both aspect ratios now pass, including the partial-width control. The Shibuya replay confirmed the transition and dialogue bars reach both sides. One diagnostic launch could not reserve the stack at 0x120000000. Retrying succeeded.
 
 Follow with `tail -f /tmp/jsr-bars-baseline.log /tmp/jsr-bars-replay.log /tmp/jsr-bars-tests.log /tmp/jsr-bars-package.log /tmp/jsr-bars-install.log`.
+
+## Professor K narration · 2026-12-23
+
+The New Game comic is chapter 29 of FUN_8c0515a4, action 0x8BE. Its script and FUN_8c09d8a4 advance by 1.2 timeline frames per two fields. At 59.94 Hz the first page gave way to the second after 19.95 seconds of audio, cutting off the 22.575-second voice recording. The Mac video timer now runs at 50 Hz during the story task, preserving field parity and scanline across changes. Matching the callback as well as the slot avoids slowing unrelated tasks. The AICA clock is unchanged.
+
+With a fresh VMU and keys 60:S,330:S,400:A,470:A,540:A,610:A,680:A the audio pipe matched SND_DJTALK.AFS entries 159, 160 and 161 at 15.169, 39.094 and 50.214 seconds. All three retained their last full second. Use `python3 port/mac/test/story_sync_test.py` to check the timing before, during and after the comic. This covers the New Game sequence. Other chapters using that task share the change.
+
+Follow with `tail -f /tmp/jsr-k-sync-baseline.log /tmp/jsr-k-sync-story.log /tmp/jsr-k-sync-build.log /tmp/jsr-k-sync-verify.log /tmp/jsr-k-sync-test.log /tmp/jsr-k-sync-package.log`.

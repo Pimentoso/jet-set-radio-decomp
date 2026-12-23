@@ -10,10 +10,17 @@ uint32_t port_mmio_r32(uint32_t a);
 #define U32(a) (*(volatile uint32_t *)guest_addr(a))
 
 /* _jtActionGet's table. Slots are reused, so check the update callback too. */
-static uint32_t intro_action(unsigned slot, uint32_t update)
+static uint32_t matching_action(unsigned slot, uint32_t update)
 {
     uint32_t a = U32(0x8C2E8E14u + 4 * slot);
     return (a >> 24) == 0x8C && U32(a + 8) == update ? a : 0;
+}
+
+/* The PAL story task drives the comic, subtitles and DJ voice cues together.
+   Slot 0x8BE can be reused after a scene, so match its update function too. */
+int port_story_active(void)
+{
+    return matching_action(0x8BE, 0x8C0515A4) != 0;
 }
 
 /* Remember even a tap during loading. Let the game load its resources and
@@ -23,14 +30,14 @@ int port_skip_intro(int start)
 {
     static int finished, skip;
     if (!finished) {
-        uint32_t main = intro_action(6, 0x8C0160C0);
+        uint32_t main = matching_action(6, 0x8C0160C0);
         if (main && U32(main + 0xA8) == 0x8C014C60)
             finished = 1;  /* FUN_8c014c2c has seen the disclaimer task exit */
         else if (start)
             skip = 1;
         if (skip && !finished) {
-            uint32_t sega = intro_action(14, 0x8C017518);
-            uint32_t adx = intro_action(15, 0x8C024BB0);
+            uint32_t sega = matching_action(14, 0x8C017518);
+            uint32_t adx = matching_action(15, 0x8C024BB0);
             if (sega) U32(sega + 0x6C) = 5;
             if (adx) U32(adx + 0x6C) = 11;  /* shared ADX and graffiti task */
         }

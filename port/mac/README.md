@@ -25,6 +25,8 @@ The launcher, engine and bundled SDL framework are ARM64 only. The launcher hand
 
 ## Frame pacing
 
+The PAL comic scenes run at 25 updates per second to keep the panels and subtitles in sync with Professor K. The title and skating run at about 30 updates per second. Audio stays at 44.1 kHz throughout.
+
 The Mac build yields during repeated frame-swap polling in `kmFlipFrameBuffer`. The timer interrupt can wake the game before the 250 µs sleep expires. The game still checks its own completion flag and runs the original callbacks. This change is applied to the Mac build only.
 
 ## Development checks
@@ -51,6 +53,8 @@ build/arm/camera-test
 ```
 
 Run `python3 port/mac/test/enemy_push_test.py` after building the engine to check enemy movement in Shibuya.
+
+Run `python3 port/mac/test/story_sync_test.py` after bundling to check the first three New Game comic pages and the return to gameplay against the engine’s audio clock. The scripted check takes 90 seconds and uses temporary saves.
 
 Run `python3 port/mac/test/audio_test.py` after bundling to check the staged engine’s stereo title music. It uses a temporary save folder and captures about 39 seconds through the audio pipe without opening a window. With FFmpeg installed, run `python3 port/mac/test/audio_test.py --reference` to check both channels against the PAL disc across multiple buffer wraps. FFmpeg is only used for this optional check.
 

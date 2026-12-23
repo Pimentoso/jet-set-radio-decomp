@@ -10,7 +10,7 @@
      (IRL 6, 4, 2 by the SB_IML* masks), and the SH-4's timer underflows; an interrupt runs the handler the library's
      exception code would (the table at VBR + 0x200, by INTEVT), with the status register's mask raised to 15, on the
      game's thread: from the tick signal, or when the game lowers its interrupt mask;
-   - the video timing: the scan line counter and V-blank in / out at 59.94 Hz;
+   - the video timing: the scan line counter and V-blank in / out at 59.94 Hz, or 50 Hz during PAL story scenes;
    - the SH-4's timer unit (TMU 0-2) counting down from the host's clock;
    - DMA: the SH-4's channel 2 to the PowerVR (the tile accelerator's FIFO, texture memory), the PowerVR DMA, G2
      (sound RAM), each done at once with its end interrupt raised shortly after;
@@ -185,19 +185,35 @@ void port_imask_lowered(void) { hw_deliver(); }
 
 /* --- video timing ------------------------------------------------------------------------------------------------ */
 
-#define FRAME_NS 16683333ull          /* 59.94 Hz */
+#define GAME_FIELD_NS 16683333ull      /* 59.94 Hz */
+#define STORY_FIELD_NS 20000000ull     /* 50 Hz */
 #define LINES 263u                     /* per field */
 #define VBLANK_IN_LINE 240u            /* the picture's end: V-blank in */
 #define VBLANK_OUT_LINE 21u            /* V-blank out */
-static uint64_t t0;
+static uint64_t t0, field_ns = GAME_FIELD_NS;
 unsigned long port_vsyncs;
+
+#ifdef __APPLE__
+
+/* Story animations and subtitles step by 1.2 at each two-field update.
+   Run those updates at 25 Hz to match the 30 Hz timeline and real-time ADX.
+   Keep the same field parity and scanline across a change of cadence. */
+static void set_field_period(uint64_t t, uint64_t period)
+{
+    if (period == field_ns) return;
+    uint64_t phase = (t - t0) % (2 * field_ns);
+    /* Round up so an interrupt line just crossed cannot fire twice. */
+    t0 = t - (phase * period + field_ns - 1) / field_ns;
+    field_ns = period;
+}
+#endif
 
 static uint32_t scanline_at(uint64_t t, uint32_t *field)
 {
-    uint64_t f = (t - t0) / FRAME_NS, in = (t - t0) % FRAME_NS;
+    uint64_t f = (t - t0) / field_ns, in = (t - t0) % field_ns;
     if (field)
         *field = (uint32_t)(f & 1);
-    return (uint32_t)(in * LINES / FRAME_NS);
+    return (uint32_t)(in * LINES / field_ns);
 }
 
 /* SPG_STATUS: scan line (0-9), field (10), blank (11), H-sync (12), V-sync (13) */
@@ -693,7 +709,7 @@ static uint64_t last_tick;
 /* the number of times line `line` has begun in the fields up to time t */
 static uint64_t lines_passed(uint64_t t, uint32_t line)
 {
-    uint64_t abs = (t - t0) * LINES / FRAME_NS; /* lines since the start */
+    uint64_t abs = (t - t0) * LINES / field_ns; /* lines since the current video epoch */
     return abs >= line ? (abs - line) / LINES + 1 : 0;
 }
 
@@ -702,13 +718,18 @@ static void on_tick(int sig)
     (void)sig;
     uint64_t t = now_ns();
     /* V-blank in at line 240, out at line 21: once per field, however late the tick */
-    if (lines_passed(t, VBLANK_IN_LINE) > lines_passed(last_tick, VBLANK_IN_LINE)) {
+    int vblank = lines_passed(t, VBLANK_IN_LINE) > lines_passed(last_tick, VBLANK_IN_LINE);
+    if (vblank) {
         hw_raise(3);
         port_vsyncs++;
     }
     if (lines_passed(t, VBLANK_OUT_LINE) > lines_passed(last_tick, VBLANK_OUT_LINE))
         hw_raise(4);
     last_tick = t;
+#ifdef __APPLE__
+    if (vblank)
+        set_field_period(t, port_story_active() ? STORY_FIELD_NS : GAME_FIELD_NS);
+#endif
     /* the AICA's clock: seconds since 1950 in two 16-bit halves (0x00710000, 0x00710004) */
     {
         uint32_t s = (uint32_t)time(0) + 631152000u;

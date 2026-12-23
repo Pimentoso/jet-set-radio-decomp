@@ -12,11 +12,12 @@ CONTENTS = Path(__file__).resolve().parents[3] / 'build/arm/volume/Jet Set Radio
 RATE = 44100
 
 
-def capture():
+def capture(seconds=39, keys=None, frame_samples=None):
     # Consume the bridge.h packets without opening an SDL device or using player saves.
     pcm = bytearray()
     with tempfile.TemporaryDirectory() as vmu, subprocess.Popen(
-        [CONTENTS / 'MacOS/jsr-engine', '--data', 'data', '--vmu', vmu, '--seconds', '39'],
+        [CONTENTS / 'MacOS/jsr-engine', '--data', 'data', '--vmu', vmu, '--seconds', str(seconds),
+         *(['--keys', keys] if keys else [])],
         cwd=CONTENTS / 'Resources', stdin=subprocess.PIPE, stdout=subprocess.PIPE,
         env=dict(os.environ, GDI='disc/game.gdi', JSR_MAC_DISPLAY='1')
     ) as engine:
@@ -29,6 +30,8 @@ def capture():
             elif kind == 2:  # draw parameters and vertices
                 engine.stdout.read(36 + ident * 52)
             elif kind in (4, 5):  # render target or controller reply
+                if kind == 5 and frame_samples is not None:
+                    frame_samples.append(len(pcm) // 4)
                 engine.stdin.write(bytes(w * h * 4 if kind == 4 else 32))
                 engine.stdin.flush()
             elif kind == 6:

@@ -6,6 +6,7 @@
 #define GAME_H
 
 int port_skip_intro(int start);
+int port_story_active(void);
 
 /* the start code: the function that calls _INITSCT, what runs before main (the entry may reach it through code it copies
    first), and the three calls the runtime makes in its place (runner.c game_main) */
