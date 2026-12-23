@@ -13,6 +13,8 @@ This personal build contains files from your disc. Keep the disk image and app p
 | Stick and D-pad | Left stick and D-pad | Arrows |
 | L and R | Analog triggers or shoulder buttons | A and S |
 
+Use the **right stick** to orbit around the skater and tilt the view during gameplay. Push up to look up, or down for a higher vantage point. Press **R3** to return to the original follow camera. Releasing the stick holds the angle while stationary. After 0.8 seconds without camera input, steering eases the view back behind the skater. Scripted camera sequences retain their original framing.
+
 The first SDL gamepad is used. Rumble requires a compatible controller and driver.
 
 ## Rebuild on macOS
@@ -39,6 +41,13 @@ clang -fobjc-arc -framework AppKit port/mac/display.m port/mac/test/display_test
 build/arm/display-test
 JSR_FULLSCREEN=1 python3 port/mac/play.py --aspect 16:9 --seconds 60
 JSR_CAPTURE_EVERY=300 python3 port/mac/play.py --aspect 4:3 --seconds 60
+```
+
+Check the right-stick dead zone, orbit, tilt limits and recentering with
+
+```sh
+clang -arch arm64 -O2 -DJSR_BUNDLE '-DPORT_NAME="jsr"' '-DPORT_TITLE="Jet Set Radio"' port/mac/test/camera_test.c -o build/arm/camera-test
+build/arm/camera-test
 ```
 
 Run `python3 port/mac/test/enemy_push_test.py` after building the engine to check enemy movement in Shibuya.

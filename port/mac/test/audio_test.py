@@ -29,7 +29,7 @@ def capture():
             elif kind == 2:  # draw parameters and vertices
                 engine.stdout.read(36 + ident * 52)
             elif kind in (4, 5):  # render target or controller reply
-                engine.stdin.write(bytes(w * h * 4 if kind == 4 else 24))
+                engine.stdin.write(bytes(w * h * 4 if kind == 4 else 32))
                 engine.stdin.flush()
             elif kind == 6:
                 pcm.extend(engine.stdout.read(ident))

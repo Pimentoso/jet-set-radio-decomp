@@ -62,6 +62,18 @@ def stream_port_text(name, text):
 
 def mac_text(src):
     text = original_text(src)
+    if Path(src).name == 'FUN_8c01dd1c.c':
+        # Only the normal follow handler accepts input. Apply it to the
+        # finished draw camera before the game copies it to the display list.
+        text = text or Path(src).read_text()
+        follow = 'FUN_8c01e500(p, obj);'
+        ready = 'V(0x1D0) ='
+        if any(text.count(s) != 1 for s in ('Vec3i pos;', follow, ready)):
+            raise RuntimeError('Check follow camera selection in FUN_8c01dd1c')
+        text = text.replace('Vec3i pos;', 'Vec3i pos; int follow = 0;')
+        text = text.replace(follow, follow + ' follow = 1;')
+        hook = 'jsr_camera((unsigned)p, follow && !I(0x274) && !I(0x10C));'
+        return 'extern void jsr_camera(unsigned, int);\n' + text.replace(ready, hook + '\n    ' + ready)
     if Path(src).name == 'FUN_8c079034.c':
         # SH-4 pushes the Vec destination at 8C079052. The generated callee
         # in gen_dt.c takes that hidden address as its fifth integer argument.

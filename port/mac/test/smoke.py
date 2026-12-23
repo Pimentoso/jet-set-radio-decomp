@@ -42,7 +42,7 @@ for aspect in ('4x3', '16x9'):
     reply = subprocess.run([exe], input=commands, capture_output=True, timeout=10)
     print(reply.stderr.decode())
     reply.check_returncode()
-    assert len(reply.stdout) == 8 * 8 * 4 + 3 * 96 * 96 * 4 + len(expected) * 256 + 24, len(reply.stdout)
+    assert len(reply.stdout) == 8 * 8 * 4 + 3 * 96 * 96 * 4 + len(expected) * 256 + 32, len(reply.stdout)
     assert reply.stdout[:4] == bytes([255, 0, 128, 255]), reply.stdout[:4]
     center = (4 * 8 + 4) * 4
     assert reply.stdout[center:center + 4] == bytes([0, 255, 0, 255])

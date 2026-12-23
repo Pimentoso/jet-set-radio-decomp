@@ -17,6 +17,7 @@ static struct controls poll_controls(void)
 {
     uint32_t on = 0;
     int x = 0, y = 0, l = 0, r = 0;
+    int look_x = 0, look_y = 0, recenter = 0;
     if (pad && !SDL_GamepadConnected(pad)) {
         SDL_CloseGamepad(pad);
         pad = NULL;
@@ -41,6 +42,9 @@ static struct controls poll_controls(void)
                 on |= map[i].dc;
         x = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_LEFTX) / 256;
         y = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_LEFTY) / 256;
+        look_x = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_RIGHTX);
+        look_y = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_RIGHTY);
+        recenter = SDL_GetGamepadButton(pad, SDL_GAMEPAD_BUTTON_RIGHT_STICK);
         l = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_LEFT_TRIGGER) / 128;
         r = SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_RIGHT_TRIGGER) / 128;
         if (SDL_GetGamepadButton(pad, SDL_GAMEPAD_BUTTON_LEFT_SHOULDER))
@@ -69,5 +73,5 @@ static struct controls poll_controls(void)
     }
     int rumble = pad && SDL_GetBooleanProperty(SDL_GetGamepadProperties(pad),
                                                SDL_PROP_GAMEPAD_CAP_RUMBLE_BOOLEAN, false);
-    return (struct controls){on, x, y, l, r, rumble};
+    return (struct controls){on, x, y, l, r, rumble, look_x, look_y, recenter};
 }

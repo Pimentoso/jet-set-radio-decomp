@@ -27,9 +27,16 @@ int main(void)
     SDL_SetJoystickVirtualAxis(js, SDL_GAMEPAD_AXIS_LEFTY, 32767);
     SDL_SetJoystickVirtualAxis(js, SDL_GAMEPAD_AXIS_LEFT_TRIGGER, 32767);
     SDL_SetJoystickVirtualAxis(js, SDL_GAMEPAD_AXIS_RIGHT_TRIGGER, -32768);
+    SDL_SetJoystickVirtualAxis(js, SDL_GAMEPAD_AXIS_RIGHTX, 23456);
+    SDL_SetJoystickVirtualAxis(js, SDL_GAMEPAD_AXIS_RIGHTY, -12345);
+    SDL_SetJoystickVirtualButton(js, SDL_GAMEPAD_BUTTON_RIGHT_STICK, true);
     SDL_UpdateGamepads();
     struct controls input = poll_controls();
     assert(input.x == -128 && input.y == 127 && input.l == 255 && !input.r);
+    assert(input.look_x == 23456 && input.look_y == -12345 && input.recenter && !input.buttons);
+    SDL_SetJoystickVirtualButton(js, SDL_GAMEPAD_BUTTON_RIGHT_STICK, false);
+    SDL_UpdateGamepads();
+    assert(!poll_controls().recenter);
     assert(input.rumble && SDL_RumbleGamepad(pad, 123, 456, 100) && vibrated);
     const int buttons[] = {0, 1, 2, 3, 6, 11, 12, 13, 14};
     const int masks[] = {PDD_DGT_TA, PDD_DGT_TB, PDD_DGT_TX, PDD_DGT_TY, PDD_DGT_ST,

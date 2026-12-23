@@ -105,3 +105,11 @@ A PS4 controller run in 4:3 exited at frame 3,817 after the last graffiti. The f
 After building the engine, run `python3 port/mac/test/enemy_push_test.py` from the repository root. It links the compiled game objects and uses the mapped game stack. The original caller faulted with exit 4. The corrected caller passed the state 2 early return, planar and vertical unit directions, zero displacement and both motion choices. The staged app, DMG and installed app were updated. The test runs used separate VMU copies.
 
 Follow the local evidence with `tail -f /tmp/jsr-shibuya-replay.log /tmp/jsr-shibuya-trace.log /tmp/jsr-shibuya-test.log /tmp/jsr-shibuya-installed-play.log /tmp/jsr-shibuya-retest.log /tmp/jsr-shibuya-validation.log`.
+
+## Right-stick orbit · 2026-12-23
+
+Rebuild the launcher and engine together. The controller reply is now 32 bytes, with two signed 16-bit axes and a 32-bit R3 flag after the original 24 bytes. Mac compilation of FUN_8c01dd1c calls jsr_camera after selecting the draw camera at +0x190. Only the normal FUN_8c01e500 follow path accepts input. The original follow data remains available for recentering. See the Mac README for the camera and virtual pad tests.
+
+Shibuya replays with injected right-stick input exercised orbit, tilt, R3 and the transition to scripted graffiti views. The initial widescreen run used the original aim point. The final 4:3 run used a 30-unit orbit centered on the skater and completed 2,541 frames. Nearby scenery can still obscure the player, especially beside the bus and ramp. R3 restores follow. Physical right-stick testing remains open. The installed app and DMG match the signed staged build.
+
+Follow with `tail -f /tmp/jsr-camera-build.log /tmp/jsr-camera-replay.log /tmp/jsr-camera-tests.log /tmp/jsr-camera-package.log /tmp/jsr-camera-install.log`.
