@@ -8,7 +8,7 @@ import struct
 import subprocess
 import tempfile
 
-CONTENTS = Path(__file__).resolve().parents[2] / 'build/arm/volume/Jet Set Radio.app/Contents'
+CONTENTS = Path(__file__).resolve().parents[3] / 'build/arm/volume/Jet Set Radio.app/Contents'
 RATE = 44100
 
 

@@ -30,25 +30,27 @@ The Mac build yields during repeated frame-swap polling in `kmFlipFrameBuffer`. 
 The ARM64 game thread rounds to nearest and flushes subnormal values. The PAL title replay scales 48-frame clips to 40 frames. Rounding toward zero shortens the jump and sends the skater off course. Run this check after changes to floating-point handling, then leave the title running without input for 110 seconds to check the rail sequence.
 
 ```sh
-clang -arch arm64 -O2 port/mac/float_env_test.c -o build/arm/float-env-test
+clang -arch arm64 -O2 port/mac/test/float_env_test.c -o build/arm/float-env-test
 build/arm/float-env-test
 ```
 
 ```sh
-clang -fobjc-arc -framework AppKit port/mac/display{,_test}.m -o build/arm/display-test
+clang -fobjc-arc -framework AppKit port/mac/display.m port/mac/test/display_test.m -o build/arm/display-test
 build/arm/display-test
 JSR_FULLSCREEN=1 python3 port/mac/play.py --aspect 16:9 --seconds 60
 JSR_CAPTURE_EVERY=300 python3 port/mac/play.py --aspect 4:3 --seconds 60
 ```
 
-Run `python3 port/mac/audio_test.py` after bundling to check the staged engine’s stereo title music. It uses a temporary save folder and captures about 39 seconds through the audio pipe without opening a window. With FFmpeg installed, run `python3 port/mac/audio_test.py --reference` to check both channels against the PAL disc across multiple buffer wraps. FFmpeg is only used for this optional check.
+Run `python3 port/mac/test/enemy_push_test.py` after building the engine to check enemy movement in Shibuya.
+
+Run `python3 port/mac/test/audio_test.py` after bundling to check the staged engine’s stereo title music. It uses a temporary save folder and captures about 39 seconds through the audio pipe without opening a window. With FFmpeg installed, run `python3 port/mac/test/audio_test.py --reference` to check both channels against the PAL disc across multiple buffer wraps. FFmpeg is only used for this optional check.
 
 Captures go to `build/arm/`. Use `--keys 900:S,1050:A` for scripted buttons. The renderer smoke test and virtual SDL controller test also use the Homebrew SDL3 development files.
 
 ```sh
-bash port/mac/build.sh
-python3 port/mac/smoke.py
-clang -Iport/runtime port/mac/pad_test.c $(pkg-config --cflags --libs sdl3) -o build/native/pad-test
+bash port/mac/test/build.sh
+python3 port/mac/test/smoke.py
+clang -Iport/runtime port/mac/test/pad_test.c $(pkg-config --cflags --libs sdl3) -o build/native/pad-test
 build/native/pad-test
 ```
 

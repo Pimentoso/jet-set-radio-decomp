@@ -4,7 +4,7 @@ import subprocess
 from pathlib import Path
 
 for aspect in ('4x3', '16x9'):
-    exe = Path(__file__).resolve().parents[2] / 'build/native' / ('jsr-' + aspect)
+    exe = Path(__file__).resolve().parents[3] / 'build/native' / ('jsr-' + aspect)
     packet = struct.Struct('<4I').pack
     mode = bytearray(36)
     mode[15] = 7  # Always pass the depth test.

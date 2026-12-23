@@ -21,7 +21,7 @@ Use a distinct log for each action. Announce its full path and `tail -f` command
 | Missing stage or new disc | `python3 port/mac/package.py setup`, then compile, engine and bundle |
 | Tested staged app ready for delivery | `python3 port/mac/package.py dmg` |
 
-`setup` recreates the staged app and extracts a PAL V1.002 GDI with its three tracks from `gamedata/`. The boot SHA-1 is `3ef539e30eed9fdcbb90414208df58cc7760e84c`. With no action, `package.py` runs the whole pipeline including DMG replacement. So does `play.py --build`. The renderer smoke build in `port/mac/build.sh` alone does not update the playable app.
+`setup` recreates the staged app and extracts a PAL V1.002 GDI with its three tracks from `gamedata/`. The boot SHA-1 is `3ef539e30eed9fdcbb90414208df58cc7760e84c`. With no action, `package.py` runs the whole pipeline including DMG replacement. So does `play.py --build`. The renderer smoke build in `port/mac/test/build.sh` alone does not update the playable app.
 
 ## Reproduce and measure
 
@@ -52,7 +52,7 @@ For timing, repeat the same route before and after the change with captures disa
 
 Run the relevant display, renderer and virtual gamepad checks in [Development checks](README.md#development-checks). Retest the original failure and both aspect ratios. Check fullscreen, audio and input when affected. Distinguish scripted checks from hands-on play.
 
-For a release, preserve the current working DMG before replacement. The older Intel fallback lives at `build/mac/Jet Set Radio (Intel backup).dmg`. Keep only the app and Applications link in `build/arm/volume/`. After packaging, verify the image, mount it read-only and test the actual bundle. Use a fresh mount point and detach it after testing.
+Keep only the latest verified game DMG at `build/Jet Set Radio.dmg`. Do not retain older DMGs or app backups. Keep only the app and Applications link in `build/arm/volume/`. After packaging, verify the image, mount it read-only and test the actual bundle. Use a fresh mount point and detach it after testing.
 
 ```sh
 hdiutil verify "build/Jet Set Radio.dmg"
@@ -76,7 +76,7 @@ The staged app was rebuilt. The DMG was left unchanged. Local comparison logs ar
 
 Music played on the left with noise on the right. At 0x8C21FEA8 the original `mwSbOpenPort` pushes the right bank ID, left bank ID and channel count for `sdPstmOpenPortMw`. Generated C passed only the first bank. The Mac build now passes both IDs explicitly and restores the missing SH-4 stack word in `port/mac/compile_game.py`. The two known calls are mono and stereo. Recheck the call sites if the SDK C changes. Channel 57 should use 0x1F7F80 with loop end 0x2000. The wrong bank was 0x1E0000 with loop end 0xF800.
 
-The PCM16 streaming loop in `port/runtime/aica.c` now wraps before reading the end address. The earlier extra sample every 8,192 samples caused drift even after routing was fixed. The change leaves one-shot effects and ADPCM untouched. Use `python3 port/mac/audio_test.py --reference` after bundling to compare the actual Mac audio pipe with `LET_F1.ADX`. An instrumented mix gave left and right correlations of 0.99995 and 0.99994 in seconds 3–5 of the music. A 115-second scripted check exercised three stereo starts along with mono and effect channels. These checks cover digital samples before speaker output.
+The PCM16 streaming loop in `port/runtime/aica.c` now wraps before reading the end address. The earlier extra sample every 8,192 samples caused drift even after routing was fixed. The change leaves one-shot effects and ADPCM untouched. Use `python3 port/mac/test/audio_test.py --reference` after bundling to compare the actual Mac audio pipe with `LET_F1.ADX`. An instrumented mix gave left and right correlations of 0.99995 and 0.99994 in seconds 3–5 of the music. A 115-second scripted check exercised three stereo starts along with mono and effect channels. These checks cover digital samples before speaker output.
 
 Local logs are available with `tail -f /tmp/jsr-audio-compare.log /tmp/jsr-audio-play.log /tmp/jsr-audio-validation.log`.
 
@@ -86,7 +86,7 @@ The signed ARM64 staged app passed the audio pipe test at −0.28 dB right relat
 
 Start skips the remaining Sega, ADX and graffiti screens in one press. The native controller path remembers an early tap through loading. In the PAL action table, slot 14 runs FUN_8c017518 and slot 15 runs FUN_8c024bb0. Their cleanup phases are 5 and 11. Slot 6 reaching FUN_8c014c60 ends the override. Keep resource loading intact. Test separate starts with scripted taps at frames 60, 230 and 348. The last tap reached phase 7, before the original disclaimer accepted input.
 
-Main menu Tutorial, Lesson 1, sends a PowerVR user tile clip with inclusive bounds (6,0) to (14,13) for the scrolling message. The port ignored that command. The renderer now tests the polygon's clip in guest coordinates before widescreen scaling. Rebuild the engine and launcher together because the draw record grew from 32 to 36 bytes. Run bash port/mac/build.sh followed by python3 port/mac/smoke.py to check inside, outside and disabled clipping.
+Main menu Tutorial, Lesson 1, sends a PowerVR user tile clip with inclusive bounds (6,0) to (14,13) for the scrolling message. The port ignored that command. The renderer now tests the polygon's clip in guest coordinates before widescreen scaling. Rebuild the engine and launcher together because the draw record grew from 32 to 36 bytes. Run bash port/mac/test/build.sh followed by python3 port/mac/test/smoke.py to check inside, outside and disabled clipping.
 
 Local traces and checks can be followed with `tail -f /tmp/jsr-tutorial-render.log /tmp/jsr-tutorial-fix.log /tmp/jsr-tutorial-check.log /tmp/jsr-tutorial-validation.log`.
 
@@ -97,3 +97,11 @@ Start at frame 60, then let the title demo run. The featured skater varies betwe
 Captured frames had PT_ALPHA_REF zero. Initialize PVR + 0x11C to 255 at hardware startup, matching [Flycast's register reset](https://github.com/flyinghead/flycast/blob/master/core/hw/pvr/pvr_regs.cpp). Explicit writes, including zero, still work. Compare rounded 8-bit alpha to avoid rejecting opaque texels due to interpolation error. Gum's solid meshes used the translucent list with ISP C8800000, opaque vertex and texture alpha and source-over blending. The renderer previously disabled all depth writes in that list. Preserve requested writes for solid 3D source-over polygons so overlapping strips resolve per pixel. The smoke test exercises the alpha cutoff and overlapping surfaces. Actual mesh intersections can still occur.
 
 Follow the local checks with `tail -f /tmp/jsr-trees-capture.log /tmp/jsr-trees-replay.log /tmp/jsr-trees-fix.log /tmp/jsr-trees-validation.log`.
+
+## Shibuya enemy push crash · 2026-12-23
+
+A PS4 controller run in 4:3 exited at frame 3,817 after the last graffiti. The fault was a store to 0x100000000 in FUN_8c06e028 + 1028, called by FUN_8c079034. The original SH-4 caller pushes a vector destination at 0x8C079052. The hand-written C expects a returned struct while gen_dt.c writes three words through its fifth integer argument. The Mac compiler adaptation in compile_game.py passes the address of the local vector explicitly. Recheck both signatures if regenerating these functions.
+
+After building the engine, run `python3 port/mac/test/enemy_push_test.py` from the repository root. It links the compiled game objects and uses the mapped game stack. The original caller faulted with exit 4. The corrected caller passed the state 2 early return, planar and vertical unit directions, zero displacement and both motion choices. The staged app, DMG and installed app were updated. The test runs used separate VMU copies.
+
+Follow the local evidence with `tail -f /tmp/jsr-shibuya-replay.log /tmp/jsr-shibuya-trace.log /tmp/jsr-shibuya-test.log /tmp/jsr-shibuya-installed-play.log /tmp/jsr-shibuya-retest.log /tmp/jsr-shibuya-validation.log`.

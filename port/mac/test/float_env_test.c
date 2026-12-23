@@ -1,6 +1,6 @@
 /* Exercise the PAL clip scaling and truncation in player_clip_frames and
    player_jump_begin with a runtime operand so clang emits a float multiply. */
-#include "../runtime/float_env.h"
+#include "../../runtime/float_env.h"
 #include <stdio.h>
 
 int main(void)

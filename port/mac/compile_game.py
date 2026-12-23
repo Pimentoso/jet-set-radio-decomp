@@ -62,6 +62,16 @@ def stream_port_text(name, text):
 
 def mac_text(src):
     text = original_text(src)
+    if Path(src).name == 'FUN_8c079034.c':
+        # SH-4 pushes the Vec destination at 8C079052. The generated callee
+        # in gen_dt.c takes that hidden address as its fifth integer argument.
+        text = text or Path(src).read_text()
+        decl = 'Vec FUN_8c06e028(float *, float);'
+        call = 'v = FUN_8c06e028(e, '
+        if text.count(decl) != 1 or text.count(call) != 1:
+            raise RuntimeError('Check FUN_8c06e028 vector return in FUN_8c079034')
+        return text.replace(decl, 'float FUN_8c06e028(int, int, int, int, int, float);').replace(
+            call, 'FUN_8c06e028((int)e, 0, 0, 0, (int)&v, ')
     if Path(src).name in ('gen_jo_sofdec.c', 'gen_fd_sofdec.c'):
         return stream_port_text(Path(src).name, text or Path(src).read_text())
     if Path(src).name != 'gen_ez_kamui.c':

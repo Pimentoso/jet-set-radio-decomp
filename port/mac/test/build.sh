@@ -1,6 +1,6 @@
 #!/bin/bash
 set -euo pipefail
-cd "$(dirname "$0")/../.."
+cd "$(dirname "$0")/../../.."
 mkdir -p build/native
 for aspect in 4:3 16:9; do
     clang -arch arm64 -O2 -Wall -Iport/runtime -DPORT_ASPECT_W="${aspect%:*}" -DPORT_ASPECT_H="${aspect#*:}" \
